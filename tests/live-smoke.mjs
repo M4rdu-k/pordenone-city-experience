@@ -1,0 +1,19 @@
+// Controllo del sito pubblicato (solo lettura). Uso: node tests/live-smoke.mjs
+const BASE = process.env.SITE || "https://pordenonecityexperience.com";
+const ok = ["/it", "/en", "/it/gallery", "/it/ricerca-scienza", "/it/scrittori", "/robots.txt"];
+let fail = 0;
+for (const p of ok) {
+  const r = await fetch(BASE + p, { redirect: "follow" });
+  const good = r.status === 200;
+  console.log(good ? "OK  " : "FAIL", r.status, p);
+  if (!good) fail++;
+}
+const nf = await fetch(BASE + "/it/pagina-che-non-esiste");
+console.log(nf.status === 404 ? "OK  " : "FAIL", nf.status, "/it/pagina-che-non-esiste (atteso 404)");
+if (nf.status !== 404) fail++;
+const h = await fetch(BASE + "/it");
+for (const k of ["strict-transport-security", "x-content-type-options"]) {
+  const v = h.headers.get(k);
+  console.log(v ? "OK  " : "WARN", "header", k, v ?? "assente");
+}
+process.exit(fail ? 1 : 0);

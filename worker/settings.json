@@ -1,0 +1,10 @@
+{
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "bindings": [
+    { "name": "ASSETS", "type": "assets" },
+    { "name": "EVENTS", "type": "kv_namespace", "namespace_id": "a7f7c426464e4b71a605cd4a19201679" }
+  ],
+  "observability": { "enabled": true, "head_sampling_rate": 1 },
+  "_nota": "Impostazioni lette da Cloudflare il 2026-11-30. Il Worker si chiama pordenone-city-experience."
+}

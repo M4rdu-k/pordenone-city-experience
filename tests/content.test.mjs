@@ -238,7 +238,7 @@ test("Armando Pizzinato: foto con alt in 4 lingue", () => {
 });
 
 test("Volti e storie: Ado Furlan con foto e link alla Fondazione", () => {
-  for (const k of ['"id": "ado-furlan"', '"group": "artists"', "Fontana del Cinghiale", "https://www.fondazioneadofurlan.org", '"label": "Fondazione Ado Furlan"', "/letterati/artists-furlan.webp?v=10", "Bildhauerbock", "kiparskem stojalu"]) assert.ok(w.includes(k.replace("ö", "\\u00f6")) || w.includes(k), k);
+  for (const k of ['"id": "ado-furlan"', '"group": "artists"', "Fontana del Cinghiale", "https://www.fondazioneadofurlan.org", '"label": "Fondazione Ado Furlan"', "/letterati/artists-furlan2.webp?v=10", "Bildhauerbock", "kiparskem stojalu"]) assert.ok(w.includes(k.replace("ö", "\\u00f6")) || w.includes(k), k);
 });
 
 test("Volti e storie: Pierino Sam con foto", () => {
@@ -275,5 +275,5 @@ test("Mappa: sezione Popolazione di Pordenone con i dati forniti", () => {
 });
 
 test("Artisti: foto anche per Pizzinato, Furlan, Sam, Zuccheri, Zavagno", () => {
-  for (const n of ["pizzinato", "furlan", "sam", "zuccheri", "zavagno"]) assert.ok(w.includes(`img: "artists-${n}"`), n);
+  for (const n of ["pizzinato", "furlan2", "sam", "zuccheri", "zavagno"]) assert.ok(w.includes(`img: "artists-${n}"`), n);
 });

@@ -1,0 +1,1055 @@
+[
+{
+"id": "poi-W185302880",
+"name": "Agriturismo Al Cavaliere",
+"category": "alloggio",
+"lat": 45.908089,
+"lon": 12.622739,
+"address": "Viale Treviso",
+"osm": "poi-W185302880"
+},
+{
+"id": "poi-N2412154733",
+"name": "Ai Girasoli",
+"category": "alloggio",
+"lat": 45.969415,
+"lon": 12.646552,
+"address": "",
+"osm": "poi-N2412154733"
+},
+{
+"id": "poi-os-6",
+"name": "Albergo Residence Italia",
+"category": "alloggio",
+"lat": 45.96029,
+"lon": 12.66158,
+"address": "Piazzetta Costantini",
+"osm": "poi-os-6"
+},
+{
+"id": "poi-os-7",
+"name": "BBnaon",
+"category": "alloggio",
+"lat": 45.928083,
+"lon": 12.641247,
+"address": "Via Brugnera",
+"osm": "poi-os-7"
+},
+{
+"id": "poi-N848216404",
+"name": "Best Western Plus Park Hotel Pordenone",
+"category": "alloggio",
+"lat": 45.957291,
+"lon": 12.656204,
+"address": "Via Giuseppe Mazzini",
+"osm": "poi-N848216404"
+},
+{
+"id": "poi-os-8",
+"name": "Casa di Anna Pordenone",
+"category": "alloggio",
+"lat": 45.958892,
+"lon": 12.642882,
+"address": "Via Fontanazze 16",
+"osm": "poi-os-8"
+},
+{
+"id": "poi-os-9",
+"name": "Civico 22",
+"category": "alloggio",
+"lat": 45.965871,
+"lon": 12.659545,
+"address": "Via Eraclea",
+"osm": "poi-os-9"
+},
+{
+"id": "poi-os-10",
+"name": "Giardino in Città",
+"category": "alloggio",
+"lat": 45.969525,
+"lon": 12.651012,
+"address": "Via Montereale",
+"osm": "poi-os-10"
+},
+{
+"id": "poi-N1229985674",
+"name": "Hotel Damodoro",
+"category": "alloggio",
+"lat": 45.966198,
+"lon": 12.653346,
+"address": "Via Montereale",
+"osm": "poi-N1229985674"
+},
+{
+"id": "poi-N2412154751",
+"name": "Hotel Garnì Residence",
+"category": "alloggio",
+"lat": 45.968041,
+"lon": 12.652025,
+"address": "",
+"osm": "poi-N2412154751"
+},
+{
+"id": "poi-W372046782",
+"name": "Hotel Minerva",
+"category": "alloggio",
+"lat": 45.959373,
+"lon": 12.659786,
+"address": "Piazza XX Settembre",
+"osm": "poi-W372046782"
+},
+{
+"id": "poi-N1229985700",
+"name": "Hotel Montereale",
+"category": "alloggio",
+"lat": 45.966015,
+"lon": 12.65369,
+"address": "Via Montereale",
+"osm": "poi-N1229985700"
+},
+{
+"id": "poi-N3765051723",
+"name": "Hotel Santin",
+"category": "alloggio",
+"lat": 45.950365,
+"lon": 12.66135,
+"address": "Viale delle Grazie",
+"osm": "poi-N3765051723"
+},
+{
+"id": "poi-os-12",
+"name": "La Valada",
+"category": "alloggio",
+"lat": 45.938485,
+"lon": 12.664481,
+"address": "Via Nuova di Corva 87",
+"osm": "poi-os-12"
+},
+{
+"id": "poi-N11982401721",
+"name": "Mi casa Es Tu casa",
+"category": "alloggio",
+"lat": 45.964317,
+"lon": 12.650916,
+"address": "Via del Fante 18",
+"osm": "poi-N11982401721"
+},
+{
+"id": "poi-N632190803",
+"name": "Palace Hotel Moderno",
+"category": "alloggio",
+"lat": 45.957881,
+"lon": 12.660775,
+"address": "Viale Martelli",
+"osm": "poi-N632190803"
+},
+{
+"id": "poi-N592607235",
+"name": "0434Cafè",
+"category": "bar",
+"lat": 45.961317,
+"lon": 12.65589,
+"address": "",
+"osm": "poi-N592607235"
+},
+{
+"id": "poi-N410104306",
+"name": "Al Posta",
+"category": "bar",
+"lat": 45.958108,
+"lon": 12.66062,
+"address": "",
+"osm": "poi-N410104306"
+},
+{
+"id": "poi-N7085889135",
+"name": "Amman Cafè",
+"category": "bar",
+"lat": 45.956269,
+"lon": 12.664777,
+"address": "",
+"osm": "poi-N7085889135"
+},
+{
+"id": "poi-N848178827",
+"name": "Ariston",
+"category": "bar",
+"lat": 45.961133,
+"lon": 12.656845,
+"address": "",
+"osm": "poi-N848178827"
+},
+{
+"id": "poi-N504016110",
+"name": "Bar Ai Tigli",
+"category": "bar",
+"lat": 45.954588,
+"lon": 12.653,
+"address": "",
+"osm": "poi-N504016110"
+},
+{
+"id": "poi-N3765076879",
+"name": "Bar Al Borgo",
+"category": "bar",
+"lat": 45.956694,
+"lon": 12.657864,
+"address": "Via Borgo Sant'Antonio 19",
+"osm": "poi-N3765076879"
+},
+{
+"id": "poi-N13810175440",
+"name": "Bar Eden",
+"category": "bar",
+"lat": 45.964311,
+"lon": 12.646436,
+"address": "",
+"osm": "poi-N13810175440"
+},
+{
+"id": "poi-N445010671",
+"name": "Bar Municipio",
+"category": "bar",
+"lat": 45.954741,
+"lon": 12.659865,
+"address": "",
+"osm": "poi-N445010671"
+},
+{
+"id": "poi-N3095341233",
+"name": "Bar Pasticceria Nicoletta",
+"category": "bar",
+"lat": 45.963735,
+"lon": 12.638461,
+"address": "Via Maggiore 47",
+"osm": "poi-N3095341233"
+},
+{
+"id": "poi-W36241861",
+"name": "Bar Valentino",
+"category": "bar",
+"lat": 45.966806,
+"lon": 12.666726,
+"address": "",
+"osm": "poi-W36241861"
+},
+{
+"id": "poi-N10715894180",
+"name": "Bar Victoria Cafe'",
+"category": "bar",
+"lat": 45.947813,
+"lon": 12.67493,
+"address": "Via Volt De Querini 9",
+"osm": "poi-N10715894180"
+},
+{
+"id": "poi-N3765076938",
+"name": "BEFeD",
+"category": "bar",
+"lat": 45.957373,
+"lon": 12.662372,
+"address": "Viale Franco Martelli 19",
+"osm": "poi-N3765076938"
+},
+{
+"id": "poi-N12672588297",
+"name": "Borgo13",
+"category": "bar",
+"lat": 45.957839,
+"lon": 12.657831,
+"address": "",
+"osm": "poi-N12672588297"
+},
+{
+"id": "poi-N848178829",
+"name": "Brasilia",
+"category": "bar",
+"lat": 45.963131,
+"lon": 12.653297,
+"address": "",
+"osm": "poi-N848178829"
+},
+{
+"id": "poi-N1676289485",
+"name": "Buso",
+"category": "bar",
+"lat": 45.956544,
+"lon": 12.660337,
+"address": "",
+"osm": "poi-N1676289485"
+},
+{
+"id": "poi-N13786280154",
+"name": "Cafe Stazione",
+"category": "bar",
+"lat": 45.956432,
+"lon": 12.654313,
+"address": "",
+"osm": "poi-N13786280154"
+},
+{
+"id": "poi-N4318452089",
+"name": "Caffe isole Antille",
+"category": "bar",
+"lat": 45.956272,
+"lon": 12.659674,
+"address": "Corso Vittorio Emanuele Secondo 40a",
+"osm": "poi-N4318452089"
+},
+{
+"id": "poi-N848178823",
+"name": "Caffè Grosmi",
+"category": "bar",
+"lat": 45.958076,
+"lon": 12.658745,
+"address": "",
+"osm": "poi-N848178823"
+},
+{
+"id": "poi-N3765071069",
+"name": "Caffè Mazzini",
+"category": "bar",
+"lat": 45.957971,
+"lon": 12.657056,
+"address": "Via Giuseppe Mazzini 18",
+"osm": "poi-N3765071069"
+},
+{
+"id": "poi-N14316004533",
+"name": "Caffè Milano",
+"category": "bar",
+"lat": 45.957046,
+"lon": 12.66269,
+"address": "",
+"osm": "poi-N14316004533"
+},
+{
+"id": "poi-N422712257",
+"name": "Caffè nuovo",
+"category": "bar",
+"lat": 45.958447,
+"lon": 12.658355,
+"address": "",
+"osm": "poi-N422712257"
+},
+{
+"id": "poi-N2412154750",
+"name": "Café Roma",
+"category": "bar",
+"lat": 45.968139,
+"lon": 12.652023,
+"address": "",
+"osm": "poi-N2412154750"
+},
+{
+"id": "poi-N12424801186",
+"name": "Corner Cocktail",
+"category": "bar",
+"lat": 45.95969,
+"lon": 12.658694,
+"address": "Via Brusafiera 6",
+"osm": "poi-N12424801186"
+},
+{
+"id": "poi-N848178824",
+"name": "Cristallo",
+"category": "bar",
+"lat": 45.96186,
+"lon": 12.655547,
+"address": "",
+"osm": "poi-N848178824"
+},
+{
+"id": "poi-N848216412",
+"name": "Da Silvia",
+"category": "bar",
+"lat": 45.946858,
+"lon": 12.665742,
+"address": "",
+"osm": "poi-N848216412"
+},
+{
+"id": "poi-N13760730295",
+"name": "Doina",
+"category": "bar",
+"lat": 45.959656,
+"lon": 12.657265,
+"address": "",
+"osm": "poi-N13760730295"
+},
+{
+"id": "poi-W36229123",
+"name": "eni café",
+"category": "bar",
+"lat": 45.936706,
+"lon": 12.648519,
+"address": "",
+"osm": "poi-W36229123"
+},
+{
+"id": "poi-N3765069417",
+"name": "Era Ora",
+"category": "bar",
+"lat": 45.960065,
+"lon": 12.658822,
+"address": "Via Brusafiera 18",
+"osm": "poi-N3765069417"
+},
+{
+"id": "poi-W286059645",
+"name": "Il Barrio",
+"category": "bar",
+"lat": 45.968618,
+"lon": 12.668707,
+"address": "",
+"osm": "poi-W286059645"
+},
+{
+"id": "poi-N3243238730",
+"name": "Infinity Cafe",
+"category": "bar",
+"lat": 45.963072,
+"lon": 12.657296,
+"address": "",
+"osm": "poi-N3243238730"
+},
+{
+"id": "poi-N2412154746",
+"name": "Interno 55",
+"category": "bar",
+"lat": 45.971075,
+"lon": 12.650489,
+"address": "",
+"osm": "poi-N2412154746"
+},
+{
+"id": "poi-N2322832072",
+"name": "King's Arm Pub",
+"category": "bar",
+"lat": 45.965605,
+"lon": 12.636801,
+"address": "Piazzale San Lorenzo 15",
+"osm": "poi-N2322832072"
+},
+{
+"id": "poi-N3095341377",
+"name": "La Botte Piccola",
+"category": "bar",
+"lat": 45.963635,
+"lon": 12.63894,
+"address": "",
+"osm": "poi-N3095341377"
+},
+{
+"id": "poi-N2411891942",
+"name": "La piazza",
+"category": "bar",
+"lat": 45.968365,
+"lon": 12.679151,
+"address": "",
+"osm": "poi-N2411891942"
+},
+{
+"id": "poi-N828438070",
+"name": "La taverna di Mr. O",
+"category": "bar",
+"lat": 45.956328,
+"lon": 12.666201,
+"address": "",
+"osm": "poi-N828438070"
+},
+{
+"id": "poi-N855342187",
+"name": "Le miserable",
+"category": "bar",
+"lat": 45.957321,
+"lon": 12.660161,
+"address": "",
+"osm": "poi-N855342187"
+},
+{
+"id": "poi-N2412154743",
+"name": "Lime",
+"category": "bar",
+"lat": 45.97213,
+"lon": 12.649935,
+"address": "",
+"osm": "poi-N2412154743"
+},
+{
+"id": "poi-N3765067407",
+"name": "Marconi Bistrot",
+"category": "bar",
+"lat": 45.962077,
+"lon": 12.657566,
+"address": "Viale Guglielmo Marconi 16",
+"osm": "poi-N3765067407"
+},
+{
+"id": "poi-N6923616775",
+"name": "Metrò",
+"category": "bar",
+"lat": 45.972472,
+"lon": 12.640911,
+"address": "Viale Venezia 63",
+"osm": "poi-N6923616775"
+},
+{
+"id": "poi-N14177911876",
+"name": "Micco's bar",
+"category": "bar",
+"lat": 45.955306,
+"lon": 12.65977,
+"address": "",
+"osm": "poi-N14177911876"
+},
+{
+"id": "poi-N14177911877",
+"name": "Micco's Luxury",
+"category": "bar",
+"lat": 45.95579,
+"lon": 12.659636,
+"address": "",
+"osm": "poi-N14177911877"
+},
+{
+"id": "poi-W36270644",
+"name": "Pasha",
+"category": "bar",
+"lat": 45.946068,
+"lon": 12.698268,
+"address": "",
+"osm": "poi-W36270644"
+},
+{
+"id": "poi-N848178825",
+"name": "Perla",
+"category": "bar",
+"lat": 45.962648,
+"lon": 12.655467,
+"address": "",
+"osm": "poi-N848178825"
+},
+{
+"id": "poi-N2322531313",
+"name": "Pixie",
+"category": "bar",
+"lat": 45.954696,
+"lon": 12.646644,
+"address": "",
+"osm": "poi-N2322531313"
+},
+{
+"id": "poi-N3765066365",
+"name": "Pn Bar e Caffè",
+"category": "bar",
+"lat": 45.958551,
+"lon": 12.662634,
+"address": "Viale Cossetti 14d",
+"osm": "poi-N3765066365"
+},
+{
+"id": "poi-N848178819",
+"name": "Primavera",
+"category": "bar",
+"lat": 45.961249,
+"lon": 12.676499,
+"address": "",
+"osm": "poi-N848178819"
+},
+{
+"id": "poi-N13342289749",
+"name": "Smile Bar",
+"category": "bar",
+"lat": 45.962466,
+"lon": 12.654241,
+"address": "",
+"osm": "poi-N13342289749"
+},
+{
+"id": "poi-N11921608829",
+"name": "The Garden",
+"category": "bar",
+"lat": 45.959055,
+"lon": 12.658312,
+"address": "",
+"osm": "poi-N11921608829"
+},
+{
+"id": "poi-N3765065462",
+"name": "Urban Farmhouse",
+"category": "bar",
+"lat": 45.960115,
+"lon": 12.658971,
+"address": "Via Brusafiera 14",
+"osm": "poi-N3765065462"
+},
+{
+"id": "poi-N13760899549",
+"name": "Vent",
+"category": "bar",
+"lat": 45.958469,
+"lon": 12.660223,
+"address": "",
+"osm": "poi-N13760899549"
+},
+{
+"id": "poi-N14177911875",
+"name": "Victory",
+"category": "bar",
+"lat": 45.955647,
+"lon": 12.659894,
+"address": "",
+"osm": "poi-N14177911875"
+},
+{
+"id": "poi-N2897254719",
+"name": "Vino e gola",
+"category": "bar",
+"lat": 45.969038,
+"lon": 12.679988,
+"address": "Via Generale Antonio Cantore 41",
+"osm": "poi-N2897254719"
+},
+{
+"id": "poi-N13763246994",
+"name": "Amore bio",
+"category": "pasticceria",
+"lat": 45.968608,
+"lon": 12.679367,
+"address": "",
+"osm": "poi-N13763246994"
+},
+{
+"id": "poi-N14316053733",
+"name": "Aquolina",
+"category": "pasticceria",
+"lat": 45.957707,
+"lon": 12.660212,
+"address": "",
+"osm": "poi-N14316053733"
+},
+{
+"id": "poi-N3765066663",
+"name": "Casa del Gelato",
+"category": "pasticceria",
+"lat": 45.959036,
+"lon": 12.663783,
+"address": "Piazza Risorgimento 15",
+"osm": "poi-N3765066663"
+},
+{
+"id": "poi-N10057946224",
+"name": "Esquimau",
+"category": "pasticceria",
+"lat": 45.964219,
+"lon": 12.654378,
+"address": "Via Montereale 6b",
+"osm": "poi-N10057946224"
+},
+{
+"id": "poi-N3765052841",
+"name": "Gelateria Cavour",
+"category": "pasticceria",
+"lat": 45.958729,
+"lon": 12.658392,
+"address": "Piazza Cavour 1",
+"osm": "poi-N3765052841"
+},
+{
+"id": "poi-N2412154720",
+"name": "Gran Gelato",
+"category": "pasticceria",
+"lat": 45.965395,
+"lon": 12.641794,
+"address": "",
+"osm": "poi-N2412154720"
+},
+{
+"id": "poi-N820811803",
+"name": "Il Gelatone",
+"category": "pasticceria",
+"lat": 45.961031,
+"lon": 12.656202,
+"address": "",
+"osm": "poi-N820811803"
+},
+{
+"id": "poi-N807102760",
+"name": "Maxigelato",
+"category": "pasticceria",
+"lat": 45.964673,
+"lon": 12.645148,
+"address": "",
+"osm": "poi-N807102760"
+},
+{
+"id": "poi-N13280081062",
+"name": "Moom",
+"category": "pasticceria",
+"lat": 45.941873,
+"lon": 12.67008,
+"address": "",
+"osm": "poi-N13280081062"
+},
+{
+"id": "poi-N13760486174",
+"name": "Al campanile",
+"category": "ristorante",
+"lat": 45.954529,
+"lon": 12.660314,
+"address": "",
+"osm": "poi-N13760486174"
+},
+{
+"id": "poi-N759138343",
+"name": "Al Cavaliere Perso",
+"category": "ristorante",
+"lat": 45.955352,
+"lon": 12.660788,
+"address": "",
+"osm": "poi-N759138343"
+},
+{
+"id": "poi-N848216393",
+"name": "Al lido",
+"category": "ristorante",
+"lat": 45.951859,
+"lon": 12.663424,
+"address": "Via San Giuliano 55",
+"osm": "poi-N848216393"
+},
+{
+"id": "poi-N4594433323",
+"name": "America Graffiti Diner Restaurant Pordenone",
+"category": "ristorante",
+"lat": 45.954065,
+"lon": 12.68474,
+"address": "Via Prasecco 17",
+"osm": "poi-N4594433323"
+},
+{
+"id": "poi-N3765105608",
+"name": "Barrique",
+"category": "ristorante",
+"lat": 45.956794,
+"lon": 12.663912,
+"address": "Viale Franco Martelli 43",
+"osm": "poi-N3765105608"
+},
+{
+"id": "poi-N848216409",
+"name": "Boccondivino",
+"category": "ristorante",
+"lat": 45.950019,
+"lon": 12.662102,
+"address": "",
+"osm": "poi-N848216409"
+},
+{
+"id": "poi-N2411891913",
+"name": "Bon Gustaio",
+"category": "ristorante",
+"lat": 45.969576,
+"lon": 12.680422,
+"address": "",
+"osm": "poi-N2411891913"
+},
+{
+"id": "poi-N1249318694",
+"name": "Burger King",
+"category": "ristorante",
+"lat": 45.96825,
+"lon": 12.628856,
+"address": "",
+"osm": "poi-N1249318694"
+},
+{
+"id": "poi-N573754155",
+"name": "Da Nando",
+"category": "ristorante",
+"lat": 45.966386,
+"lon": 12.638417,
+"address": "",
+"osm": "poi-N573754155"
+},
+{
+"id": "poi-N14175497099",
+"name": "DCN Taste of India",
+"category": "ristorante",
+"lat": 45.961961,
+"lon": 12.663989,
+"address": "15",
+"osm": "poi-N14175497099"
+},
+{
+"id": "poi-N1229985648",
+"name": "Doner Kebab",
+"category": "ristorante",
+"lat": 45.966064,
+"lon": 12.653377,
+"address": "",
+"osm": "poi-N1229985648"
+},
+{
+"id": "poi-N911763559",
+"name": "Gambrinus",
+"category": "ristorante",
+"lat": 45.957085,
+"lon": 12.664666,
+"address": "",
+"osm": "poi-N911763559"
+},
+{
+"id": "poi-N9055765807",
+"name": "Gastronomia Alla Catina",
+"category": "ristorante",
+"lat": 45.973689,
+"lon": 12.662751,
+"address": "",
+"osm": "poi-N9055765807"
+},
+{
+"id": "poi-W36211705",
+"name": "Grande Cina",
+"category": "ristorante",
+"lat": 45.981842,
+"lon": 12.645523,
+"address": "Via Montereale 90",
+"osm": "poi-W36211705"
+},
+{
+"id": "poi-N1510285865",
+"name": "Il Cervo",
+"category": "ristorante",
+"lat": 45.95044,
+"lon": 12.661159,
+"address": "",
+"osm": "poi-N1510285865"
+},
+{
+"id": "poi-N13335796992",
+"name": "Il Posocchino",
+"category": "ristorante",
+"lat": 45.948365,
+"lon": 12.677295,
+"address": "",
+"osm": "poi-N13335796992"
+},
+{
+"id": "poi-N4324533172",
+"name": "Istanbul",
+"category": "ristorante",
+"lat": 45.960108,
+"lon": 12.662489,
+"address": "Via Santa Caterina 7a",
+"osm": "poi-N4324533172"
+},
+{
+"id": "poi-N848178826",
+"name": "Laghetto",
+"category": "ristorante",
+"lat": 45.961896,
+"lon": 12.676329,
+"address": "",
+"osm": "poi-N848178826"
+},
+{
+"id": "poi-N6898606420",
+"name": "Le Ciaccole ristorantino",
+"category": "ristorante",
+"lat": 45.958674,
+"lon": 12.660298,
+"address": "Piazzale Venti Settembre 11",
+"osm": "poi-N6898606420"
+},
+{
+"id": "poi-W36553830",
+"name": "McDonald's",
+"category": "ristorante",
+"lat": 45.973244,
+"lon": 12.663377,
+"address": "",
+"osm": "poi-W36553830"
+},
+{
+"id": "poi-N7840857749",
+"name": "Mezzalibra",
+"category": "ristorante",
+"lat": 45.954565,
+"lon": 12.659809,
+"address": "Corso Vittorio Emanuele Secondo 58d",
+"osm": "poi-N7840857749"
+},
+{
+"id": "poi-N7820590869",
+"name": "MIC Ramen",
+"category": "ristorante",
+"lat": 45.962117,
+"lon": 12.656847,
+"address": "",
+"osm": "poi-N7820590869"
+},
+{
+"id": "poi-N848178814",
+"name": "Old Wild West",
+"category": "ristorante",
+"lat": 45.962309,
+"lon": 12.656287,
+"address": "",
+"osm": "poi-N848178814"
+},
+{
+"id": "poi-N13784992177",
+"name": "Ovest",
+"category": "ristorante",
+"lat": 45.95724,
+"lon": 12.659439,
+"address": "",
+"osm": "poi-N13784992177"
+},
+{
+"id": "poi-W36427606",
+"name": "PEOPLE'S RESTAURANT",
+"category": "ristorante",
+"lat": 45.932221,
+"lon": 12.647149,
+"address": "Viale Lino Zanussi 11",
+"osm": "poi-W36427606"
+},
+{
+"id": "poi-N10718692242",
+"name": "Peperino",
+"category": "ristorante",
+"lat": 45.95764,
+"lon": 12.661582,
+"address": "Viale Franco Martelli 7",
+"osm": "poi-N10718692242"
+},
+{
+"id": "poi-N445010670",
+"name": "Piazzetta San Marco 13",
+"category": "ristorante",
+"lat": 45.9539,
+"lon": 12.660564,
+"address": "",
+"osm": "poi-N445010670"
+},
+{
+"id": "poi-N2411891917",
+"name": "Pizza al taglio",
+"category": "ristorante",
+"lat": 45.968674,
+"lon": 12.679588,
+"address": "",
+"osm": "poi-N2411891917"
+},
+{
+"id": "poi-N2412154747",
+"name": "Pizzeria da Tonino",
+"category": "ristorante",
+"lat": 45.969121,
+"lon": 12.651507,
+"address": "",
+"osm": "poi-N2412154747"
+},
+{
+"id": "poi-N2412154753",
+"name": "Pizzeria Dalla Ste'",
+"category": "ristorante",
+"lat": 45.966439,
+"lon": 12.653286,
+"address": "",
+"osm": "poi-N2412154753"
+},
+{
+"id": "poi-N2411891899",
+"name": "PN Box",
+"category": "ristorante",
+"lat": 45.968072,
+"lon": 12.681488,
+"address": "",
+"osm": "poi-N2411891899"
+},
+{
+"id": "poi-N445512753",
+"name": "Prosciutteria Fratelli Martin",
+"category": "ristorante",
+"lat": 45.955536,
+"lon": 12.661491,
+"address": "",
+"osm": "poi-N445512753"
+},
+{
+"id": "poi-N3765089991",
+"name": "RICO'S",
+"category": "ristorante",
+"lat": 45.970585,
+"lon": 12.667089,
+"address": "Via Galileo Galilei 23",
+"osm": "poi-N3765089991"
+},
+{
+"id": "poi-N410104304",
+"name": "Ristorantino DryBridge",
+"category": "ristorante",
+"lat": 45.963336,
+"lon": 12.651483,
+"address": "",
+"osm": "poi-N410104304"
+},
+{
+"id": "poi-W1220705050",
+"name": "Rust Hosteria del Mundo",
+"category": "ristorante",
+"lat": 45.96164,
+"lon": 12.65852,
+"address": "Viale Guglielmo Marconi 26",
+"osm": "poi-W1220705050"
+},
+{
+"id": "poi-N1876698307",
+"name": "Rustico",
+"category": "ristorante",
+"lat": 45.95005,
+"lon": 12.693214,
+"address": "",
+"osm": "poi-N1876698307"
+},
+{
+"id": "poi-N3765126466",
+"name": "Shis",
+"category": "ristorante",
+"lat": 45.959427,
+"lon": 12.658823,
+"address": "Via Brusafiera 4",
+"osm": "poi-N3765126466"
+},
+{
+"id": "poi-N13789420140",
+"name": "Sostansa",
+"category": "ristorante",
+"lat": 45.958248,
+"lon": 12.66128,
+"address": "",
+"osm": "poi-N13789420140"
+},
+{
+"id": "poi-N445015500",
+"name": "Twister",
+"category": "ristorante",
+"lat": 45.958689,
+"lon": 12.658637,
+"address": "",
+"osm": "poi-N445015500"
+},
+{
+"id": "poi-N6944105497",
+"name": "U Sushi",
+"category": "ristorante",
+"lat": 45.974477,
+"lon": 12.648322,
+"address": "Via Montereale 91",
+"osm": "poi-N6944105497"
+}
+]

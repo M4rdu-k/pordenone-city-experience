@@ -300,7 +300,7 @@ test("Atlante poesia: ritratti Pasolini/Naldini e immagine dei due insieme", () 
 });
 
 test("Categorie unificate: tassonomia, colori, chunk client e Locali storici", () => {
-  for (const k of ["__CAT", "__UC_MAP", "__EV_NT", "__catChunk", "-c2.js", "cat-chip", "data-cat", '"annuale"', '"locale-storico"', "__VN_ORDER", "__catChip", "catLabels"]) assert.ok(w.includes(k), k);
+  for (const k of ["__CAT", "__UC_MAP", "__EV_NT", "__catChunk", "-c3.js", "cat-chip", "data-cat", '"annuale"', '"locale-storico"', "__VN_ORDER", "__catChip", "catLabels"]) assert.ok(w.includes(k), k);
   for (const old of ['"topics":{"exhibitions"', 'topic: "exhibitions"', 'topic: "theatre"']) assert.ok(!w.includes(old), "vecchia categoria: " + old);
   assert.ok(w.includes('"topics":{"arte":"Arte","musica":"Musica"'));
   assert.ok(w.includes('"topics":{"arte":"Art","musica":"Music"'));
@@ -319,4 +319,17 @@ test("Note legali: pagina, licenza CC-BY 4.0, link nel footer", () => {
 test("Cordenos: rimossa la frase sul catalogo", () => {
   assert.ok(!w.includes("pubblicazioni espositive") && !w.includes("exhibition publications"));
   assert.ok(w.includes("dove sono registrate opere di pittura e grafica."));
+});
+
+test("mappa: bar, ristoranti, alloggi da OpenStreetMap con categorie unificate", () => {
+  const poi = JSON.parse(readFileSync(new URL("../tools/poi_data.json", import.meta.url), "utf8"));
+  const cats = new Set(poi.map((p) => p.category));
+  for (const c of ["bar", "ristorante", "alloggio"]) assert.ok(cats.has(c), c);
+  assert.ok(poi.length > 100);
+  for (const p of poi) {
+    assert.ok(p.name && p.id && Number.isFinite(p.lat) && Number.isFinite(p.lon), p.id);
+    assert.ok(p.lat > 45.8 && p.lat < 46.1 && p.lon > 12.5 && p.lon < 12.8, "coordinate fuori Pordenone: " + p.name);
+  }
+  assert.equal(new Set(poi.map((p) => p.id)).size, poi.length, "id duplicati");
+  for (const k of ["__UCM", "__POI", '"alloggio"', "Alberghi e strutture ricettive", "Hotels and accommodation", "Hotels und Unterkünfte", "Hoteli in nastanitve"]) assert.ok(w.includes(k), k);
 });

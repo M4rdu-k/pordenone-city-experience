@@ -30,6 +30,7 @@ CATS = {
  "formazione": ("p", 190, ["Ente di formazione", "Training institution", "Bildungseinrichtung", "Izobraževalna ustanova"]),
  "trasporti": ("p", 222, ["Trasporti pubblici", "Public transport", "Öffentlicher Verkehr", "Javni prevoz"]),
  "ritrovo": ("p", 155, ["Luoghi di ritrovo", "Meeting places", "Treffpunkte", "Zbirališča"]),
+ "alloggio": ("p", 120, ["Alberghi e strutture ricettive", "Hotels and accommodation", "Hotels und Unterkünfte", "Hoteli in nastanitve"]),
  "parcheggi": ("p", 240, ["Parcheggi", "Parking", "Parkplätze", "Parkirišča"]),
 }
 def palette():

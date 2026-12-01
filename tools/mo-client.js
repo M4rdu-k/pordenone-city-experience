@@ -89,7 +89,7 @@
     if (!cio) cio = new IntersectionObserver(function (es) {
       es.forEach(function (en) {
         if (!en.isIntersecting) return; cio.unobserve(en.target);
-        var o = en.target.__mo, t0 = null;
+        var o = en.target.__mo, t0 = null; o.span.textContent = "0";
         (function step(ts) {
           if (t0 === null) t0 = ts + o.delay; var k = (ts - t0) / o.dur;
           if (k < 0) { requestAnimationFrame(step); return; }
@@ -102,7 +102,7 @@
     Array.prototype.forEach.call(els, function (el, i) {
       var to = parseInt(el.getAttribute("data-value"), 10); if (isNaN(to)) return;
       el.setAttribute("data-mo-c", "1");
-      var sp = document.createElement("span"); sp.className = "mo-cnt"; sp.setAttribute("role", "img"); sp.setAttribute("aria-label", String(to)); sp.textContent = "0";
+      var sp = document.createElement("span"); sp.className = "mo-cnt"; sp.setAttribute("role", "img"); sp.setAttribute("aria-label", String(to)); sp.textContent = to.toLocaleString(LOC[L]);
       el.classList.add("mo-hide"); el.parentNode.insertBefore(sp, el.nextSibling);
       var host = el.parentNode; host.__mo = { span: sp, to: to, dur: 2200, delay: (i % 4) * 140, loc: LOC[L] };
       cio.observe(host);

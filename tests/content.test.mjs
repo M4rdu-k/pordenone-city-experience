@@ -167,3 +167,7 @@ test("Scopri: sezione imprese, associazioni, territorio e inclusione (4 lingue, 
   assert.ok(w.includes("https://registroaziende.it/azienda/bioenerys-agri-srl-pordenone"));
   assert.ok(!w.includes("Bristotti"), "dato non verificato non pubblicato");
 });
+
+test("Club service: presidenti 2026/2027", () => {
+  for (const k of ["Mario Fadalti", "Mariagrazia Formentini", "Tullio Frau", "Sonja Pin"]) assert.ok(w.includes(k), k);
+});

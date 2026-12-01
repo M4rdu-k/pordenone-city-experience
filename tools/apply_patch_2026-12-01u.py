@@ -74,7 +74,7 @@ const __OC_DATA = [
  ["res","Home Zanulli Rovereto (appartamento)","","Via Rovereto 11","","","","p"],
  ["res","K2 Guest house","","","","","","p"],
  ["res","Casa Conte (appartamento)","","","","","","p"],
- ["res","Mantica Cattaneo Appartament","","Via Villanova di Sotto 16","","","","p"],
+ ["res","Villa Cattaneo – Polo del futuro musicale","","Via Villanova di Sotto 16","","","","p"],
  ["agri","Agriturismo Al Cavaliere","3 margherite","Viale Treviso 41","+39 333 8677657","https://alcavaliere.jimdo.com/","alcavalierepn@gmail.com","r"],
  ["soc","Asilo notturno «La Locanda»","","","","","","r"],
  ["soc","Casa per ferie Villaggio del Fanciullo","","","","","","r"],

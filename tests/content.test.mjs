@@ -161,3 +161,9 @@ test("Personaggi: sportivi pordenonesi (Molmenti, Zanni, Rossi, Moro, Trost) con
   }
   assert.ok(w.includes("De Gennaro") && w.includes("322 kg") && w.includes("Liu Jing"));
 });
+
+test("Scopri: sezione imprese, associazioni, territorio e inclusione (4 lingue, fonti)", () => {
+  for (const k of ["const __ECO = ", 'id: "economy"', 'href: "#economy"', "Giovanni Da Pozzo", "Silvano Pascolo", "Michelangelo Agrusti", "Paolo Schira", "Fondazione Opera Sacra Famiglia (OSF)", "Colora il tuo tempo", "Unternehmen mit Sitz in Pordenone", "Podjetja s sede\\u017eem v Pordenonu", "Business, associations, territory and inclusion"]) assert.ok(w.includes(k), k);
+  assert.ok(w.includes("https://registroaziende.it/azienda/bioenerys-agri-srl-pordenone"));
+  assert.ok(!w.includes("Bristotti"), "dato non verificato non pubblicato");
+});

@@ -213,3 +213,8 @@ test("Sportivi: foto aggiornata di Alessia Trost (cache-bust e alt in 4 lingue)"
   for (const k of ["sport-trost.webp?v=10", "against a grey background", "vor grauem Hintergrund"]) assert.ok(w.includes(k), k);
   assert.ok(!w.includes("pista verde al coperto"));
 });
+
+test("Sportivi: foto aggiornata di Mirko Zanni (cache-bust e alt in 4 lingue)", () => {
+  for (const k of ["sport-zanni.webp?v=10", "bouquet of sunflowers", "Sonnenblumenstrau"]) assert.ok(w.includes(k), k);
+  assert.ok(!w.includes("canotta azzurra ITA"));
+});

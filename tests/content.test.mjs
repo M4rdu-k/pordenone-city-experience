@@ -232,3 +232,7 @@ test("Davide Toffolo: nuova foto in Volti e storie e Musica (alt in 4 lingue)", 
 test("Volti e storie: Armando Pizzinato nel gruppo Artisti (4 lingue, fonti)", () => {
   for (const k of ['"id": "pizzinato"', '"group": "artists"', "Fronte Nuovo delle Arti", "Casa e bottega", "Armando_Pizzinato", "FEBBR19_Pizzinato.pdf", "Kunstakademie Venedig", "likovni akademiji v Benetkah"]) assert.ok(w.includes(k), k);
 });
+
+test("Armando Pizzinato: foto con alt in 4 lingue", () => {
+  for (const k of ["/letterati/artists-pizzinato.webp?v=10", "holding a bunch of brushes", "Bündel Pinsel".replace("ü", "\\u00fc"), "mazzo di pennelli"]) assert.ok(w.includes(k), k);
+});

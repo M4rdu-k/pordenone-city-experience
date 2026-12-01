@@ -286,3 +286,7 @@ test("Movimento e accessibilità: livello globale con riduci movimento e riparaz
   for (const k of ["__MO_JS", "prefers-reduced-motion:no-preference", "mo-rise", "scroll-padding-top:7rem", "forced-colors:active", "span[aria-label]:not([role])", "min-height:24px"]) assert.ok(w.includes(k), k);
   assert.ok(w.includes("<script>\" + __MO_JS + \"</script>"));
 });
+
+test("Pagine atlante: includono __MO_JS", () => {
+  assert.ok((w.match(/<script>\$\{__LIT_TTS\}<\/script><script>\$\{__MO_JS\}<\/script>/g) || []).length >= 10);
+});

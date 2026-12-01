@@ -15,6 +15,7 @@ alt = {"it": "Ritratto xilografico di Giovanni Antonio de' Sacchis, detto il Por
        "de": "Holzschnitt-Porträt von Giovanni Antonio de' Sacchis, genannt Il Pordenone, in einem architektonischen Rahmen mit allegorischer Figur der Malerei und der Inschrift „Gio. Ant. Licinio da Pordenone pittore“",
        "sl": "Lesorezni portret Giovannija Antonia Pordenoneja, imenovanega Il Pordenone, v arhitekturnem okvirju z alegorično podobo slikarstva in napisom »Gio. Ant. Licinio da Pordenone pittore«"}
 photo = {"src": "/letterati/il-pordenone-ritratto.webp?v=9", "contain": True, "alt": alt}
-rep('name: "Giovanni Antonio de' Sacchis, detto il Pordenone", group: "artists", ', 'name: "Giovanni Antonio de' Sacchis, detto il Pordenone", group: "artists", photo: %s, ' % json.dumps(photo, ensure_ascii=True), "entry")
+ANCH = "name: \"Giovanni Antonio de' Sacchis, detto il Pordenone\", group: \"artists\", "
+rep(ANCH, ANCH + "photo: %s, " % json.dumps(photo, ensure_ascii=True), "entry")
 rep('const __BUILD_ID = "1796168407";', 'const __BUILD_ID = "1796169408";', "build id")
 SRC.write_text(s, encoding="utf8"); print("OK")

@@ -290,3 +290,7 @@ test("Movimento e accessibilità: livello globale con riduci movimento e riparaz
 test("Pagine atlante: includono __MO_JS", () => {
   assert.ok((w.match(/<script>\$\{__LIT_TTS\}<\/script><script>\$\{__MO_JS\}<\/script>/g) || []).length >= 10);
 });
+
+test("Home: conteggi animati e campo data contenuto", () => {
+  for (const k of ["data-mo-c", "mo-cnt", "input[type=date]{display:block", "min-width:0", "date-and-time-value"]) assert.ok(w.includes(k), k);
+});

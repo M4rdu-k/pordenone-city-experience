@@ -11,6 +11,10 @@
     "button,[role=button],select,input:not([type=checkbox]):not([type=radio]),summary{min-height:24px}" +
     "@media (forced-colors:active){a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid Highlight;box-shadow:none}}" +
     ".mo-wm::before{content:attr(data-wm)}" +
+    /* campo data: su iOS/Safari l'input date sporge dal contenitore */
+    "input[type=date]{display:block;box-sizing:border-box;width:100%;max-width:100%;min-width:0;min-height:3rem;-webkit-appearance:none;appearance:none;text-align:left}" +
+    "input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.5em}" +
+    ".mo-hide{display:none!important}.mo-cnt{font-variant-numeric:tabular-nums}" +
     "@media (prefers-reduced-motion:no-preference){" +
     ".mo-pre{opacity:0;transform:translate3d(0,22px,0)}" +
     ".mo-pre.mo-in{opacity:1;transform:none;transition:opacity .75s cubic-bezier(.2,.7,.2,1) var(--mo-d,0ms),transform .75s cubic-bezier(.2,.7,.2,1) var(--mo-d,0ms)}" +
@@ -74,7 +78,35 @@
       el.classList.add("mo-pre"); io.observe(el);
     });
   }
-  function tick() { repair(); setup(); }
+  /* ---------- conteggi animati (Eventi, Mappa, Personaggi, Itinerari…) ---------- */
+  var cio = null;
+  function ease(x) { return x >= 1 ? 1 : 1 - Math.pow(1 - x, 3); }
+  function counters() {
+    if (RM || !("IntersectionObserver" in window)) return;
+    var els = document.querySelectorAll('[data-gsap="count"][data-value]:not([data-mo-c])'); if (!els.length) return;
+    if (!cio) cio = new IntersectionObserver(function (es) {
+      es.forEach(function (en) {
+        if (!en.isIntersecting) return; cio.unobserve(en.target);
+        var o = en.target.__mo, t0 = null;
+        (function step(ts) {
+          if (t0 === null) t0 = ts + o.delay; var k = (ts - t0) / o.dur;
+          if (k < 0) { requestAnimationFrame(step); return; }
+          o.span.textContent = Math.round(o.to * ease(k)).toLocaleString(o.loc);
+          if (k < 1) requestAnimationFrame(step); else o.span.textContent = o.to.toLocaleString(o.loc);
+        })(performance.now());
+      });
+    }, { threshold: 0.6 });
+    var LOC = { it: "it-IT", en: "en-GB", de: "de-DE", sl: "sl-SI" };
+    Array.prototype.forEach.call(els, function (el, i) {
+      var to = parseInt(el.getAttribute("data-value"), 10); if (isNaN(to)) return;
+      el.setAttribute("data-mo-c", "1");
+      var sp = document.createElement("span"); sp.className = "mo-cnt"; sp.setAttribute("role", "img"); sp.setAttribute("aria-label", String(to)); sp.textContent = "0";
+      el.classList.add("mo-hide"); el.parentNode.insertBefore(sp, el.nextSibling);
+      var host = el.parentNode; host.__mo = { span: sp, to: to, dur: 2200, delay: (i % 4) * 140, loc: LOC[L] };
+      cio.observe(host);
+    });
+  }
+  function tick() { repair(); setup(); counters(); }
   if (document.readyState === "complete") setTimeout(tick, 300); else addEventListener("load", function () { setTimeout(tick, 300); });
   var timer = null;
   try { new MutationObserver(function () { clearTimeout(timer); timer = setTimeout(tick, 250); }).observe(document.body, { childList: true, subtree: true }); } catch (e) {}

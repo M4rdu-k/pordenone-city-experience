@@ -173,5 +173,5 @@ test("Club service: presidenti 2026/2027", () => {
 });
 
 test("Club service: Inner Wheel e Soroptimist con presidenti e sedi", () => {
-  for (const k of ["Anna Donada", "Stefania Garofalo", "Via Damiani 12", "Villa Baschiera Tallon, via Oberdan 19"]) assert.ok(w.includes(k), k);
+  for (const k of ["Anna Donada", "Lucia Taormina", "Via Damiani 12", "Villa Baschiera Tallon, via Oberdan 19"]) assert.ok(w.includes(k), k);
 });

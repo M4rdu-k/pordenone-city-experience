@@ -125,8 +125,8 @@ test("Eventi: feed Pro Loco Pordenone e fonte ufficiale", () => {
 test("Personaggi: gruppo Sport con Ottavio Bottecchia, traguardi e velodromo", () => {
   assert.ok(w.includes('"id": "bottecchia"') && w.includes('"group": "sport"'));
   assert.ok(w.includes('"music", "sport", "politics"'));
-  assert.ok(w.includes('"sport":"Sport"') && w.includes('"sport":"Sport","politics":"Politica"'));
-  assert.ok(w.includes('\\"sport\\": \\"Sport\\"') && w.includes('\\"sport\\": \\"šport\\"'));
+  assert.ok(w.includes('"sport":"Sportivi","politics":"Politica"') && w.includes('"sport":"Athletes","politics":"Politics"'));
+  assert.ok(w.includes('\\"sport\\": \\"Sportler\\"') && w.includes('\\"sport\\": \\"Športniki\\"'));
   const i = w.indexOf('"id": "bottecchia"'), seg = w.slice(i, i + 9000);
   for (const t of ["1924", "1925", "maglia gialla", "velodromo", "Gemona del Friuli"]) assert.ok(seg.includes(t), t);
   assert.ok(seg.includes("it.wikipedia.org/wiki/Ottavio_Bottecchia"));
@@ -149,4 +149,15 @@ test("Cinema e fotografia: sezione sale di Pordenone e dintorni", () => {
   for (const a of ["Piazza Maestri del Lavoro 3", "Viale Michelangelo Grigoletti 5", "Piazza della Motta", "Via G. Mazzini 60", "Via Traversagna 4"]) assert.ok(w.includes(`a: "${a}`), a);
   assert.ok(w.includes('sec("sale", T.saleT, T.saleSub'));
   assert.ok(w.includes("I cinema di Pordenone e immediate vicinanze"));
+});
+
+test("Personaggi: sportivi pordenonesi (Molmenti, Zanni, Rossi, Moro, Trost) con foto e fonti", () => {
+  for (const id of ["molmenti", "zanni", "giada-rossi", "moro", "trost"]) {
+    const i = w.indexOf(`{"id": "${id}", "name"`); assert.ok(i > 0, id);
+    const seg = w.slice(i, i + 12000);
+    assert.ok(seg.includes('"group": "sport"') && seg.includes('"photo": {"src": "/letterati/sport-'), id);
+    assert.ok((seg.match(/"url": "https:\/\//g) || []).length >= 3, id + " fonti");
+    assert.ok(w.includes(`"sport-${id === "giada-rossi" ? "rossi" : id}": "UklGR`), id + " img");
+  }
+  assert.ok(w.includes("De Gennaro") && w.includes("322 kg") && w.includes("Liu Jing"));
 });

@@ -208,3 +208,8 @@ test("Sportivi: foto aggiornata di Manlio Moro (cache-bust e alt in 4 lingue)", 
   for (const k of ["sport-moro.webp?v=10", "mirrored visor", "Spiegelvisier"]) assert.ok(w.includes(k), k);
   assert.ok(!w.includes("gazebo rosso"));
 });
+
+test("Sportivi: foto aggiornata di Alessia Trost (cache-bust e alt in 4 lingue)", () => {
+  for (const k of ["sport-trost.webp?v=10", "against a grey background", "vor grauem Hintergrund"]) assert.ok(w.includes(k), k);
+  assert.ok(!w.includes("pista verde al coperto"));
+});

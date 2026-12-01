@@ -252,3 +252,7 @@ test("Volti e storie: Luigi Zuccheri con foto", () => {
 test("Volti e storie: Nane Zavagno con foto", () => {
   for (const k of ['"id": "zavagno"', '"group": "artists"', "/letterati/artists-zavagno.webp?v=10", "ink drawings hanging on the wall", "Tuschezeichnungen"]) assert.ok(w.includes(k), k);
 });
+
+test("Artisti: Mario Moretti con autoritratto", () => {
+  for (const k of ['name: "Mario Moretti", img: "artists-moretti"', "/letterati/${p.img}.webp?v=10", "Autoritratto di Mario Moretti", "Selbstportr\\u00e4t von Mario Moretti"]) assert.ok(w.includes(k), k);
+});

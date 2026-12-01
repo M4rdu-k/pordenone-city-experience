@@ -175,3 +175,22 @@ test("Club service: presidenti 2026/2027", () => {
 test("Club service: Inner Wheel e Soroptimist con presidenti e sedi", () => {
   for (const k of ["Anna Donada", "Lucia Taormina", "Via Damiani 12", "Villa Baschiera Tallon, via Oberdan 19"]) assert.ok(w.includes(k), k);
 });
+
+test("Mappa 3D CesiumJS: motore fissato con SRI, 34 luoghi, 4 lingue, iniezione nelle pagine", () => {
+  const client = readFileSync(new URL("../tools/c3d-client.js", import.meta.url), "utf8");
+  const pois = JSON.parse(readFileSync(new URL("../tools/c3d-pois.json", import.meta.url), "utf8"));
+  assert.equal(pois.length, 34);
+  for (const p of pois) {
+    assert.ok(p.la > 45.9 && p.la < 46.0 && p.lo > 12.6 && p.lo < 12.75, `coordinate fuori Pordenone: ${p.id}`);
+    assert.ok(p.n && p.c.length, p.id);
+  }
+  assert.ok(w.includes("const __C3D_JS = "));
+  assert.ok(w.includes('<script>" + __C3D_JS + "</script>'));
+  assert.ok(w.includes("cdn.jsdelivr.net/npm/cesium@") && w.includes('VER = \\"1.147.0\\"'), "versione Cesium fissata");
+  assert.equal((w.match(/sha384-[A-Za-z0-9+/]{64}={0,2}/g) || []).length >= 2, true, "SRI per JS e CSS");
+  for (const t of ["Pordenone sul globo 3D", "Pordenone on the 3D globe", "Pordenone auf dem 3D-Globus", "Pordenone na 3D globusu"]) assert.ok(w.includes(t), t);
+  assert.ok(!/\beval\(|document\.write|new Function/.test(client), "nessun eval nel client");
+  assert.ok(!client.includes("Ion.defaultAccessToken"), "nessun token Ion nel client");
+  assert.ok(client.includes("baseLayer: false"), "nessuna chiamata a Cesium ion");
+  assert.ok(!w.includes("__CESIUM_") && !w.includes("__C3D_DATA__"), "segnaposto sostituiti");
+});

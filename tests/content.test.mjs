@@ -39,3 +39,49 @@ test("Dichiarazione di accessibilità: pagina, rotte, sitemap e link nel piè di
   assert.ok(w.includes("Barrierefreiheit"));
   assert.ok(w.includes("non viene dichiarata una conformit\\u00e0 certificata"));
 });
+
+// ---- Censimento strutture ricettive (Dove dormire) ----
+function ocData() {
+  const i = w.indexOf("const __OC_DATA = [");
+  const j = w.indexOf("];", i) + 1;
+  return new Function(w.slice(i, j).replace("const __OC_DATA =", "return") )();
+}
+
+test("Censimento: tipologie, stelle e conteggi coerenti con registro regionale e Comune", () => {
+  const d = ocData();
+  const by = (t) => d.filter((r) => r[0] === t);
+  assert.ok(d.every((r) => r.length === 8), "ogni riga ha 8 campi");
+  assert.deepEqual(new Set(d.map((r) => r[0])), new Set(["hotel", "bnb", "aff", "res", "agri", "soc"]));
+  const reg = (t) => by(t).filter((r) => r[7] === "r");
+  assert.equal(reg("hotel").filter((r) => r[2] === 4).length, 4);
+  assert.equal(reg("hotel").filter((r) => r[2] === 3).length, 4);
+  assert.equal(reg("hotel").filter((r) => r[2] === 2).length, 2);
+  assert.equal(reg("bnb").length, 18);
+  assert.equal(reg("aff").length, 11);
+  assert.equal(reg("soc").length, 6);
+  assert.equal(by("agri").length, 1);
+});
+
+test("Censimento: nessun duplicato e contatti ben formati", () => {
+  const d = ocData();
+  const names = d.map((r) => r[1].toLowerCase());
+  assert.equal(new Set(names).size, names.length, "nomi duplicati");
+  for (const r of d) {
+    if (r[4]) assert.match(r[4], /^\+39 [\d ]{8,}$/, "telefono: " + r[1]);
+    if (r[5]) assert.match(r[5], /^https?:\/\//, "sito: " + r[1]);
+    if (r[6]) assert.match(r[6], /^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i, "email: " + r[1]);
+  }
+});
+
+test("Censimento: sezione accessibile con filtri, stato annunciato e audio", () => {
+  assert.ok(w.includes('id="oc-status" class="oc-status" role="status" aria-live="polite"'));
+  assert.ok(w.includes('class="oc-chips" role="group"'));
+  assert.ok(w.includes("__atlBtn(T, \"oc-body\")"));
+  assert.ok(w.includes("Villa Ottoboni") && w.includes("Garnì") && w.includes("Affittacamere Cossetti"));
+  assert.ok(w.includes("Censimento completo delle strutture ricettive") && w.includes("Full census of accommodation"));
+});
+
+test("Guida: il pulsante Dove dormire porta al censimento interno", () => {
+  assert.ok(w.includes("/it/ospitalita#censimento") && w.includes("/en/hospitality#census"));
+  assert.ok(!w.includes('__BUILD_ID = "1796181420"'));
+});

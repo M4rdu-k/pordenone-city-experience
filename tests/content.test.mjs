@@ -273,3 +273,7 @@ test("Mappa: sezione Popolazione di Pordenone con i dati forniti", () => {
   for (const k of ["__POP_JS", "52896", "52744", "25718", "27026", "8270", "1384", "Popolazione di Pordenone", "Bev\\u00f6lkerung von Pordenone", "Prebivalstvo Pordenona"]) assert.ok(w.includes(k), k);
   assert.ok(w.includes("<script>\" + __POP_JS + \"</script>"));
 });
+
+test("Artisti: foto anche per Pizzinato, Furlan, Sam, Zuccheri, Zavagno", () => {
+  for (const n of ["pizzinato", "furlan", "sam", "zuccheri", "zavagno"]) assert.ok(w.includes(`img: "artists-${n}"`), n);
+});

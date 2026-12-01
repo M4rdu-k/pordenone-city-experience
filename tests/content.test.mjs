@@ -348,3 +348,9 @@ test("musica: scheda Bobby Solo", () => {
   const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
   for (const k of ["Bobby Solo", '"music-bobby-solo": "', "Una lacrima sul viso", "Tracy Quade"]) assert.ok(w.includes(k), k);
 });
+
+test("menu: Eventi, Origini, Scopri in testa", () => {
+  const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  assert.ok(w.includes('["events", "origini-della-citta", "discover", "map",'));
+  assert.ok(w.includes('{"href": "/it/events", "n": "01", "t": "Eventi"}, {"href": "/it/origini-della-citta", "n": "02", "t": "Origini"}, {"href": "/it/discover", "n": "03", "t": "Scopri"}'));
+});

@@ -258,5 +258,9 @@ test("Artisti: Mario Moretti con autoritratto", () => {
 });
 
 test("Artisti: Anzil con foto e date", () => {
-  for (const k of ['name: "Giovanni Toffolo, detto Anzil", img: "artists-anzil"', 'years: "1911\\u20132000"', "bringing a cigarette to his mouth"]) assert.ok(w.includes(k), k);
+  for (const k of ['name: "Giovanni Toffolo, detto Anzil", img: "artists-anzil"', 'years: "1911–2000"', "bringing a cigarette to his mouth"]) assert.ok(w.includes(k), k);
+});
+
+test("Artisti: Loris Cordenos con foto", () => {
+  for (const k of ['name: "Loris Cordenos", img: "artists-cordenos"', "Portrait of Loris Cordenos, in profile"]) assert.ok(w.includes(k), k);
 });

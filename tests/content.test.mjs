@@ -203,3 +203,8 @@ test("Sportivi: foto aggiornata di Giada Rossi (cache-bust e alt in 4 lingue)", 
   for (const k of ["sport-rossi.webp?v=10", "logo FITET", "FITET logo"]) assert.ok(w.includes(k), k);
   assert.ok(!w.includes("sciarpa tricolore"));
 });
+
+test("Sportivi: foto aggiornata di Manlio Moro (cache-bust e alt in 4 lingue)", () => {
+  for (const k of ["sport-moro.webp?v=10", "mirrored visor", "Spiegelvisier"]) assert.ok(w.includes(k), k);
+  assert.ok(!w.includes("gazebo rosso"));
+});

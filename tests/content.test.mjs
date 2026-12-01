@@ -343,3 +343,8 @@ test("cinema e foto: maestri e autori della fotografia", () => {
   const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
   for (const k of ["Italo Zannier", "Guido Cecere", "Gianni Pignat", "Elio Ciol", "Giulia Iacolutti", "Danilo De Marco", '"foto-iacolutti": "', '"foto-demarco": "', "Autori contemporanei e fotogiornalismo"]) assert.ok(w.includes(k), k);
 });
+
+test("musica: scheda Bobby Solo", () => {
+  const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["Bobby Solo", '"music-bobby-solo": "', "Una lacrima sul viso", "Tracy Quade"]) assert.ok(w.includes(k), k);
+});

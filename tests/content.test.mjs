@@ -248,3 +248,7 @@ test("Volti e storie: Pierino Sam con foto", () => {
 test("Volti e storie: Luigi Zuccheri con foto", () => {
   for (const k of ['"id": "zuccheri"', '"group": "artists"', "/letterati/artists-zuccheri.webp?v=10", "small tortoise", "majhno \\u017eelvo"]) assert.ok(w.includes(k), k);
 });
+
+test("Volti e storie: Nane Zavagno con foto", () => {
+  for (const k of ['"id": "zavagno"', '"group": "artists"', "/letterati/artists-zavagno.webp?v=10", "ink drawings hanging on the wall", "Tuschezeichnungen"]) assert.ok(w.includes(k), k);
+});

@@ -315,3 +315,8 @@ test("Categorie unificate: traduzioni de/sl", () => {
 test("Note legali: pagina, licenza CC-BY 4.0, link nel footer", () => {
   for (const k of ["__LG_SLUG", "note-legali", "legal-notes", "licenza CC-BY 4.0", "articolo 52 del decreto legislativo 7 marzo 2005", "aggregatore di eventi culturali", "Note legali", "Rechtliche Hinweise", "kind === \"legali\""]) assert.ok(w.includes(k), k);
 });
+
+test("Cordenos: rimossa la frase sul catalogo", () => {
+  assert.ok(!w.includes("pubblicazioni espositive") && !w.includes("exhibition publications"));
+  assert.ok(w.includes("dove sono registrate opere di pittura e grafica."));
+});

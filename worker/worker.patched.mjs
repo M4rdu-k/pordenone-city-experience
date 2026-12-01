@@ -138315,8 +138315,8 @@ const __AR_DATA = [
     en: "Born in Pordenone in 1965, he is one of the leading names in Italian comics and the singer of the well-known art-rock band Tre Allegri Ragazzi Morti. *Pasolini*, *Carnera* and *Il re bianco* are among the most representative titles of his vast output.",
     url: "https://it.wikipedia.org/wiki/Davide_Toffolo", srcName: "Wikipedia" },
   { g: 2, name: "Loris Cordenos", img: "artists-cordenos", alt: {"it": "Ritratto di Loris Cordenos, di profilo, con capelli grigi e camicia a righe azzurre su fondo chiaro", "en": "Portrait of Loris Cordenos, in profile, with grey hair and a blue-striped shirt against a light background", "de": "Portr\u00e4t von Loris Cordenos im Profil, mit grauem Haar und blau gestreiftem Hemd vor hellem Hintergrund", "sl": "Portret Lorisa Cordenosa v profilu, s sivimi lasmi in modro progasto srajco pred svetlim ozadjem"}, years: "", role: { it: "Pittura e incisione", en: "Painting and engraving" }, rel: { it: "Presenza culturale · contemporaneo", en: "Cultural presence · contemporary" },
-    it: "Artista contemporaneo presente nel catalogo della Collezione della Fondazione Concordia Sette a Pordenone, dove sono registrate opere di pittura e grafica. Per una scheda biografica completa è opportuno consultare il catalogo e le pubblicazioni espositive.",
-    en: "A contemporary artist listed in the catalogue of the Concordia Sette Foundation Collection in Pordenone, which records works of painting and graphic art. For a full biography, consult the catalogue and exhibition publications.",
+    it: "Artista contemporaneo presente nel catalogo della Collezione della Fondazione Concordia Sette a Pordenone, dove sono registrate opere di pittura e grafica.",
+    en: "A contemporary artist listed in the catalogue of the Concordia Sette Foundation Collection in Pordenone, which records works of painting and graphic art.",
     url: "https://patrimonioculturale.regione.fvg.it/esplora-catalogo/", srcName: "Patrimonio culturale FVG" }
 ];
 const __AR_PLACES = [
@@ -139549,7 +139549,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796233044";
+const __BUILD_ID = "1796234045";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

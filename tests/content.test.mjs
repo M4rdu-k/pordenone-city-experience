@@ -228,3 +228,7 @@ test("Davide Toffolo: nuova foto in Volti e storie e Musica (alt in 4 lingue)", 
   for (const k of ["/letterati/music-toffolo.webp?v=10", "in front of snow", "vor Schnee", "pred snegom", "davanti alla neve"]) assert.ok(w.includes(k), k);
   assert.ok(!w.includes("/images/music/toffolo.webp"));
 });
+
+test("Volti e storie: Armando Pizzinato nel gruppo Artisti (4 lingue, fonti)", () => {
+  for (const k of ['"id": "pizzinato"', '"group": "artists"', "Fronte Nuovo delle Arti", "Casa e bottega", "Armando_Pizzinato", "FEBBR19_Pizzinato.pdf", "Kunstakademie Venedig", "likovni akademiji v Benetkah"]) assert.ok(w.includes(k), k);
+});

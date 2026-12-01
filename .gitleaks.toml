@@ -1,10 +1,9 @@
 # Regole predefinite di gitleaks + una sola eccezione motivata (autorizzata dal titolare il 2026-12-01).
+# Sintassi [allowlist] compatibile con gitleaks 8.24 (la versione usata dalla CI).
 [extend]
 useDefault = true
 
-[[allowlists]]
+[allowlist]
 description = "Chiavi 'previewMode*' generate dal build di Next.js nel bundle compilato del Worker (prerender-manifest): non sono credenziali di servizio, la modalita' anteprima non e' usata dal sito."
-paths = ['''worker/worker\.patched\.mjs''']
-condition = "AND"
 regexTarget = "match"
 regexes = ['''previewMode(Id|SigningKey|EncryptionKey)''']

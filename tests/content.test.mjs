@@ -354,3 +354,9 @@ test("menu: Eventi, Origini, Scopri in testa", () => {
   assert.ok(w.includes('["events", "origini-della-citta", "discover", "map",'));
   assert.ok(w.includes('{"href": "/it/events", "n": "01", "t": "Eventi"}, {"href": "/it/origini-della-citta", "n": "02", "t": "Origini"}, {"href": "/it/discover", "n": "03", "t": "Scopri"}'));
 });
+
+test("home: Eventi, Origini, Scopri in apertura", () => {
+  const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  assert.ok(w.includes("(0, b.jsx)(am, {}), (0, b.jsx)(ar, {}), __homeOrigini(d2), (0, b.jsx)(ao, {})"));
+  assert.ok(w.includes("Pordenone nasce dall'acqua"));
+});

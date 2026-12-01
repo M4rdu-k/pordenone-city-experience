@@ -85,3 +85,10 @@ test("Guida: il pulsante Dove dormire porta al censimento interno", () => {
   assert.ok(w.includes("/it/ospitalita#censimento") && w.includes("/en/hospitality#census"));
   assert.ok(!w.includes('__BUILD_ID = "1796181420"'));
 });
+
+test("Guida: censimento inserito sotto i Ristoranti (frammento + script dopo idratazione)", () => {
+  assert.ok(w.includes('startsWith("/api/censimento/")'));
+  assert.ok(w.includes("cat-restaurants") && w.includes("data-oc-g"));
+  assert.ok(w.includes("sec.parentNode.insertBefore(fr,sec.nextSibling)"));
+  assert.ok(!w.includes('__BUILD_ID = "1796182421"'));
+});

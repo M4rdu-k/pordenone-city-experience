@@ -137711,7 +137711,7 @@ const __DOM_GUARD = "(function(){if(window.__pceDomGuard)return;window.__pceDomG
 function __litInjectTts(response) {
   const ct = response.headers.get("content-type") || "";
   if (!ct.includes("text/html") || typeof HTMLRewriter === "undefined") return response;
-  return new HTMLRewriter().on('link[rel~="icon"], link[rel="apple-touch-icon"], link[rel="shortcut icon"]', { element(el) { el.remove(); } }).on('meta[name="theme-color"]', { element(el) { el.setAttribute("content", "#0c1621"); } }).on('meta[property="og:image"], meta[name="twitter:image"]', { element(el) { el.setAttribute("content", __LOGO_OG); } }).on("head", { element(el) { el.prepend("<script>" + __DOM_GUARD + "</script>", { html: true }); } }).on("head", { element(el) { el.append("<style>" + __NAV_FIT_CSS + __PF_CSS + "</style>" + __LOGO_HEAD, { html: true }); } }).on("body", { element(el) { el.append("<script>" + __LIT_TTS + "</script><script>" + __STEMMA_JS + "</script><script>" + __MARQUEE_JS + "</script><script>" + __VIDEO_JS + "</script><script>" + __FI_BLOCK_JS + "</script><script>" + __HDR_FIT_JS + "</script><script>" + __PIMG_JS + "</script><script>" + __SAT_JS + "</script><script>" + __PARK_JS + "</script><script>" + __EV_JS + "</script><script>" + __LOGO_JS + "</script>", { html: true }); } }).transform(response);
+  return new HTMLRewriter().on('link[rel~="icon"], link[rel="apple-touch-icon"], link[rel="shortcut icon"]', { element(el) { el.remove(); } }).on('meta[name="theme-color"]', { element(el) { el.setAttribute("content", "#0c1621"); } }).on('meta[property="og:image"], meta[name="twitter:image"]', { element(el) { el.setAttribute("content", __LOGO_OG); } }).on("head", { element(el) { el.prepend("<script>" + __DOM_GUARD + "</script>", { html: true }); } }).on("head", { element(el) { el.append("<style>" + __NAV_FIT_CSS + __PF_CSS + "</style>" + __LOGO_HEAD, { html: true }); } }).on("body", { element(el) { el.append("<script>" + __LIT_TTS + "</script><script>" + __STEMMA_JS + "</script><script>" + __MARQUEE_JS + "</script><script>" + __VIDEO_JS + "</script><script>" + __FI_BLOCK_JS + "</script><script>" + __HDR_FIT_JS + "</script><script>" + __PIMG_JS + "</script><script>" + __SAT_JS + "</script><script>" + __PARK_JS + "</script><script>" + __EV_JS + "</script><script>" + __LOGO_JS + "</script><script>" + __OCG_JS + "</script>", { html: true }); } }).transform(response);
 }
 
 // ==== Logo ufficiale Pordenone City Experience (MNC Software Development) ====
@@ -138872,6 +138872,18 @@ function __ocSection(loc, T) {
   return `<section id="${C.id}" class="atl-sec" aria-labelledby="oc-h"><div class="container-page"><div class="atl-head"><div><h2 id="oc-h" class="atl-h2">${__atlEsc(C.h)}</h2><p class="atl-p" style="margin:.4rem 0 0">${__atlEsc(C.sub)}</p></div>${__atlBtn(T, "oc-body")}</div><div id="oc-body"><p class="oc-intro">${__atlEsc(C.intro)}</p><p class="oc-stat">${__atlEsc(C.stat)}</p><div class="oc-chips" role="group" aria-label="${__atlEsc(C.filt)}">${chips}</div><p id="oc-status" class="oc-status" role="status" aria-live="polite" data-l="${__atlEsc(C.n)}">${__OC_DATA.length} ${__atlEsc(C.n)}</p><ul class="os-grid oc-list">${sorted.map((h) => __ocCard(h, T2)).join("")}</ul><p class="oc-src">${__atlEsc(C.note)} <a href="${reg}" target="_blank" rel="noopener noreferrer">${C.reg}<span class="sr-only"> (${T.ext})</span></a></p></div></div></section><script>${__OC_JS}</script>`;
 }
 // ==== fine ospitalità ====
+// ==== Guida: censimento ricettivo sotto i ristoranti (MNC Software Development) ====
+function __ocFragment(request) {
+  const m = new URL(request.url).pathname.match(/^\/api\/censimento\/(it|en)$/);
+  if (!m) return null;
+  const loc = m[1], T = Object.assign({}, __ATL_TXT[loc], __OS_TXT[loc]);
+  const css = __ATL_STYLE.split("\n").filter((l) => /^(:root|\.atl-listen|\.atl-head|\.atl-h2|\.atl-p\{)/.test(l)).join("\n");
+  let h = __ocSection(loc, T).replace('<section id=', '<section data-oc-g="1" id=').replace('class="atl-sec"', 'class="mt-14 scroll-mt-28"').replace('<div class="container-page">', "<div>").replace('<script>' + __OC_JS + '</script>', "");
+  const body = `<style>${css}${__OS_STYLE}${__OC_STYLE}</style>${h}<script>${__OC_JS}</script>`;
+  return new Response(body, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300" } });
+}
+const __OCG_JS = "(function(){if(window.__ocGuide)return;window.__ocGuide=1;function hyd(e){for(var k in e){if(k.indexOf('__reactFiber')===0||k.indexOf('__reactProps')===0)return true}return false}var n=0;function go(){var r=document.getElementById('cat-restaurants');if(!r||!hyd(r)||document.querySelector('[data-oc-g]'))return;var sec=r.closest('section');if(!sec||!sec.parentNode)return;if(window.__ocBusy)return;window.__ocBusy=1;var lg=document.documentElement.lang==='it'?'it':'en';fetch('/api/censimento/'+lg).then(function(x){return x.text()}).then(function(h){if(document.querySelector('[data-oc-g]'))return;var d=document.createElement('div');d.innerHTML=h;var fr=document.createDocumentFragment();var sc=[];while(d.firstChild){var c=d.firstChild;if(c.nodeName==='SCRIPT'){sc.push(c.textContent);d.removeChild(c)}else fr.appendChild(c)}sec.parentNode.insertBefore(fr,sec.nextSibling);sc.forEach(function(t){var e=document.createElement('script');e.textContent=t;document.body.appendChild(e)})}).catch(function(){window.__ocBusy=0})}setInterval(go,900);setTimeout(go,600);addEventListener('load',go)})();";
+
 // ==== Pagina Musica: artisti censiti, spazi, rassegne ed eventi (MNC Software Development) ====
 const __MU_SLUG = { it: "musica", en: "music" };
 const __MU_ARTISTS = [
@@ -139328,7 +139340,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796182421";
+const __BUILD_ID = "1796183422";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();
@@ -139393,6 +139405,7 @@ var __worker_inner = {
     if (new URL(request.url).pathname === "/api/eventi") return __evApi(env);
     if (new URL(request.url).pathname === "/sitemap.xml") return __sitemapResponse(request);
     if (/^\/img\/(wc|yt)\//.test(new URL(request.url).pathname)) { const __ip = await __ipImage(request); if (__ip) return __ip; }
+    if (new URL(request.url).pathname.startsWith("/api/censimento/")) { const __ocf = __ocFragment(request); if (__ocf) return __ocf; }
     if (new URL(request.url).pathname.startsWith("/img/wm/")) { const __wm = await __wmImage(request); if (__wm) return __wm; }
     if (new URL(request.url).pathname === "/img/park/guida.webp") { const __pk = __parkImage("/img/park/guida.webp"); if (__pk) return __pk; }
     if (new URL(request.url).pathname.startsWith("/img/sat/")) { const __sat = __satImage(new URL(request.url).pathname); if (__sat) return __sat; }

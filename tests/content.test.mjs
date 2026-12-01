@@ -311,3 +311,7 @@ test("Categorie unificate: traduzioni de/sl", () => {
   assert.ok(w.includes('\\"arte\\": \\"Kunst\\"') && w.includes('\\"arte\\": \\"Umetnost\\"'));
   assert.ok(w.includes("Treffpunkte") && w.includes("Zbirali\\u0161\\u010da"));
 });
+
+test("Note legali: pagina, licenza CC-BY 4.0, link nel footer", () => {
+  for (const k of ["__LG_SLUG", "note-legali", "legal-notes", "licenza CC-BY 4.0", "articolo 52 del decreto legislativo 7 marzo 2005", "aggregatore di eventi culturali", "Note legali", "Rechtliche Hinweise", "kind === \"legali\""]) assert.ok(w.includes(k), k);
+});

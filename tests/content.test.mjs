@@ -281,3 +281,8 @@ test("Artisti: foto anche per Pizzinato, Furlan, Sam, Zuccheri, Zavagno", () => 
 test("Artisti: Davide Toffolo fra i fumettisti", () => {
   for (const k of ['name: "Davide Toffolo", img: "artists-toffolo-fumetto"', "Tre Allegri Ragazzi Morti", "Il re bianco", "Davide_Toffolo"]) assert.ok(w.includes(k), k);
 });
+
+test("Movimento e accessibilità: livello globale con riduci movimento e riparazioni WCAG 2.2", () => {
+  for (const k of ["__MO_JS", "prefers-reduced-motion:no-preference", "mo-rise", "scroll-padding-top:7rem", "forced-colors:active", "span[aria-label]:not([role])", "min-height:24px"]) assert.ok(w.includes(k), k);
+  assert.ok(w.includes("<script>\" + __MO_JS + \"</script>"));
+});

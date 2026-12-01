@@ -142,3 +142,11 @@ test("Scienza: Pasquale Gabelli con ritratto", () => {
   assert.ok(w.includes('{ g: "mat", img: "sci-gabelli", n: "Pasquale Gabelli"'));
   assert.ok(w.includes('"sci-gabelli": "UklGR'));
 });
+
+test("Cinema e fotografia: sezione sale di Pordenone e dintorni", () => {
+  assert.ok(w.includes("const __CF_SALE = ["));
+  for (const n of ["Cinemazero", "Nuovo Cinema Don Bosco", "Arena Chiostro di San Francesco", "Capitol", "Notorious Cinemas", "Auditorium Aldo Moro"]) assert.ok(w.includes(`{ n: "${n}", k: { it:`), n);
+  for (const a of ["Piazza Maestri del Lavoro 3", "Viale Michelangelo Grigoletti 5", "Piazza della Motta", "Via G. Mazzini 60", "Via Traversagna 4"]) assert.ok(w.includes(`a: "${a}`), a);
+  assert.ok(w.includes('sec("sale", T.saleT, T.saleSub'));
+  assert.ok(w.includes("I cinema di Pordenone e immediate vicinanze"));
+});

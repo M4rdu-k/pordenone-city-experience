@@ -30,3 +30,12 @@ test("Accessibilità: alt, zoom e audio nella scheda in evidenza", () => {
   assert.ok(w.includes("pf-fig") && w.includes('"aria-label": (0, h.O)(a2.photo.zoom'));
   assert.ok(w.includes("ReadAloud, { targetId: n2 }"));
 });
+
+test("Dichiarazione di accessibilità: pagina, rotte, sitemap e link nel piè di pagina", () => {
+  assert.ok(w.includes('"/it/accessibilita": ["it", "accessibilita"]'));
+  assert.ok(w.includes('"/en/accessibility": ["en", "accessibilita"]'));
+  assert.ok(w.includes("La cultura non deve avere barriere."));
+  assert.ok(w.includes('["accessibilita", "accessibility"]'));
+  assert.ok(w.includes("Barrierefreiheit"));
+  assert.ok(w.includes("non viene dichiarata una conformit\\u00e0 certificata"));
+});

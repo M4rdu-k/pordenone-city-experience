@@ -137,3 +137,8 @@ test("Scienza: Riccardo Brunetta con foto", () => {
   assert.ok(w.includes('{ g: "gio", img: "sci-brunetta", n: "Riccardo Brunetta"'));
   assert.ok(w.includes('"sci-brunetta": "UklGR'));
 });
+
+test("Scienza: Pasquale Gabelli con ritratto", () => {
+  assert.ok(w.includes('{ g: "mat", img: "sci-gabelli", n: "Pasquale Gabelli"'));
+  assert.ok(w.includes('"sci-gabelli": "UklGR'));
+});

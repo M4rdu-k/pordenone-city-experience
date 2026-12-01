@@ -294,3 +294,7 @@ test("Pagine atlante: includono __MO_JS", () => {
 test("Home: conteggi animati e campo data contenuto", () => {
   for (const k of ["data-mo-c", "mo-cnt", "input[type=date]{display:block", "min-width:0", "date-and-time-value"]) assert.ok(w.includes(k), k);
 });
+
+test("Atlante poesia: ritratti Pasolini/Naldini e immagine dei due insieme", () => {
+  for (const k of ['"poeti-pasolini": "', '"poeti-naldini": "', '"poeti-pasolini-naldini": "', 'img: "poeti-pasolini"', 'img: "poeti-naldini"', "atl-ph-img", "atl-fig", "/letterati/poeti-pasolini-naldini.webp"]) assert.ok(w.includes(k), k);
+});

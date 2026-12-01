@@ -218,3 +218,8 @@ test("Sportivi: foto aggiornata di Mirko Zanni (cache-bust e alt in 4 lingue)", 
   for (const k of ["sport-zanni.webp?v=10", "bouquet of sunflowers", "Sonnenblumenstrau"]) assert.ok(w.includes(k), k);
   assert.ok(!w.includes("canotta azzurra ITA"));
 });
+
+test("Sportivi: foto aggiornata di Daniele Molmenti (cache-bust e alt in 4 lingue)", () => {
+  for (const k of ["sport-molmenti.webp?v=10", "in an Italia Team cap", "Italia-Team-Kappe"]) assert.ok(w.includes(k), k);
+  assert.ok(!w.includes("canale di canoa slalom"));
+});

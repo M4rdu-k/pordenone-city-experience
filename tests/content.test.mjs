@@ -333,3 +333,8 @@ test("mappa: bar, ristoranti, alloggi da OpenStreetMap con categorie unificate",
   assert.equal(new Set(poi.map((p) => p.id)).size, poi.length, "id duplicati");
   for (const k of ["__UCM", "__POI", '"alloggio"', "Alberghi e strutture ricettive", "Hotels and accommodation", "Hotels und Unterkünfte", "Hoteli in nastanitve"]) assert.ok(w.includes(k), k);
 });
+
+test("cinema: sezione maestri storici con foto", () => {
+  const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["__CF_MAESTRI", "Damiano Damiani", "Dante Spinotti", "I maestri storici legati a Pordenone", '"cinema-spinotti": "', '"cinema-damiani": "', '"cinema-pasolini": "']) assert.ok(w.includes(k), k);
+});

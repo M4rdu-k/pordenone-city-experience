@@ -244,3 +244,7 @@ test("Volti e storie: Ado Furlan con foto e link alla Fondazione", () => {
 test("Volti e storie: Pierino Sam con foto", () => {
   for (const k of ['"id": "pierino-sam"', '"group": "artists"', "/letterati/artists-sam.webp?v=10", "Tiezzo", "bronasti avtoportret"]) assert.ok(w.includes(k), k);
 });
+
+test("Volti e storie: Luigi Zuccheri con foto", () => {
+  for (const k of ['"id": "zuccheri"', '"group": "artists"', "/letterati/artists-zuccheri.webp?v=10", "small tortoise", "majhno \\u017eelvo"]) assert.ok(w.includes(k), k);
+});

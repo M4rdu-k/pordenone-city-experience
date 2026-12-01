@@ -132,3 +132,8 @@ test("Personaggi: gruppo Sport con Ottavio Bottecchia, traguardi e velodromo", (
   assert.ok(seg.includes("it.wikipedia.org/wiki/Ottavio_Bottecchia"));
   assert.ok(w.includes('const __LIT_IMG = {"ottavio-bottecchia": "UklGR'));
 });
+
+test("Scienza: Riccardo Brunetta con foto", () => {
+  assert.ok(w.includes('{ g: "gio", img: "sci-brunetta", n: "Riccardo Brunetta"'));
+  assert.ok(w.includes('"sci-brunetta": "UklGR'));
+});

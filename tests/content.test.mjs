@@ -338,3 +338,8 @@ test("cinema: sezione maestri storici con foto", () => {
   const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
   for (const k of ["__CF_MAESTRI", "Damiano Damiani", "Dante Spinotti", "I maestri storici legati a Pordenone", '"cinema-spinotti": "', '"cinema-damiani": "', '"cinema-pasolini": "']) assert.ok(w.includes(k), k);
 });
+
+test("cinema e foto: maestri e autori della fotografia", () => {
+  const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["Italo Zannier", "Guido Cecere", "Gianni Pignat", "Elio Ciol", "Giulia Iacolutti", "Danilo De Marco", '"foto-iacolutti": "', '"foto-demarco": "', "Autori contemporanei e fotogiornalismo"]) assert.ok(w.includes(k), k);
+});

@@ -194,3 +194,7 @@ test("Mappa 3D CesiumJS: motore fissato con SRI, 34 luoghi, 4 lingue, iniezione 
   assert.ok(client.includes("baseLayer: false"), "nessuna chiamata a Cesium ion");
   assert.ok(!w.includes("__CESIUM_") && !w.includes("__C3D_DATA__"), "segnaposto sostituiti");
 });
+
+test("Volti e storie: gruppo Maestri artigiani con Giuseppe Faggiotto (4 lingue, fonti)", () => {
+  for (const k of ['"id": "faggiotto"', '"group": "artisans"', "maestri-faggiotto.webp", "Maestri artigiani", "Master artisans", "Handwerksmeister", "Obrtniški mojstri", "Palazzo Concordia", "ilgazzettino.it/schede/peratoner", '"families", "artists", "writers", "scientists", "music", "sport", "artisans", "politics"']) assert.ok(w.includes(k), k);
+});

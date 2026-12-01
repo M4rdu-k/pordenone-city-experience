@@ -138315,7 +138315,7 @@ function __arInitials(n) { const w = n.replace(/,.*$/, "").replace(/detto.*$/, "
 function __arCard(p, loc, T) {
   const en = loc === "en";
   const visual = p.img
-    ? `<div class="wr-photo"><img src="/letterati/${p.img}.webp?v=10" alt="${__atlEsc(p.alt[loc])}" width="480" height="480" loading="lazy" decoding="async" style="object-position:50% 20%"></div>`
+    ? `<div class="wr-photo"><img src="/letterati/${p.img}.webp?v=11" alt="${__atlEsc(p.alt[loc])}" width="480" height="480" loading="lazy" decoding="async" style="object-position:50% 20%"></div>`
     : p.portrait
     ? `<div class="wr-photo"><img src="/letterati/${p.slug}.jpg?v=${__LIT_VER}" alt="${__atlEsc(p.alt[loc])}" width="312" height="424" loading="lazy" decoding="async"></div>`
     : p.slug
@@ -139465,7 +139465,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796219030";
+const __BUILD_ID = "1796220031";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

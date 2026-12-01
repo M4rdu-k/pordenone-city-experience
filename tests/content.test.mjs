@@ -236,3 +236,7 @@ test("Volti e storie: Armando Pizzinato nel gruppo Artisti (4 lingue, fonti)", (
 test("Armando Pizzinato: foto con alt in 4 lingue", () => {
   for (const k of ["/letterati/artists-pizzinato.webp?v=10", "holding a bunch of brushes", "Bündel Pinsel".replace("ü", "\\u00fc"), "mazzo di pennelli"]) assert.ok(w.includes(k), k);
 });
+
+test("Volti e storie: Ado Furlan con foto e link alla Fondazione", () => {
+  for (const k of ['"id": "ado-furlan"', '"group": "artists"', "Fontana del Cinghiale", "https://www.fondazioneadofurlan.org", '"label": "Fondazione Ado Furlan"', "/letterati/artists-furlan.webp?v=10", "Bildhauerbock", "kiparskem stojalu"]) assert.ok(w.includes(k.replace("ö", "\\u00f6")) || w.includes(k), k);
+});

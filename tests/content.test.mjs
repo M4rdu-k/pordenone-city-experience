@@ -268,3 +268,8 @@ test("Artisti: Loris Cordenos con foto", () => {
 test("Artisti: Mirko Basaldella con foto", () => {
   for (const k of ['name: "Mirko Basaldella", img: "artists-basaldella"', "Black-and-white portrait of Mirko Basaldella"]) assert.ok(w.includes(k), k);
 });
+
+test("Mappa: sezione Popolazione di Pordenone con i dati forniti", () => {
+  for (const k of ["__POP_JS", "52896", "52744", "25718", "27026", "8270", "1384", "Popolazione di Pordenone", "Bev\\u00f6lkerung von Pordenone", "Prebivalstvo Pordenona"]) assert.ok(w.includes(k), k);
+  assert.ok(w.includes("<script>\" + __POP_JS + \"</script>"));
+});

@@ -92,3 +92,14 @@ test("Guida: censimento inserito sotto i Ristoranti (frammento + script dopo idr
   assert.ok(w.includes("sec.parentNode.insertBefore(fr,sec.nextSibling)"));
   assert.ok(!w.includes('__BUILD_ID = "1796182421"'));
 });
+
+test("Eventi: calendario PordenoneToday letto dal Worker, con date ISO e fonte", () => {
+  assert.ok(w.includes("https://www.pordenonetoday.it/eventi/") && w.includes("async function __ptFeed"));
+  const i = w.indexOf("const __PT_MONTHS"), j = w.indexOf("function __ptParse");
+  const f = new Function(w.slice(i, j) + "; return __ptDates;")();
+  assert.deepEqual(f("5 dicembre 2026"), { start: "2026-12-05", end: "2026-12-05" });
+  assert.deepEqual(f("dal 29 novembre 2026 al 31 gennaio 2027"), { start: "2026-11-29", end: "2027-01-31" });
+  assert.deepEqual(f("dal 11 ottobre al 16 dicembre 2026"), { start: "2026-10-11", end: "2026-12-16" });
+  assert.equal(f("data da definire"), null);
+  assert.ok(!w.includes('__BUILD_ID = "1796185424"'));
+});

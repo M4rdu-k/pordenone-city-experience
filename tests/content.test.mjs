@@ -124,8 +124,8 @@ test("Eventi: feed Pro Loco Pordenone e fonte ufficiale", () => {
 
 test("Personaggi: gruppo Sport con Ottavio Bottecchia, traguardi e velodromo", () => {
   assert.ok(w.includes('"id": "bottecchia"') && w.includes('"group": "sport"'));
-  assert.ok(w.includes('"music", "sport", "politics"'));
-  assert.ok(w.includes('"sport":"Sportivi","politics":"Politica"') && w.includes('"sport":"Athletes","politics":"Politics"'));
+  assert.ok(w.includes('"music", "sport", "artisans", "politics"'));
+  assert.ok(w.includes('"sport":"Sportivi","artisans":"Maestri artigiani","politics":"Politica"') && w.includes('"sport":"Athletes","artisans":"Master artisans","politics":"Politics"'));
   assert.ok(w.includes('\\"sport\\": \\"Sportler\\"') && w.includes('\\"sport\\": \\"Športniki\\"'));
   const i = w.indexOf('"id": "bottecchia"'), seg = w.slice(i, i + 9000);
   for (const t of ["1924", "1925", "maglia gialla", "velodromo", "Gemona del Friuli"]) assert.ok(seg.includes(t), t);

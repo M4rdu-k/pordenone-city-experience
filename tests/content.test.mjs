@@ -306,3 +306,8 @@ test("Categorie unificate: tassonomia, colori, chunk client e Locali storici", (
   assert.ok(w.includes('"topics":{"arte":"Art","musica":"Music"'));
   assert.ok((w.match(/k: "(bar|pasticceria|ristorante|artigianato)"/g) || []).length === 15);
 });
+
+test("Categorie unificate: traduzioni de/sl", () => {
+  assert.ok(w.includes('\\"arte\\": \\"Kunst\\"') && w.includes('\\"arte\\": \\"Umetnost\\"'));
+  assert.ok(w.includes("Treffpunkte") && w.includes("Zbirali\\u0161\\u010da"));
+});

@@ -121,3 +121,14 @@ test("Eventi: feed Pro Loco Pordenone e fonte ufficiale", () => {
   assert.equal(r[0].title, "Concerto natalizio");
   assert.equal(r[0].sourceUrl, "https://www.prolocopordenone.it/news/x/");
 });
+
+test("Personaggi: gruppo Sport con Ottavio Bottecchia, traguardi e velodromo", () => {
+  assert.ok(w.includes('"id": "bottecchia"') && w.includes('"group": "sport"'));
+  assert.ok(w.includes('"music", "sport", "politics"'));
+  assert.ok(w.includes('"sport":"Sport"') && w.includes('"sport":"Sport","politics":"Politica"'));
+  assert.ok(w.includes('\\"sport\\": \\"Sport\\"') && w.includes('\\"sport\\": \\"šport\\"'));
+  const i = w.indexOf('"id": "bottecchia"'), seg = w.slice(i, i + 9000);
+  for (const t of ["1924", "1925", "maglia gialla", "velodromo", "Gemona del Friuli"]) assert.ok(seg.includes(t), t);
+  assert.ok(seg.includes("it.wikipedia.org/wiki/Ottavio_Bottecchia"));
+  assert.ok(w.includes('const __LIT_IMG = {"ottavio-bottecchia": "UklGR'));
+});

@@ -223,3 +223,8 @@ test("Sportivi: foto aggiornata di Daniele Molmenti (cache-bust e alt in 4 lingu
   for (const k of ["sport-molmenti.webp?v=10", "in an Italia Team cap", "Italia-Team-Kappe"]) assert.ok(w.includes(k), k);
   assert.ok(!w.includes("canale di canoa slalom"));
 });
+
+test("Davide Toffolo: nuova foto in Volti e storie e Musica (alt in 4 lingue)", () => {
+  for (const k of ["/letterati/music-toffolo.webp?v=10", "in front of snow", "vor Schnee", "pred snegom", "davanti alla neve"]) assert.ok(w.includes(k), k);
+  assert.ok(!w.includes("/images/music/toffolo.webp"));
+});

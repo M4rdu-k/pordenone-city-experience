@@ -138807,7 +138807,7 @@ const __OC_DATA = [
  ["res","Home Zanulli Rovereto (appartamento)","","Via Rovereto 11","","","","p"],
  ["res","K2 Guest house","","","","","","p"],
  ["res","Casa Conte (appartamento)","","","","","","p"],
- ["res","Mantica Cattaneo Appartament","","","","","","p"],
+ ["res","Mantica Cattaneo Appartament","","Via Villanova di Sotto 16","","","","p"],
  ["agri","Agriturismo Al Cavaliere","3 margherite","Viale Treviso 41","+39 333 8677657","https://alcavaliere.jimdo.com/","alcavalierepn@gmail.com","r"],
  ["soc","Asilo notturno «La Locanda»","","","","","","r"],
  ["soc","Casa per ferie Villaggio del Fanciullo","","","","","","r"],
@@ -139340,7 +139340,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796183422";
+const __BUILD_ID = "1796184423";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

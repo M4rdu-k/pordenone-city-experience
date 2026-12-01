@@ -8,7 +8,7 @@ description = "Falsi positivi nel bundle compilato (librerie minificate) e chiav
 regexTarget = "match"
 regexes = [
   '''previewMode(Id|SigningKey|EncryptionKey)''',
-  '''"encryptionKey":"''',
+  '''encryptionKey"?\s*:''',
   '''_tileKeys\s*===''',
   '''CONNECTION_TOKEN_CHARS\s*=''',
 ]

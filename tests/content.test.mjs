@@ -264,3 +264,7 @@ test("Artisti: Anzil con foto e date", () => {
 test("Artisti: Loris Cordenos con foto", () => {
   for (const k of ['name: "Loris Cordenos", img: "artists-cordenos"', "Portrait of Loris Cordenos, in profile"]) assert.ok(w.includes(k), k);
 });
+
+test("Artisti: Mirko Basaldella con foto", () => {
+  for (const k of ['name: "Mirko Basaldella", img: "artists-basaldella"', "Black-and-white portrait of Mirko Basaldella"]) assert.ok(w.includes(k), k);
+});

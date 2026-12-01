@@ -4,6 +4,11 @@
 useDefault = true
 
 [allowlist]
-description = "Chiavi 'previewMode*' generate dal build di Next.js nel bundle compilato del Worker (prerender-manifest): non sono credenziali di servizio, la modalita' anteprima non e' usata dal sito."
+description = "Falsi positivi nel bundle compilato (librerie minificate) e chiavi di build Next.js (estensione autorizzata dal titolare il 2026-12-01). Chiavi 'previewMode*' generate dal build di Next.js nel bundle compilato del Worker (prerender-manifest): non sono credenziali di servizio, la modalita' anteprima non e' usata dal sito."
 regexTarget = "match"
-regexes = ['''previewMode(Id|SigningKey|EncryptionKey)''']
+regexes = [
+  '''previewMode(Id|SigningKey|EncryptionKey)''',
+  '''"encryptionKey":"''',
+  '''_tileKeys\s*===''',
+  '''CONNECTION_TOKEN_CHARS\s*=''',
+]

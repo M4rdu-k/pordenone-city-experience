@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""Segnaposto: stemma al posto del monogramma nella scheda Famiglia Benedetti."""
+import base64, json, pathlib, sys
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SRC = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "worker" / "worker.patched.mjs"
+s = SRC.read_text(encoding="utf8")
+def rep(old, new, label):
+    global s
+    if s.count(old) != 1: sys.exit(f"ANCORA NON UNIVOCA ({s.count(old)}): {label}")
+    s = s.replace(old, new)
+b = base64.b64encode((ROOT / "assets/site/benedetti-andrea.webp").read_bytes()).decode()
+rep('const __LIT_IMG = {', 'const __LIT_IMG = {"benedetti-andrea": "%s", ' % b, "img")
+alt = {"it": "Ritratto fotografico in bianco e nero dello storico Andrea Benedetti, seduto, in giacca e cravatta",
+       "en": "Black-and-white photographic portrait of the historian Andrea Benedetti, seated, in jacket and tie",
+       "de": "Schwarz-Weiß-Porträtfoto des Historikers Andrea Benedetti, sitzend, in Jackett und Krawatte",
+       "sl": "Črno-bel fotografski portret zgodovinarja Andree Benedettija, sedečega, v suknjiču in kravati"}
+photo = {"src": "/letterati/benedetti-andrea.webp?v=9", "alt": alt}
+rep('name: "Famiglia Benedetti", group: "families", ', 'name: "Famiglia Benedetti", group: "families", photo: %s, ' % json.dumps(photo, ensure_ascii=True), "entry")
+rep('const __BUILD_ID = "1796165404";', 'const __BUILD_ID = "1796166405";', "build id")
+SRC.write_text(s, encoding="utf8"); print("OK")

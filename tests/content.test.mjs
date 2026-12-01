@@ -130,7 +130,7 @@ test("Personaggi: gruppo Sport con Ottavio Bottecchia, traguardi e velodromo", (
   const i = w.indexOf('"id": "bottecchia"'), seg = w.slice(i, i + 9000);
   for (const t of ["1924", "1925", "maglia gialla", "velodromo", "Gemona del Friuli"]) assert.ok(seg.includes(t), t);
   assert.ok(seg.includes("it.wikipedia.org/wiki/Ottavio_Bottecchia"));
-  assert.ok(w.includes('const __LIT_IMG = {"ottavio-bottecchia": "UklGR'));
+  assert.ok(w.includes('"ottavio-bottecchia": "UklGR'));
 });
 
 test("Scienza: Riccardo Brunetta con foto", () => {

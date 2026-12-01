@@ -103,3 +103,21 @@ test("Eventi: calendario PordenoneToday letto dal Worker, con date ISO e fonte",
   assert.equal(f("data da definire"), null);
   assert.ok(!w.includes('__BUILD_ID = "1796185424"'));
 });
+
+test("Eventi: feed Pro Loco Pordenone e fonte ufficiale", () => {
+  assert.ok(w.includes("https://www.prolocopordenone.it/feed/") && w.includes("async function __plFeed"));
+  assert.ok(w.includes('url: "https://www.prolocopordenone.it/news-eventi/", kind: "official"'));
+  const a = w.indexOf("const __PT_MONTHS"), a2 = w.indexOf("\n", a), i = w.indexOf("const __PL_URL"), j = w.indexOf("async function __plFeed");
+  const parse = new Function(w.slice(a, a2) + "\n" + w.slice(i, j) + "; return [__plDates, __plParse];")();
+  const [dates, plParse] = parse;
+  assert.deepEqual({ ...dates("MOSTRA PRESEPI (5 dicembre – 6 gennaio 2027)", 2026), cut: 0 }, { start: "2026-12-05", end: "2027-01-06", cut: 0 });
+  assert.equal(dates("ESTATE DI SAN MARTINO 13-14-15 NOVEMBRE 2026", 2026).start, "2026-11-13");
+  assert.equal(dates("ESTATE DI SAN MARTINO 13-14-15 NOVEMBRE 2026", 2026).end, "2026-11-15");
+  assert.equal(dates("MERCATINO DI NATALE 15 NOVEMBRE", 2026).start, "2026-11-15");
+  assert.equal(dates("BOOKCROSSING", 2026), null);
+  const xml = "<item><title>CONCERTO NATALIZIO (7 dicembre 2026)</title><link>https://www.prolocopordenone.it/news/x/</link><pubDate>Tue, 17 Nov 2026 10:00:00 +0000</pubDate></item><item><title>BOOKCROSSING</title><link>https://www.prolocopordenone.it/news/b/</link></item><item><title>LA SOFFITTA 25 OTTOBRE 2026</title><link>https://www.prolocopordenone.it/news/s/</link></item><item><title>EVIL 9 dicembre 2026</title><link>https://evil.example/x</link></item>";
+  const r = plParse(xml, "2026-12-01");
+  assert.equal(r.length, 1);
+  assert.equal(r[0].title, "Concerto natalizio");
+  assert.equal(r[0].sourceUrl, "https://www.prolocopordenone.it/news/x/");
+});

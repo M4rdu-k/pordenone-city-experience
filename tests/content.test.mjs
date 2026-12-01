@@ -171,3 +171,7 @@ test("Scopri: sezione imprese, associazioni, territorio e inclusione (4 lingue, 
 test("Club service: presidenti 2026/2027", () => {
   for (const k of ["Mario Fadalti", "Mariagrazia Formentini", "Tullio Frau", "Sonja Pin"]) assert.ok(w.includes(k), k);
 });
+
+test("Club service: Inner Wheel e Soroptimist con presidenti e sedi", () => {
+  for (const k of ["Anna Donada", "Stefania Garofalo", "Via Damiani 12", "Villa Baschiera Tallon, via Oberdan 19"]) assert.ok(w.includes(k), k);
+});

@@ -377,3 +377,8 @@ test("accessibilità: pannello globale, lingua de/sl, dichiarazione", () => {
   assert.ok(src.includes('" + __A11Y_JS;'));
   assert.ok(!src.includes('.replaceAll(\'data-lang="en-GB"\', `data-lang="${U.tts}"`)'));
 });
+
+test("licenza immagini CC BY 4.0 nelle note legali", () => {
+  const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["Licenza delle immagini", "Image licence", "CC BY 4.0", "docs/crediti-immagini.csv"]) assert.ok(src.includes(k), k);
+});

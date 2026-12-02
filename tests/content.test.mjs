@@ -500,3 +500,10 @@ test("sottopagina Autorita di Pordenone e riquadri nella pagina Giunta", () => {
   assert.ok(w.includes('["autorita-di-pordenone", "pordenone-authorities"]'));
   for (const l of ["Oblasti v Pordenoneju", "Beh\\u00f6rden in Pordenone", "Pordenone Authorities", "Autorit\\u00e0 di Pordenone"]) assert.ok(w.includes(l) || w.includes(l.replace("\\u00f6", "ö").replace("\\u00e0", "à")), l);
 });
+
+test("giunta: foto in cerchio dorato e sezione sottopagine dopo gli assessori", () => {
+  assert.ok(w.includes(".gi-big .ph{width:min(14rem,70%);aspect-ratio:1"));
+  assert.ok(w.includes(".gi-small .wr-photo{width:10rem"));
+  const i = w.indexOf('id="assessori"'), j = w.indexOf("${__giSubSection(loc)}", i);
+  assert.ok(i > 0 && j > i);
+});

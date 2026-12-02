@@ -468,3 +468,8 @@ test("FVG: foto del Presidente con testo alternativo e nota sui diritti", () => 
 test("FVG: Giunta regionale con foto e incarichi completi", () => {
   for (const k of ['"fvg-g-zilli": "', '"fvg-g-anzil": "', "/letterati/fvg-g-", "Sebastiano", "Scoccimarro", "Protezione civile", "Civil Protection", "Zivilschutz", "civilno za"]) assert.ok(w.includes(k), k);
 });
+
+test("FVG: eventi in regione da Turismo FVG ed ERT FVG, filtri e aggiornamento settimanale", () => {
+  for (const k of ["__fvgEvents", "__fvgEvLive", "turismofvg.it/eventi", "ertfvg.it/calendario", "7 * 864e5", "__FVGEV_SNAP", "Eventi in Friuli Venezia Giulia", "Events in Friuli Venezia Giulia", "Veranstaltungen in Friaul", "Dogodki v Furlaniji", "ricorrente", "annuale", "concerto", "sagre", "mostra", "cultura"]) assert.ok(w.includes(k), k);
+  assert.ok(w.includes("await __fvgEvents()"));
+});

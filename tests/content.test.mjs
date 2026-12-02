@@ -457,10 +457,14 @@ test("Sezione ATVO: mappa della rete ingrandibile con credito", () => {
 });
 
 test("Scopri il Friuli Venezia Giulia: sottopagina in 4 lingue, rotte, sitemap, link da Scopri", () => {
-  for (const k of ["scopri-il-friuli-venezia-giulia", "discover-friuli-venezia-giulia", '"/it/scopri-il-friuli-venezia-giulia": ["it", "fvg"]', "__fvgPageHtml", "__FVGLINK_JS", "fvg-card", '"fvg-logo-regione": "', '"fvg-io-sono": "', "/letterati/fvg-logo-regione.webp", "www.regione.fvg.it", "www.turismofvg.it", "Massimiliano Fedriga", "una terra da scoprire", "ein Land zum Entdecken", "za odkrivanje", "a land to discover", "Palmanova", "Mario Anzil", "Barbara Zilli"]) assert.ok(w.includes(k), k);
+  for (const k of ["scopri-il-friuli-venezia-giulia", "discover-friuli-venezia-giulia", '"/it/scopri-il-friuli-venezia-giulia": ["it", "fvg"]', "__fvgPageHtml", "__FVGLINK_JS", "fvg-card", '"fvg-logo-regione": "', '"fvg-io-sono": "', "/letterati/fvg-logo-regione.webp", "www.regione.fvg.it", "www.turismofvg.it", "Massimiliano Fedriga", "una terra da scoprire", "ein Land zum Entdecken", "za odkrivanje", "a land to discover", "Palmanova", "Anzil", "Zilli"]) assert.ok(w.includes(k), k);
   assert.ok(w.includes('rt[1] !== "fvg"'), "de/sl devono usare la propria lingua");
 });
 
 test("FVG: foto del Presidente con testo alternativo e nota sui diritti", () => {
   for (const k of ['"fvg-fedriga": "', "/letterati/fvg-fedriga.webp", "Portrait of Massimiliano Fedriga", "Portret Massimiliana Fedrige"]) assert.ok(w.includes(k), k);
+});
+
+test("FVG: Giunta regionale con foto e incarichi completi", () => {
+  for (const k of ['"fvg-g-zilli": "', '"fvg-g-anzil": "', "/letterati/fvg-g-", "Sebastiano", "Scoccimarro", "Protezione civile", "Civil Protection", "Zivilschutz", "civilno za"]) assert.ok(w.includes(k), k);
 });

@@ -397,3 +397,8 @@ test("musica: link YouTube nelle schede", () => {
   const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
   for (const k of ["const __MU_YT", "youtube.com/results?search_query=", '"bobby-solo": "Bobby Solo"', "Cerca su YouTube"]) assert.ok(src.includes(k), k);
 });
+
+test("termini e condizioni: pagina, link ufficiali, footer, sitemap", () => {
+  const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["__TC_TXT", '"/it/termini-e-condizioni"', '"/en/terms-and-conditions"', '["termini-e-condizioni", "terms-and-conditions"]', "https://www.comune.pordenone.it/", "https://cinemazero.it/", "https://www.pordenonelegge.it/", "https://teatroverdipordenone.it/", "Allgemeine Bedingungen", "Pogoji uporabe"]) assert.ok(src.includes(k), k);
+});

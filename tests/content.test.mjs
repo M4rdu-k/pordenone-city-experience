@@ -402,3 +402,8 @@ test("termini e condizioni: pagina, link ufficiali, footer, sitemap", () => {
   const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
   for (const k of ["__TC_TXT", '"/it/termini-e-condizioni"', '"/en/terms-and-conditions"', '["termini-e-condizioni", "terms-and-conditions"]', "https://www.comune.pordenone.it/", "https://cinemazero.it/", "https://www.pordenonelegge.it/", "https://teatroverdipordenone.it/", "Allgemeine Bedingungen", "Pogoji uporabe"]) assert.ok(src.includes(k), k);
 });
+
+test("webcam Pordenone nella mappa: proxy immagine e client", () => {
+  const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["__webcamImage", "/api/webcam/pordenone.jpg", "webcam.comune.pordenone.it/pordenone.jpg", "const __WEBCAM_JS", "pce-webcam-wrap", "aria-pressed"]) assert.ok(src.includes(k), k);
+});

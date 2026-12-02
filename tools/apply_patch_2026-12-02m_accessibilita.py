@@ -39,6 +39,9 @@ s=s[:j]+'const __AC_TXT = '+json.dumps(obj)+s[e:]
 rep('__BUILD_ID = "1796245056"','__BUILD_ID = "1796246057"','build')
 open(P,'w',encoding='utf8').write(s)
 print('ok')
+s=open(P,encoding='utf8').read()
+rep('<div class="pv-tw"><table>','<div class="pv-tw" tabindex="0" role="region" aria-label="Cookie"><table>','pvtw')
+open(P,'w',encoding='utf8').write(s)
 # 5. GDPR: preferenze di accessibilità salvate in locale
 s=open(P,encoding='utf8').read()
 rep('Non usiamo cookie di profilazione, di marketing o pubblicitari."]]}, {"h": "Funzioni del sito','Non usiamo cookie di profilazione, di marketing o pubblicitari."], ["p", "Le preferenze del pannello Accessibilit\\u00e0 (dimensione del testo, contrasto, ecc.) sono salvate solo nel browser del tuo dispositivo (localStorage) per ricordarle nelle visite successive: non sono inviate a nessun server e puoi cancellarle ripristinando il pannello o i dati del sito."]]}, {"h": "Funzioni del sito','gdpr-it')

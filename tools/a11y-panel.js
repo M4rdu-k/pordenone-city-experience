@@ -7,16 +7,16 @@
   var L = {
     it: { btn: "Accessibilità", title: "Preferenze di accessibilità", close: "Chiudi", size: "Dimensione del testo", sm: "Riduci testo", rs: "Testo standard", lg: "Ingrandisci testo",
       hc: "Alto contrasto", sp: "Spaziatura del testo", ft: "Font leggibile", ul: "Sottolinea i link", rm: "Riduci le animazioni", read: "Ascolta la pagina", stop: "Ferma la lettura", reset: "Ripristina", more: "Dichiarazione di accessibilità",
-      on: "attivo", off: "non attivo", nov: "Nessuna voce vocale per questa lingua sul dispositivo: userò quella predefinita.", nos: "Lettura vocale non disponibile su questo browser.", slug: "accessibilita", lang: "it-IT" },
+      ck: "Questo sito usa solo cookie tecnici necessari alla navigazione e a ricordare la lingua scelta. Non usiamo cookie di profilazione né di marketing: non c’è nulla da accettare o rifiutare.", ckOk: "Ho capito", ckMore: "Informativa privacy e cookie", ckT: "Informativa sui cookie", on: "attivo", off: "non attivo", nov: "Nessuna voce vocale per questa lingua sul dispositivo: userò quella predefinita.", nos: "Lettura vocale non disponibile su questo browser.", slug: "accessibilita", lang: "it-IT" },
     en: { btn: "Accessibility", title: "Accessibility preferences", close: "Close", size: "Text size", sm: "Smaller text", rs: "Standard text", lg: "Larger text",
       hc: "High contrast", sp: "Text spacing", ft: "Readable font", ul: "Underline links", rm: "Reduce motion", read: "Listen to this page", stop: "Stop reading", reset: "Reset", more: "Accessibility statement",
-      on: "on", off: "off", nov: "No speech voice for this language on your device: the default voice will be used.", nos: "Read aloud is not available in this browser.", slug: "accessibility", lang: "en-GB" },
+      ck: "This site uses only technical cookies needed for browsing and to remember your chosen language. We do not use profiling or marketing cookies: there is nothing to accept or refuse.", ckOk: "Got it", ckMore: "Privacy and cookie notice", ckT: "Cookie notice", on: "on", off: "off", nov: "No speech voice for this language on your device: the default voice will be used.", nos: "Read aloud is not available in this browser.", slug: "accessibility", lang: "en-GB" },
     de: { btn: "Barrierefreiheit", title: "Einstellungen zur Barrierefreiheit", close: "Schließen", size: "Textgröße", sm: "Text verkleinern", rs: "Standardtext", lg: "Text vergrößern",
       hc: "Hoher Kontrast", sp: "Textabstände", ft: "Gut lesbare Schrift", ul: "Links unterstreichen", rm: "Bewegung reduzieren", read: "Seite vorlesen", stop: "Vorlesen beenden", reset: "Zurücksetzen", more: "Erklärung zur Barrierefreiheit",
-      on: "an", off: "aus", nov: "Für diese Sprache ist keine Sprachausgabe auf dem Gerät vorhanden: Es wird die Standardstimme verwendet.", nos: "Vorlesen ist in diesem Browser nicht verfügbar.", slug: "accessibility", lang: "de-DE" },
+      ck: "Diese Website verwendet nur technische Cookies, die für die Navigation und zum Speichern der gewählten Sprache nötig sind. Wir verwenden keine Profiling- oder Marketing-Cookies: Es gibt nichts zu akzeptieren oder abzulehnen.", ckOk: "Verstanden", ckMore: "Datenschutz- und Cookie-Hinweis", ckT: "Cookie-Hinweis", on: "an", off: "aus", nov: "Für diese Sprache ist keine Sprachausgabe auf dem Gerät vorhanden: Es wird die Standardstimme verwendet.", nos: "Vorlesen ist in diesem Browser nicht verfügbar.", slug: "accessibility", lang: "de-DE" },
     sl: { btn: "Dostopnost", title: "Nastavitve dostopnosti", close: "Zapri", size: "Velikost besedila", sm: "Manjše besedilo", rs: "Standardno besedilo", lg: "Večje besedilo",
       hc: "Visok kontrast", sp: "Razmik besedila", ft: "Berljiva pisava", ul: "Podčrtaj povezave", rm: "Zmanjšaj animacije", read: "Poslušaj stran", stop: "Ustavi branje", reset: "Ponastavi", more: "Izjava o dostopnosti",
-      on: "vklopljeno", off: "izklopljeno", nov: "Za ta jezik na napravi ni glasu za branje: uporabljen bo privzeti glas.", nos: "Branje na glas v tem brskalniku ni na voljo.", slug: "accessibility", lang: "sl-SI" }
+      ck: "Ta spletna stran uporablja samo tehnične piškotke, potrebne za brskanje in za pomnjenje izbranega jezika. Ne uporabljamo piškotkov za profiliranje ali trženje: ničesar ni treba sprejeti ali zavrniti.", ckOk: "Razumem", ckMore: "Obvestilo o zasebnosti in piškotkih", ckT: "Obvestilo o piškotkih", on: "vklopljeno", off: "izklopljeno", nov: "Za ta jezik na napravi ni glasu za branje: uporabljen bo privzeti glas.", nos: "Branje na glas v tem brskalniku ni na voljo.", slug: "accessibility", lang: "sl-SI" }
   };
   var lg = (H.lang || "it").slice(0, 2); if (!L[lg]) lg = "it"; var T = L[lg];
   var S = { t: 0, hc: 0, sp: 0, ft: 0, ul: 0, rm: 0 };
@@ -26,7 +26,10 @@
   var SIZES = [100, 115, 130, 150, 175];
   var css = D.createElement("style");
   css.textContent =
-    "html{scroll-padding-bottom:5rem}" +
+    "html{scroll-padding-bottom:5rem}footer a{display:inline-block;padding:.35rem 0;min-height:1.5rem}.pv-tw{max-width:100%}" +
+    "html.a11y-hc a{background-color:#000!important;border:2px solid #fff!important;padding:.15em .4em}html.a11y-hc footer a{border-width:0;padding:.35rem 0}" +
+    "#ck-b{position:fixed;left:0;right:0;bottom:0;z-index:69;background:#0c1621;color:#f4f1ea;border-top:2px solid #e3b45f;padding:.9rem max(1rem,env(safe-area-inset-left)) .9rem;display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;font:400 .9rem/1.45 Inter,system-ui,sans-serif}#ck-b p{margin:0;flex:1 1 20rem}#ck-b a{color:#f6d27a;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:.5rem 0;min-height:2.75rem}#ck-b button{min-height:2.75rem;padding:.45rem 1.2rem;border-radius:.55rem;border:2px solid #e3b45f;background:#e3b45f;color:#0c1621;font:700 .9rem/1.2 Inter,system-ui,sans-serif;cursor:pointer}#ck-b button:focus-visible,#ck-b a:focus-visible{outline:3px solid #fff;outline-offset:2px}" +
+    "html.ck-on #a11y-fab{bottom:calc(var(--ckh,6rem) + .75rem)}html.ck-on #a11y-p{bottom:calc(var(--ckh,6rem) + 4.5rem)}html.ck-on{scroll-padding-bottom:9rem}html.a11y-hc #ck-b{background:#000!important;border-color:#fff!important}html.a11y-hc #ck-b button{background:#ffeb3b!important;color:#000!important;border-color:#ffeb3b!important}" +
     "html.a11y-hc,html.a11y-hc body{background:#000!important;color:#fff!important}" +
     "html.a11y-hc *:not(svg):not(svg *):not(canvas):not(img):not(video){background-image:none!important;text-shadow:none!important;box-shadow:none!important;border-color:#fff!important}" +
     "html.a11y-hc :where(div,section,header,footer,main,nav,article,aside,li,ul,ol,p,span,h1,h2,h3,h4,h5,h6,td,th,tr,table,form,details,summary,dialog,label,figure,figcaption,blockquote,dl,dt,dd,small,strong,em,time):not([aria-hidden=true]){background-color:#000!important;color:#fff!important}" +
@@ -104,6 +107,18 @@
     D.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) { e.preventDefault(); open(false); } });
     addEventListener("pagehide", stopRead);
     apply(false);
+    banner();
+  }
+  function banner() {
+    var seen = false; try { seen = localStorage.getItem("pce-ck-info") === "1"; } catch (e) {}
+    if (seen || D.getElementById("ck-b")) return;
+    var b = mk("div", { id: "ck-b", role: "region", "aria-label": T.ckT });
+    b.appendChild(mk("p", {}, T.ck));
+    b.appendChild(mk("a", { href: "/" + lg + "/privacy" }, T.ckMore));
+    var ok = mk("button", { type: "button" }, T.ckOk); b.appendChild(ok); D.body.appendChild(b);
+    function fit() { H.style.setProperty("--ckh", b.offsetHeight + "px"); }
+    H.classList.add("ck-on"); fit(); addEventListener("resize", fit);
+    ok.addEventListener("click", function () { try { localStorage.setItem("pce-ck-info", "1"); } catch (e) {} b.remove(); H.classList.remove("ck-on"); fab.focus(); });
   }
   H.classList.toggle("a11y-hc", !!S.hc); H.classList.toggle("a11y-sp", !!S.sp); H.classList.toggle("a11y-ft", !!S.ft); H.classList.toggle("a11y-ul", !!S.ul); H.classList.toggle("a11y-rm", !!S.rm); if (S.t) H.style.fontSize = SIZES[S.t] + "%";
   if (D.body) build(); else addEventListener("DOMContentLoaded", build);

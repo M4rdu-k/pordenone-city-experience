@@ -36,14 +36,15 @@
     }[lg];
     var n2 = 0;
     var iv2 = setInterval(function () {
-      if (document.getElementById("fvg-ev-link")) { clearInterval(iv2); return; }
+      if (++n2 > 60) { clearInterval(iv2); return; }
+      if (document.getElementById("fvg-ev-link")) return;
       var main = document.querySelector("main");
       if (main && main.children.length) {
         var d = document.createElement("div");
         d.id = "fvg-ev-link"; d.className = "container-page"; d.style.cssText = "padding-top:1.5rem;padding-bottom:.5rem";
         d.innerHTML = '<a href="' + E[2] + '" style="display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;padding:1rem 1.3rem;border:1px solid rgba(227,180,95,.6);text-decoration:none;color:inherit"><span style="display:inline-block;padding:.75rem 1.1rem;background:#e3b45f;color:#0c1621;font:600 .72rem/1 system-ui;letter-spacing:.14em;text-transform:uppercase">' + E[0] + ' &rarr;</span><span style="flex:1 1 16rem;line-height:1.5">' + E[1] + '</span></a>';
-        main.children[0].insertAdjacentElement("afterend", d); clearInterval(iv2);
-      } else if (++n2 > 40) clearInterval(iv2);
-    }, 250);
+        main.children[0].insertAdjacentElement("afterend", d);
+      }
+    }, 500);
   }
 })();

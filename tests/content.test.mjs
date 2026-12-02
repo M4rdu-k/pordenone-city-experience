@@ -382,3 +382,8 @@ test("licenza immagini CC BY 4.0 nelle note legali", () => {
   const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
   for (const k of ["Licenza delle immagini", "Image licence", "CC BY 4.0", "docs/crediti-immagini.csv"]) assert.ok(src.includes(k), k);
 });
+
+test("SEO: JSON-LD, x-default, og:locale, twitter per pagina", () => {
+  const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["function __seoTail", 'hreflang="x-default"', "__SEO_LOC", "BreadcrumbList", '"@type": "WebSite"', "__SEO_HOME"]) assert.ok(src.includes(k), k);
+});

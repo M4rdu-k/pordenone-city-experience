@@ -446,3 +446,7 @@ test("Titoli menu: Mobilità e trasporti, Cinema e Fotografia (4 lingue)", () =>
   for (const k of ["Mobilità e trasporti", "Mobility and transport", "Mobilität und Verkehr", "Mobilnost in prevoz", "Cinema e Fotografia", "Cinema and photography", "Kino und Fotografie", "Film in fotografija"]) assert.ok(w.includes(k), k);
   assert.ok(!w.includes('"transport":"Muoversi"') && !w.includes('"cinema-fotografia":"Cinema e foto"'));
 });
+
+test("Autobus: linee ATVO 14 e 15 con fermate e orari PDF", () => {
+  for (const k of ["Linee ATVO per Pordenone", "ATVO-Linien nach Pordenone", "bus_routes/014_31.08.26-13.06.27_2.pdf", "bus_routes/015_10.09.26-13.06.27.pdf", "Pordenone (Autostazione)", "Fossabiuba", "San Donà di Piave"]) assert.ok(w.includes(k), k);
+});

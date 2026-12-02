@@ -65,7 +65,7 @@
         var close = mk("✕ " + T.zcl, null, function () { dlg.close(); }); close.removeAttribute("aria-label");
         bar.appendChild(mk("+", T.zin, function () { z = Math.min(6, z * 1.4); apply(); }));
         bar.appendChild(mk("−", T.zout, function () { z = Math.max(1, z / 1.4); apply(); }));
-        bar.appendChild(mk("1:1", T.zrs, function () { z = 1; apply(); box.scrollTo(0, 0); }));
+        bar.appendChild(mk("1:1", "1:1 " + T.zrs, function () { z = 1; apply(); box.scrollTo(0, 0); }));
         zl.setAttribute("aria-live", "polite"); zl.style.cssText = "font:600 14px system-ui,sans-serif;min-width:48px"; bar.appendChild(zl);
         var hint = document.createElement("span"); hint.textContent = T.zhint; hint.style.cssText = "font:400 13px system-ui,sans-serif;flex:1 1 200px"; bar.appendChild(hint);
         bar.appendChild(close);

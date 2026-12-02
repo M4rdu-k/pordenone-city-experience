@@ -7,5 +7,5 @@
     "audit": "node tests/site-audit.mjs",
     "a11y": "node tests/a11y.mjs"
   },
-  "devDependencies": { "axe-core": "^4.10.0", "puppeteer-core": "^24.0.0" }
+  "devDependencies": { "axe-core": "^4.10.0", "puppeteer-core": "^26.0.0" }
 }

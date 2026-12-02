@@ -18,3 +18,5 @@ jobs:
         run: ./tools/deploy.sh
       - name: Verifica online
         run: node tests/live-smoke.mjs
+      - name: Audit sitemap, lingue e intestazioni
+        run: sleep 20 && node tests/site-audit.mjs

@@ -365,3 +365,8 @@ test("poeti: tolto il blocco Diritti e accuratezza editoriale", () => {
   const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
   assert.ok(!w.includes("<h3>${__atlEsc(T.rightsT)}</h3>"));
 });
+
+test("GDPR: pagina, footer, sitemap", () => {
+  const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["__GD_TXT", '"/it/informativa-gdpr"', '"/en/gdpr-notice"', '["informativa-gdpr", "gdpr-notice"]', "Informativa GDPR", "DSGVO-Hinweis", "Obvestilo GDPR", 'const __SM_LASTMOD = "2026-12-02"']) assert.ok(w.includes(k), k);
+});

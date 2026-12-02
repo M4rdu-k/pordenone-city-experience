@@ -473,3 +473,7 @@ test("FVG: eventi in regione da Turismo FVG ed ERT FVG, filtri e aggiornamento s
   for (const k of ["__fvgEvents", "__fvgEvLive", "turismofvg.it/eventi", "ertfvg.it/calendario", "7 * 864e5", "__FVGEV_SNAP", "Eventi in Friuli Venezia Giulia", "Events in Friuli Venezia Giulia", "Veranstaltungen in Friaul", "Dogodki v Furlaniji", "ricorrente", "annuale", "concerto", "sagre", "mostra", "cultura"]) assert.ok(w.includes(k), k);
   assert.ok(w.includes("await __fvgEvents()"));
 });
+
+test("Eventi: collegamento «Eventi in Regione» verso gli eventi FVG", () => {
+  for (const k of ["fvg-ev-link", "Eventi in Regione", "Events in the Region", "Veranstaltungen in der Region", "Dogodki v de", "#eventi"]) assert.ok(w.includes(k), k);
+});

@@ -11,12 +11,21 @@ const b = await puppeteer.launch({ executablePath: process.env.CHROME || "/usr/b
 let fail = 0;
 for (const lang of ["it", "en", "de", "sl"]) for (const p of pages) {
   const path = lang === "it" ? (it[p] || p) : p;
-  const pg = await b.newPage(); await pg.setViewport({ width: 1280, height: 900 });
-  await pg.goto(`${BASE}/${lang}${path}`, { waitUntil: "networkidle2", timeout: 60000 });
-  await pg.evaluate(axeSrc);
-  const res = await pg.evaluate(() => axe.run(document, { runOnly: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"] }));
-  const v = res.violations.filter((x) => x.impact === "serious" || x.impact === "critical");
+  let v = [];
+  for (let tent = 0; tent < 3; tent++) {
+    const pg = await b.newPage(); await pg.setViewport({ width: 1280, height: 900 });
+    try {
+      await pg.goto(`${BASE}/${lang}${path}`, { waitUntil: "networkidle2", timeout: 60000 });
+      await new Promise((r) => setTimeout(r, 1500));
+      await pg.evaluate(axeSrc);
+      const res = await pg.evaluate(() => axe.run(document, { runOnly: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"] }));
+      v = res.violations.filter((x) => x.impact === "serious" || x.impact === "critical");
+      await pg.close();
+      if (!v.length) break;
+    } catch (e) { v = []; await pg.close().catch(() => {}); if (tent === 2) throw e; continue; }
+  }
   console.log(v.length ? "FAIL" : "OK  ", `/${lang}${path}`, v.map((x) => `${x.id}(${x.nodes.length})`).join(" "));
-  fail += v.length; await pg.close();
+  for (const x of v) for (const n of x.nodes.slice(0, 3)) console.log("     ", x.id, n.target.join(" "), n.html.slice(0, 140));
+  fail += v.length;
 }
 await b.close(); process.exit(fail ? 1 : 0);

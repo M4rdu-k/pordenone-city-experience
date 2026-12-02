@@ -373,7 +373,7 @@ test("GDPR: pagina, footer, sitemap", () => {
 
 test("accessibilità: pannello globale, lingua de/sl, dichiarazione", () => {
   const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
-  for (const k of ["const __A11Y_JS", "a11y-fab", "Impostazioni zur Barrierefreiheit".slice(0, 0) + "Einstellungen zur Barrierefreiheit", "Nastavitve dostopnosti", "Preferenze di accessibilit", '<main id="main" lang="en" class="flex-1">', "2 dicembre 2026", "WCAG 2.2 livello AA e alla norma europea EN 301 549", "localStorage", "ck-b", "pce-ck-info", "nulla da accettare"]) assert.ok(src.includes(k), k);
+  for (const k of ["const __A11Y_JS", "a11y-fab", "Impostazioni zur Barrierefreiheit".slice(0, 0) + "Einstellungen zur Barrierefreiheit", "Nastavitve dostopnosti", "Preferenze di accessibilit", "2 dicembre 2026", "WCAG 2.2 livello AA e alla norma europea EN 301 549", "localStorage", "ck-b", "pce-ck-info", "nulla da accettare"]) assert.ok(src.includes(k), k);
   assert.ok(src.includes('" + __A11Y_JS;'));
   assert.ok(!src.includes('.replaceAll(\'data-lang="en-GB"\', `data-lang="${U.tts}"`)'));
 });

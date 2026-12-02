@@ -29,7 +29,7 @@
     var r = parseInt(hex.substr(1, 2), 16) / 255, g = parseInt(hex.substr(3, 2), 16) / 255, b = parseInt(hex.substr(5, 2), 16) / 255;
     function f(c) { return c <= .03928 ? c / 12.92 : Math.pow((c + .055) / 1.055, 2.4); }
     var lum = .2126 * f(r) + .7152 * f(g) + .0722 * f(b);
-    return lum > .32 ? "#0c1621" : "#ffffff";
+    return (1.05 / (lum + .05)) > ((lum + .05) / .058) ? "#ffffff" : "#0c1621";
   }
   function stops(a) { return a.map(function (s) { return s === "@st" ? T.st : s === "@ho" ? T.ho : s; }).join(" – "); }
   function build() {

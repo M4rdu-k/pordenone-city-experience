@@ -441,3 +441,8 @@ test("Autobus: linee urbane di Pordenone con i colori della mappa ufficiale", ()
   for (const c of ["#e3051b", "#a21925", "#65b32e", "#e0d400", "#66c1be", "#5bc5f2", "#ed6ea7", "#954b97", "#ebc372", "#2581c4", "#f59c00", "#f4aacc", "#9d9e9f"])
     assert.ok(w.includes(c), c);
 });
+
+test("Titoli menu: Mobilità e trasporti, Cinema e Fotografia (4 lingue)", () => {
+  for (const k of ["Mobilità e trasporti", "Mobility and transport", "Mobilität und Verkehr", "Mobilnost in prevoz", "Cinema e Fotografia", "Cinema and photography", "Kino und Fotografie", "Film in fotografija"]) assert.ok(w.includes(k), k);
+  assert.ok(!w.includes('"transport":"Muoversi"') && !w.includes('"cinema-fotografia":"Cinema e foto"'));
+});

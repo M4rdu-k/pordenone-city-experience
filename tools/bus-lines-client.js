@@ -40,7 +40,7 @@
     var items = L.map(function (x) {
       var bg = x[1], fg = ink(bg);
       return '<li style="display:flex;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid rgba(12,22,33,.1)">' +
-        '<span style="flex:none;min-width:48px;height:36px;padding:0 10px;border-radius:10px;background:' + bg + ';color:' + fg + ';font:700 18px/36px system-ui,sans-serif;text-align:center;box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)"><span class="sr-only">' + T.line + ' </span>' + esc(x[0]) + '</span>' +
+        '<span style="flex:none;min-width:48px;height:36px;padding:0 10px;border-radius:10px;background:' + bg + ';color:' + fg + ';font:700 19px/36px system-ui,sans-serif;text-align:center;box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)"><span class="sr-only">' + T.line + ' </span>' + esc(x[0]) + '</span>' +
         '<span style="font-size:15px;line-height:1.35">' + esc(stops(x[2])) + '</span></li>';
     }).join("");
     w.innerHTML = '<h3 class="text-[1.75rem] leading-tight" style="margin:0 0 10px">' + T.h + '</h3>' +

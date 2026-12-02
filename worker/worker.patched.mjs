@@ -137473,7 +137473,7 @@ const __FVG_STYLE = `
 .fv-n{display:block;font-family:var(--font-display,Georgia,serif);font-size:2.2rem;font-weight:400;color:rgba(227,180,95,.6);line-height:1;margin-bottom:.3rem}
 .fv-fo li:before{content:"";display:block;width:.55rem;height:.55rem;background:#e3b45f;transform:rotate(45deg);margin-bottom:.8rem}
 @media(prefers-reduced-motion:reduce){.fv-g li{transition:none}.fv-g li:hover{transform:none}}
-.fv-gj{list-style:none;margin:0;padding:0;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr))}.fv-gj li{border:1px solid rgba(227,180,95,.3);background:rgba(12,22,33,.55);overflow:hidden;transition:transform .3s,border-color .3s}.fv-gj li:hover{transform:translateY(-4px);border-color:#e3b45f}.fv-gj img{display:block;width:100%;height:auto;aspect-ratio:320/264;object-fit:cover;object-position:top;background:#ddd;border-bottom:3px solid #e3b45f}.fv-gj .gi{padding:1rem 1.1rem 1.2rem}.fv-gj h4{margin:0 0 .5rem;font-family:var(--font-display,Georgia,serif);font-size:1.35rem;line-height:1.15;font-weight:400}.fv-gj h4 b{font-weight:700}.fv-gj p{margin:0;font-size:.92rem;line-height:1.55;color:rgba(244,241,234,.88)}
+.fv-gj{list-style:none;margin:0;padding:0;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr))}.fv-gj li{border:1px solid rgba(227,180,95,.3);background:rgba(12,22,33,.55);overflow:hidden;transition:transform .3s,border-color .3s}.fv-gj li:hover{transform:translateY(-4px);border-color:#e3b45f}.fv-gj li{text-align:center;padding:1.5rem 1.1rem 1.3rem}.fv-gj img{display:block;width:8rem;height:8rem;margin:0 auto;aspect-ratio:1;object-fit:cover;object-position:50% 15%;background:#ddd;border:2px solid #e3b45f;border-radius:50%}.fv-gj .gi{padding:1rem 0 0}.fv-gj h4{margin:0 0 .5rem;font-family:var(--font-display,Georgia,serif);font-size:1.35rem;line-height:1.15;font-weight:400}.fv-gj h4 b{font-weight:700}.fv-gj p{margin:0;font-size:.92rem;line-height:1.55;color:rgba(244,241,234,.88)}
 @media(prefers-reduced-motion:reduce){.fv-gj li{transition:none}.fv-gj li:hover{transform:none}}
 `;
 const __FVG_ICO = { foc: '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>', nat: '<path d="M3 17l6-10 4 6 2-3 6 7z"/><path d="M3 21c3 0 3-1.4 6-1.4s3 1.4 6 1.4 3-1.4 6-1.4"/>', art: '<path d="M4 20h16M6 20v-9M10 20v-9M14 20v-9M18 20v-9M3 11l9-6 9 6z"/>', hil: '<path d="M2 19c4-7 8-7 10-3 2-4 6-4 10 3"/><path d="M12 11V5m0 0c-2 0-3-1-3-3m3 3c2 0 3-1 3-3"/>' };
@@ -139831,7 +139831,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796276087";
+const __BUILD_ID = "1796277088";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

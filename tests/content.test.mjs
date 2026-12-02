@@ -392,3 +392,8 @@ test("widget meteo integrato in eventi e mappa", () => {
   const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
   for (const k of ["const __METEO_JS", "pce-meteo-wrap", "events|map", "air-quality-api.open-meteo.com", '"</script><script>" + __METEO_JS']) assert.ok(src.includes(k), k);
 });
+
+test("musica: link YouTube nelle schede", () => {
+  const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["const __MU_YT", "youtube.com/results?search_query=", '"bobby-solo": "Bobby Solo"', "Cerca su YouTube"]) assert.ok(src.includes(k), k);
+});

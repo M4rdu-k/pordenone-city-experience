@@ -139259,12 +139259,13 @@ const __MU_STYLE = `
 .mu-list p{margin:.45rem 0 0;font-size:.92rem;line-height:1.55;color:var(--color-slate-deep,#475569)}
 .mu-list address{font-style:normal;font-size:.82rem;letter-spacing:.06em;color:var(--color-gold-deep,#8f6612);margin-top:.35rem}
 `;
+const __MU_YT = { "great-complotto": "The Great Complotto Pordenone", "davide-toffolo": "Davide Toffolo", "remo-anzovino": "Remo Anzovino", "tarm": "Tre Allegri Ragazzi Morti", "mellow-mood": "Mellow Mood reggae", "prozac": "Prozac+ band", "sick-tamburo": "Sick Tamburo", "california": "Coma_Cose", "bobby-solo": "Bobby Solo" };
 function __muPage(loc, css) {
   const T = Object.assign({}, __ATL_TXT[loc], __MU_TXT[loc]);
   const url = `__ATL_ORIGIN__/${loc}/${__MU_SLUG[loc]}`;
   const ext = (h, t) => `<a href="${__atlEsc(h)}" target="_blank" rel="noopener noreferrer">${t}<span class="sr-only"> (${T.ext})</span></a>`;
   const links = (o) => `<div class="os-act">${o.t ? `<a href="tel:+39${o.t.replace(/\D/g, "")}">${T.call} ${o.t}</a>` : ""}${o.m ? `<a href="mailto:${o.m}">${T.mail}</a>` : ""}${o.w ? (o.w.startsWith("/") ? `<a href="${o.w}">${T.site}</a>` : ext(o.w, T.site)) : ""}</div>`;
-  const art = __MU_ARTISTS.map((x) => `<li>${x.photo ? `<img src="${x.photo}" alt="${__atlEsc(x.alt ? x.alt[loc] : x.name)}" width="640" height="480" loading="lazy" decoding="async">` : `<div class="mu-mono" aria-hidden="true">${__atlEsc(x.name.replace(/^The /, "").split(" ").filter((w) => /^[A-Z]/.test(w)).slice(0, 2).map((w) => w[0]).join(""))}</div>`}<div class="b"><span class="k">${__atlEsc(x.years)}</span><h3>${__atlEsc(x.name)}</h3><p>${__atlEsc(x.bio[loc])}</p>${x.link && x.link.url.startsWith("/") && x.id === "davide-toffolo" ? `<a href="/${loc}${x.link.url}">${T.profile} →</a>` : ""}</div></li>`).join("");
+  const art = __MU_ARTISTS.map((x) => `<li>${x.photo ? `<img src="${x.photo}" alt="${__atlEsc(x.alt ? x.alt[loc] : x.name)}" width="640" height="480" loading="lazy" decoding="async">` : `<div class="mu-mono" aria-hidden="true">${__atlEsc(x.name.replace(/^The /, "").split(" ").filter((w) => /^[A-Z]/.test(w)).slice(0, 2).map((w) => w[0]).join(""))}</div>`}<div class="b"><span class="k">${__atlEsc(x.years)}</span><h3>${__atlEsc(x.name)}</h3><p>${__atlEsc(x.bio[loc])}</p>${x.link && x.link.url.startsWith("/") && x.id === "davide-toffolo" ? `<a href="/${loc}${x.link.url}">${T.profile} →</a>` : ""}${__MU_YT[x.id] ? `<div class="os-act">${ext("https://www.youtube.com/results?search_query=" + encodeURIComponent(__MU_YT[x.id]), loc === "it" ? "Cerca su YouTube" : "Search on YouTube")}</div>` : ""}</div></li>`).join("");
   const fest = __MU_FESTS.map((f) => `<li><h3>${__atlEsc(f.n)}</h3><p>${__atlEsc(f.d[loc])}</p>${links(f)}</li>`).join("");
   const sp = __MU_SPACES.map((s) => `<li><h3>${__atlEsc(s.n)}</h3><address>${__atlEsc(s.a)}</address><p>${__atlEsc(s.d[loc])}</p>${links(s)}</li>`).join("");
   const ev = __MU_EVENTS.map((x) => `<li><div class="dt">${__atlEsc(__fiDate(x.s, x.e, loc))}</div><div><h3>${__atlEsc(x.n)}</h3><p>${__atlEsc(x.v)}</p>${x.w ? ext(x.w, T.site).replace("<a ", '<a class="m" ') : ""}</div></li>`).join("");
@@ -139635,7 +139636,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796254065";
+const __BUILD_ID = "1796255066";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

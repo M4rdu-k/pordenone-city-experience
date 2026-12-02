@@ -80,7 +80,7 @@
   }
   function open(o) { panel.hidden = !o; fab.setAttribute("aria-expanded", o ? "true" : "false"); if (o) { panel.querySelector("button").focus(); } else { fab.focus(); } }
   function build() {
-    var svg = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5m0 0l-3.5 6m3.5-6l3.5 6"/></svg>';
+    var svg = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.2"/><circle cx="12" cy="6.6" r="1.4" fill="currentColor"/><path d="M6.6 9.6l5.4 1.2 5.4-1.2M12 10.8v3.4m0 0l-2.4 4.2m2.4-4.2l2.4 4.2"/></svg>';
     fab = mk("button", { id: "a11y-fab", type: "button", "aria-expanded": "false", "aria-controls": "a11y-p", "aria-haspopup": "dialog" }); fab.innerHTML = svg; fab.appendChild(mk("span", {}, T.btn));
     panel = mk("div", { id: "a11y-p", role: "dialog", "aria-labelledby": "a11y-t", hidden: "" });
     var x = mk("button", { type: "button", class: "a-x", "aria-label": T.close }, "×"); panel.appendChild(x);

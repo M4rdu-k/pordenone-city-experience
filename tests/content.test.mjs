@@ -450,3 +450,8 @@ test("Titoli menu: Mobilità e trasporti, Cinema e Fotografia (4 lingue)", () =>
 test("Autobus: linee ATVO 14 e 15 con fermate e orari PDF", () => {
   for (const k of ["Linee ATVO per Pordenone", "ATVO-Linien nach Pordenone", "bus_routes/014_31.08.26-13.06.27_2.pdf", "bus_routes/015_10.09.26-13.06.27.pdf", "Pordenone (Autostazione)", "Fossabiuba", "San Don"]) assert.ok(w.includes(k), k);
 });
+
+test("Sezione ATVO: mappa della rete ingrandibile con credito", () => {
+  assert.ok(w.includes('"atvo-mappa-rete": "') && w.includes("/letterati/atvo-mappa-rete.webp"));
+  for (const k of ["pce-atvomap-open", "showModal", "ATVO S.p.A.", "Ingrandisci la mappa", "Plan vergr", "Povečaj zemljevid"]) assert.ok(w.includes(k), k);
+});

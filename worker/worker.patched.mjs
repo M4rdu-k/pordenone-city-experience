@@ -138972,7 +138972,7 @@ const __GI_STYLE = `
 .gi-big .bd{padding:1.5rem 1.6rem 1.8rem;display:flex;flex-direction:column;gap:.55rem}
 .gi-role{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--color-gold,#e3b45f)}
 .gi-big h3{font-size:2.1rem;line-height:1.05;color:var(--color-ivory,#f4f1ea)}
-.gi-sub{font-size:.95rem;color:rgba(244,241,234,.75)}.gi-big{text-align:center;align-items:center}.gi-big .ph{background:#f1ece0;width:min(14rem,70%);aspect-ratio:1;margin:1.8rem auto 0;border-radius:50%;border:3px solid #e3b45f;flex:none}.gi-big .bd{align-items:center}.gi-big .bd ul{text-align:left;align-self:stretch;max-width:20rem;margin-inline:auto}.gi-big .bd a{overflow-wrap:anywhere}.gi-small{text-align:center;background:#0c1621;color:#f4f1ea;border-color:#0c1621}.gi-small h3,.gi-small .wr-body h3{color:#f4f1ea}.gi-small .gi-dl{color:rgba(244,241,234,.9)}.gi-small .gi-role{color:#e3b45f}.gi-small a{color:#e3b45f;overflow-wrap:anywhere}.gi-small .wr-body{align-items:center}.gi-small .gi-dl{text-align:left}.gi-small .wr-photo{background:#f1ece0;width:10rem;max-width:70%;aspect-ratio:1;margin:1.5rem auto 0;border-radius:50%;border:3px solid #e3b45f;overflow:hidden}
+.gi-sub{font-size:.95rem;color:rgba(244,241,234,.75)}.gi-big{text-align:center;align-items:center}.gi-big .ph{background:#f1ece0;width:min(14rem,70%);aspect-ratio:1;margin:1.8rem auto 0;border-radius:50%;border:3px solid #e3b45f;flex:none}.gi-big .bd{align-items:center}.gi-big .bd ul{text-align:left;align-self:stretch;max-width:20rem;margin-inline:auto}.gi-big .bd a{overflow-wrap:anywhere}.gi-small{text-align:center;background:#0c1621;color:#f4f1ea;border-color:#0c1621}.gi-small h3,.gi-small .wr-body h3{color:#f4f1ea}.gi-small .gi-dl{color:rgba(244,241,234,.9)}.gi-small .gi-role{color:#e3b45f}.gi-small a{color:#e3b45f;overflow-wrap:anywhere}.gi-small .wr-body{align-items:center}.gi-small .c,.gi-small .d,.gi-small .gi-sub,.gi-small .wr-body p{color:rgba(244,241,234,.8)}.gi-small .gi-dl{text-align:left}.gi-small .wr-photo{background:#f1ece0;width:10rem;max-width:70%;aspect-ratio:1;margin:1.5rem auto 0;border-radius:50%;border:3px solid #e3b45f;overflow:hidden}
 .gi-dl{list-style:none;margin:.4rem 0 0;padding:0;display:grid;gap:.35rem;font-size:.95rem;line-height:1.45}
 .gi-dl li{padding-left:1.1rem;position:relative}
 .gi-dl li::before{content:"";position:absolute;left:0;top:.62em;width:.5rem;height:1px;background:var(--color-gold,#e3b45f)}
@@ -140025,7 +140025,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796279265";
+const __BUILD_ID = "1796279276";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

@@ -430,3 +430,8 @@ test("Mappa: scheda Patrimonio UNESCO FVG con 5 siti, coordinate e link ufficial
   for (const k of ["whc.unesco.org/en/list/1363/", "whc.unesco.org/en/list/825/", "whc.unesco.org/en/list/1318/", "whc.unesco.org/en/list/1237/", "whc.unesco.org/en/list/1533/", "46.021742", "45.768333", "46.094167", "45.906111"])
     assert.ok(w.includes(k), k);
 });
+
+test("Muoversi > Autobus: link agli orari PDF del servizio urbano di Pordenone", () => {
+  assert.ok(w.includes('url: "https://tplfvg.it/it/servizi/urbani/urbano-pordenone/"'));
+  assert.ok(w.includes("si scaricano in PDF") && w.includes("downloaded as PDF") && w.includes("als PDF heruntergeladen") && w.includes("za prenos v PDF"));
+});

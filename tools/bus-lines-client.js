@@ -61,8 +61,8 @@
         dlg.style.cssText = "width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;padding:0;border:0;background:#0c1621;color:#f4f1ea";
         var bar = document.createElement("div"); bar.style.cssText = "display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 10px;border-bottom:1px solid rgba(255,255,255,.25)";
         var bs = 'min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:1px solid #f4f1ea;background:transparent;color:#f4f1ea;font:600 15px system-ui,sans-serif;cursor:pointer';
-        function mk(t, label, fn) { var b = document.createElement("button"); b.type = "button"; b.textContent = t; b.setAttribute("aria-label", label); b.style.cssText = bs; b.addEventListener("click", fn); return b; }
-        var close = mk("✕ " + T.zcl, T.zcl, function () { dlg.close(); });
+        function mk(t, label, fn) { var b = document.createElement("button"); b.type = "button"; b.textContent = t; if (label) b.setAttribute("aria-label", label); b.style.cssText = bs; b.addEventListener("click", fn); return b; }
+        var close = mk("✕ " + T.zcl, null, function () { dlg.close(); }); close.removeAttribute("aria-label");
         bar.appendChild(mk("+", T.zin, function () { z = Math.min(6, z * 1.4); apply(); }));
         bar.appendChild(mk("−", T.zout, function () { z = Math.max(1, z / 1.4); apply(); }));
         bar.appendChild(mk("1:1", T.zrs, function () { z = 1; apply(); box.scrollTo(0, 0); }));

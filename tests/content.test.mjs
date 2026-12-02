@@ -420,3 +420,7 @@ test("Traduzioni de/sl: dizionario __TR e traduzione al render, niente avviso in
   assert.ok(w.includes("Historische Lokale") && w.includes("Zgodovinski lokali"));
   assert.ok(w.includes("Anrufen") && w.includes("Pokličite"));
 });
+
+test("Famiglia Benedetti: link Storia di Pordenone (PDF) tra le fonti", () => {
+  assert.ok(w.includes('name: "Storia di Pordenone di Andrea Benedetti (PDF)", url: "https://archive.org/details/261455/page/n5/mode/1up"'));
+});

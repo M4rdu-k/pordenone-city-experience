@@ -36,7 +36,7 @@ for l in ('it','en'):
     assert n==1,(l,n,[b[1][:40] for b in bl])
 s=s[:j]+'const __AC_TXT = '+json.dumps(obj)+s[e:]
 # 4. build id
-rep('__BUILD_ID = "1796245056"','__BUILD_ID = "1796246057"','build')
+rep('__BUILD_ID = "1796245056"','__BUILD_ID = "1796247058"','build')
 open(P,'w',encoding='utf8').write(s)
 print('ok')
 s=open(P,encoding='utf8').read()

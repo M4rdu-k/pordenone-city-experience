@@ -137401,7 +137401,7 @@ function __smXml(d) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${body}\n</urlset>\n`;
 }
 function __sitemapResponse(request) {
-  return new Response(request.method === "HEAD" ? null : __smXml(), { headers: { "content-type": "application/xml; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=3600", "x-content-type-options": "nosniff" } });
+  return new Response(request.method === "HEAD" ? null : __smXml(), { headers: { "content-type": "application/xml; charset=utf-8", "cache-control": "public, max-age=600, s-maxage=600", "x-content-type-options": "nosniff" } });
 }
 // ==== fine sitemap ====
 
@@ -137465,6 +137465,7 @@ const __PV_STYLE = `
 .pv{max-width:52rem}.pv h2{font-family:var(--font-display,Georgia,serif);font-size:clamp(1.5rem,3vw,2rem);font-weight:500;margin:2.4rem 0 .8rem}.pv p{line-height:1.75;margin:0 0 .9rem;font-size:1.04rem;color:rgba(244,241,234,.9)}
 .pv-tw{overflow-x:auto;margin:1rem 0 1.2rem;border:1px solid rgba(227,180,95,.25)}.pv table{border-collapse:collapse;width:100%;min-width:36rem;font-size:.95rem}.pv th,.pv td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid rgba(227,180,95,.15);vertical-align:top}.pv th{font:600 .72rem var(--font-sans,system-ui);letter-spacing:.14em;text-transform:uppercase;color:#e3b45f;background:rgba(227,180,95,.07)}.pv td{color:rgba(244,241,234,.9)}
 .pv-up{color:#e3b45f;font:600 .78rem var(--font-sans,system-ui);letter-spacing:.12em;text-transform:uppercase;margin-top:2.4rem}
+.pv a{text-decoration:underline;text-underline-offset:3px}
 `;
 function __pvPageHtml(loc, css) {
   const T = { ...__YC_TXT[loc], ...__PV_TXT[loc] }, url = `__ATL_ORIGIN__/${loc}/privacy`, E = __atlEsc;
@@ -139602,7 +139603,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796244055";
+const __BUILD_ID = "1796245056";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

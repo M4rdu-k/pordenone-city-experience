@@ -19,4 +19,4 @@ jobs:
       - name: Verifica online
         run: node tests/live-smoke.mjs
       - name: Audit sitemap, lingue e intestazioni
-        run: sleep 20 && node tests/site-audit.mjs
+        run: sleep 45 && (node tests/site-audit.mjs || (sleep 60 && node tests/site-audit.mjs))

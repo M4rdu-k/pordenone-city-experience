@@ -492,3 +492,11 @@ test("sicurezza: security.txt, cookie Secure e CSP report-only", async () => {
   assert.ok(src.includes("content-security-policy-report-only"));
   assert.ok(/c \+ "; Secure"/.test(src));
 });
+
+test("sottopagina Autorita di Pordenone e riquadri nella pagina Giunta", () => {
+  for (const k of ["autorita-di-pordenone", "pordenone-authorities", "Michele Lastella", "Graziella Colasanto", "Emanuele Spiller", "Ludovico Mellina Bares", "__giSubSection", "__autPageHtml", 'emBig: "112"', 'id="giunta"', "sottopagine"])
+    assert.ok(w.includes(k), k);
+  assert.ok(w.includes('"/it/autorita-di-pordenone": ["it", "aut"]'));
+  assert.ok(w.includes('["autorita-di-pordenone", "pordenone-authorities"]'));
+  for (const l of ["Oblasti v Pordenoneju", "Beh\\u00f6rden in Pordenone", "Pordenone Authorities", "Autorit\\u00e0 di Pordenone"]) assert.ok(w.includes(l) || w.includes(l.replace("\\u00f6", "ö").replace("\\u00e0", "à")), l);
+});

@@ -407,3 +407,9 @@ test("webcam Pordenone nella mappa: proxy immagine e client", () => {
   const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
   for (const k of ["__webcamImage", "/api/webcam/pordenone.jpg", "webcam.comune.pordenone.it/pordenone.jpg", "const __WEBCAM_JS", "pce-webcam-wrap", "aria-pressed"]) assert.ok(src.includes(k), k);
 });
+
+test("Mellow Mood: foto nella scheda musica", () => {
+  const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  assert.ok(src.includes('"music-mellow-mood":'));
+  assert.ok(src.includes("/letterati/music-mellow-mood.webp?v=1"));
+});

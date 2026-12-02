@@ -413,3 +413,10 @@ test("Mellow Mood: foto nella scheda musica", () => {
   assert.ok(src.includes('"music-mellow-mood":'));
   assert.ok(src.includes("/letterati/music-mellow-mood.webp?v=1"));
 });
+
+test("Traduzioni de/sl: dizionario __TR e traduzione al render, niente avviso inglese", () => {
+  assert.ok(w.includes("const __TR = {") && w.includes("function __uiTranslate(html, ui)"));
+  assert.ok(w.includes("return __uiTranslate(html, ui);"));
+  assert.ok(w.includes("Historische Lokale") && w.includes("Zgodovinski lokali"));
+  assert.ok(w.includes("Anrufen") && w.includes("Pokličite"));
+});

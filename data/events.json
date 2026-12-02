@@ -1,1 +1,1490 @@
-{"updated":null,"items":[]}
+{
+ "updated": "2026-12-02T07:30:02Z",
+ "items": [
+  {
+   "id": "oltre-2026-12-03",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "OLTRE",
+    "en": "OLTRE",
+    "de": "OLTRE",
+    "sl": "OLTRE"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-03",
+   "end": "2026-12-04",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "il-pendio-bianco-2026-12-10",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "IL PENDIO BIANCO",
+    "en": "IL PENDIO BIANCO",
+    "de": "IL PENDIO BIANCO",
+    "sl": "IL PENDIO BIANCO"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Ingresso gratuito, posto non numerato.",
+    "en": "Free admission, unnumbered seating.",
+    "de": "Eintritt frei, nicht nummerierte Plätze.",
+    "sl": "Vstop prost, nenumerirani sedeži."
+   },
+   "hours": {
+    "it": "18:00",
+    "en": "18:00",
+    "de": "18:00",
+    "sl": "18:00"
+   },
+   "price": {
+    "it": "Ingresso gratuito",
+    "en": "Free admission",
+    "de": "Eintritt frei",
+    "sl": "Vstop prost"
+   },
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": true
+  },
+  {
+   "id": "italo-zannier-e-la-montagna-2026-12-10",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "ITALO ZANNIER E LA MONTAGNA",
+    "en": "ITALO ZANNIER E LA MONTAGNA",
+    "de": "ITALO ZANNIER E LA MONTAGNA",
+    "sl": "ITALO ZANNIER E LA MONTAGNA"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "10 dic 19:30; 11 dic 17:00; 12 dic 17:30; 13 dic 10:30",
+    "en": "10 Dec 19:30; 11 Dec 17:00; 12 Dec 17:30; 13 Dec 10:30",
+    "de": "10 Dec 19:30; 11 Dec 17:00; 12 Dec 17:30; 13 Dec 10:30",
+    "sl": "10 Dec 19:30; 11 Dec 17:00; 12 Dec 17:30; 13 Dec 10:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-10",
+   "end": "2026-12-13",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "white-out-2026-12-11",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "WHITE OUT",
+    "en": "WHITE OUT",
+    "de": "WHITE OUT",
+    "sl": "WHITE OUT"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "valorizzazione-del-territorio-montano-2026-12-12",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "VALORIZZAZIONE DEL TERRITORIO MONTANO",
+    "en": "VALORIZZAZIONE DEL TERRITORIO MONTANO",
+    "de": "VALORIZZAZIONE DEL TERRITORIO MONTANO",
+    "sl": "VALORIZZAZIONE DEL TERRITORIO MONTANO"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Ingresso gratuito; dettagli sul sito ufficiale del teatro.",
+    "en": "Free admission; details on the theatre's official website.",
+    "de": "Eintritt frei; Details auf der offiziellen Website des Theaters.",
+    "sl": "Vstop prost; podrobnosti na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "11:00",
+    "en": "11:00",
+    "de": "11:00",
+    "sl": "11:00"
+   },
+   "price": {
+    "it": "Ingresso gratuito",
+    "en": "Free admission",
+    "de": "Eintritt frei",
+    "sl": "Vstop prost"
+   },
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": true
+  },
+  {
+   "id": "il-mercante-di-bambini-2026-12-12",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "IL MERCANTE DI BAMBINI",
+    "en": "IL MERCANTE DI BAMBINI",
+    "de": "IL MERCANTE DI BAMBINI",
+    "sl": "IL MERCANTE DI BAMBINI"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Ingresso gratuito; dettagli sul sito ufficiale del teatro.",
+    "en": "Free admission; details on the theatre's official website.",
+    "de": "Eintritt frei; Details auf der offiziellen Website des Theaters.",
+    "sl": "Vstop prost; podrobnosti na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "16:30",
+    "en": "16:30",
+    "de": "16:30",
+    "sl": "16:30"
+   },
+   "price": {
+    "it": "Ingresso gratuito",
+    "en": "Free admission",
+    "de": "Eintritt frei",
+    "sl": "Vstop prost"
+   },
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": true
+  },
+  {
+   "id": "premio-oltre-le-nuvole-2026-2026-12-12",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "PREMIO OLTRE LE NUVOLE 2026",
+    "en": "PREMIO OLTRE LE NUVOLE 2026",
+    "de": "PREMIO OLTRE LE NUVOLE 2026",
+    "sl": "PREMIO OLTRE LE NUVOLE 2026"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Ingresso gratuito; dettagli sul sito ufficiale del teatro.",
+    "en": "Free admission; details on the theatre's official website.",
+    "de": "Eintritt frei; Details auf der offiziellen Website des Theaters.",
+    "sl": "Vstop prost; podrobnosti na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "Ingresso gratuito",
+    "en": "Free admission",
+    "de": "Eintritt frei",
+    "sl": "Vstop prost"
+   },
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": true
+  },
+  {
+   "id": "la-montagna-i-margini-il-tempo-2026-12-13",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "LA MONTAGNA, I MARGINI, IL TEMPO",
+    "en": "LA MONTAGNA, I MARGINI, IL TEMPO",
+    "de": "LA MONTAGNA, I MARGINI, IL TEMPO",
+    "sl": "LA MONTAGNA, I MARGINI, IL TEMPO"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Ingresso gratuito; dettagli sul sito ufficiale del teatro.",
+    "en": "Free admission; details on the theatre's official website.",
+    "de": "Eintritt frei; Details auf der offiziellen Website des Theaters.",
+    "sl": "Vstop prost; podrobnosti na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "11:30",
+    "en": "11:30",
+    "de": "11:30",
+    "sl": "11:30"
+   },
+   "price": {
+    "it": "Ingresso gratuito",
+    "en": "Free admission",
+    "de": "Eintritt frei",
+    "sl": "Vstop prost"
+   },
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": true
+  },
+  {
+   "id": "tutto-e-nel-bosco-2026-12-13",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "TUTTO È NEL BOSCO",
+    "en": "TUTTO È NEL BOSCO",
+    "de": "TUTTO È NEL BOSCO",
+    "sl": "TUTTO È NEL BOSCO"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Ingresso gratuito; dettagli sul sito ufficiale del teatro.",
+    "en": "Free admission; details on the theatre's official website.",
+    "de": "Eintritt frei; Details auf der offiziellen Website des Theaters.",
+    "sl": "Vstop prost; podrobnosti na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "15:00",
+    "en": "15:00",
+    "de": "15:00",
+    "sl": "15:00"
+   },
+   "price": {
+    "it": "Ingresso gratuito",
+    "en": "Free admission",
+    "de": "Eintritt frei",
+    "sl": "Vstop prost"
+   },
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": true
+  },
+  {
+   "id": "coro-scaligero-dell-alpe-2026-12-13",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "CORO SCALIGERO DELL'ALPE",
+    "en": "CORO SCALIGERO DELL'ALPE",
+    "de": "CORO SCALIGERO DELL'ALPE",
+    "sl": "CORO SCALIGERO DELL'ALPE"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Ingresso gratuito; dettagli sul sito ufficiale del teatro.",
+    "en": "Free admission; details on the theatre's official website.",
+    "de": "Eintritt frei; Details auf der offiziellen Website des Theaters.",
+    "sl": "Vstop prost; podrobnosti na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "18:30",
+    "en": "18:30",
+    "de": "18:30",
+    "sl": "18:30"
+   },
+   "price": {
+    "it": "Ingresso gratuito",
+    "en": "Free admission",
+    "de": "Eintritt frei",
+    "sl": "Vstop prost"
+   },
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": true
+  },
+  {
+   "id": "a-casa-la-sapevo-2026-12-17",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "A CASA LA SAPEVO",
+    "en": "A CASA LA SAPEVO",
+    "de": "A CASA LA SAPEVO",
+    "sl": "A CASA LA SAPEVO"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "giusto-2026-12-20",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "GIUSTO",
+    "en": "GIUSTO",
+    "de": "GIUSTO",
+    "sl": "GIUSTO"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "16:30",
+    "en": "16:30",
+    "de": "16:30",
+    "sl": "16:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "prima-del-temporale-2027-01-12",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "PRIMA DEL TEMPORALE",
+    "en": "PRIMA DEL TEMPORALE",
+    "de": "PRIMA DEL TEMPORALE",
+    "sl": "PRIMA DEL TEMPORALE"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-12",
+   "end": "2027-01-13",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "il-sogno-di-tartaruga-2027-01-17",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "IL SOGNO DI TARTARUGA",
+    "en": "IL SOGNO DI TARTARUGA",
+    "de": "IL SOGNO DI TARTARUGA",
+    "sl": "IL SOGNO DI TARTARUGA"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "16:30",
+    "en": "16:30",
+    "de": "16:30",
+    "sl": "16:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "to-my-skin-2027-01-21",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "TO MY SKIN",
+    "en": "TO MY SKIN",
+    "de": "TO MY SKIN",
+    "sl": "TO MY SKIN"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "die-deutsche-kammerphilharmonie-2027-01-26",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "DIE DEUTSCHE KAMMERPHILHARMONIE",
+    "en": "DIE DEUTSCHE KAMMERPHILHARMONIE",
+    "de": "DIE DEUTSCHE KAMMERPHILHARMONIE",
+    "sl": "DIE DEUTSCHE KAMMERPHILHARMONIE"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "passione-2027-01-31",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "PASSIONE",
+    "en": "PASSIONE",
+    "de": "PASSIONE",
+    "sl": "PASSIONE"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "16:30",
+    "en": "16:30",
+    "de": "16:30",
+    "sl": "16:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "autoritratto-2027-02-05",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "AUTORITRATTO",
+    "en": "AUTORITRATTO",
+    "de": "AUTORITRATTO",
+    "sl": "AUTORITRATTO"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "an-irish-night-2027-02-12",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "AN IRISH NIGHT",
+    "en": "AN IRISH NIGHT",
+    "de": "AN IRISH NIGHT",
+    "sl": "AN IRISH NIGHT"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "viaggio-di-una-nuvola-2027-02-14",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "VIAGGIO DI UNA NUVOLA",
+    "en": "VIAGGIO DI UNA NUVOLA",
+    "de": "VIAGGIO DI UNA NUVOLA",
+    "sl": "VIAGGIO DI UNA NUVOLA"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "16:30",
+    "en": "16:30",
+    "de": "16:30",
+    "sl": "16:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "hospitality-suite-2027-02-19",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "HOSPITALITY SUITE",
+    "en": "HOSPITALITY SUITE",
+    "de": "HOSPITALITY SUITE",
+    "sl": "HOSPITALITY SUITE"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "19-20 feb 20:30; 21 feb 16:30",
+    "en": "19-20 Feb 20:30; 21 Feb 16:30",
+    "de": "19-20 Feb 20:30; 21 Feb 16:30",
+    "sl": "19-20 Feb 20:30; 21 Feb 16:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "chora-2027-02-26",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "CHORA",
+    "en": "CHORA",
+    "de": "CHORA",
+    "sl": "CHORA"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "biancaneve-2027-02-28",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "BIANCANEVE",
+    "en": "BIANCANEVE",
+    "de": "BIANCANEVE",
+    "sl": "BIANCANEVE"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "16:30",
+    "en": "16:30",
+    "de": "16:30",
+    "sl": "16:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "misurare-il-salto-delle-rane-2027-03-03",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "MISURARE IL SALTO DELLE RANE",
+    "en": "MISURARE IL SALTO DELLE RANE",
+    "de": "MISURARE IL SALTO DELLE RANE",
+    "sl": "MISURARE IL SALTO DELLE RANE"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "stato-contro-nolan-2027-03-12",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "STATO CONTRO NOLAN",
+    "en": "STATO CONTRO NOLAN",
+    "de": "STATO CONTRO NOLAN",
+    "sl": "STATO CONTRO NOLAN"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "12-13 mar 20:30; 14 mar 16:30",
+    "en": "12-13 Mar 20:30; 14 Mar 16:30",
+    "de": "12-13 Mar 20:30; 14 Mar 16:30",
+    "sl": "12-13 Mar 20:30; 14 Mar 16:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "orpheus-chamber-orchestra-2027-03-18",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "ORPHEUS CHAMBER ORCHESTRA",
+    "en": "ORPHEUS CHAMBER ORCHESTRA",
+    "de": "ORPHEUS CHAMBER ORCHESTRA",
+    "sl": "ORPHEUS CHAMBER ORCHESTRA"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-03-18",
+   "end": "2027-03-18",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "scheda-bianca-2027-03-24",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Show",
+    "de": "Veranstaltung",
+    "sl": "Prireditev"
+   },
+   "title": {
+    "it": "SCHEDA BIANCA",
+    "en": "SCHEDA BIANCA",
+    "de": "SCHEDA BIANCA",
+    "sl": "SCHEDA BIANCA"
+   },
+   "who": {
+    "it": "Teatro Verdi Pordenone",
+    "en": "Teatro Verdi Pordenone",
+    "de": "Teatro Verdi Pordenone",
+    "sl": "Teatro Verdi Pordenone"
+   },
+   "what": {
+    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
+    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
+    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
+    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito ufficiale del teatro.",
+    "en": "Tickets on the theatre's official website.",
+    "de": "Tickets auf der offiziellen Website des Theaters.",
+    "sl": "Vstopnice na uradni spletni strani gledališča."
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-03-24",
+   "end": "2027-03-25",
+   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  }
+ ]
+}

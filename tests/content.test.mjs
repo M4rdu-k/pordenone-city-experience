@@ -502,8 +502,8 @@ test("sottopagina Autorita di Pordenone e riquadri nella pagina Giunta", () => {
 });
 
 test("giunta: foto in cerchio dorato e sezione sottopagine dopo gli assessori", () => {
-  assert.ok(w.includes(".gi-big .ph{width:min(14rem,70%);aspect-ratio:1"));
-  assert.ok(w.includes(".gi-small .wr-photo{width:10rem"));
+  assert.ok(w.includes(".gi-big .ph{background:#f1ece0;width:min(14rem,70%);aspect-ratio:1"));
+  assert.ok(w.includes(".gi-small .wr-photo{background:#f1ece0;width:10rem"));
   const i = w.indexOf('id="assessori"'), j = w.indexOf("${__giSubSection(loc)}", i);
   assert.ok(i > 0 && j > i);
 });

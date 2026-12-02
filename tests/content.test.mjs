@@ -435,3 +435,9 @@ test("Muoversi > Autobus: link agli orari PDF del servizio urbano di Pordenone",
   assert.ok(w.includes('url: "https://tplfvg.it/it/servizi/urbani/urbano-pordenone/"'));
   assert.ok(w.includes("si scaricano in PDF") && w.includes("downloaded as PDF") && w.includes("als PDF heruntergeladen") && w.includes("za prenos v PDF"));
 });
+
+test("Autobus: linee urbane di Pordenone con i colori della mappa ufficiale", () => {
+  assert.ok(w.includes("const __BUSLINES_JS = ") && w.includes('__UNESCO_JS + "</script><script>" + __BUSLINES_JS'));
+  for (const c of ["#e3051b", "#a21925", "#65b32e", "#e0d400", "#66c1be", "#5bc5f2", "#ed6ea7", "#954b97", "#ebc372", "#2581c4", "#f59c00", "#f4aacc", "#9d9e9f"])
+    assert.ok(w.includes(c), c);
+});

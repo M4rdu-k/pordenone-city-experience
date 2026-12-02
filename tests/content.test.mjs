@@ -387,3 +387,8 @@ test("SEO: JSON-LD, x-default, og:locale, twitter per pagina", () => {
   const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
   for (const k of ["function __seoTail", 'hreflang="x-default"', "__SEO_LOC", "BreadcrumbList", '"@type": "WebSite"', "__SEO_HOME"]) assert.ok(src.includes(k), k);
 });
+
+test("widget meteo integrato in eventi e mappa", () => {
+  const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["const __METEO_JS", "pce-meteo-wrap", "events|map", "air-quality-api.open-meteo.com", '"</script><script>" + __METEO_JS']) assert.ok(src.includes(k), k);
+});

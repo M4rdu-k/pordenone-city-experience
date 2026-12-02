@@ -48,9 +48,9 @@
       '<p style="margin:2px 0 8px;font-size:13px;color:#c9d0db">' + esc(s.o[lg] || s.o.it) + '</p>' +
       '<p style="margin:0 0 8px"><span style="display:inline-block;border:1px solid #8a93a3;border-radius:999px;padding:1px 10px;font-size:12.5px;margin-right:6px">' + cat + '</span><span style="font-size:13px">' + T.year + " " + s.y + '</span></p>' +
       '<p style="margin:0 0 8px;line-height:1.5">' + esc(s.t[lg] || s.t.it) + '</p>' +
-      '<dl style="margin:0;font-size:13.5px;line-height:1.5"><dt style="display:inline;color:#c9d0db">' + T.where + ': </dt><dd style="display:inline;margin:0">' + esc(s.w[lg] || s.w.it) + '</dd><br>' +
-      '<dt style="display:inline;color:#c9d0db">' + T.coords + ': </dt><dd style="display:inline;margin:0">' + ll + '</dd><br>' +
-      '<dt style="display:inline;color:#c9d0db">' + T.dist + ': </dt><dd style="display:inline;margin:0">' + s.d + '</dd></dl>' +
+      '<dl style="margin:0;font-size:13.5px;line-height:1.5"><div><dt style="display:inline;color:#c9d0db">' + T.where + ': </dt><dd style="display:inline;margin:0">' + esc(s.w[lg] || s.w.it) + '</dd></div>' +
+      '<div><dt style="display:inline;color:#c9d0db">' + T.coords + ': </dt><dd style="display:inline;margin:0">' + ll + '</dd></div>' +
+      '<div><dt style="display:inline;color:#c9d0db">' + T.dist + ': </dt><dd style="display:inline;margin:0">' + s.d + '</dd></div></dl>' +
       '<p style="margin:6px 0 0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px">' + ext(s.site, T.site) + ext(s.whc, T.whc) + ext(om, T.map) + '</p></article>';
   }
   function grid(list) { return '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px">' + list.map(function (x) { return card(x[0], x[1]); }).join("") + '</div>'; }

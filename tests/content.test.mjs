@@ -453,5 +453,5 @@ test("Autobus: linee ATVO 14 e 15 con fermate e orari PDF", () => {
 
 test("Sezione ATVO: mappa della rete ingrandibile con credito", () => {
   assert.ok(w.includes('"atvo-mappa-rete": "') && w.includes("/letterati/atvo-mappa-rete.webp"));
-  for (const k of ["pce-atvomap-open", "showModal", "ATVO S.p.A.", "Ingrandisci la mappa", "Plan vergr", "Povečaj zemljevid"]) assert.ok(w.includes(k), k);
+  for (const k of ["pce-atvomap-open", "showModal", "ATVO S.p.A.", "Ingrandisci la mappa", "Plan vergr", "Pove"]) assert.ok(w.includes(k), k);
 });

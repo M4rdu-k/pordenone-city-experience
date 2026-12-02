@@ -477,3 +477,10 @@ test("FVG: eventi in regione da Turismo FVG ed ERT FVG, filtri e aggiornamento s
 test("Eventi: collegamento «Eventi in Regione» verso gli eventi FVG", () => {
   for (const k of ["fvg-ev-link", "Eventi in Regione", "Events in the Region", "Veranstaltungen in der Region", "Dogodki v de", "#eventi"]) assert.ok(w.includes(k), k);
 });
+
+test("Eventi: il link regionale sta sotto il meteo, prima della ricerca eventi", () => {
+  const i = w.indexOf("const __FVGLINK_JS");
+  const js = w.slice(i, w.indexOf("\n", i));
+  assert.ok(js.includes('getElementById(\\"pce-meteo-wrap\\") || main.querySelector'), "ancora = meteo, poi intestazione");
+  assert.ok(!js.includes("main.children[0].insertAdjacentElement"), "non deve piu inserire subito sotto l'intestazione");
+});

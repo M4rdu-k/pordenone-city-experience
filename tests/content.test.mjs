@@ -360,3 +360,8 @@ test("home: Eventi, Origini, Scopri in apertura", () => {
   assert.ok(w.includes("(0, b.jsx)(am, {}), (0, b.jsx)(ar, {}), __homeOrigini(d2), (0, b.jsx)(ao, {})"));
   assert.ok(w.includes("Pordenone nasce dall'acqua"));
 });
+
+test("poeti: tolto il blocco Diritti e accuratezza editoriale", () => {
+  const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  assert.ok(!w.includes("<h3>${__atlEsc(T.rightsT)}</h3>"));
+});

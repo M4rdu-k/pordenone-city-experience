@@ -139911,6 +139911,10 @@ function __edgeGuard(request) {
     const safe = request.method === "GET" || request.method === "HEAD";
     return new Response(null, { status: safe ? 301 : 308, headers: { location: u.toString(), "cache-control": "public, max-age=3600" } });
   }
+  if (h === __CANON && u.pathname === "/.well-known/security.txt") {
+    const body = "Contact: mailto:" + __AC_MAIL + "\nExpires: 2027-12-01T00:00:00.000Z\nPreferred-Languages: it, en\nCanonical: https://" + __CANON + "/.well-known/security.txt\nPolicy: https://" + __CANON + "/it/privacy\n";
+    return new Response(body, { status: 200, headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=86400" } });
+  }
   if (h === __CANON && (u.pathname === "/de/about" || u.pathname === "/sl/about")) {
     return new Response(null, { status: 302, headers: { location: "https://" + __CANON + "/en/about", "cache-control": "no-store" } });
   }
@@ -139927,6 +139931,12 @@ function __secHeaders(request, res) {
   set("permissions-policy", "camera=(), microphone=(), geolocation=(self), payment=(), usb=(), interest-cohort=()");
   set("x-frame-options", "SAMEORIGIN");
   set("content-security-policy", "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; upgrade-insecure-requests");
+  set("content-security-policy-report-only", "default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; font-src 'self' data: https:; connect-src 'self' https:; media-src 'self' blob: https:; frame-src https:; worker-src 'self' blob:; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'");
+  const sc = out.headers.getSetCookie ? out.headers.getSetCookie() : [];
+  if (sc.some((c) => !/;\s*secure/i.test(c))) {
+    out.headers.delete("set-cookie");
+    for (const c of sc) out.headers.append("set-cookie", /;\s*secure/i.test(c) ? c : c + "; Secure");
+  }
   set("cross-origin-opener-policy", "same-origin-allow-popups");
   set("x-permitted-cross-domain-policies", "none");
   set("cross-origin-resource-policy", "same-site");
@@ -139934,7 +139944,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796279111";
+const __BUILD_ID = "1796279122";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

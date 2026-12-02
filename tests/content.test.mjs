@@ -484,3 +484,11 @@ test("Eventi: il link regionale sta sotto il meteo, prima della ricerca eventi",
   assert.ok(js.includes('getElementById(\\"pce-meteo-wrap\\") || main.querySelector'), "ancora = meteo, poi intestazione");
   assert.ok(!js.includes("main.children[0].insertAdjacentElement"), "non deve piu inserire subito sotto l'intestazione");
 });
+
+test("sicurezza: security.txt, cookie Secure e CSP report-only", async () => {
+  const src = (await import("node:fs")).readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  assert.ok(src.includes("/.well-known/security.txt"));
+  assert.ok(src.includes("Contact: mailto:"));
+  assert.ok(src.includes("content-security-policy-report-only"));
+  assert.ok(/c \+ "; Secure"/.test(src));
+});

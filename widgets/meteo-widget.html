@@ -1,0 +1,160 @@
+<!-- Widget meteo compatto — Pordenone City Experience · Realised by MNC Software Development
+     Dati: Open-Meteo (meteo, qualità dell'aria, geocoding) — API gratuite, senza chiave.
+     Uso: incolla questo blocco dove vuoi mostrarlo (sezioni Eventi e Mappa). Un solo file, nessuna dipendenza. -->
+<div id="pce-meteo" data-lat="45.9568" data-lon="12.6612" data-city="Pordenone"></div>
+<script>
+(function () {
+  var host = document.getElementById("pce-meteo");
+  if (!host || host.shadowRoot) return;
+  var root = host.attachShadow({ mode: "open" });
+
+  var L = {
+    it: { t: "Meteo", search: "Cerca città", ph: "Cerca una città…", go: "Cerca", hum: "Umidità", aqi: "Qualità dell’aria (AQI europeo)", feels: "", load: "Caricamento…", err: "Dati meteo non disponibili al momento.", none: "Nessuna città trovata.", res: "Risultati della ricerca", upd: "Aggiornato alle", src: "Dati Open-Meteo",
+      aq: ["Buona", "Discreta", "Moderata", "Scadente", "Molto scadente", "Pessima"],
+      wc: { 0: "Sereno", 1: "Prevalentemente sereno", 2: "Parzialmente nuvoloso", 3: "Coperto", 45: "Nebbia", 48: "Nebbia con brina", 51: "Pioviggine leggera", 53: "Pioviggine", 55: "Pioviggine intensa", 56: "Pioggia gelata leggera", 57: "Pioggia gelata", 61: "Pioggia debole", 63: "Pioggia", 65: "Pioggia forte", 66: "Pioggia gelata", 67: "Pioggia gelata forte", 71: "Neve debole", 73: "Neve", 75: "Neve forte", 77: "Granelli di neve", 80: "Rovesci deboli", 81: "Rovesci", 82: "Rovesci violenti", 85: "Rovesci di neve", 86: "Forti rovesci di neve", 95: "Temporale", 96: "Temporale con grandine", 99: "Temporale con forte grandine" } },
+    en: { t: "Weather", search: "Search city", ph: "Search a city…", go: "Search", hum: "Humidity", aqi: "Air quality (European AQI)", load: "Loading…", err: "Weather data is not available right now.", none: "No city found.", res: "Search results", upd: "Updated at", src: "Data: Open-Meteo",
+      aq: ["Good", "Fair", "Moderate", "Poor", "Very poor", "Extremely poor"],
+      wc: { 0: "Clear sky", 1: "Mostly clear", 2: "Partly cloudy", 3: "Overcast", 45: "Fog", 48: "Rime fog", 51: "Light drizzle", 53: "Drizzle", 55: "Heavy drizzle", 56: "Light freezing rain", 57: "Freezing rain", 61: "Light rain", 63: "Rain", 65: "Heavy rain", 66: "Freezing rain", 67: "Heavy freezing rain", 71: "Light snow", 73: "Snow", 75: "Heavy snow", 77: "Snow grains", 80: "Light showers", 81: "Showers", 82: "Violent showers", 85: "Snow showers", 86: "Heavy snow showers", 95: "Thunderstorm", 96: "Thunderstorm with hail", 99: "Thunderstorm with heavy hail" } },
+    de: { t: "Wetter", search: "Stadt suchen", ph: "Stadt suchen…", go: "Suchen", hum: "Luftfeuchtigkeit", aqi: "Luftqualität (europäischer AQI)", load: "Wird geladen…", err: "Wetterdaten sind derzeit nicht verfügbar.", none: "Keine Stadt gefunden.", res: "Suchergebnisse", upd: "Aktualisiert um", src: "Daten: Open-Meteo",
+      aq: ["Gut", "Mäßig", "Befriedigend", "Schlecht", "Sehr schlecht", "Extrem schlecht"],
+      wc: { 0: "Klar", 1: "Überwiegend klar", 2: "Teilweise bewölkt", 3: "Bedeckt", 45: "Nebel", 48: "Reifnebel", 51: "Leichter Nieselregen", 53: "Nieselregen", 55: "Starker Nieselregen", 56: "Leichter gefrierender Regen", 57: "Gefrierender Regen", 61: "Leichter Regen", 63: "Regen", 65: "Starker Regen", 66: "Gefrierender Regen", 67: "Starker gefrierender Regen", 71: "Leichter Schneefall", 73: "Schneefall", 75: "Starker Schneefall", 77: "Schneegriesel", 80: "Leichte Schauer", 81: "Schauer", 82: "Heftige Schauer", 85: "Schneeschauer", 86: "Starke Schneeschauer", 95: "Gewitter", 96: "Gewitter mit Hagel", 99: "Gewitter mit starkem Hagel" } },
+    sl: { t: "Vreme", search: "Iskanje mesta", ph: "Poišči mesto…", go: "Išči", hum: "Vlažnost", aqi: "Kakovost zraka (evropski AQI)", load: "Nalaganje …", err: "Podatki o vremenu trenutno niso na voljo.", none: "Mesto ni bilo najdeno.", res: "Rezultati iskanja", upd: "Posodobljeno ob", src: "Podatki: Open-Meteo",
+      aq: ["Dobra", "Zmerna", "Srednja", "Slaba", "Zelo slaba", "Izjemno slaba"],
+      wc: { 0: "Jasno", 1: "Pretežno jasno", 2: "Delno oblačno", 3: "Oblačno", 45: "Megla", 48: "Ivnata megla", 51: "Rahlo rosenje", 53: "Rosenje", 55: "Močno rosenje", 56: "Rahel ledeni dež", 57: "Ledeni dež", 61: "Rahel dež", 63: "Dež", 65: "Močan dež", 66: "Ledeni dež", 67: "Močan ledeni dež", 71: "Rahel sneg", 73: "Sneg", 75: "Močan sneg", 77: "Snežna zrna", 80: "Rahle plohe", 81: "Plohe", 82: "Silovite plohe", 85: "Snežne plohe", 86: "Močne snežne plohe", 95: "Nevihta", 96: "Nevihta s točo", 99: "Nevihta z močno točo" } }
+  };
+  var lang = ((document.documentElement.lang || "it").slice(0, 2)).toLowerCase();
+  var T = L[lang] || L.it, LOC = { it: "it-IT", en: "en-GB", de: "de-DE", sl: "sl-SI" }[lang] || "it-IT";
+
+  // Livelli dell'indice europeo EAQI (Agenzia europea dell'ambiente)
+  var AQI = [[20, "#50f0e6", "#06312f"], [40, "#50ccaa", "#06312a"], [60, "#f0e641", "#3a3600"], [80, "#ff5050", "#3b0000"], [100, "#960032", "#ffffff"], [Infinity, "#7d2181", "#ffffff"]];
+  function aqiLevel(v) { for (var i = 0; i < AQI.length; i++) if (v <= AQI[i][0]) return i; return 5; }
+
+  var P = "fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'";
+  var CLOUD = "<path d='M7 18a4 4 0 0 1-.4-8A5.5 5.5 0 0 1 17 9.5 4 4 0 0 1 17 18z'/>";
+  var ICON = {
+    sun: "<circle cx='12' cy='12' r='4'/><path d='M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/>",
+    moon: "<path d='M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z'/>",
+    part: "<circle cx='8' cy='8' r='3'/><path d='M8 2v1.2M2 8h1.2M3.8 3.8l.9.9M12.2 3.8l-.9.9'/><path d='M9 19a3.5 3.5 0 0 1-.3-7A5 5 0 0 1 18.5 13 3 3 0 0 1 18 19z'/>",
+    cloud: CLOUD,
+    fog: "<path d='M4 9h16M3 13h18M5 17h14M8 5h8'/>",
+    drizzle: CLOUD + "<path d='M9 20.5v.5M13 20.5v.5M17 20.5v.5'/>",
+    rain: CLOUD + "<path d='M8 20.5l-.8 1.5M12 20.5l-.8 1.5M16 20.5l-.8 1.5'/>",
+    snow: CLOUD + "<path d='M9 21h.01M13 21h.01M17 21h.01M11 22.5h.01M15 22.5h.01'/>",
+    storm: CLOUD + "<path d='M12.5 14l-2.5 4h3l-2 4'/>"
+  };
+  function iconFor(c, day) {
+    if (c === 0 || c === 1) return day ? "sun" : "moon";
+    if (c === 2) return day ? "part" : "cloud";
+    if (c === 3) return "cloud";
+    if (c === 45 || c === 48) return "fog";
+    if (c >= 51 && c <= 57) return "drizzle";
+    if ((c >= 61 && c <= 67) || (c >= 80 && c <= 82)) return "rain";
+    if ((c >= 71 && c <= 77) || c === 85 || c === 86) return "snow";
+    if (c >= 95) return "storm";
+    return "cloud";
+  }
+  function svg(name, size) { return "<svg viewBox='0 0 24 24' width='" + size + "' height='" + size + "' " + P + " aria-hidden='true' focusable='false'>" + ICON[name] + "</svg>"; }
+
+  root.innerHTML =
+    "<style>" +
+    ":host{display:block;font:400 14px/1.4 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#f4f1ea}" +
+    "*{box-sizing:border-box}" +
+    ".w{background:linear-gradient(155deg,#0f2237,#0c1621 70%);border:1px solid rgba(227,180,95,.45);border-radius:18px;padding:14px 16px;max-width:380px;box-shadow:0 8px 28px rgba(0,0,0,.28)}" +
+    "form{display:flex;gap:6px;margin:0 0 10px}" +
+    "input{flex:1;min-width:0;min-height:44px;padding:0 12px;border-radius:12px;border:1.5px solid #8a93a3;background:#0a121b;color:#f4f1ea;font:inherit}" +
+    "input::placeholder{color:#b4bcc9}" +
+    "button{min-height:44px;min-width:44px;padding:0 14px;border-radius:12px;border:1.5px solid #e3b45f;background:#e3b45f;color:#0c1621;font:600 14px/1 inherit;cursor:pointer}" +
+    "input:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:2px}" +
+    ".res{list-style:none;margin:-4px 0 10px;padding:4px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:#0a121b}" +
+    ".res[hidden]{display:none}" +
+    ".res button{display:block;width:100%;text-align:left;background:transparent;color:#f4f1ea;border:0;border-radius:8px;font-weight:400;padding:8px 10px;line-height:1.3}" +
+    ".res button:hover,.res button:focus-visible{background:#1a2c44}" +
+    ".res small{color:#b4bcc9;display:block}" +
+    ".city{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-weight:600;font-size:15px;color:#f6d27a}" +
+    ".city small{font-weight:400;color:#b4bcc9;font-size:12px}" +
+    ".main{display:flex;align-items:center;gap:12px;margin:6px 0 10px}" +
+    ".ico{color:#f6d27a;display:flex}" +
+    ".temp{font-size:44px;font-weight:700;line-height:1;letter-spacing:-.02em}" +
+    ".temp sup{font-size:20px;font-weight:500;vertical-align:top;margin-left:2px}" +
+    ".cond{font-size:15px}" +
+    ".grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}" +
+    ".card{background:rgba(255,255,255,.06);border-radius:12px;padding:8px 10px}" +
+    ".lab{font-size:12px;color:#c9d0db;display:block}" +
+    ".val{font-size:18px;font-weight:600}" +
+    ".pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:2px 10px;font-weight:700;font-size:13px}" +
+    ".bar{height:6px;border-radius:4px;margin-top:6px;background:linear-gradient(90deg,#50f0e6 0 20%,#50ccaa 0 40%,#f0e641 0 60%,#ff5050 0 80%,#960032 0 100%)}" +
+    ".bar i{display:block;height:100%;width:3px;background:#fff;border-radius:2px;position:relative;box-shadow:0 0 0 1.5px #0c1621}" +
+    ".foot{margin-top:8px;font-size:11.5px;color:#b4bcc9;display:flex;justify-content:space-between;gap:8px}" +
+    ".foot a{color:#f6d27a}" +
+    ".msg{padding:8px 0}" +
+    ".sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}" +
+    "@media (prefers-reduced-motion:no-preference){.card,.w{transition:background .2s}}" +
+    "@media (forced-colors:active){.w,.card,input,button{border:1px solid CanvasText}.bar{background:Highlight}}" +
+    "</style>" +
+    "<section class='w' aria-labelledby='t'>" +
+    "<h2 id='t' class='sr'>" + T.t + "</h2>" +
+    "<form role='search' aria-label='" + T.search + "'><label class='sr' for='q'>" + T.search + "</label><input id='q' type='search' autocomplete='off' placeholder='" + T.ph + "' maxlength='60'><button type='submit'>" + T.go + "</button></form>" +
+    "<ul class='res' id='res' hidden aria-label='" + T.res + "'></ul>" +
+    "<div id='out' aria-live='polite'><p class='msg'>" + T.load + "</p></div>" +
+    "</section>";
+
+  var out = root.getElementById("out"), q = root.getElementById("q"), res = root.getElementById("res");
+  var cur = { lat: +host.dataset.lat || 45.9568, lon: +host.dataset.lon || 12.6612, name: host.dataset.city || "Pordenone", sub: "" };
+  var token = 0;
+
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function getJSON(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+
+  function load() {
+    var my = ++token;
+    out.innerHTML = "<p class='msg'>" + T.load + "</p>";
+    var c = "latitude=" + cur.lat + "&longitude=" + cur.lon;
+    var wP = getJSON("https://api.open-meteo.com/v1/forecast?" + c + "&current=temperature_2m,relative_humidity_2m,weather_code,is_day&timezone=auto");
+    var aP = getJSON("https://air-quality-api.open-meteo.com/v1/air-quality?" + c + "&current=european_aqi&timezone=auto").catch(function () { return null; });
+    Promise.all([wP, aP]).then(function (r) {
+      if (my !== token) return;
+      var w = r[0].current, a = r[1] && r[1].current && r[1].current.european_aqi;
+      var code = w.weather_code, day = w.is_day === 1, desc = T.wc[code] || T.wc[3];
+      var time = (w.time || "").slice(11, 16);
+      var aqiHtml;
+      if (typeof a === "number") {
+        var lv = aqiLevel(a), col = AQI[lv];
+        aqiHtml = "<span class='val'><span class='pill' style='background:" + col[1] + ";color:" + col[2] + "'>" + Math.round(a) + " · " + T.aq[lv] + "</span></span>" +
+          "<div class='bar' aria-hidden='true'><i style='left:calc(" + Math.min(100, a) + "% - 1.5px)'></i></div>";
+      } else aqiHtml = "<span class='val'>–</span>";
+      out.innerHTML =
+        "<div class='city'><span>" + esc(cur.name) + "</span><small>" + esc(cur.sub) + "</small></div>" +
+        "<div class='main'><span class='ico'>" + svg(iconFor(code, day), 52) + "</span>" +
+        "<div><div class='temp'>" + Math.round(w.temperature_2m) + "<sup>°C</sup></div><div class='cond'>" + esc(desc) + "</div></div></div>" +
+        "<div class='grid'><div class='card'><span class='lab'>" + T.hum + "</span><span class='val'>" + Math.round(w.relative_humidity_2m) + "%</span></div>" +
+        "<div class='card'><span class='lab'>" + T.aqi + "</span>" + aqiHtml + "</div></div>" +
+        "<div class='foot'><span>" + (time ? T.upd + " " + time : "") + "</span><a href='https://open-meteo.com/' target='_blank' rel='noopener'>" + T.src + "</a></div>";
+    }).catch(function () { if (my === token) out.innerHTML = "<p class='msg'>" + T.err + "</p>"; });
+  }
+
+  function hideRes() { res.hidden = true; res.innerHTML = ""; }
+  root.querySelector("form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var s = q.value.trim(); if (s.length < 2) return;
+    getJSON("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(s) + "&count=5&language=" + lang + "&format=json").then(function (d) {
+      var r = d.results || [];
+      if (!r.length) { res.innerHTML = "<li><p class='msg' style='padding:8px 10px;margin:0'>" + T.none + "</p></li>"; res.hidden = false; return; }
+      res.innerHTML = r.map(function (c, i) {
+        var sub = [c.admin1, c.country].filter(Boolean).join(", ");
+        return "<li><button type='button' data-i='" + i + "'>" + esc(c.name) + "<small>" + esc(sub) + "</small></button></li>";
+      }).join("");
+      res.hidden = false;
+      res.onclick = function (ev) {
+        var b = ev.target.closest("button[data-i]"); if (!b) return;
+        var c = r[+b.dataset.i];
+        cur = { lat: c.latitude, lon: c.longitude, name: c.name, sub: [c.admin1, c.country].filter(Boolean).join(", ") };
+        hideRes(); q.value = ""; load(); q.focus();
+      };
+    }).catch(function () { res.innerHTML = "<li><p class='msg' style='padding:8px 10px;margin:0'>" + T.err + "</p></li>"; res.hidden = false; });
+  });
+  root.addEventListener("keydown", function (e) { if (e.key === "Escape") { hideRes(); q.focus(); } });
+
+  load();
+  setInterval(load, 15 * 60 * 1000); // aggiornamento ogni 15 minuti
+})();
+</script>

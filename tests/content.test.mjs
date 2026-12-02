@@ -424,3 +424,9 @@ test("Traduzioni de/sl: dizionario __TR e traduzione al render, niente avviso in
 test("Famiglia Benedetti: link Storia di Pordenone (PDF) tra le fonti", () => {
   assert.ok(w.includes('name: "Storia di Pordenone di Andrea Benedetti (PDF)", url: "https://archive.org/details/261455/page/n5/mode/1up"'));
 });
+
+test("Mappa: scheda Patrimonio UNESCO FVG con 5 siti, coordinate e link ufficiali", () => {
+  assert.ok(w.includes("const __UNESCO_JS = ") && w.includes('__WEBCAM_JS + "</script><script>" + __UNESCO_JS'));
+  for (const k of ["whc.unesco.org/en/list/1363/", "whc.unesco.org/en/list/825/", "whc.unesco.org/en/list/1318/", "whc.unesco.org/en/list/1237/", "whc.unesco.org/en/list/1533/", "46.021742", "45.768333", "46.094167", "45.906111"])
+    assert.ok(w.includes(k), k);
+});

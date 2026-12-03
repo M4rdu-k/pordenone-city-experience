@@ -19,7 +19,7 @@ jobs:
       - name: Verifica online
         run: node tests/live-smoke.mjs
       - name: Audit sitemap, lingue e intestazioni
-        run: sleep 45 && (node tests/site-audit.mjs || (sleep 60 && node tests/site-audit.mjs))
+        run: sleep 45 && (node tests/site-audit.mjs || (sleep 60 && node tests/site-audit.mjs) || (sleep 120 && node tests/site-audit.mjs))
       - name: Accessibilità online (axe WCAG 2.2 AA, desktop e mobile)
         run: |
           npm install --no-save --ignore-scripts puppeteer-core axe-core

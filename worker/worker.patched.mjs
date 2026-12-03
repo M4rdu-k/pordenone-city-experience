@@ -94323,7 +94323,7 @@ ${k10.prelude.vertexSource}`, define: k10.define }, defaultProjectionData: p10, 
         }
         async function aw({ params: a2 }) {
           let { locale: d2 } = await a2;
-          return (0, c.f)(d2), (0, b.jsxs)(b.Fragment, { children: [(0, b.jsx)(j, {}), (0, b.jsx)(o, {}), (0, b.jsx)(am, {}), (0, b.jsx)(ar, {}), __homeOrigini(d2), (0, b.jsx)(ao, {}), (0, b.jsx)(av, {}), (0, b.jsx)(au, {}), (0, b.jsx)(t, {}), (0, b.jsx)(an, {}), (0, b.jsx)(ap, {}), (0, b.jsx)(as, {}), (0, b.jsx)(aq, {}), (0, b.jsx)(at, {})] });
+          return (0, c.f)(d2), (0, b.jsxs)(b.Fragment, { children: [(0, b.jsx)(j, {}), (0, b.jsx)(o, {}), (0, b.jsx)(ar, {}), (0, b.jsx)(am, {}), __homeOrigini(d2), (0, b.jsx)(ao, {}), (0, b.jsx)(av, {}), (0, b.jsx)(au, {}), (0, b.jsx)(t, {}), (0, b.jsx)(an, {}), (0, b.jsx)(ap, {}), (0, b.jsx)(as, {}), (0, b.jsx)(aq, {}), (0, b.jsx)(at, {})] });
         }
         __name(aw, "aw");
         a.s(["default", 0, aw], 87692);
@@ -140111,7 +140111,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796279496";
+const __BUILD_ID = "1796279507";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

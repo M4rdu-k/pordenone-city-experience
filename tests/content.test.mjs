@@ -594,3 +594,7 @@ test("home: blocchi infografici collegati e footer bilanciato", () => {
   assert.match(w, /prefers-reduced-motion:reduce\)\{\.pce-has-ov\{transition:none/);
   for (const t of ["'events','map','discover','itineraries'", "'guide'+(cats[i]", "discover#industry", "origins-title"]) assert.ok(w.includes(t), t);
 });
+
+test("home: 'Oggi a Pordenone' (eventi di oggi/in corso) prima degli eventi in evidenza", () => {
+  assert.ok(w.includes("(0, b.jsx)(o, {}), (0, b.jsx)(ar, {}), (0, b.jsx)(am, {}), __homeOrigini(d2)"));
+});

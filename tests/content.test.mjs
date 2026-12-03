@@ -513,3 +513,7 @@ test("autorita: comandante Vigili del Fuoco dopo i Carabinieri e sito caserme", 
   assert.ok(i > 0 && j > i);
   assert.ok(!w.includes("mappa-sedi-della-provincia-di-pordenone"));
 });
+
+test("autorita: vertici sanità (ASFO e Pronto Soccorso)", () => {
+  for (const n of ["Giuseppe Tonutti", "Michele Chittaro", "Laura De Santi"]) assert.ok(w.includes(n), n);
+});

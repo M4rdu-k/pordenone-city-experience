@@ -390,7 +390,7 @@ test("SEO: JSON-LD, x-default, og:locale, twitter per pagina", () => {
 
 test("widget meteo integrato in eventi e mappa", () => {
   const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
-  for (const k of ["const __METEO_JS", "pce-meteo-wrap", "events|map", "air-quality-api.open-meteo.com", '"</script><script>" + __METEO_JS']) assert.ok(src.includes(k), k);
+  for (const k of ["const __METEO_JS", "pce-meteo-wrap", "events|map", "api.open-meteo.com/v1/forecast", "/api/aria", '"</script><script>" + __METEO_JS']) assert.ok(src.includes(k), k);
 });
 
 test("musica: link YouTube nelle schede", () => {
@@ -521,4 +521,14 @@ test("autorita: vertici sanità (ASFO e Pronto Soccorso)", () => {
 test("guida: intestazione categoria senza overflow orizzontale (de)", () => {
   assert.ok(w.includes('mb-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1'));
   assert.ok(w.includes('style: { minWidth: 0, overflowWrap: "anywhere", hyphens: "auto" }'));
+});
+
+test("widget meteo: AQI solo da stazione locale aqicn (niente Open-Meteo air-quality), token mai nel codice", () => {
+  assert.ok(!w.includes("air-quality-api.open-meteo.com"));
+  assert.ok(w.includes("/api/aria") && w.includes("api.waqi.info/feed/A373207/"));
+  assert.ok(w.includes("env.WAQI_TOKEN"));
+  assert.ok(!/token=[0-9a-f]{32,}/.test(w), "nessun token WAQI nel codice");
+  assert.ok(w.includes("Date.now() - t < 3 * 3600 * 1000"), "dato vecchio >3h non mostrato");
+  const d = readFileSync(new URL("../tools/deploy.sh", import.meta.url), "utf8");
+  assert.ok(d.includes('"secret_text"'), "il deploy deve mantenere i segreti del Worker");
 });

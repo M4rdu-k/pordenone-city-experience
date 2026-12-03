@@ -529,3 +529,9 @@ test("widget meteo: webcam Pordenone centro integrata e fonti AQI citate (it/en/
   assert.equal((w.match(/camsrc:/g) || []).length, 4);
   assert.equal((w.match(/qa: \\*"/g) || []).length, 4);
 });
+
+test("widget meteo: AQI da centralina ARPA FVG via marconi con dati aperti e fonte citata", () => {
+  const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["__arpaAria", "/api/arpa-aria", "dati.friuliveneziagiulia.it", "Pordenone - via Marconi", "IODL 2.0", "qp5k-6pvm", "d63p-pqpr", "ke9b-p6z2"]) assert.ok(w.includes(k), k);
+  assert.equal((w.match(/arsrc:/g) || []).length, 4);
+});

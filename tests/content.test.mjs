@@ -615,3 +615,8 @@ test("accessibilita: tabella tariffe scorrevole focalizzabile, numeri decorativi
   assert.ok(w.includes('.pce-park .tw:focus-visible{outline:3px solid #8f6612'));
   assert.ok(w.includes('p[class*="6rem"][aria-hidden="true"]{color:#a8761a!important}'));
 });
+
+test("pagina eventi: blocco 'nuovi eventi dal web' subito dopo l'intestazione", () => {
+  assert.ok(w.includes('main.insertBefore(sec, hd.nextSibling)'));
+  assert.ok(w.includes('main.querySelector(\\":scope > header\\")'));
+});

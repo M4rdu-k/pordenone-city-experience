@@ -546,3 +546,23 @@ test("widget meteo: spiegazione AQI Open-Meteo e ARPA letto dalle pagine ufficia
   for (const k of ["__arpaWeb", "arpa.fvg.it/temi/temi/aria", "biossido-di-azoto", "class='aqx'", "aqlv:"]) assert.ok(w.includes(k), k);
   assert.equal((w.match(/aqx: \\*"/g) || []).length, 4);
 });
+
+test("eventi: oggi prima dei futuri, pallino verde In corso in base all'orario", async () => {
+  const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  const m = w.match(/const __EV_JS = (".*?");\n/s);
+  assert.ok(m, "__EV_JS");
+  const js = JSON.parse(m[1]);
+  for (const k of ["In corso", "Ongoing", "Laufend", "V teku", "pceLive", "prefers-reduced-motion"]) assert.ok(js.includes(k), k);
+  const grab = (n) => js.match(new RegExp("  function " + n + "\\([^]*?\\n  }\\n"))[0];
+  const src = ["mins", "tx", "span", "status"].map(grab).join("\n") + "\nreturn { status };";
+  const { status } = new Function(src)();
+  const td = "2026-12-03", at = (h, m) => h * 60 + m;
+  assert.equal(status({ start: "2026-12-05", end: "2026-12-05", hours: "20:30" }, td, at(10, 0)).k, "future");
+  assert.equal(status({ start: td, end: td, hours: "17:00-18:30" }, td, at(17, 30)).k, "live");
+  assert.equal(status({ start: td, end: td, hours: "17:00-18:30" }, td, at(10, 0)).k, "soon");
+  assert.equal(status({ start: td, end: td, hours: "17:00-18:30" }, td, at(19, 0)).k, "done");
+  assert.equal(status({ start: td, end: td, hours: "dalle 18:00" }, td, at(23, 0)).k, "live");
+  assert.equal(status({ start: "2026-09-05", end: "2027-01-31", hours: "" }, td, at(3, 0)).k, "live");
+  assert.equal(status({ start: "2026-09-05", end: "2027-01-31", hours: "2 dic 18:30; 8 dic 18:00-20:00" }, td, at(3, 0)).k, "live");
+  assert.ok(status({ start: td, end: td, hours: "17:00" }, td, at(9, 0)).o < status({ start: "2026-12-04", end: "2026-12-04" }, td, 0).o);
+});

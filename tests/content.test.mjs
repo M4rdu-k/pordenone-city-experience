@@ -357,7 +357,7 @@ test("menu: Eventi, Origini, Scopri in testa", () => {
 
 test("home: Eventi, Origini, Scopri in apertura", () => {
   const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
-  assert.ok(w.includes("(0, b.jsx)(am, {}), (0, b.jsx)(ar, {}), __homeOrigini(d2), (0, b.jsx)(ao, {})"));
+  assert.ok(w.includes("(0, b.jsx)(ar, {}), (0, b.jsx)(am, {}), __homeOrigini(d2), (0, b.jsx)(ao, {})"));
   assert.ok(w.includes("Pordenone nasce dall'acqua"));
 });
 
@@ -597,4 +597,10 @@ test("home: blocchi infografici collegati e footer bilanciato", () => {
 
 test("home: 'Oggi a Pordenone' (eventi di oggi/in corso) prima degli eventi in evidenza", () => {
   assert.ok(w.includes("(0, b.jsx)(o, {}), (0, b.jsx)(ar, {}), (0, b.jsx)(am, {}), __homeOrigini(d2)"));
+});
+
+test("etichette eventi: angoli arrotondati e lucide con rispetto di reduced-motion", () => {
+  assert.match(w, /\.cat-chip,span\.label\.inline-flex\.items-center\.border\.px-2,\.badge,\.pce-ev \.st\{border-radius:999px!important/);
+  assert.match(w, /@keyframes pceShine/);
+  assert.match(w, /prefers-reduced-motion:no-preference\)\{\.cat-chip::after/);
 });

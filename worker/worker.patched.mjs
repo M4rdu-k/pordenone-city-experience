@@ -138227,7 +138227,7 @@ function __litInjectTts(response) {
     .on('meta[name="twitter:title"]', { element(el) { if (st.og) el.setAttribute("content", st.og); } })
     .on('meta[name="twitter:description"]', { element(el) { if (st.ogd) el.setAttribute("content", st.ogd); } })
     .on('meta[name="twitter:image"]', { element(el) { st.tw = 1; } })
-    .on('link[rel~="icon"], link[rel="apple-touch-icon"], link[rel="shortcut icon"]', { element(el) { el.remove(); } }).on('meta[name="theme-color"]', { element(el) { el.setAttribute("content", "#0c1621"); } }).on('meta[property="og:image"], meta[name="twitter:image"]', { element(el) { st.ogi = 1; el.setAttribute("content", __LOGO_OG); } }).on("head", { element(el) { el.prepend("<script>" + __DOM_GUARD + "</script>", { html: true }); } }).on("head", { element(el) { el.append("<style>" + __NAV_FIT_CSS + __PF_CSS + "</style>" + __LOGO_HEAD, { html: true }); el.onEndTag((end) => end.before(__seoTail(st), { html: true })); } }).on("body", { element(el) { el.append("<script>" + __LIT_TTS + "</script><script>" + __STEMMA_JS + "</script><script>" + __MARQUEE_JS + "</script><script>" + __VIDEO_JS + "</script><script>" + __FI_BLOCK_JS + "</script><script>" + __HDR_FIT_JS + "</script><script>" + __PIMG_JS + "</script><script>" + __SAT_JS + "</script><script>" + __PARK_JS + "</script><script>" + __EV_JS + "</script><script>" + __LOGO_JS + "</script><script>" + __C3D_JS + "</script><script>" + __POP_JS + "</script><script>" + __MO_JS + "</script><script>" + __OCG_JS + "</script><script>" + __METEO_JS + "</script><script>" + __WEBCAM_JS + "</script><script>" + __UNESCO_JS + "</script><script>" + __BUSLINES_JS + "</script><script>" + __FVGLINK_JS + "</script>", { html: true }); } }).transform(response);
+    .on('link[rel~="icon"], link[rel="apple-touch-icon"], link[rel="shortcut icon"]', { element(el) { el.remove(); } }).on('meta[name="theme-color"]', { element(el) { el.setAttribute("content", "#0c1621"); } }).on('meta[property="og:image"], meta[name="twitter:image"]', { element(el) { st.ogi = 1; el.setAttribute("content", __LOGO_OG); } }).on("head", { element(el) { el.prepend("<script>" + __DOM_GUARD + "</script>", { html: true }); } }).on("head", { element(el) { el.append("<style>" + __NAV_FIT_CSS + __PF_CSS + "</style>" + __LOGO_HEAD, { html: true }); el.onEndTag((end) => end.before(__seoTail(st), { html: true })); } }).on("body", { element(el) { el.append("<script>" + __LIT_TTS + "</script><script>" + __STEMMA_JS + "</script><script>" + __MARQUEE_JS + "</script><script>" + __VIDEO_JS + "</script><script>" + __FI_BLOCK_JS + "</script><script>" + __HDR_FIT_JS + "</script><script>" + __PIMG_JS + "</script><script>" + __SAT_JS + "</script><script>" + __PARK_JS + "</script><script>" + __EV_JS + "</script><script>" + __LOGO_JS + "</script><script>" + __C3D_JS + "</script><script>" + __POP_JS + "</script><script>" + __MO_JS + "</script><script>" + __OCG_JS + "</script><script>" + __ACB_JS + "</script><script>" + __METEO_JS + "</script><script>" + __WEBCAM_JS + "</script><script>" + __UNESCO_JS + "</script><script>" + __BUSLINES_JS + "</script><script>" + __FVGLINK_JS + "</script>", { html: true }); } }).transform(response);
 }
 
 // ==== Logo ufficiale Pordenone City Experience (MNC Software Development) ====
@@ -139487,6 +139487,26 @@ function __ocFragment(request) {
 }
 const __OCG_JS = "(function(){if(window.__ocGuide)return;window.__ocGuide=1;function hyd(e){for(var k in e){if(k.indexOf('__reactFiber')===0||k.indexOf('__reactProps')===0)return true}return false}var n=0;function go(){var r=document.getElementById('cat-restaurants');if(!r||!hyd(r)||document.querySelector('[data-oc-g]'))return;var sec=r.closest('section');if(!sec||!sec.parentNode)return;if(window.__ocBusy)return;window.__ocBusy=1;var lg=document.documentElement.lang==='it'?'it':'en';fetch('/api/censimento/'+lg).then(function(x){return x.text()}).then(function(h){if(document.querySelector('[data-oc-g]'))return;var d=document.createElement('div');d.innerHTML=h;var fr=document.createDocumentFragment();var sc=[];while(d.firstChild){var c=d.firstChild;if(c.nodeName==='SCRIPT'){sc.push(c.textContent);d.removeChild(c)}else fr.appendChild(c)}sec.parentNode.insertBefore(fr,sec.nextSibling);sc.forEach(function(t){var e=document.createElement('script');e.textContent=t;document.body.appendChild(e)})}).catch(function(){window.__ocBusy=0})}setInterval(go,900);setTimeout(go,600);addEventListener('load',go)})();";
 
+// ==== Guida "Dormire": link ai portali di prenotazione per B&B, affittacamere e case vacanza senza telefono/sito (MNC Software Development) ====
+const __ACB_JS = (() => {
+  const names = __OC_DATA.filter((r) => (r[0] === "bnb" || r[0] === "aff" || r[0] === "res") && !r[4] && !r[5] && !r[6]).map((r) => r[1]);
+  const code = `(function(){if(window.__acb)return;window.__acb=1;var N=${JSON.stringify(names)};
+var L={it:{on:'Cerca su',g:'Senza recapito diretto verificato: cerca la struttura sui portali di prenotazione',e:'si apre in una nuova scheda',bk:'it',tv:'https://www.trivago.it/it/srl?search=',ab:'https://www.airbnb.it/s/Pordenone--Italia/homes?query='},
+en:{on:'Search on',g:'No verified direct contact: search for the property on booking portals',e:'opens in a new tab',bk:'en-gb',tv:'https://www.trivago.com/en-US/srl?search=',ab:'https://www.airbnb.com/s/Pordenone--Italy/homes?query='},
+de:{on:'Suchen auf',g:'Kein geprüfter Direktkontakt: Unterkunft auf den Buchungsportalen suchen',e:'öffnet in neuem Tab',bk:'de',tv:'https://www.trivago.de/de/srl?search=',ab:'https://www.airbnb.de/s/Pordenone--Italien/homes?query='},
+sl:{on:'Išči na',g:'Brez preverjenega neposrednega stika: poišči nastanitev na portalih za rezervacije',e:'odpre se v novem zavihku',bk:'sl',tv:'https://www.trivago.com/en-US/srl?search=',ab:'https://www.airbnb.com/s/Pordenone--Italy/homes?query='}};
+var lg=(document.documentElement.lang||'it').slice(0,2);var T=L[lg]||L.en;
+function hyd(e){for(var k in e){if(k.indexOf('__reactFiber')===0||k.indexOf('__reactProps')===0)return true}return false}
+function mk(name){var q=encodeURIComponent((name.replace(/\\s*\\(.*?\\)/g,'')+' Pordenone').replace(/\\s+/g,' ').trim());
+var P=[['Booking.com','https://www.booking.com/searchresults.'+T.bk+'.html?ss='+q],['Trivago',T.tv+q],['Airbnb',T.ab+q]];
+var d=document.createElement('div');d.setAttribute('data-acb','1');d.setAttribute('role','group');d.setAttribute('aria-label',T.g);d.className='flex flex-wrap gap-x-4 text-sm';
+P.forEach(function(x){var a=document.createElement('a');a.href=x[1];a.target='_blank';a.rel='noopener noreferrer';a.className='inline-flex min-h-11 items-center gap-1 font-medium underline decoration-gold underline-offset-4';a.setAttribute('aria-label',T.on+' '+x[0]+': '+name+' ('+T.e+')');a.textContent=T.on+' '+x[0];d.appendChild(a)});return d}
+var tries=0;function go(){tries++;var h=document.getElementById('cat-alloggio');if(!h||!hyd(h)){if(tries<80)setTimeout(go,500);return}
+var sec=h.closest('section');if(!sec)return;var lis=sec.querySelectorAll('ul>li');for(var i=0;i<lis.length;i++){var li=lis[i];if(li.querySelector('[data-acb]'))continue;var t=li.querySelector('h3');if(!t)continue;if(N.indexOf(t.textContent.trim())<0)continue;li.appendChild(mk(t.textContent.trim()))}}
+go();})();`;
+  return code;
+})();
+
 // ==== Pagina Musica: artisti censiti, spazi, rassegne ed eventi (MNC Software Development) ====
 const __MU_SLUG = { it: "musica", en: "music" };
 const __MU_ARTISTS = [
@@ -140070,7 +140090,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796279463";
+const __BUILD_ID = "1796279474";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

@@ -577,3 +577,11 @@ test("censimento: link Booking/Trivago/Airbnb per B&B, affittacamere e case vaca
   assert.match(src, /bk: "Cerca su"/);
   assert.match(src, /bk: "Search on"/);
 });
+
+test("guida Dormire: script link prenotazione (4 lingue) iniettato", () => {
+  assert.match(w, /const __ACB_JS = /);
+  assert.match(w, /__OCG_JS \+ "<\/script><script>" \+ __ACB_JS/);
+  for (const k of ["Cerca su", "Search on", "Suchen auf", "Išči na"]) assert.ok(w.includes(`on:'${k}'`), k);
+  assert.match(w, /rel='noopener noreferrer'|a\.rel='noopener noreferrer'/);
+  assert.match(w, /min-h-11/);
+});

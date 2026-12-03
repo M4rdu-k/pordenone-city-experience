@@ -554,7 +554,7 @@ test("eventi: oggi prima dei futuri, pallino verde In corso in base all'orario",
   const js = JSON.parse(m[1]);
   for (const k of ["In corso", "Ongoing", "Laufend", "V teku", "pceLive", "prefers-reduced-motion"]) assert.ok(js.includes(k), k);
   const grab = (n) => js.match(new RegExp("  function " + n + "\\([^]*?\\n  }\\n"))[0];
-  const src = ["mins", "tx", "span", "status"].map(grab).join("\n") + "\nreturn { status };";
+  const src = "function dec(t) { return t; }\n" + ["mins", "tx", "span", "status"].map(grab).join("\n") + "\nreturn { status };";
   const { status } = new Function(src)();
   const td = "2026-12-03", at = (h, m) => h * 60 + m;
   assert.equal(status({ start: "2026-12-05", end: "2026-12-05", hours: "20:30" }, td, at(10, 0)).k, "future");
@@ -619,4 +619,8 @@ test("accessibilita: tabella tariffe scorrevole focalizzabile, numeri decorativi
 test("pagina eventi: blocco 'nuovi eventi dal web' subito dopo l'intestazione", () => {
   assert.ok(w.includes('main.insertBefore(sec, hd.nextSibling)'));
   assert.ok(w.includes('main.querySelector(\\":scope > header\\")'));
+});
+
+test("eventi dal web: entita HTML decodificate nei testi", () => {
+  assert.ok(w.includes('function dec(t) { if (typeof t !== \\"string\\"'));
 });

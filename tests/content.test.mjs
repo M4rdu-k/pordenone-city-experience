@@ -566,3 +566,14 @@ test("eventi: oggi prima dei futuri, pallino verde In corso in base all'orario",
   assert.equal(status({ start: "2026-09-05", end: "2027-01-31", hours: "2 dic 18:30; 8 dic 18:00-20:00" }, td, at(3, 0)).k, "live");
   assert.ok(status({ start: td, end: td, hours: "17:00" }, td, at(9, 0)).o < status({ start: "2026-12-04", end: "2026-12-04" }, td, 0).o);
 });
+
+test("censimento: link Booking/Trivago/Airbnb per B&B, affittacamere e case vacanza senza recapiti", () => {
+  const src = w;
+  assert.match(src, /const noC = !phone && !web && !mail && \(type === "bnb" \|\| type === "aff" \|\| type === "res"\)/);
+  assert.match(src, /booking\.com\/searchresults\.it\.html\?ss=/);
+  assert.match(src, /trivago\.com\/en-US\/srl\?search=/);
+  assert.match(src, /airbnb\.com\/s\/Pordenone--Italy\/homes\?query=/);
+  assert.match(src, /rel="noopener noreferrer" aria-label="\$\{T\.bk\} \$\{n\}/);
+  assert.match(src, /bk: "Cerca su"/);
+  assert.match(src, /bk: "Search on"/);
+});

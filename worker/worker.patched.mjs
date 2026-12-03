@@ -139358,7 +139358,7 @@ const __OC_DATA = [
  ["hotel","Albergo Montereale (dipendenza)",2,"Via Montereale 16/B","+39 0434 551011","http://www.hotelmontereale.com","info@hotelmontereale.com","r"],
  ["hotel","Hotel Garnì (Residence Hotel)",2,"Via Montereale 27/A","+39 0434 081255","https://www.hotelresidencegarni.com","","r"],
  ["hotel","Locanda Al Sole",1,"Piazza Don Bosco 22","+39 0434 365240","","","p"],
- ["bnb","B&B Airis","Comfort","","","","","r"],
+ ["bnb","B&B Airis","Comfort","Corso Garibaldi 48","","","","r"],
  ["bnb","B&B Bella Luna","Comfort","Via Revedole 58","","","","r"],
  ["bnb","B&B Camera doppia","","Montebelluna 16","","","","r"],
  ["bnb","B&B Casa ai Gelsomini","Comfort","Via Molinari 14","","","","r"],
@@ -139375,14 +139375,14 @@ const __OC_DATA = [
  ["bnb","BBnaon","Standard","Via Brugnera 15","+39 334 3323156","https://www.bbnaon.it/it-it","bbnaon@bbnaon.it","r"],
  ["bnb","Bed & Breakfast non fumatori (No smoking)","Standard","","","","","r"],
  ["bnb","Roggiuzzole 5 Camere in Villa","","Via Roggiuzzole 5","","","","r"],
- ["bnb","B&B Xenia","Superior","","","","","r"],
+ ["bnb","B&B Xenia","Superior","Piazzetta Ottoboni 10","","","","r"],
  ["bnb","Il Campanile B&B","","Vicolo del Campanile","+39 350 5269002","http://www.ilcampanile.eu","","p"],
  ["bnb","B&B Casa Livia","","","+39 348 253 5803","","casalivia.pn@gmail.com","p"],
  ["bnb","Casa di Anna Pordenone","","Via Fontanazze 16","+39 334 1714211","","annabristot7@gmail.com","p"],
  ["bnb","Piccadilly B&B","","Via Cadore 3","","","","p"],
  ["bnb","B&B Dante","","","","","","p"],
- ["bnb","B&B Da Jana","","","","","","p"],
- ["bnb","B&B Diana","","","","","","p"],
+ ["bnb","B&B Da Jana","","Piazza Risorgimento 28","","","","p"],
+ ["bnb","B&B Diana","","Via 1 Maggio 80","","","","p"],
  ["bnb","B&B Delta Majestic","","","","","","p"],
  ["bnb","Kalé B&B","","","","","","p"],
  ["bnb","B&B La Brombela","","","","","","p"],
@@ -139395,13 +139395,13 @@ const __OC_DATA = [
  ["aff","One Man Holding","","","","","","r"],
  ["aff","Piccadilly Rooms","","","","","","r"],
  ["aff","Piccadilly Rooms Two","","","","","","r"],
- ["aff","Poli Opposti","","","","","","r"],
+ ["aff","Poli Opposti","","Via Agostino Gemelli 25","","","","r"],
  ["aff","Presotto Raffaelo","","","","","","r"],
  ["aff","Residence La Torre","","","","","","r"],
  ["aff","Affittacamere Cossetti","","","","","","p"],
  ["res","Residence \"Le Casette\"","","Via San Francesco 5","","","","p"],
  ["res","Residenza JOY (appartamenti)","","","","","","p"],
- ["res","Casa Feletto (casa vacanze)","","Via Vallenoncello 22/A","","","","p"],
+ ["res","Casa Feletto (casa vacanze)","","Via Vallenoncello 22/A","","https://beb.it/casafeletto/en","","p"],
  ["res","Home Zanulli Rovereto (appartamento)","","Via Rovereto 11","","","","p"],
  ["res","K2 Guest house","","","","","","p"],
  ["res","Casa Conte (appartamento)","","","","","","p"],
@@ -139421,16 +139421,16 @@ const __OC_TXT = {
     filt: "Filtra per tipologia", all: "Tutte", n: "strutture mostrate",
     types: { hotel: "Hotel", bnb: "Bed & breakfast", aff: "Affittacamere", res: "Residence e appartamenti", agri: "Agriturismo", soc: "Ospitalità sociale" },
     star: ["stella", "stelle"], cat: "categoria", chk: "da verificare", chkT: "Segnalata dai portali o assente dall'elenco regionale più recente: verifica classificazione e disponibilità con la struttura.",
-    map: "Mappa", reg: "Cerca sul portale regionale",
-    note: "Dove mancano telefono o sito non è stato trovato un recapito pubblico verificabile: usa «Mappa» o il portale regionale. Le locazioni turistiche di singoli appartamenti sono molto numerose e non sono elencate una per una. Fonti: registro regionale delle strutture ricettive FVG (copie pubbliche open-dormire e blia.it), Comune di Pordenone – Ufficio di statistica, Pordenone With Love, Booking.com, Tripadvisor, bedandbreakfast.eu." },
+    map: "Mappa", reg: "Cerca sul portale regionale", bk: "Cerca su", bkN: "Senza recapito diretto verificato: cerca la struttura sui portali di prenotazione.",
+    note: "Dove mancano telefono o sito non è stato trovato un recapito pubblico verificabile: usa «Mappa», i link ai portali di prenotazione (Booking.com, Trivago, Airbnb: ricerche per nome della struttura) o il portale regionale. Le locazioni turistiche di singoli appartamenti sono molto numerose e non sono elencate una per una. Fonti: registro regionale delle strutture ricettive FVG (copie pubbliche open-dormire e blia.it), Comune di Pordenone – Ufficio di statistica, Pordenone With Love, Booking.com, Tripadvisor, bedandbreakfast.eu." },
   en: { id: "census", h: "Full census of accommodation", sub: "Municipality of Pordenone · updated 1 December 2026",
     intro: "A list of every accommodation facility recorded in the municipality of Pordenone, by type: hotels with star rating, bed & breakfasts, guest rooms (affittacamere), residences and apartments, farm stays and social or religious hospitality. The base is the regional register of accommodation facilities (public copies consulted on 1 December 2026), supplemented by the official portal Pordenone With Love and booking portals.",
     stat: "The Municipality of Pordenone (Statistics Office, table 4.18) recorded in 2020: 10 hotels, 18 bed & breakfasts, 13 guest-room rentals, 1 farm stay and 6 social-purpose facilities.",
     filt: "Filter by type", all: "All", n: "facilities shown",
     types: { hotel: "Hotels", bnb: "Bed & breakfast", aff: "Guest rooms (affittacamere)", res: "Residences and apartments", agri: "Farm stay", soc: "Social hospitality" },
     star: ["star", "stars"], daisy: "daisies (regional farm-stay rating)", cat: "category", chk: "to be checked", chkT: "Reported only by portals or missing from the latest regional list: check classification and availability with the property.",
-    map: "Map", reg: "Search the regional portal",
-    note: "Where no phone or website is shown, no verifiable public contact was found: use \"Map\" or the regional portal. Short-term rentals of single apartments are very numerous and are not listed one by one. Sources: FVG regional register of accommodation facilities (public copies open-dormire and blia.it), Municipality of Pordenone – Statistics Office, Pordenone With Love, Booking.com, Tripadvisor, bedandbreakfast.eu." }
+    map: "Map", reg: "Search the regional portal", bk: "Search on", bkN: "No verified direct contact: search for the property on booking portals.",
+    note: "Where no phone or website is shown, no verifiable public contact was found: use \"Map\", the booking-portal links (Booking.com, Trivago, Airbnb: searches by property name) or the regional portal. Short-term rentals of single apartments are very numerous and are not listed one by one. Sources: FVG regional register of accommodation facilities (public copies open-dormire and blia.it), Municipality of Pordenone – Statistics Office, Pordenone With Love, Booking.com, Tripadvisor, bedandbreakfast.eu." }
 };
 const __OC_STYLE = `
 .oc-intro{max-width:52rem;line-height:1.7;margin:0 0 .8rem}
@@ -139444,6 +139444,7 @@ const __OC_STYLE = `
 .oc-status{font-size:.85rem;color:var(--color-slate-deep,#475569);margin:.2rem 0 1.1rem}
 .oc-list>li[hidden]{display:none}
 .oc-list>li.oc-p{border-left-style:dashed}
+.oc-bk{display:contents}
 .oc-flag{display:inline-block;justify-self:start;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--color-gold-deep,#8f6612);color:var(--color-gold-deep,#8f6612);padding:.12rem .45rem}
 .oc-src{font-size:.82rem;line-height:1.6;color:var(--color-slate-deep,#475569);max-width:52rem;margin:1.6rem 0 0}
 `;
@@ -139459,7 +139460,11 @@ function __ocCard(h, T) {
   const q = encodeURIComponent((name + " " + (addr || "") + " Pordenone").replace(/\s+/g, " "));
   const ext = (href, t) => `<a href="${href}" target="_blank" rel="noopener noreferrer">${t}<span class="sr-only"> (${T.ext})</span></a>`;
   const acts = (phone ? `<a href="tel:${phone.replace(/[^\d+]/g, "")}" aria-label="${T.call} ${__atlEsc(name)}">${T.call} ${__atlEsc(phone)}</a>` : "") + (mail ? `<a href="mailto:${__atlEsc(mail)}">${T.mail}</a>` : "") + (web ? ext(__atlEsc(web), T.site) : "") + ext(`https://www.google.com/maps/search/?api=1&query=${q}`, T.map);
-  return `<li data-t="${type}"${org === "p" ? ' class="oc-p"' : ""}><span class="k">${__atlEsc(k)}</span>${org === "p" ? `<span class="oc-flag" title="${__atlEsc(T.chkT)}">${T.chk}</span>` : ""}<h4>${__atlEsc(name)}</h4>${addr ? `<address>${__atlEsc(addr)}, Pordenone</address>` : ""}<div class="os-act">${acts}</div></li>`;
+  const noC = !phone && !web && !mail && (type === "bnb" || type === "aff" || type === "res");
+  const bq = encodeURIComponent((name.replace(/\s*\(.*?\)/g, "") + " Pordenone").replace(/\s+/g, " ").trim());
+  const en = T.bk === "Search on";
+  const bks = noC ? `<span class="oc-bk" role="group" aria-label="${__atlEsc(T.bkN)}">` + [["Booking.com", en ? `https://www.booking.com/searchresults.en-gb.html?ss=${bq}` : `https://www.booking.com/searchresults.it.html?ss=${bq}`], ["Trivago", en ? `https://www.trivago.com/en-US/srl?search=${bq}` : `https://www.trivago.it/it/srl?search=${bq}`], ["Airbnb", en ? `https://www.airbnb.com/s/Pordenone--Italy/homes?query=${bq}` : `https://www.airbnb.it/s/Pordenone--Italia/homes?query=${bq}`]].map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener noreferrer" aria-label="${T.bk} ${n}: ${__atlEsc(name)}">${T.bk} ${n}<span class="sr-only"> (${T.ext})</span></a>`).join("") + `</span>` : "";
+  return `<li data-t="${type}"${org === "p" ? ' class="oc-p"' : ""}><span class="k">${__atlEsc(k)}</span>${org === "p" ? `<span class="oc-flag" title="${__atlEsc(T.chkT)}">${T.chk}</span>` : ""}<h4>${__atlEsc(name)}</h4>${addr ? `<address>${__atlEsc(addr)}, Pordenone</address>` : ""}<div class="os-act">${acts}${bks}</div></li>`;
 }
 function __ocSection(loc, T) {
   const C = __OC_TXT[loc], T2 = Object.assign({}, T, C), order = ["hotel", "bnb", "aff", "res", "agri", "soc"];
@@ -140065,7 +140070,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796279452";
+const __BUILD_ID = "1796279463";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

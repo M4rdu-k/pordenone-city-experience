@@ -517,3 +517,8 @@ test("autorita: comandante Vigili del Fuoco dopo i Carabinieri e sito caserme", 
 test("autorita: vertici sanità (ASFO e Pronto Soccorso)", () => {
   for (const n of ["Giuseppe Tonutti", "Michele Chittaro", "Laura De Santi"]) assert.ok(w.includes(n), n);
 });
+
+test("guida: intestazione categoria senza overflow orizzontale (de)", () => {
+  assert.ok(w.includes('mb-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1'));
+  assert.ok(w.includes('style: { minWidth: 0, overflowWrap: "anywhere", hyphens: "auto" }'));
+});

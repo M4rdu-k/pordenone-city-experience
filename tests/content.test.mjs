@@ -522,3 +522,10 @@ test("guida: intestazione categoria senza overflow orizzontale (de)", () => {
   assert.ok(w.includes('mb-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1'));
   assert.ok(w.includes('style: { minWidth: 0, overflowWrap: "anywhere", hyphens: "auto" }'));
 });
+
+test("widget meteo: webcam Pordenone centro integrata e fonti AQI citate (it/en/de/sl)", () => {
+  const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["camalt:", "camsrc:", "class='cam'", "/api/webcam/pordenone.jpg?t=", "CAMS Europe", "air-quality-api", "Webcam non aggiornata"]) assert.ok(w.includes(k), k);
+  assert.equal((w.match(/camsrc:/g) || []).length, 4);
+  assert.equal((w.match(/qa: \\*"/g) || []).length, 4);
+});

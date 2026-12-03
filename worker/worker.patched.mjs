@@ -138982,7 +138982,7 @@ const __GI_STYLE = `
 .gi-group figcaption{padding:.9rem 1.25rem;font-size:.85rem;color:var(--color-slate-deep,#475569);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem}
 .gi-focus{list-style:none;margin:0;padding:0;display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
 .gi-big{height:100%;display:flex;flex-direction:column;background:var(--color-navy,#0c1621);color:var(--color-ivory,#f4f1ea);border-top:3px solid var(--color-gold,#e3b45f)}
-html,body{overflow-x:clip}.gi-big .ph{aspect-ratio:4/5;overflow:hidden;background:#0c1523}
+html,body{overflow-x:clip}div:has(>h2[id^="topic-"]){flex-wrap:wrap;column-gap:1rem;row-gap:.25rem}h2[id^="topic-"]{min-width:0;overflow-wrap:anywhere;hyphens:auto}.gi-big .ph{aspect-ratio:4/5;overflow:hidden;background:#0c1523}
 .gi-big .ph img{display:block;width:100%;height:100%;object-fit:cover}
 .gi-big .bd{padding:1.5rem 1.6rem 1.8rem;display:flex;flex-direction:column;gap:.55rem}
 .gi-role{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--color-gold,#e3b45f)}
@@ -140051,7 +140051,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796279408";
+const __BUILD_ID = "1796279419";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

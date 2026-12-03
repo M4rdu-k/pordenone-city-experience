@@ -585,3 +585,12 @@ test("guida Dormire: script link prenotazione (4 lingue) iniettato", () => {
   assert.match(w, /rel='noopener noreferrer'|a\.rel='noopener noreferrer'/);
   assert.match(w, /min-h-11/);
 });
+
+test("home: blocchi infografici collegati e footer bilanciato", () => {
+  assert.match(w, /const __HLK_JS = /);
+  assert.match(w, /__ACB_JS \+ "<\/script><script>" \+ __HLK_JS/);
+  assert.match(w, /footer nav\[class\*="col-span-3"\] ul\{columns:2/);
+  assert.match(w, /\.pce-ov:focus-visible\{outline:3px solid #8f6612/);
+  assert.match(w, /prefers-reduced-motion:reduce\)\{\.pce-has-ov\{transition:none/);
+  for (const t of ["'events','map','discover','itineraries'", "'guide'+(cats[i]", "discover#industry", "origins-title"]) assert.ok(w.includes(t), t);
+});

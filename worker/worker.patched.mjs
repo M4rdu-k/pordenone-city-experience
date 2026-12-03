@@ -138227,7 +138227,7 @@ function __litInjectTts(response) {
     .on('meta[name="twitter:title"]', { element(el) { if (st.og) el.setAttribute("content", st.og); } })
     .on('meta[name="twitter:description"]', { element(el) { if (st.ogd) el.setAttribute("content", st.ogd); } })
     .on('meta[name="twitter:image"]', { element(el) { st.tw = 1; } })
-    .on('link[rel~="icon"], link[rel="apple-touch-icon"], link[rel="shortcut icon"]', { element(el) { el.remove(); } }).on('meta[name="theme-color"]', { element(el) { el.setAttribute("content", "#0c1621"); } }).on('meta[property="og:image"], meta[name="twitter:image"]', { element(el) { st.ogi = 1; el.setAttribute("content", __LOGO_OG); } }).on("head", { element(el) { el.prepend("<script>" + __DOM_GUARD + "</script>", { html: true }); } }).on("head", { element(el) { el.append("<style>" + __NAV_FIT_CSS + __PF_CSS + "</style>" + __LOGO_HEAD, { html: true }); el.onEndTag((end) => end.before(__seoTail(st), { html: true })); } }).on("body", { element(el) { el.append("<script>" + __LIT_TTS + "</script><script>" + __STEMMA_JS + "</script><script>" + __MARQUEE_JS + "</script><script>" + __VIDEO_JS + "</script><script>" + __FI_BLOCK_JS + "</script><script>" + __HDR_FIT_JS + "</script><script>" + __PIMG_JS + "</script><script>" + __SAT_JS + "</script><script>" + __PARK_JS + "</script><script>" + __EV_JS + "</script><script>" + __LOGO_JS + "</script><script>" + __C3D_JS + "</script><script>" + __POP_JS + "</script><script>" + __MO_JS + "</script><script>" + __OCG_JS + "</script><script>" + __ACB_JS + "</script><script>" + __METEO_JS + "</script><script>" + __WEBCAM_JS + "</script><script>" + __UNESCO_JS + "</script><script>" + __BUSLINES_JS + "</script><script>" + __FVGLINK_JS + "</script>", { html: true }); } }).transform(response);
+    .on('link[rel~="icon"], link[rel="apple-touch-icon"], link[rel="shortcut icon"]', { element(el) { el.remove(); } }).on('meta[name="theme-color"]', { element(el) { el.setAttribute("content", "#0c1621"); } }).on('meta[property="og:image"], meta[name="twitter:image"]', { element(el) { st.ogi = 1; el.setAttribute("content", __LOGO_OG); } }).on("head", { element(el) { el.prepend("<script>" + __DOM_GUARD + "</script>", { html: true }); } }).on("head", { element(el) { el.append("<style>" + __NAV_FIT_CSS + __PF_CSS + "</style>" + __LOGO_HEAD, { html: true }); el.onEndTag((end) => end.before(__seoTail(st), { html: true })); } }).on("body", { element(el) { el.append("<script>" + __LIT_TTS + "</script><script>" + __STEMMA_JS + "</script><script>" + __MARQUEE_JS + "</script><script>" + __VIDEO_JS + "</script><script>" + __FI_BLOCK_JS + "</script><script>" + __HDR_FIT_JS + "</script><script>" + __PIMG_JS + "</script><script>" + __SAT_JS + "</script><script>" + __PARK_JS + "</script><script>" + __EV_JS + "</script><script>" + __LOGO_JS + "</script><script>" + __C3D_JS + "</script><script>" + __POP_JS + "</script><script>" + __MO_JS + "</script><script>" + __OCG_JS + "</script><script>" + __ACB_JS + "</script><script>" + __HLK_JS + "</script><script>" + __METEO_JS + "</script><script>" + __WEBCAM_JS + "</script><script>" + __UNESCO_JS + "</script><script>" + __BUSLINES_JS + "</script><script>" + __FVGLINK_JS + "</script>", { html: true }); } }).transform(response);
 }
 
 // ==== Logo ufficiale Pordenone City Experience (MNC Software Development) ====
@@ -139507,6 +139507,27 @@ go();})();`;
   return code;
 })();
 
+// ==== Home: blocchi infografici collegati alle sezioni pertinenti + footer bilanciato (MNC Software Development) ====
+const __HLK_JS = `(function(){if(window.__hlk)return;window.__hlk=1;
+var CSS='@media(min-width:768px){footer .container-page>div[class*="col-span-5"]{grid-column:span 4/span 4}footer .container-page>nav[class*="col-span-3"]{grid-column:span 5/span 5}footer .container-page>div[class*="col-span-4"]{grid-column:span 3/span 3}footer nav[class*="col-span-3"] ul{columns:2;column-gap:2.5rem}footer nav[class*="col-span-3"] li{break-inside:avoid}}'
++'.pce-has-ov{position:relative;transition:box-shadow .25s ease,transform .25s ease}.pce-has-ov:hover{box-shadow:inset 0 0 0 1px #e3b45f}'
++'.pce-ov{position:absolute;inset:0;z-index:3;display:block;cursor:pointer}.pce-ov:focus-visible{outline:3px solid #8f6612;outline-offset:-3px}'
++'@media(prefers-reduced-motion:reduce){.pce-has-ov{transition:none}}';
+var st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);
+var lg=(document.documentElement.lang||'it').slice(0,2);var B='/'+lg+'/';
+function hyd(e){for(var k in e){if(k.indexOf('__reactFiber')===0||k.indexOf('__reactProps')===0)return true}return false}
+function ov(el,href,label,deco){if(!el||!href||el.querySelector(':scope>.pce-ov'))return;el.classList.add('pce-has-ov');var a=document.createElement('a');a.className='pce-ov';a.href=href;if(deco){a.tabIndex=-1;a.setAttribute('aria-hidden','true')}else a.setAttribute('aria-label',label);el.appendChild(a)}
+function hrefOf(sec,sel){var a=sec&&sec.querySelector(sel);return a&&a.getAttribute('href')}
+var tries=0;function go(){tries++;var g=document.getElementById('guide-title');if(!g||!hyd(g)){if(tries<60)setTimeout(go,500);return}
+var gs=g.closest('section');var cats=['ristorante','alloggio','trasporti',null];var cards=gs.querySelectorAll('li.card');
+for(var i=0;i<cards.length&&i<4;i++){var h=cards[i].querySelector('h3,h4,p');ov(cards[i],B+'guide'+(cats[i]?'#cat-'+cats[i]:''),(h?h.textContent:'').trim())}
+var cn=document.querySelectorAll('.mo-cnt');if(cn.length){var ul=cn[0].closest('ul');var T=['events','map','discover','itineraries'];var lis=ul?ul.children:[];for(var j=0;j<lis.length&&j<4;j++){var lb=lis[j].querySelector('p.label');ov(lis[j],B+T[j],(lb?lb.textContent:'').trim())}}
+var mp=document.querySelector('a.btn[href$="/map"]');var ms=mp&&mp.closest('section');if(ms){var pn=ms.querySelector('[role="img"][class*="aspect-"]');ov(pn,mp.getAttribute('href'),'',1)}
+var zb=document.querySelector('a[href*="/discover#industry"]');var zs=zb&&zb.closest('section');if(zs){var gr=zs.firstElementChild;var pn2=gr&&gr.children[1];if(pn2&&pn2.className.indexOf('aspect-')>-1)ov(pn2,zb.getAttribute('href'),'',1)}
+var os=document.getElementById('origins-title');var ol=os&&hrefOf(os.closest('section'),'a[href]');var sm=document.getElementById('stemma-pordenone');if(sm&&ol){var im=sm.querySelector('img');ov(im&&im.parentElement,ol,'',1)}
+}
+go();})();`;
+
 // ==== Pagina Musica: artisti censiti, spazi, rassegne ed eventi (MNC Software Development) ====
 const __MU_SLUG = { it: "musica", en: "music" };
 const __MU_ARTISTS = [
@@ -140090,7 +140111,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796279474";
+const __BUILD_ID = "1796279485";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

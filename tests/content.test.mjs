@@ -540,3 +540,9 @@ test("eventi: intestazione categoria senza overflow orizzontale (CSS globale)", 
   const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
   assert.ok(w.includes('div:has(>h2[id^="topic-"]){flex-wrap:wrap'));
 });
+
+test("widget meteo: spiegazione AQI Open-Meteo e ARPA letto dalle pagine ufficiali", () => {
+  const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ["__arpaWeb", "arpa.fvg.it/temi/temi/aria", "biossido-di-azoto", "class='aqx'", "aqlv:"]) assert.ok(w.includes(k), k);
+  assert.equal((w.match(/aqx: \\*"/g) || []).length, 4);
+});

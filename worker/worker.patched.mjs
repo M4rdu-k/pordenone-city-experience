@@ -139325,7 +139325,7 @@ function __ospitalitaPage(loc, css) {
 const __OC_DATA = [
  ["hotel","Best Western Plus Park Hotel Pordenone",4,"Via Giuseppe Mazzini 43","+39 0434 27901","http://www.parkhotelpordenone.it","info@parkhotelpordenone.it","r"],
  ["hotel","Hotel Minerva",4,"Piazza XX Settembre 5","+39 0434 26066","http://www.hotelminerva.it","mail@hotelminerva.it","r"],
- ["hotel","Hotel Villa Ottoboni",4,"Piazzetta Ottoboni 2","","https://www.villaottoboni.com/hotel/index.php","","r"],
+ ["hotel","Hotel Villa Ottoboni",4,"Piazzetta Ottoboni 2","+39 0434 21967","https://www.villaottoboni.com/hotel/index.php","","r"],
  ["hotel","Palace Hotel Moderno",4,"Viale Martelli 1","+39 0434 28215","http://www.palacehotelmoderno.it","info@palacehotelmoderno.it","r"],
  ["hotel","Hotel Damodoro",3,"Via Montereale 20","+39 0434 361803","http://www.hoteldamodoro.it","info@hoteldamodoro.it","r"],
  ["hotel","Hotel Montereale",3,"Via Montereale 18/B","+39 0434 551011","http://www.hotelmontereale.com","info@hotelmontereale.com","r"],
@@ -139340,10 +139340,10 @@ const __OC_DATA = [
  ["bnb","B&B Casa ai Gelsomini","Comfort","Via Molinari 14","","","","r"],
  ["bnb","B&B Casa di Mary","Superior","Via Adamello 7/B","","","","r"],
  ["bnb","B&B Civico 22","","Via Eraclea 17","+39 335 6791330","http://www.bbcivico22.it","info@bbcivico22.it","r"],
- ["bnb","B&B Donna Prassede","Comfort","Via IV Genova Cavalleria 19","","","","r"],
+ ["bnb","B&B Donna Prassede","Comfort","Via IV Genova Cavalleria 19","+39 0434 362150","","","r"],
  ["bnb","B&B E.B. Camere in Villa","","Via San Quirino 60","","","","r"],
  ["bnb","B&B Giardino in Città","Comfort","Via Montereale 45","+39 0434 366288","http://www.giardinoincitta.it","info@giardinoincitta.it","r"],
- ["bnb","B&B Girasole","Comfort","Via della Resistenza 10","","","","r"],
+ ["bnb","B&B Girasole","Comfort","Via della Resistenza 10","","https://beb.it/girasolepordenone","","r"],
  ["bnb","Il Vicolo Camere in Villa","","Via Roggiuzzole 5","+39 345 6089089","","","r"],
  ["bnb","B&B La Gila","Comfort","Via Montereale 22","","","","r"],
  ["bnb","La Valada Bed & Breakfast","Standard","Via Nuova di Corva 87","+39 388 7888628","http://www.lavalada.it/","info@lavalada.it","r"],
@@ -140041,7 +140041,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796279320";
+const __BUILD_ID = "1796279331";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

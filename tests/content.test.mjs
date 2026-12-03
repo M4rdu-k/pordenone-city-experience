@@ -604,3 +604,8 @@ test("etichette eventi: angoli arrotondati e lucide con rispetto di reduced-moti
   assert.match(w, /@keyframes pceShine/);
   assert.match(w, /prefers-reduced-motion:no-preference\)\{\.cat-chip::after/);
 });
+
+test("etichette: stile iniettato globalmente via __LBL_JS", () => {
+  assert.match(w, /const __LBL_JS = /);
+  assert.match(w, /__HLK_JS \+ "<\/script><script>" \+ __LBL_JS/);
+});

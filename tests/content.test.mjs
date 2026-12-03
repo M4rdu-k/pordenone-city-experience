@@ -511,5 +511,5 @@ test("giunta: foto in cerchio dorato e sezione sottopagine dopo gli assessori", 
 test("autorita: comandante Vigili del Fuoco dopo i Carabinieri e sito caserme", () => {
   const i = w.indexOf("Col. Emanuele Spiller"), j = w.indexOf("Ing. Giorgio Basile", i);
   assert.ok(i > 0 && j > i);
-  assert.ok(w.includes("mappa-sedi-della-provincia-di-pordenone"));
+  assert.ok(!w.includes("mappa-sedi-della-provincia-di-pordenone"));
 });

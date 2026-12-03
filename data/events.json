@@ -1,6 +1,276 @@
 {
- "updated": "2026-12-03T05:54:13Z",
+ "updated": "2026-12-03T06:47:20Z",
  "items": [
+  {
+   "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "Silvia Zenari. La memoria degli erbari",
+    "en": "Silvia Zenari. La memoria degli erbari",
+    "de": "Silvia Zenari. La memoria degli erbari",
+    "sl": "Silvia Zenari. La memoria degli erbari"
+   },
+   "who": {
+    "it": "Museo di Storia Naturale Silvia Zenari",
+    "en": "Museo di Storia Naturale Silvia Zenari",
+    "de": "Museo di Storia Naturale Silvia Zenari",
+    "sl": "Museo di Storia Naturale Silvia Zenari"
+   },
+   "what": {
+    "it": "Mostra su Silvia Zenari e i suoi erbari.",
+    "en": "Exhibition on Silvia Zenari and her herbaria.",
+    "de": "Ausstellung über Silvia Zenari und ihre Herbarien.",
+    "sl": "Razstava o Silvii Zenari in njenih herbarijih."
+   },
+   "where": {
+    "it": "Museo di Storia Naturale Silvia Zenari, Pordenone",
+    "en": "Museo di Storia Naturale Silvia Zenari, Pordenone",
+    "de": "Museo di Storia Naturale Silvia Zenari, Pordenone",
+    "sl": "Museo di Storia Naturale Silvia Zenari, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: Pordenone Musei",
+    "en": "Participation details not stated. Confirmed by: Pordenone Musei",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: Pordenone Musei",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: Pordenone Musei"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-09-05",
+   "end": "2027-01-31",
+   "sourceUrl": "https://pordenonemusei.it/notizie-ed-eventi/notizie/verso-pordenone-2027-un-biennio-di-mostre-verso-capitale-italiana-della-cultura-le-esposizioni-in-programma-nel-2026-e-nel-2027/"
+  },
+  {
+   "id": "mostra-un-tesoro-da-scoprire-20-anni-del-museo-archeologi-2026-09-11",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "Un tesoro da scoprire. 20 anni del Museo Archeologico del Friuli Occidentale",
+    "en": "Un tesoro da scoprire. 20 anni del Museo Archeologico del Friuli Occidentale",
+    "de": "Un tesoro da scoprire. 20 anni del Museo Archeologico del Friuli Occidentale",
+    "sl": "Un tesoro da scoprire. 20 anni del Museo Archeologico del Friuli Occidentale"
+   },
+   "who": {
+    "it": "Museo Archeologico del Friuli Occidentale",
+    "en": "Museo Archeologico del Friuli Occidentale",
+    "de": "Museo Archeologico del Friuli Occidentale",
+    "sl": "Museo Archeologico del Friuli Occidentale"
+   },
+   "what": {
+    "it": "Mostra per i vent'anni del museo.",
+    "en": "Exhibition marking the museum's twentieth anniversary.",
+    "de": "Ausstellung zum 20-jährigen Bestehen des Museums.",
+    "sl": "Razstava ob dvajsetletnici muzeja."
+   },
+   "where": {
+    "it": "Castello di Torre, Pordenone",
+    "en": "Castello di Torre, Pordenone",
+    "de": "Castello di Torre, Pordenone",
+    "sl": "Castello di Torre, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: Pordenone Musei",
+    "en": "Participation details not stated. Confirmed by: Pordenone Musei",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: Pordenone Musei",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: Pordenone Musei"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-09-11",
+   "end": "2027-01-31",
+   "sourceUrl": "https://pordenonemusei.it/notizie-ed-eventi/notizie/verso-pordenone-2027-un-biennio-di-mostre-verso-capitale-italiana-della-cultura-le-esposizioni-in-programma-nel-2026-e-nel-2027/"
+  },
+  {
+   "id": "mostra-per-filo-e-per-segno-2026-10-17",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "Per filo e per segno",
+    "en": "Per filo e per segno",
+    "de": "Per filo e per segno",
+    "sl": "Per filo e per segno"
+   },
+   "who": {
+    "it": "Palazzo del Fumetto",
+    "en": "Palazzo del Fumetto",
+    "de": "Palazzo del Fumetto",
+    "sl": "Palazzo del Fumetto"
+   },
+   "what": {
+    "it": "Manifesti d'epoca dalla collezione Salce.",
+    "en": "Vintage posters from the Salce collection.",
+    "de": "Historische Plakate aus der Sammlung Salce.",
+    "sl": "Stari plakati iz zbirke Salce."
+   },
+   "where": {
+    "it": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "en": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "de": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "sl": "Palazzo del Fumetto, Villa Galvani, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: Pordenone Musei",
+    "en": "Participation details not stated. Confirmed by: Pordenone Musei",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: Pordenone Musei",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: Pordenone Musei"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-10-17",
+   "end": "2027-03-29",
+   "sourceUrl": "https://pordenonemusei.it/notizie-ed-eventi/notizie/verso-pordenone-2027-un-biennio-di-mostre-verso-capitale-italiana-della-cultura-le-esposizioni-in-programma-nel-2026-e-nel-2027/"
+  },
+  {
+   "id": "mostra-fuoriserie-2026-11-07",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "Fuoriserie",
+    "en": "Fuoriserie",
+    "de": "Fuoriserie",
+    "sl": "Fuoriserie"
+   },
+   "who": {
+    "it": "Francesco Dolfo",
+    "en": "Francesco Dolfo",
+    "de": "Francesco Dolfo",
+    "sl": "Francesco Dolfo"
+   },
+   "what": {
+    "it": "Prima personale museale del fotografo Francesco Dolfo.",
+    "en": "First museum solo show of photographer Francesco Dolfo.",
+    "de": "Erste museale Einzelausstellung des Fotografen Francesco Dolfo.",
+    "sl": "Prva samostojna muzejska razstava fotografa Francesca Dolfa."
+   },
+   "where": {
+    "it": "Museo Civico d'Arte, Palazzo Ricchieri, Pordenone",
+    "en": "Museo Civico d'Arte, Palazzo Ricchieri, Pordenone",
+    "de": "Museo Civico d'Arte, Palazzo Ricchieri, Pordenone",
+    "sl": "Museo Civico d'Arte, Palazzo Ricchieri, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: Pordenone Musei",
+    "en": "Participation details not stated. Confirmed by: Pordenone Musei",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: Pordenone Musei",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: Pordenone Musei"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-11-07",
+   "end": "2026-12-27",
+   "sourceUrl": "https://pordenonemusei.it/notizie-ed-eventi/notizie/verso-pordenone-2027-un-biennio-di-mostre-verso-capitale-italiana-della-cultura-le-esposizioni-in-programma-nel-2026-e-nel-2027/"
+  },
+  {
+   "id": "mostra-i-fumetti-di-carlo-lucarelli-2026-11-12",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "I fumetti di Carlo Lucarelli",
+    "en": "I fumetti di Carlo Lucarelli",
+    "de": "I fumetti di Carlo Lucarelli",
+    "sl": "I fumetti di Carlo Lucarelli"
+   },
+   "who": {
+    "it": "Palazzo del Fumetto",
+    "en": "Palazzo del Fumetto",
+    "de": "Palazzo del Fumetto",
+    "sl": "Palazzo del Fumetto"
+   },
+   "what": {
+    "it": "Mostra dedicata ai fumetti di Carlo Lucarelli.",
+    "en": "Exhibition on Carlo Lucarelli's comics.",
+    "de": "Ausstellung zu den Comics von Carlo Lucarelli.",
+    "sl": "Razstava o stripih Carla Lucarellija."
+   },
+   "where": {
+    "it": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "en": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "de": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "sl": "Palazzo del Fumetto, Villa Galvani, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: Pordenone Musei",
+    "en": "Participation details not stated. Confirmed by: Pordenone Musei",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: Pordenone Musei",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: Pordenone Musei"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-11-12",
+   "end": "2027-01-03",
+   "sourceUrl": "https://pordenonemusei.it/notizie-ed-eventi/notizie/verso-pordenone-2027-un-biennio-di-mostre-verso-capitale-italiana-della-cultura-le-esposizioni-in-programma-nel-2026-e-nel-2027/"
+  },
   {
    "id": "n26-casette-di-natale-2026-2026-11-27",
    "cat": {
@@ -99,6 +369,60 @@
     "en": "dalle 15:00 (orari dettagliati non indicati)",
     "de": "dalle 15:00 (orari dettagliati non indicati)",
     "sl": "dalle 15:00 (orari dettagliati non indicati)"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-11-27",
+   "end": "2027-01-06",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
+   "id": "n2026-cartoline-di-natale-la-collezione-di-gabriele-gast-2026-11-27",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "Cartoline di Natale: la collezione di Gabriele Gastaldo",
+    "en": "Cartoline di Natale: la collezione di Gabriele Gastaldo",
+    "de": "Cartoline di Natale: la collezione di Gabriele Gastaldo",
+    "sl": "Cartoline di Natale: la collezione di Gabriele Gastaldo"
+   },
+   "who": {
+    "it": "Centro filatelico numismatico pordenonese",
+    "en": "Centro filatelico numismatico pordenonese",
+    "de": "Centro filatelico numismatico pordenonese",
+    "sl": "Centro filatelico numismatico pordenonese"
+   },
+   "what": {
+    "it": "Una selezione di cartoline natalizie dalla collezione Gastaldo.",
+    "en": "A selection of Christmas postcards from the Gastaldo collection.",
+    "de": "Eine Auswahl von Weihnachtskarten aus der Sammlung Gastaldo.",
+    "sl": "Izbor božičnih razglednic iz zbirke Gastaldo."
+   },
+   "where": {
+    "it": "Sala Novità, Biblioteca civica, Piazza XX Settembre, Pordenone",
+    "en": "Sala Novità, Biblioteca civica, Piazza XX Settembre, Pordenone",
+    "de": "Sala Novità, Biblioteca civica, Piazza XX Settembre, Pordenone",
+    "sl": "Sala Novità, Biblioteca civica, Piazza XX Settembre, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
    },
    "price": {
     "it": "",
@@ -380,6 +704,114 @@
    "end": "2026-12-04",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "n2026-torrefazione-2026-2026-12-03",
+   "cat": {
+    "it": "Tradizioni",
+    "en": "Traditions",
+    "de": "Traditionen",
+    "sl": "Tradicije"
+   },
+   "title": {
+    "it": "TorreFAzione 2026",
+    "en": "TorreFAzione 2026",
+    "de": "TorreFAzione 2026",
+    "sl": "TorreFAzione 2026"
+   },
+   "who": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "what": {
+    "it": "Raccolta fondi nei giovedì di dicembre a Torre.",
+    "en": "Fundraiser on December Thursdays in Torre.",
+    "de": "Spendenaktion an den Dezember-Donnerstagen in Torre.",
+    "sl": "Zbiranje sredstev ob decembrskih četrtkih v Torreju."
+   },
+   "where": {
+    "it": "Piazza Lozer, Torre, Pordenone",
+    "en": "Piazza Lozer, Torre, Pordenone",
+    "de": "Piazza Lozer, Torre, Pordenone",
+    "sl": "Piazza Lozer, Torre, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "3, 10, 17, 24 dic 08:00-13:00",
+    "en": "3, 10, 17, 24 Dec 08:00-13:00",
+    "de": "3., 10., 17., 24. Dez. 08:00-13:00",
+    "sl": "3., 10., 17., 24. dec. 08:00-13:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-03",
+   "end": "2026-12-24",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
+   "id": "n2026-note-di-natale-2026-12-03",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "Note di Natale",
+    "en": "Note di Natale",
+    "de": "Note di Natale",
+    "sl": "Note di Natale"
+   },
+   "who": {
+    "it": "Scuola di musica Luigi Mascagni",
+    "en": "Scuola di musica Luigi Mascagni",
+    "de": "Scuola di musica Luigi Mascagni",
+    "sl": "Scuola di musica Luigi Mascagni"
+   },
+   "what": {
+    "it": "Concerto degli allievi per i residenti della casa per anziani.",
+    "en": "Students concert for care home residents.",
+    "de": "Schülerkonzert für die Bewohner des Seniorenheims.",
+    "sl": "Koncert učencev za stanovalce doma starejših."
+   },
+   "where": {
+    "it": "Casa per Anziani Umberto I, piazza della Motta, Pordenone",
+    "en": "Casa per Anziani Umberto I, piazza della Motta, Pordenone",
+    "de": "Casa per Anziani Umberto I, piazza della Motta, Pordenone",
+    "sl": "Casa per Anziani Umberto I, piazza della Motta, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "16:00-17:00",
+    "en": "16:00-17:00",
+    "de": "16:00-17:00",
+    "sl": "16:00-17:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
    "id": "n26-andrea-santi-dj-casette-di-natale-on-air-2026-12-04",
@@ -1246,6 +1678,60 @@
    "end": "2027-01-06",
    "sourceUrl": "https://natale.comune.pordenone.it/",
    "free": true
+  },
+  {
+   "id": "n2026-mostra-di-presepi-2026-12-05",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "Mostra di presepi",
+    "en": "Mostra di presepi",
+    "de": "Mostra di presepi",
+    "sl": "Mostra di presepi"
+   },
+   "who": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "what": {
+    "it": "Esposizione di presepi per le feste.",
+    "en": "Nativity scene exhibition for the holidays.",
+    "de": "Krippenausstellung zur Weihnachtszeit.",
+    "sl": "Razstava jaslic v prazničnem času."
+   },
+   "where": {
+    "it": "Sala espositiva, Pordenone",
+    "en": "Sala espositiva, Pordenone",
+    "de": "Sala espositiva, Pordenone",
+    "sl": "Sala espositiva, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-05",
+   "end": "2027-01-06",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
    "id": "n26-anais-drago-2026-12-06",
@@ -3308,6 +3794,114 @@
    "free": true
   },
   {
+   "id": "n2026-a-natale-siamo-tutti-piu-2026-12-12",
+   "cat": {
+    "it": "Teatro",
+    "en": "Theatre",
+    "de": "Theater",
+    "sl": "Gledališče"
+   },
+   "title": {
+    "it": "A Natale siamo tutti più...",
+    "en": "A Natale siamo tutti più...",
+    "de": "A Natale siamo tutti più...",
+    "sl": "A Natale siamo tutti più..."
+   },
+   "who": {
+    "it": "Compagnia Arti e Mestieri",
+    "en": "Compagnia Arti e Mestieri",
+    "de": "Compagnia Arti e Mestieri",
+    "sl": "Compagnia Arti e Mestieri"
+   },
+   "what": {
+    "it": "Spettacolo teatrale con partecipazione del pubblico.",
+    "en": "Theatre show with audience participation.",
+    "de": "Theaterstück mit Beteiligung des Publikums.",
+    "sl": "Gledališka predstava s sodelovanjem občinstva."
+   },
+   "where": {
+    "it": "Via San Vito 71, Pordenone",
+    "en": "Via San Vito 71, Pordenone",
+    "de": "Via San Vito 71, Pordenone",
+    "sl": "Via San Vito 71, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "18:00-19:00",
+    "en": "18:00-19:00",
+    "de": "18:00-19:00",
+    "sl": "18:00-19:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
+   "id": "n2026-sabato-al-museo-facciamo-laboratorio-per-famiglie-2026-12-12",
+   "cat": {
+    "it": "Famiglia",
+    "en": "Family",
+    "de": "Familie",
+    "sl": "Družina"
+   },
+   "title": {
+    "it": "Sabato al museo facciamo... laboratorio per famiglie",
+    "en": "Sabato al museo facciamo... laboratorio per famiglie",
+    "de": "Sabato al museo facciamo... laboratorio per famiglie",
+    "sl": "Sabato al museo facciamo... laboratorio per famiglie"
+   },
+   "who": {
+    "it": "Museo di Storia Naturale Silvia Zenari",
+    "en": "Museo di Storia Naturale Silvia Zenari",
+    "de": "Museo di Storia Naturale Silvia Zenari",
+    "sl": "Museo di Storia Naturale Silvia Zenari"
+   },
+   "what": {
+    "it": "Laboratorio per famiglie con bambini dai 3 ai 10 anni.",
+    "en": "Workshop for families with children aged 3-10.",
+    "de": "Workshop für Familien mit Kindern von 3 bis 10 Jahren.",
+    "sl": "Delavnica za družine z otroki od 3 do 10 let."
+   },
+   "where": {
+    "it": "Museo di Storia Naturale Silvia Zenari, Pordenone",
+    "en": "Museo di Storia Naturale Silvia Zenari, Pordenone",
+    "de": "Museo di Storia Naturale Silvia Zenari, Pordenone",
+    "sl": "Museo di Storia Naturale Silvia Zenari, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "16:00-17:30",
+    "en": "16:00-17:30",
+    "de": "16:00-17:30",
+    "sl": "16:00-17:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
    "id": "coro-scaligero-dell-alpe-2026-12-13",
    "cat": {
     "it": "Musica",
@@ -3635,6 +4229,60 @@
    "free": true
   },
   {
+   "id": "n2026-visita-guidata-alla-mostra-fuoriserie-di-francesco-2026-12-13",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "Visita guidata alla mostra FUORISERIE di Francesco Dolfo",
+    "en": "Visita guidata alla mostra FUORISERIE di Francesco Dolfo",
+    "de": "Visita guidata alla mostra FUORISERIE di Francesco Dolfo",
+    "sl": "Visita guidata alla mostra FUORISERIE di Francesco Dolfo"
+   },
+   "who": {
+    "it": "Museo d'Arte Palazzo Ricchieri",
+    "en": "Museo d'Arte Palazzo Ricchieri",
+    "de": "Museo d'Arte Palazzo Ricchieri",
+    "sl": "Museo d'Arte Palazzo Ricchieri"
+   },
+   "what": {
+    "it": "Visita alla mostra fotografica di Francesco Dolfo.",
+    "en": "Visit to Francesco Dolfo's photo exhibition.",
+    "de": "Führung durch die Fotoausstellung von Francesco Dolfo.",
+    "sl": "Ogled fotografske razstave Francesca Dolfa."
+   },
+   "where": {
+    "it": "Palazzo Ricchieri, Pordenone",
+    "en": "Palazzo Ricchieri, Pordenone",
+    "de": "Palazzo Ricchieri, Pordenone",
+    "sl": "Palazzo Ricchieri, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "15:30",
+    "en": "15:30",
+    "de": "15:30",
+    "sl": "15:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
    "id": "n26-scotland-2026-12-14",
    "cat": {
     "it": "Musica",
@@ -3687,6 +4335,60 @@
    "start": "2026-12-14",
    "end": "2026-12-14",
    "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/scotland-meets-friuli"
+  },
+  {
+   "id": "n2026-d-amore-e-ombra-di-isabel-allende-gruppo-di-lettur-2026-12-14",
+   "cat": {
+    "it": "Libri e incontri",
+    "en": "Books & talks",
+    "de": "Bücher & Vorträge",
+    "sl": "Knjige in srečanja"
+   },
+   "title": {
+    "it": "D'amore e ombra, di Isabel Allende (gruppo di lettura)",
+    "en": "D'amore e ombra, di Isabel Allende (gruppo di lettura)",
+    "de": "D'amore e ombra, di Isabel Allende (gruppo di lettura)",
+    "sl": "D'amore e ombra, di Isabel Allende (gruppo di lettura)"
+   },
+   "who": {
+    "it": "#BiblioPN",
+    "en": "#BiblioPN",
+    "de": "#BiblioPN",
+    "sl": "#BiblioPN"
+   },
+   "what": {
+    "it": "Incontro del gruppo di lettura sul romanzo.",
+    "en": "Reading group meeting on the novel.",
+    "de": "Lesekreis zum Roman.",
+    "sl": "Bralna skupina o romanu."
+   },
+   "where": {
+    "it": "Sala Musica, Biblioteca civica, Pordenone",
+    "en": "Sala Musica, Biblioteca civica, Pordenone",
+    "de": "Sala Musica, Biblioteca civica, Pordenone",
+    "sl": "Sala Musica, Biblioteca civica, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "17:30-18:30",
+    "en": "17:30-18:30",
+    "de": "17:30-18:30",
+    "sl": "17:30-18:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
    "id": "n26-canto-notte-2026-12-16",
@@ -3795,6 +4497,60 @@
    "start": "2026-12-16",
    "end": "2026-12-16",
    "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/natale-a-6-corde-giovani-musicisti-in-concerto"
+  },
+  {
+   "id": "n2026-rudy-fantin-e-flavia-quass-spirituals-xmas-songs-2026-12-16",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "Rudy Fantin e Flavia Quass: Spirituals & Xmas Songs",
+    "en": "Rudy Fantin e Flavia Quass: Spirituals & Xmas Songs",
+    "de": "Rudy Fantin e Flavia Quass: Spirituals & Xmas Songs",
+    "sl": "Rudy Fantin e Flavia Quass: Spirituals & Xmas Songs"
+   },
+   "who": {
+    "it": "Rudy Fantin, Flavia Quass",
+    "en": "Rudy Fantin, Flavia Quass",
+    "de": "Rudy Fantin, Flavia Quass",
+    "sl": "Rudy Fantin, Flavia Quass"
+   },
+   "what": {
+    "it": "Spiritual e canzoni di Natale per la rassegna Meet & Play.",
+    "en": "Spirituals and Christmas songs in the Meet & Play series.",
+    "de": "Spirituals und Weihnachtslieder in der Reihe Meet & Play.",
+    "sl": "Duhovne in božične pesmi v nizu Meet & Play."
+   },
+   "where": {
+    "it": "Piano City Parlour, vicolo San Francesco, Pordenone",
+    "en": "Piano City Parlour, vicolo San Francesco, Pordenone",
+    "de": "Piano City Parlour, vicolo San Francesco, Pordenone",
+    "sl": "Piano City Parlour, vicolo San Francesco, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "21:00-22:30",
+    "en": "21:00-22:30",
+    "de": "21:00-22:30",
+    "sl": "21:00-22:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
    "id": "a-casa-la-sapevo-2026-12-17",
@@ -3958,6 +4714,114 @@
    "start": "2026-12-17",
    "end": "2026-12-17",
    "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/largo-al-natale"
+  },
+  {
+   "id": "n2026-minihorror-di-barbi-markovic-gruppo-di-lettura-2026-12-17",
+   "cat": {
+    "it": "Libri e incontri",
+    "en": "Books & talks",
+    "de": "Bücher & Vorträge",
+    "sl": "Knjige in srečanja"
+   },
+   "title": {
+    "it": "Minihorror, di Barbi Marković (gruppo di lettura)",
+    "en": "Minihorror, di Barbi Marković (gruppo di lettura)",
+    "de": "Minihorror, di Barbi Marković (gruppo di lettura)",
+    "sl": "Minihorror, di Barbi Marković (gruppo di lettura)"
+   },
+   "who": {
+    "it": "#BiblioPN",
+    "en": "#BiblioPN",
+    "de": "#BiblioPN",
+    "sl": "#BiblioPN"
+   },
+   "what": {
+    "it": "Incontro del gruppo di lettura sul libro.",
+    "en": "Reading group meeting on the book.",
+    "de": "Lesekreis zum Buch.",
+    "sl": "Bralna skupina o knjigi."
+   },
+   "where": {
+    "it": "Sala Musica, Biblioteca civica, Pordenone",
+    "en": "Sala Musica, Biblioteca civica, Pordenone",
+    "de": "Sala Musica, Biblioteca civica, Pordenone",
+    "sl": "Sala Musica, Biblioteca civica, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "17:30-18:30",
+    "en": "17:30-18:30",
+    "de": "17:30-18:30",
+    "sl": "17:30-18:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
+   "id": "n2026-english-book-club-small-things-like-these-2026-12-17",
+   "cat": {
+    "it": "Libri e incontri",
+    "en": "Books & talks",
+    "de": "Bücher & Vorträge",
+    "sl": "Knjige in srečanja"
+   },
+   "title": {
+    "it": "English Book Club: Small Things Like These",
+    "en": "English Book Club: Small Things Like These",
+    "de": "English Book Club: Small Things Like These",
+    "sl": "English Book Club: Small Things Like These"
+   },
+   "who": {
+    "it": "Biblioteca civica",
+    "en": "Biblioteca civica",
+    "de": "Biblioteca civica",
+    "sl": "Biblioteca civica"
+   },
+   "what": {
+    "it": "Lettura in inglese del libro di Claire Keegan.",
+    "en": "Reading in English of Claire Keegan's book.",
+    "de": "Lektüre von Claire Keegans Buch auf Englisch.",
+    "sl": "Branje knjige Claire Keegan v angleščini."
+   },
+   "where": {
+    "it": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "en": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "de": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "sl": "Sala Teresina Degan, Biblioteca civica, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "17:45-19:00",
+    "en": "17:45-19:00",
+    "de": "17:45-19:00",
+    "sl": "17:45-19:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
    "id": "n26-far-miracoli-2026-12-18",
@@ -4446,6 +5310,114 @@
    "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/un-natale-che-sinota-19-dicembre-2026"
   },
   {
+   "id": "n2026-laboratori-natalizi-per-bambini-2026-12-19",
+   "cat": {
+    "it": "Famiglia",
+    "en": "Family",
+    "de": "Familie",
+    "sl": "Družina"
+   },
+   "title": {
+    "it": "Laboratori natalizi per bambini",
+    "en": "Laboratori natalizi per bambini",
+    "de": "Laboratori natalizi per bambini",
+    "sl": "Laboratori natalizi per bambini"
+   },
+   "who": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "what": {
+    "it": "Laboratori di Natale per i più piccoli.",
+    "en": "Christmas workshops for children.",
+    "de": "Weihnachtswerkstätten für Kinder.",
+    "sl": "Božične delavnice za otroke."
+   },
+   "where": {
+    "it": "Casa Sist, piazza Valle 8, Vallenoncello, Pordenone",
+    "en": "Casa Sist, piazza Valle 8, Vallenoncello, Pordenone",
+    "de": "Casa Sist, piazza Valle 8, Vallenoncello, Pordenone",
+    "sl": "Casa Sist, piazza Valle 8, Vallenoncello, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "15:00-18:00",
+    "en": "15:00-18:00",
+    "de": "15:00-18:00",
+    "sl": "15:00-18:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
+   "id": "n2026-storie-sotto-l-albero-zia-natalina-2026-12-19",
+   "cat": {
+    "it": "Famiglia",
+    "en": "Family",
+    "de": "Familie",
+    "sl": "Družina"
+   },
+   "title": {
+    "it": "Storie sotto l'albero: Zia Natalina",
+    "en": "Storie sotto l'albero: Zia Natalina",
+    "de": "Storie sotto l'albero: Zia Natalina",
+    "sl": "Storie sotto l'albero: Zia Natalina"
+   },
+   "who": {
+    "it": "Federica Guerra",
+    "en": "Federica Guerra",
+    "de": "Federica Guerra",
+    "sl": "Federica Guerra"
+   },
+   "what": {
+    "it": "Letture dal libro di Elsie Primavera.",
+    "en": "Readings from Elsie Primavera's book.",
+    "de": "Lesung aus dem Buch von Elsie Primavera.",
+    "sl": "Branje iz knjige Elsie Primavera."
+   },
+   "where": {
+    "it": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "en": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "de": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "sl": "Sala Teresina Degan, Biblioteca civica, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "17:00-18:00",
+    "en": "17:00-18:00",
+    "de": "17:00-18:00",
+    "sl": "17:00-18:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
    "id": "giusto-2026-12-20",
    "cat": {
     "it": "Spettacolo",
@@ -4607,6 +5579,60 @@
    "start": "2026-12-20",
    "end": "2026-12-20",
    "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/christmas-festival-2026/street-band"
+  },
+  {
+   "id": "n2026-plum-il-regalo-di-natale-2026-12-20",
+   "cat": {
+    "it": "Famiglia",
+    "en": "Family",
+    "de": "Familie",
+    "sl": "Družina"
+   },
+   "title": {
+    "it": "Plum. Il regalo di Natale",
+    "en": "Plum. Il regalo di Natale",
+    "de": "Plum. Il regalo di Natale",
+    "sl": "Plum. Il regalo di Natale"
+   },
+   "who": {
+    "it": "CIAO MUSICA!",
+    "en": "CIAO MUSICA!",
+    "de": "CIAO MUSICA!",
+    "sl": "CIAO MUSICA!"
+   },
+   "what": {
+    "it": "Musica e acquerelli dal vivo per bambini 5-10 anni e famiglie.",
+    "en": "Music and live watercolours for ages 5-10 and families.",
+    "de": "Musik und Live-Aquarelle für 5- bis 10-Jährige und Familien.",
+    "sl": "Glasba in akvareli v živo za otroke 5-10 let in družine."
+   },
+   "where": {
+    "it": "Circolo Operaio Acli G. Lozer, Via Vittorio Veneto 3, Torre, Pordenone",
+    "en": "Circolo Operaio Acli G. Lozer, Via Vittorio Veneto 3, Torre, Pordenone",
+    "de": "Circolo Operaio Acli G. Lozer, Via Vittorio Veneto 3, Torre, Pordenone",
+    "sl": "Circolo Operaio Acli G. Lozer, Via Vittorio Veneto 3, Torre, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "17:00-18:00",
+    "en": "17:00-18:00",
+    "de": "17:00-18:00",
+    "sl": "17:00-18:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
    "id": "n26-pagante-2026-12-22",
@@ -4771,6 +5797,60 @@
    "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/christmas-festival-2026/festone"
   },
   {
+   "id": "n2026-un-piano-per-natale-2026-12-24",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "Un piano per Natale",
+    "en": "Un piano per Natale",
+    "de": "Un piano per Natale",
+    "sl": "Un piano per Natale"
+   },
+   "who": {
+    "it": "Piano City",
+    "en": "Piano City",
+    "de": "Piano City",
+    "sl": "Piano City"
+   },
+   "what": {
+    "it": "Concerto di Natale al pianoforte.",
+    "en": "Christmas piano concert.",
+    "de": "Weihnachtliches Klavierkonzert.",
+    "sl": "Božični klavirski koncert."
+   },
+   "where": {
+    "it": "Casa per Anziani Umberto I, Pordenone",
+    "en": "Casa per Anziani Umberto I, Pordenone",
+    "de": "Casa per Anziani Umberto I, Pordenone",
+    "sl": "Casa per Anziani Umberto I, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "10:30",
+    "en": "10:30",
+    "de": "10:30",
+    "sl": "10:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
    "id": "n26-mixatone-2026-12-26",
    "cat": {
     "it": "Musica",
@@ -4933,6 +6013,114 @@
    "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/christmas-festival-2026/the-pear"
   },
   {
+   "id": "n2026-note-in-vacanza-speciale-natale-2026-12-28",
+   "cat": {
+    "it": "Famiglia",
+    "en": "Family",
+    "de": "Familie",
+    "sl": "Družina"
+   },
+   "title": {
+    "it": "Note in vacanza. Speciale Natale",
+    "en": "Note in vacanza. Speciale Natale",
+    "de": "Note in vacanza. Speciale Natale",
+    "sl": "Note in vacanza. Speciale Natale"
+   },
+   "who": {
+    "it": "CIAO MUSICA!",
+    "en": "CIAO MUSICA!",
+    "de": "CIAO MUSICA!",
+    "sl": "CIAO MUSICA!"
+   },
+   "what": {
+    "it": "Mattine creative per bambini dai 5 ai 10 anni.",
+    "en": "Creative mornings for children aged 5-10.",
+    "de": "Kreative Vormittage für Kinder von 5 bis 10 Jahren.",
+    "sl": "Ustvarjalni dopoldnevi za otroke od 5 do 10 let."
+   },
+   "where": {
+    "it": "Circolo Operaio Acli G. Lozer, Torre, Pordenone",
+    "en": "Circolo Operaio Acli G. Lozer, Torre, Pordenone",
+    "de": "Circolo Operaio Acli G. Lozer, Torre, Pordenone",
+    "sl": "Circolo Operaio Acli G. Lozer, Torre, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "08:30-12:30",
+    "en": "08:30-12:30",
+    "de": "08:30-12:30",
+    "sl": "08:30-12:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
+   "id": "n2026-natale-con-le-renne-2026-12-28",
+   "cat": {
+    "it": "Famiglia",
+    "en": "Family",
+    "de": "Familie",
+    "sl": "Družina"
+   },
+   "title": {
+    "it": "Natale con le Renne",
+    "en": "Natale con le Renne",
+    "de": "Natale con le Renne",
+    "sl": "Natale con le Renne"
+   },
+   "who": {
+    "it": "Biblioteca civica",
+    "en": "Biblioteca civica",
+    "de": "Biblioteca civica",
+    "sl": "Biblioteca civica"
+   },
+   "what": {
+    "it": "Spettacolo per i più piccoli.",
+    "en": "Show for young children.",
+    "de": "Aufführung für kleine Kinder.",
+    "sl": "Predstava za najmlajše."
+   },
+   "where": {
+    "it": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "en": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "de": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "sl": "Sala Teresina Degan, Biblioteca civica, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "17:00",
+    "en": "17:00",
+    "de": "17:00",
+    "sl": "17:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
    "id": "n26-morales-2026-12-29",
    "cat": {
     "it": "Musica",
@@ -5039,6 +6227,114 @@
    "start": "2026-12-29",
    "end": "2026-12-29",
    "sourceUrl": "https://www.mentelocale.it/pordenone/130779-schiaccianoci-spettacolo-balletto-siena.htm"
+  },
+  {
+   "id": "n2026-sette-paia-di-scarpe-di-ferro-2026-12-29",
+   "cat": {
+    "it": "Famiglia",
+    "en": "Family",
+    "de": "Familie",
+    "sl": "Družina"
+   },
+   "title": {
+    "it": "Sette paia di scarpe di ferro",
+    "en": "Sette paia di scarpe di ferro",
+    "de": "Sette paia di scarpe di ferro",
+    "sl": "Sette paia di scarpe di ferro"
+   },
+   "who": {
+    "it": "Biblioteca civica",
+    "en": "Biblioteca civica",
+    "de": "Biblioteca civica",
+    "sl": "Biblioteca civica"
+   },
+   "what": {
+    "it": "Una fiaba friulana per bambini.",
+    "en": "A Friulian fairy tale for children.",
+    "de": "Ein friulanisches Märchen für Kinder.",
+    "sl": "Furlanska pravljica za otroke."
+   },
+   "where": {
+    "it": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "en": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "de": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "sl": "Sala Teresina Degan, Biblioteca civica, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "17:00",
+    "en": "17:00",
+    "de": "17:00",
+    "sl": "17:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
+   "id": "n2026-piru-e-il-cavaliere-di-mezzotacco-2026-12-30",
+   "cat": {
+    "it": "Famiglia",
+    "en": "Family",
+    "de": "Familie",
+    "sl": "Družina"
+   },
+   "title": {
+    "it": "Pirù e il cavaliere di Mezzotacco",
+    "en": "Pirù e il cavaliere di Mezzotacco",
+    "de": "Pirù e il cavaliere di Mezzotacco",
+    "sl": "Pirù e il cavaliere di Mezzotacco"
+   },
+   "who": {
+    "it": "Biblioteca civica",
+    "en": "Biblioteca civica",
+    "de": "Biblioteca civica",
+    "sl": "Biblioteca civica"
+   },
+   "what": {
+    "it": "Spettacolo di burattini.",
+    "en": "Puppet show.",
+    "de": "Puppentheater.",
+    "sl": "Lutkovna predstava."
+   },
+   "where": {
+    "it": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "en": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "de": "Sala Teresina Degan, Biblioteca civica, Pordenone",
+    "sl": "Sala Teresina Degan, Biblioteca civica, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "17:00",
+    "en": "17:00",
+    "de": "17:00",
+    "sl": "17:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
    "id": "n26-capodanno-con-i-planet-funk-e-i-dj-di-radio-deejay-2026-12-31",
@@ -5255,6 +6551,60 @@
    "start": "2027-01-03",
    "end": "2027-01-03",
    "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/christmas-festival-2026/dinald-dj-1"
+  },
+  {
+   "id": "n2026-musica-e-colore-del-sacro-2027-01-04",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "Musica e colore del sacro",
+    "en": "Musica e colore del sacro",
+    "de": "Musica e colore del sacro",
+    "sl": "Musica e colore del sacro"
+   },
+   "who": {
+    "it": "Ensemble Armonia",
+    "en": "Ensemble Armonia",
+    "de": "Ensemble Armonia",
+    "sl": "Ensemble Armonia"
+   },
+   "what": {
+    "it": "Concerto d'organo.",
+    "en": "Organ concert.",
+    "de": "Orgelkonzert.",
+    "sl": "Orgelski koncert."
+   },
+   "where": {
+    "it": "Santuario della Madonna delle Grazie, Pordenone",
+    "en": "Santuario della Madonna delle Grazie, Pordenone",
+    "de": "Santuario della Madonna delle Grazie, Pordenone",
+    "sl": "Santuario della Madonna delle Grazie, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
+    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+   },
+   "hours": {
+    "it": "20:45-22:00",
+    "en": "20:45-22:00",
+    "de": "20:45-22:00",
+    "sl": "20:45-22:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
    "id": "n26-big-manu-2027-01-05",
@@ -5474,6 +6824,60 @@
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
   },
   {
+   "id": "mostra-dino-buzzati-poema-a-fumetti-orfeo-2027-01-14",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "Dino Buzzati. Poema a fumetti – Orfeo",
+    "en": "Dino Buzzati. Poema a fumetti – Orfeo",
+    "de": "Dino Buzzati. Poema a fumetti – Orfeo",
+    "sl": "Dino Buzzati. Poema a fumetti – Orfeo"
+   },
+   "who": {
+    "it": "Palazzo del Fumetto",
+    "en": "Palazzo del Fumetto",
+    "de": "Palazzo del Fumetto",
+    "sl": "Palazzo del Fumetto"
+   },
+   "what": {
+    "it": "Mostra sul Poema a fumetti di Dino Buzzati.",
+    "en": "Exhibition on Dino Buzzati's graphic poem.",
+    "de": "Ausstellung zu Dino Buzzatis Comic-Poem.",
+    "sl": "Razstava o stripovski pesnitvi Dina Buzzatija."
+   },
+   "where": {
+    "it": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "en": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "de": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "sl": "Palazzo del Fumetto, Villa Galvani, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: Pordenone Musei",
+    "en": "Participation details not stated. Confirmed by: Pordenone Musei",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: Pordenone Musei",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: Pordenone Musei"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-14",
+   "end": "2027-04-11",
+   "sourceUrl": "https://pordenonemusei.it/notizie-ed-eventi/notizie/verso-pordenone-2027-un-biennio-di-mostre-verso-capitale-italiana-della-cultura-le-esposizioni-in-programma-nel-2026-e-nel-2027/"
+  },
+  {
    "id": "il-sogno-di-tartaruga-2027-01-17",
    "cat": {
     "it": "Spettacolo",
@@ -5639,6 +7043,60 @@
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
   },
   {
+   "id": "fiera-mostra-del-disco-2027-01-30",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "Mostra del disco",
+    "en": "Mostra del disco",
+    "de": "Mostra del disco",
+    "sl": "Mostra del disco"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Mostra-mercato del disco usato.",
+    "en": "Used record fair.",
+    "de": "Börse für gebrauchte Schallplatten.",
+    "sl": "Sejem rabljenih plošč."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
    "id": "passione-2027-01-31",
    "cat": {
     "it": "Spettacolo",
@@ -5749,6 +7207,60 @@
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
   },
   {
+   "id": "fiera-extracon-2027-02-06",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "Extracon",
+    "en": "Extracon",
+    "de": "Extracon",
+    "sl": "Extracon"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Festival di fumetto, gioco e cultura pop.",
+    "en": "Comics, games and pop culture festival.",
+    "de": "Festival für Comics, Spiele und Popkultur.",
+    "sl": "Festival stripa, iger in pop kulture."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
    "id": "an-irish-night-2027-02-12",
    "cat": {
     "it": "Spettacolo",
@@ -5857,6 +7369,114 @@
    "end": "2027-02-14",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "fiera-ho-re-ca-next-2027-02-15",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "HO.RE.CA. Next",
+    "en": "HO.RE.CA. Next",
+    "de": "HO.RE.CA. Next",
+    "sl": "HO.RE.CA. Next"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Biennale delle tecnologie per l'ospitalità.",
+    "en": "Biennial hospitality technology show.",
+    "de": "Biennale für Gastgewerbetechnik.",
+    "sl": "Bienalni sejem tehnologij za gostinstvo."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-02-15",
+   "end": "2027-02-17",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
+   "id": "fiera-aquafarm-e-aquafishery-2027-02-17",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "AquaFarm e AquaFishery",
+    "en": "AquaFarm e AquaFishery",
+    "de": "AquaFarm e AquaFishery",
+    "sl": "AquaFarm e AquaFishery"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Acquacoltura e pesca artigianale.",
+    "en": "Aquaculture and small-scale fishing.",
+    "de": "Aquakultur und handwerkliche Fischerei.",
+    "sl": "Akvakultura in mali ribolov."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-02-17",
+   "end": "2027-02-18",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
   },
   {
    "id": "hospitality-suite-2027-02-19",
@@ -6079,6 +7699,114 @@
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
   },
   {
+   "id": "fiera-cucinare-2027-03-06",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "Cucinare",
+    "en": "Cucinare",
+    "de": "Cucinare",
+    "sl": "Cucinare"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Salone dell'enogastronomia.",
+    "en": "Food and wine show.",
+    "de": "Messe für Essen und Wein.",
+    "sl": "Sejem kulinarike in vina."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-03-06",
+   "end": "2027-03-14",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
+   "id": "fiera-ortogiardino-2027-03-06",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "Ortogiardino",
+    "en": "Ortogiardino",
+    "de": "Ortogiardino",
+    "sl": "Ortogiardino"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Salone della floricoltura e del giardino.",
+    "en": "Flower and garden show.",
+    "de": "Blumen- und Gartenmesse.",
+    "sl": "Sejem cvetličarstva in vrta."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-03-06",
+   "end": "2027-03-14",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
    "id": "stato-contro-nolan-2027-03-12",
    "cat": {
     "it": "Spettacolo",
@@ -6242,6 +7970,654 @@
    "end": "2027-03-25",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "fiera-cornacchia-world-cup-gallini-cup-2027-03-25",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "Cornacchia World Cup – Gallini Cup",
+    "en": "Cornacchia World Cup – Gallini Cup",
+    "de": "Cornacchia World Cup – Gallini Cup",
+    "sl": "Cornacchia World Cup – Gallini Cup"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Torneo giovanile di pallavolo e calcio.",
+    "en": "Youth volleyball and football tournament.",
+    "de": "Jugendturnier für Volleyball und Fußball.",
+    "sl": "Mladinski turnir v odbojki in nogometu."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-03-25",
+   "end": "2027-03-29",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
+   "id": "fiera-ecocasa-2027-04-02",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "Ecocasa",
+    "en": "Ecocasa",
+    "de": "Ecocasa",
+    "sl": "Ecocasa"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Salone dell'edilizia sostenibile.",
+    "en": "Sustainable building show.",
+    "de": "Messe für nachhaltiges Bauen.",
+    "sl": "Sejem trajnostne gradnje."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-04-02",
+   "end": "2027-04-04",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
+   "id": "fiera-pet-show-nordest-2027-04-03",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "Pet Show Nordest",
+    "en": "Pet Show Nordest",
+    "de": "Pet Show Nordest",
+    "sl": "Pet Show Nordest"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Salone dedicato agli animali da compagnia.",
+    "en": "Pet show.",
+    "de": "Heimtiermesse.",
+    "sl": "Sejem hišnih živali."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-04-03",
+   "end": "2027-04-04",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
+   "id": "fiera-naonian-tattoo-motor-expo-2027-04-10",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "Naonian Tattoo&Motor expo",
+    "en": "Naonian Tattoo&Motor expo",
+    "de": "Naonian Tattoo&Motor expo",
+    "sl": "Naonian Tattoo&Motor expo"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Expo di tatuaggi e motori.",
+    "en": "Tattoo and motor expo.",
+    "de": "Tattoo- und Motorenmesse.",
+    "sl": "Sejem tetovaž in motorjev."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
+   "id": "mostra-fiaba-libera-tutti-2027-04-17",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "Fiaba libera tutti",
+    "en": "Fiaba libera tutti",
+    "de": "Fiaba libera tutti",
+    "sl": "Fiaba libera tutti"
+   },
+   "who": {
+    "it": "Palazzo del Fumetto, Melarancia",
+    "en": "Palazzo del Fumetto, Melarancia",
+    "de": "Palazzo del Fumetto, Melarancia",
+    "sl": "Palazzo del Fumetto, Melarancia"
+   },
+   "what": {
+    "it": "Illustrazione per l'infanzia con la Mostra di Sàrmede.",
+    "en": "Children's illustration with the Sàrmede exhibition.",
+    "de": "Kinderbuchillustration mit der Ausstellung aus Sàrmede.",
+    "sl": "Otroška ilustracija z razstavo iz Sàrmedeja."
+   },
+   "where": {
+    "it": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "en": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "de": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "sl": "Palazzo del Fumetto, Villa Galvani, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: Pordenone Musei",
+    "en": "Participation details not stated. Confirmed by: Pordenone Musei",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: Pordenone Musei",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: Pordenone Musei"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-04-17",
+   "end": "2027-05-16",
+   "sourceUrl": "https://pordenonemusei.it/notizie-ed-eventi/notizie/verso-pordenone-2027-un-biennio-di-mostre-verso-capitale-italiana-della-cultura-le-esposizioni-in-programma-nel-2026-e-nel-2027/"
+  },
+  {
+   "id": "fiera-motori-d-epoca-2027-04-23",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "Motori d'Epoca",
+    "en": "Motori d'Epoca",
+    "de": "Motori d'Epoca",
+    "sl": "Motori d'Epoca"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Rassegna di mezzi storici.",
+    "en": "Classic vehicle show.",
+    "de": "Oldtimerschau.",
+    "sl": "Razstava starodobnih vozil."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-04-23",
+   "end": "2027-04-25",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
+   "id": "fiera-radioamatore-tech-expo-2027-04-24",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "Radioamatore Tech Expo",
+    "en": "Radioamatore Tech Expo",
+    "de": "Radioamatore Tech Expo",
+    "sl": "Radioamatore Tech Expo"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Fiera dell'elettronica per radioamatori.",
+    "en": "Fair for radio amateurs.",
+    "de": "Messe für Funkamateure.",
+    "sl": "Sejem za radioamaterje."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
+   "id": "fiera-naoniscon-2027-05-23",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "Naoniscon",
+    "en": "Naoniscon",
+    "de": "Naoniscon",
+    "sl": "Naoniscon"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Convention di giochi e fumetti.",
+    "en": "Games and comics convention.",
+    "de": "Spiele- und Comic-Convention.",
+    "sl": "Konvencija iger in stripa."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
+   "id": "mostra-blues-2027-07-01",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "Blues",
+    "en": "Blues",
+    "de": "Blues",
+    "sl": "Blues"
+   },
+   "who": {
+    "it": "Vintage Authority",
+    "en": "Vintage Authority",
+    "de": "Vintage Authority",
+    "sl": "Vintage Authority"
+   },
+   "what": {
+    "it": "Mostra legata al Pordenone Blues Festival.",
+    "en": "Exhibition linked to the Pordenone Blues Festival.",
+    "de": "Ausstellung zum Pordenone Blues Festival.",
+    "sl": "Razstava ob Pordenone Blues Festivalu."
+   },
+   "where": {
+    "it": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "en": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "de": "Palazzo del Fumetto, Villa Galvani, Pordenone",
+    "sl": "Palazzo del Fumetto, Villa Galvani, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: Pordenone Musei",
+    "en": "Participation details not stated. Confirmed by: Pordenone Musei",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: Pordenone Musei",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: Pordenone Musei"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-07-01",
+   "end": "2027-07-25",
+   "sourceUrl": "https://pordenonemusei.it/notizie-ed-eventi/notizie/verso-pordenone-2027-un-biennio-di-mostre-verso-capitale-italiana-della-cultura-le-esposizioni-in-programma-nel-2026-e-nel-2027/"
+  },
+  {
+   "id": "fiera-sicam-2027-10-19",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "Sicam",
+    "en": "Sicam",
+    "de": "Sicam",
+    "sl": "Sicam"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Salone dei componenti per il mobile.",
+    "en": "Furniture components trade show.",
+    "de": "Fachmesse für Möbelzubehör.",
+    "sl": "Sejem komponent za pohištvo."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-10-19",
+   "end": "2027-10-22",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
+  },
+  {
+   "id": "mostra-una-vita-da-scienziata-2027-10-30",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "Una vita da scienziata",
+    "en": "Una vita da scienziata",
+    "de": "Una vita da scienziata",
+    "sl": "Una vita da scienziata"
+   },
+   "who": {
+    "it": "Fondazione Bracco, Gerald Bruneau",
+    "en": "Fondazione Bracco, Gerald Bruneau",
+    "de": "Fondazione Bracco, Gerald Bruneau",
+    "sl": "Fondazione Bracco, Gerald Bruneau"
+   },
+   "what": {
+    "it": "Ritratti fotografici di donne di scienza.",
+    "en": "Photo portraits of women scientists.",
+    "de": "Fotoporträts von Wissenschaftlerinnen.",
+    "sl": "Fotografski portreti znanstvenic."
+   },
+   "where": {
+    "it": "Museo di Storia Naturale Silvia Zenari, Pordenone",
+    "en": "Museo di Storia Naturale Silvia Zenari, Pordenone",
+    "de": "Museo di Storia Naturale Silvia Zenari, Pordenone",
+    "sl": "Museo di Storia Naturale Silvia Zenari, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: Pordenone Musei",
+    "en": "Participation details not stated. Confirmed by: Pordenone Musei",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: Pordenone Musei",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: Pordenone Musei"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-10-30",
+   "end": "2028-03-05",
+   "sourceUrl": "https://pordenonemusei.it/notizie-ed-eventi/notizie/verso-pordenone-2027-un-biennio-di-mostre-verso-capitale-italiana-della-cultura-le-esposizioni-in-programma-nel-2026-e-nel-2027/"
+  },
+  {
+   "id": "fiera-rive-2027-11-10",
+   "cat": {
+    "it": "Fiere e mercati",
+    "en": "Fairs & markets",
+    "de": "Messen & Märkte",
+    "sl": "Sejmi in tržnice"
+   },
+   "title": {
+    "it": "RIVE",
+    "en": "RIVE",
+    "de": "RIVE",
+    "sl": "RIVE"
+   },
+   "who": {
+    "it": "Pordenone Fiere",
+    "en": "Pordenone Fiere",
+    "de": "Pordenone Fiere",
+    "sl": "Pordenone Fiere"
+   },
+   "what": {
+    "it": "Rassegna di viticoltura ed enologia.",
+    "en": "Viticulture and oenology show.",
+    "de": "Fachschau für Weinbau und Önologie.",
+    "sl": "Razstava vinogradništva in vinarstva."
+   },
+   "where": {
+    "it": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "en": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "de": "Fiera di Pordenone, Viale Treviso 1, Pordenone",
+    "sl": "Fiera di Pordenone, Viale Treviso 1, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Pordenone Fiere",
+    "en": "Participation details not stated. Confirmed by: the official Pordenone Fiere calendar",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Kalender von Pordenone Fiere",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni koledar Pordenone Fiere"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-11-10",
+   "end": "2027-11-12",
+   "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
   }
  ]
 }

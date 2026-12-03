@@ -139518,14 +139518,14 @@ var lg=(document.documentElement.lang||'it').slice(0,2);var B='/'+lg+'/';
 function hyd(e){for(var k in e){if(k.indexOf('__reactFiber')===0||k.indexOf('__reactProps')===0)return true}return false}
 function ov(el,href,label,deco){if(!el||!href||el.querySelector(':scope>.pce-ov'))return;el.classList.add('pce-has-ov');var a=document.createElement('a');a.className='pce-ov';a.href=href;if(deco){a.tabIndex=-1;a.setAttribute('aria-hidden','true')}else a.setAttribute('aria-label',label);el.appendChild(a)}
 function hrefOf(sec,sel){var a=sec&&sec.querySelector(sel);return a&&a.getAttribute('href')}
-var tries=0;function go(){tries++;var g=document.getElementById('guide-title');if(!g||!hyd(g)){if(tries<60)setTimeout(go,500);return}
+var tries=0;function go(){tries++;var g=document.getElementById('guide-title');if(!g||!hyd(g)){if(tries<80)setTimeout(go,500);return}
 var gs=g.closest('section');var cats=['ristorante','alloggio','trasporti',null];var cards=gs.querySelectorAll('li.card');
 for(var i=0;i<cards.length&&i<4;i++){var h=cards[i].querySelector('h3,h4,p');ov(cards[i],B+'guide'+(cats[i]?'#cat-'+cats[i]:''),(h?h.textContent:'').trim())}
 var cn=document.querySelectorAll('.mo-cnt');if(cn.length){var ul=cn[0].closest('ul');var T=['events','map','discover','itineraries'];var lis=ul?ul.children:[];for(var j=0;j<lis.length&&j<4;j++){var lb=lis[j].querySelector('p.label');ov(lis[j],B+T[j],(lb?lb.textContent:'').trim())}}
 var mp=document.querySelector('a.btn[href$="/map"]');var ms=mp&&mp.closest('section');if(ms){var pn=ms.querySelector('[role="img"][class*="aspect-"]');ov(pn,mp.getAttribute('href'),'',1)}
 var zb=document.querySelector('a[href*="/discover#industry"]');var zs=zb&&zb.closest('section');if(zs){var gr=zs.firstElementChild;var pn2=gr&&gr.children[1];if(pn2&&pn2.className.indexOf('aspect-')>-1)ov(pn2,zb.getAttribute('href'),'',1)}
 var os=document.getElementById('origins-title');var ol=os&&hrefOf(os.closest('section'),'a[href]');var sm=document.getElementById('stemma-pordenone');if(sm&&ol){var im=sm.querySelector('img');ov(im&&im.parentElement,ol,'',1)}
-}
+if(document.querySelectorAll('.pce-ov').length<11&&tries<80)setTimeout(go,500)}
 go();})();`;
 
 // ==== Pagina Musica: artisti censiti, spazi, rassegne ed eventi (MNC Software Development) ====
@@ -140111,7 +140111,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796279485";
+const __BUILD_ID = "1796279496";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

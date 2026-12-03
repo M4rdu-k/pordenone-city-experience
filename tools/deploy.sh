@@ -5,7 +5,7 @@ set -euo pipefail
 NAME="${WORKER_NAME:-pordenone-city-experience}"
 API=https://api.cloudflare.com/client/v4
 ACC=$(curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$API/accounts" | python3 -I -c 'import sys,json;d=json.load(sys.stdin);print(d["result"][0]["id"])')
-META='{"main_module":"worker.patched.mjs","compatibility_date":"2026-11-01","compatibility_flags":["nodejs_compat","global_fetch_strictly_public"],"keep_assets":true,"keep_bindings":["assets","kv_namespace","secret_text"],"observability":{"enabled":true,"head_sampling_rate":1}}'
+META='{"main_module":"worker.patched.mjs","compatibility_date":"2026-11-01","compatibility_flags":["nodejs_compat","global_fetch_strictly_public"],"keep_assets":true,"keep_bindings":["assets","kv_namespace"],"observability":{"enabled":true,"head_sampling_rate":1}}'
 curl -sS -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
   -F "metadata=$META;type=application/json" \
   -F "worker.patched.mjs=@worker/worker.patched.mjs;type=application/javascript+module;filename=worker.patched.mjs" \

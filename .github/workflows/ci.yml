@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --test tests/worker.test.mjs tests/content.test.mjs
+      - run: node --test tests/worker.test.mjs tests/content.test.mjs tests/widget.test.mjs
       - name: Sintassi del Worker
         run: node --check worker/worker.patched.mjs
 
@@ -63,7 +63,7 @@ jobs:
       - run: node tests/site-audit.mjs
 
   accessibility:
-    name: Accessibilità (axe, WCAG 2.1 AA)
+    name: Accessibilità (axe, WCAG 2.2 AA, desktop e mobile)
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
@@ -72,4 +72,11 @@ jobs:
         with:
           node-version: 22
       - run: npm install --no-save --ignore-scripts puppeteer-core axe-core
-      - run: CHROME=$(which google-chrome) node tests/a11y.mjs
+      - run: CHROME=$(which google-chrome) node tests/a11y.mjs | tee a11y-report.txt
+      - name: Report accessibilità
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: a11y-report
+          path: a11y-report.txt
+          if-no-files-found: ignore

@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test tests/worker.test.mjs tests/content.test.mjs",
+    "test": "node --test tests/worker.test.mjs tests/content.test.mjs tests/widget.test.mjs",
     "audit": "node tests/site-audit.mjs",
     "a11y": "node tests/a11y.mjs"
   },

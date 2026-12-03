@@ -1,31 +1,55 @@
-// Accessibilità (WCAG 2.1 A/AA) con axe-core su pagine chiave in 4 lingue. Richiede: npm i --no-save puppeteer-core axe-core
-// Uso: CHROME=/usr/bin/google-chrome node tests/a11y.mjs
+// Accessibilità (WCAG 2.1/2.2 A/AA) con axe-core su pagine chiave, 4 lingue, desktop e mobile (390 px).
+// Verifica anche: lang del documento, assenza di scorrimento orizzontale e focus visibile da tastiera.
+// Richiede: npm i --no-save puppeteer-core axe-core
+// Uso: CHROME=/usr/bin/google-chrome node tests/a11y.mjs   (SITE=https://... per un altro host; CONC=4 parallelismo)
 import puppeteer from "puppeteer-core";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 const BASE = process.env.SITE || "https://pordenonecityexperience.com";
+const CONC = Number(process.env.CONC || 4);
 const axeSrc = readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
-const pages = ["", "/events", "/discover", "/map", "/privacy", "/accessibility", "/legal-notes", "/gdpr-notice", "/terms-and-conditions", "/music", "/cinema-photography", "/poetry-atlas"];
+const pages = ["", "/events", "/discover", "/map", "/guide", "/places", "/itineraries", "/gallery", "/transport", "/privacy", "/accessibility", "/legal-notes", "/gdpr-notice", "/terms-and-conditions", "/music", "/cinema-photography", "/poetry-atlas"];
 const it = { "/accessibility": "/accessibilita", "/legal-notes": "/note-legali", "/gdpr-notice": "/informativa-gdpr", "/terms-and-conditions": "/termini-e-condizioni", "/music": "/musica", "/cinema-photography": "/cinema-fotografia", "/poetry-atlas": "/atlante-poesia" };
+const VIEWS = [[1280, 900, "desktop"], [390, 844, "mobile"]];
+const jobs = [];
+for (const [vw, vh, vn] of VIEWS) for (const lang of ["it", "en", "de", "sl"]) for (const p of pages) jobs.push({ vw, vh, vn, lang, path: lang === "it" ? (it[p] || p) : p });
 const b = await puppeteer.launch({ executablePath: process.env.CHROME || "/usr/bin/google-chrome", args: ["--no-sandbox"] });
 let fail = 0;
-for (const lang of ["it", "en", "de", "sl"]) for (const p of pages) {
-  const path = lang === "it" ? (it[p] || p) : p;
-  let v = [];
+async function run(j) {
+  let v = [], extra = [];
   for (let tent = 0; tent < 3; tent++) {
-    const pg = await b.newPage(); await pg.setViewport({ width: 1280, height: 900 });
+    const pg = await b.newPage(); await pg.setViewport({ width: j.vw, height: j.vh });
     try {
-      await pg.goto(`${BASE}/${lang}${path}`, { waitUntil: "networkidle2", timeout: 60000 });
+      await pg.goto(`${BASE}/${j.lang}${j.path}`, { waitUntil: "networkidle2", timeout: 60000 });
       await new Promise((r) => setTimeout(r, 1500));
+      // scorre la pagina per completare le animazioni di comparsa (evita falsi contrasti a opacita parziale)
+      await pg.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); } scrollTo(0, 0); });
+      await new Promise((r) => setTimeout(r, 1200));
       await pg.evaluate(axeSrc);
-      const res = await pg.evaluate(() => axe.run(document, { runOnly: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"] }));
+      const res = await pg.evaluate(() => axe.run(document, { runOnly: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"] }));
       v = res.violations.filter((x) => x.impact === "serious" || x.impact === "critical");
+      extra = await pg.evaluate((lang) => {
+        const o = [];
+        if ((document.documentElement.lang || "").slice(0, 2) !== lang) o.push("lang-documento");
+        if (document.documentElement.scrollWidth - innerWidth > 1) o.push("scorrimento-orizzontale");
+        return o;
+      }, j.lang);
+      // focus visibile: il primo elemento raggiungibile con Tab deve avere un contorno o un'ombra
+      await pg.keyboard.press("Tab");
+      const fv = await pg.evaluate(() => { const e = document.activeElement; if (!e || e === document.body) return false; const c = getComputedStyle(e); return (c.outlineStyle !== "none" && parseFloat(c.outlineWidth) >= 2) || c.boxShadow !== "none"; });
+      if (!fv) extra.push("focus-non-visibile");
       await pg.close();
-      if (!v.length) break;
-    } catch (e) { v = []; await pg.close().catch(() => {}); if (tent === 2) throw e; continue; }
+      if (!v.length && !extra.length) break;
+    } catch (e) { v = []; extra = []; await pg.close().catch(() => {}); if (tent === 2) throw e; continue; }
   }
-  console.log(v.length ? "FAIL" : "OK  ", `/${lang}${path}`, v.map((x) => `${x.id}(${x.nodes.length})`).join(" "));
-  for (const x of v) for (const n of x.nodes.slice(0, 3)) console.log("     ", x.id, n.target.join(" "), n.html.slice(0, 140));
-  fail += v.length;
+  const bad = v.length + extra.length;
+  const out = [`${bad ? "FAIL" : "OK  "} ${j.vn} /${j.lang}${j.path} ${v.map((x) => `${x.id}(${x.nodes.length})`).join(" ")} ${extra.join(" ")}`];
+  for (const x of v) for (const n of x.nodes.slice(0, 3)) out.push(`      ${x.id} ${n.target.join(" ")} ${n.html.slice(0, 140)}`);
+  console.log(out.join("\n"));
+  fail += bad;
 }
-await b.close(); process.exit(fail ? 1 : 0);
+const q = [...jobs];
+await Promise.all(Array.from({ length: CONC }, async () => { while (q.length) await run(q.shift()); }));
+await b.close();
+console.log(fail ? `\n${fail} problemi di accessibilità` : "\nAccessibilità: nessun problema serio o critico");
+process.exit(fail ? 1 : 0);

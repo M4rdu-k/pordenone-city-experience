@@ -609,3 +609,9 @@ test("etichette: stile iniettato globalmente via __LBL_JS", () => {
   assert.match(w, /const __LBL_JS = /);
   assert.match(w, /__HLK_JS \+ "<\/script><script>" \+ __LBL_JS/);
 });
+
+test("accessibilita: tabella tariffe scorrevole focalizzabile, numeri decorativi a contrasto sufficiente", () => {
+  assert.ok(w.includes('tw.tabIndex = 0; tw.setAttribute(\\"role\\", \\"region\\")'));
+  assert.ok(w.includes('.pce-park .tw:focus-visible{outline:3px solid #8f6612'));
+  assert.ok(w.includes('p[class*="6rem"][aria-hidden="true"]{color:#a8761a!important}'));
+});

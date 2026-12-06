@@ -687,8 +687,8 @@ test('Meteo e Informazioni: pagina 4 lingue, menu, sitemap, iframe sicuro e a11y
   assert.match(w, /"\/it\/meteo-informazioni": \["it", "meteo"\]/);
   assert.match(w, /"\/en\/weather-information": \["en", "meteo"\]/);
   assert.ok(w.includes('["meteo-informazioni", "weather-information"]'));
-  assert.equal((w.match(/"gallery", ?"guide", ?"transport", ?"meteo-informazioni"/g) || []).length, 3);
-  for (const l of ["Meteo e Informazioni", "Weather and Information", "Wetter und Informationen", "Vreme in informacije"]) assert.ok(w.includes(l), l);
+  assert.equal((w.match(/"locali-storici", ?"meteo-informazioni", ?"giunta"/g) || []).length, 3);
+  for (const l of ["Meteo e notizie", "Weather and news", "Wetter und Nachrichten", "Vreme in novice"]) assert.ok(w.includes(l), l);
   assert.match(w, /<iframe src="\$\{__MT_URL\}" title="\$\{E\(T\.wI\)\}" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox">/);
   assert.ok(w.includes('const __MT_URL = "https://pordenone-meteo-tgafqg.freebuff.site/"'));
   assert.ok(w.includes("e.origin!==O||e.source!==f.contentWindow"));

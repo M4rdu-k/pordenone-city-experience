@@ -729,3 +729,8 @@ test('FVG Live: animazioni meteo, 3 notizie ANSA (API same-origin) e 5 eventi co
   assert.ok(w.includes('/^https:\\/\\/www\\.ansa\\.it\\//'));
   for (const t of ['Tre notizie dal Friuli Venezia Giulia', 'Three news stories from Friuli Venezia Giulia', 'Drei Nachrichten aus Friaul-Julisch Venetien', 'Tri novice iz Furlanije - Julijske krajine', 'Cinque eventi in arrivo', 'Five upcoming events', 'Fünf bevorstehende Veranstaltungen', 'Pet prihajajočih prireditev']) assert.ok(w.includes(t), t);
 });
+
+test('Scheda Comune: link LinkedIn ufficiale della pagina aziendale', () => {
+  assert.ok(w.includes('https://it.linkedin.com/company/comunedipordenone'));
+  assert.ok(!w.includes('comune.pordenone.it/it/comune/comunicazione/social/linkedin'));
+});

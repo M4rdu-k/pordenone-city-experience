@@ -591,8 +591,8 @@ test("home: blocchi infografici collegati e footer bilanciato", () => {
   assert.match(w, /__ACB_JS \+ "<\/script><script>" \+ __HLK_JS/);
   assert.match(w, /footer nav\[class\*="col-span-3"\] ul\{columns:2/);
   assert.match(w, /\.pce-ov:focus-visible\{outline:3px solid #8f6612/);
-  assert.match(w, /prefers-reduced-motion:reduce\)\{\.pce-has-ov\{transition:none/);
-  for (const t of ["'events','map','discover','itineraries'", "'guide'+(cats[i]", "discover#industry", "origins-title"]) assert.ok(w.includes(t), t);
+  assert.match(w, /prefers-reduced-motion:reduce\)\{\.pce-has-ov,\.pce-go,\.pce-go:after\{transition:none/);
+  for (const t of ["'events','map','discover','itineraries'", "B+'transport'", "discover#industry", "origins-title"]) assert.ok(w.includes(t), t);
 });
 
 test("home: 'Oggi a Pordenone' (eventi di oggi/in corso) prima degli eventi in evidenza", () => {
@@ -623,4 +623,11 @@ test("pagina eventi: blocco 'nuovi eventi dal web' subito dopo l'intestazione", 
 
 test("eventi dal web: entita HTML decodificate nei testi", () => {
   assert.ok(w.includes('function dec(t) { if (typeof t !== \\"string\\"'));
+});
+
+test('home: card City Guide collegate alle sezioni pertinenti con indicatore visibile', () => {
+  assert.match(w, /var tg=\[B\+'guide#cat-ristorante',B\+'guide#cat-alloggio',B\+'transport',B\+'guide'\]/);
+  assert.match(w, /classList\.add\('pce-go'\)/);
+  assert.match(w, /\.pce-go:after\{content:"→"/);
+  assert.match(w, /\.pce-go,\.pce-go:after\{transition:none/);
 });

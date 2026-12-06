@@ -706,3 +706,8 @@ test('FVG: inno del Friuli con player YouTube a caricamento al clic (nocookie, a
   assert.match(w, /<button type="button" class="fv-anb" aria-label=/);
   assert.ok(!/<iframe[^>]*youtube[^>]*>/.test(w.split("const __FVGAN_JS")[0].split("fv-an-h")[1] || ""));
 });
+
+test('FVG: galleria, didascalia del Lago di Cornino', () => {
+  assert.ok(w.includes("Lago di Cornino (Forgaria nel Friuli, UD)"));
+  assert.ok(!w.includes("Lago turchese a forma di cuore visto dall'alto"));
+});

@@ -716,3 +716,8 @@ test('FVG: galleria, didascalie Lago di Barcis e Lago di Cavazzo', () => {
   for (const t of ['"Lago di Barcis"', '"Lago di Cavazzo"', '"Lake Barcis"', '"Cavazzo-See"', '"Jezero Barcis"']) assert.ok(w.includes(t), t);
   assert.ok(!w.includes("Lago artificiale con diga"));
 });
+
+test('FVG: galleria, didascalie Lago di Sauris e Lago di Doberdò', () => {
+  for (const t of ['"Lago di Sauris"', '"Lago di Doberdò"', '"Sauris-See"', '"Doberdò-See"', '"Doberdobsko jezero"']) assert.ok(w.includes(t), t);
+  assert.ok(!w.includes("Specchio d'acqua alpino") && !w.includes("Lago carsico"));
+});

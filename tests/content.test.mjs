@@ -691,7 +691,7 @@ test('Meteo e Informazioni: pagina 4 lingue, menu, sitemap, iframe sicuro e a11y
   for (const l of ["Meteo e notizie", "Weather and news", "Wetter und Nachrichten", "Vreme in novice"]) assert.ok(w.includes(l), l);
   assert.ok(!w.includes('<iframe src="${__MT_URL}"'));
   assert.ok(!w.includes('__MTW_JS'));
-  assert.ok(w.includes('${__fvgLive(loc, T, ev, { t: T.wT, p: T.wP })}'));
+  assert.ok(w.includes('<section class="fl-dk"><div class="container-page">${__fvgLive(loc, T, ev, { t: T.wT, p: T.wP })}'));
   assert.ok(w.includes('src="/letterati/pn-stemma.webp"'));
   assert.match(w, /"pn-stemma": "UklGR/);
   assert.match(w, /rt\[1\] !== "meteo"/);

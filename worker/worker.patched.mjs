@@ -139507,12 +139507,12 @@ function __ocSection(loc, T) {
 const __NW_FEEDS = {
   pn: [["PordenoneOggi", "https://www.pordenoneoggi.it/feed/"]],
   ud: [["UdineToday", "https://www.udinetoday.it/rss"], ["Il Friuli", "https://www.ilfriuli.it/feed/"]],
-  go: [["GoriziaNews", "https://www.gorizianews.it/feed"]],
+  go: [["GoriziaNews", "https://goriziaoggi.news/feed/"]],
   ts: [["TriestePrima", "https://www.triesteprima.it/rss"]],
 };
 const __NW_ANSA = "https://www.ansa.it/friuliveneziagiulia/notizie/friuliveneziagiulia_rss.xml";
 const __NW_KW = { pn: /pordenon|sacile|cordenons|aviano|spilimbergo|maniago|san vito al t|azzano|casarsa|porcia|fiume veneto/i, ud: /udin|cividale|tolmezzo|gemona|codroipo|cervignano|palmanova|lignano|carnia|tarvisio|latisana|friuli centrale/i, go: /gorizia|monfalcone|grado\b|isontin|cormons|gradisca|staranzano|ronchi/i, ts: /trieste|triestin|muggia|duino|sistiana|opicina/i };
-const __NW_OK = /^https:\/\/([a-z0-9-]+\.)?(ansa\.it|ilfriuli\.it|udinetoday\.it|triesteprima\.it|gorizianews\.it|pordenoneoggi\.it)\//;
+const __NW_OK = /^https:\/\/([a-z0-9-]+\.)?(ansa\.it|ilfriuli\.it|udinetoday\.it|triesteprima\.it|gorizianews\.it|goriziaoggi\.news|pordenoneoggi\.it)\//;
 async function __nwFeed(url, src) {
   try {
     const r = await fetch(url, { headers: { "user-agent": "Mozilla/5.0 PordenoneCityExperience", accept: "application/rss+xml,text/xml" }, redirect: "follow", cf: { cacheTtl: 900, cacheEverything: true } });
@@ -140189,7 +140189,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796279859";
+const __BUILD_ID = "1796279870";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

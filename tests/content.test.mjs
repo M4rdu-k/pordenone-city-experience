@@ -684,3 +684,16 @@ test('FVG Live: altezza completa (breakpoint) e auto-ridimensionamento via postM
   assert.ok(w.includes("e.origin!==O||e.source!==f.contentWindow"));
   assert.ok(w.includes("h>=400&&h<=8000"));
 });
+
+test('Meteo e Informazioni: pagina 4 lingue, menu, sitemap, iframe sicuro e a11y', () => {
+  assert.match(w, /"\/it\/meteo-informazioni": \["it", "meteo"\]/);
+  assert.match(w, /"\/en\/weather-information": \["en", "meteo"\]/);
+  assert.ok(w.includes('["meteo-informazioni", "weather-information"]'));
+  assert.equal((w.match(/"gallery", ?"guide", ?"transport", ?"meteo-informazioni"/g) || []).length, 3);
+  for (const l of ["Meteo e Informazioni", "Weather and Information", "Wetter und Informationen", "Vreme in informacije"]) assert.ok(w.includes(l), l);
+  assert.match(w, /<iframe src="\$\{__MT_URL\}" title="\$\{E\(T\.wI\)\}" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox">/);
+  assert.ok(w.includes('const __MT_URL = "https://pordenone-meteo-tgafqg.freebuff.site/"'));
+  assert.ok(w.includes("e.origin!==O||e.source!==f.contentWindow"));
+  assert.match(w, /rt\[1\] !== "meteo"/);
+  assert.match(w, /\.mt-c a\{display:inline-flex;align-items:center;min-height:44px/);
+});

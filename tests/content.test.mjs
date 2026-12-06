@@ -719,3 +719,13 @@ test('FVG: galleria, didascalie Lago di Sauris e Lago di Doberdò', () => {
   for (const t of ['"Lago di Sauris"', '"Lago di Doberdò"', '"Sauris-See"', '"Doberdò-See"', '"Doberdobsko jezero"']) assert.ok(w.includes(t), t);
   assert.ok(!w.includes("Specchio d'acqua alpino") && !w.includes("Lago carsico"));
 });
+
+test('FVG Live: animazioni meteo, 3 notizie ANSA (API same-origin) e 5 eventi con fonte e link sicuri', () => {
+  assert.ok(w.includes('"/api/fvg-news"') && w.includes('ansa.it/friuliveneziagiulia/notizie/friuliveneziagiulia_rss.xml'));
+  assert.ok(w.includes('.slice(0, 3)'));
+  assert.match(w, /@keyframes fl-fall/);
+  assert.match(w, /prefers-reduced-motion:reduce\)\{\.fl-k-clear/);
+  assert.ok(w.includes('rel="noopener noreferrer">${E(e.t)}'));
+  assert.ok(w.includes('/^https:\\/\\/www\\.ansa\\.it\\//'));
+  for (const t of ['Tre notizie dal Friuli Venezia Giulia', 'Three news stories from Friuli Venezia Giulia', 'Drei Nachrichten aus Friaul-Julisch Venetien', 'Tri novice iz Furlanije - Julijske krajine', 'Cinque eventi in arrivo', 'Five upcoming events', 'Fünf bevorstehende Veranstaltungen', 'Pet prihajajočih prireditev']) assert.ok(w.includes(t), t);
+});

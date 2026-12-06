@@ -670,7 +670,7 @@ test('FVG: galleria scorrevole nel patrimonio UNESCO (CC 4.0, a11y, 4 lingue)', 
 });
 
 test('FVG Live nativo: niente iframe, niente viabilità, 4 lingue, dati Open-Meteo, a11y', () => {
-  assert.match(w, /<ul class="fv-facts">\$\{facts\}<\/ul>\$\{__fvgLive\(loc, T\)\}/);
+  assert.match(w, /<ul class="fv-facts">\$\{facts\}<\/ul>\$\{__fvgLive\(loc, T, ev\)\}/);
   assert.ok(!w.includes('friuli-venezia-giulia-live-t61xd4'));
   assert.ok(!w.includes('__FVGLV_JS'));
   assert.ok(w.includes('<script>${__FVGL_JS}</script>'));

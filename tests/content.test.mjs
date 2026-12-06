@@ -668,3 +668,11 @@ test('FVG: galleria scorrevole nel patrimonio UNESCO (CC 4.0, a11y, 4 lingue)', 
   assert.match(w, /\.fv-galb button\{width:44px;height:44px/);
   assert.match(w, /scroll-snap-type:x mandatory/);
 });
+
+test('FVG: FVG Live incorporato sotto i contatori (iframe sicuro, a11y, 4 lingue)', () => {
+  assert.match(w, /<ul class="fv-facts">\$\{facts\}<\/ul><section class="fv-live"/);
+  assert.match(w, /<iframe src="https:\/\/friuli-venezia-giulia-live-t61xd4\.freebuff\.site\/" title="\$\{E\(T\.lvI\)\}" loading="lazy" referrerpolicy="no-referrer" sandbox="/);
+  assert.equal((w.match(/ lvN: "/g) || []).length, 4);
+  assert.ok(w.includes('dati dimostrativi, non in tempo reale'));
+  assert.ok(!/<iframe[^>]*friuli-venezia-giulia-live[^>]*sandbox="[^"]*allow-top-navigation/.test(w));
+});

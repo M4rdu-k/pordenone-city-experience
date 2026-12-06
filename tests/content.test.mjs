@@ -631,3 +631,14 @@ test('home: card City Guide collegate alle sezioni pertinenti con indicatore vis
   assert.match(w, /\.pce-go:after\{content:"→"/);
   assert.match(w, /\.pce-go,\.pce-go:after\{transition:none/);
 });
+
+test('FVG: bandiera con immagine, testi storici e box "Lo sapevate" in 4 lingue', () => {
+  assert.match(w, /class="fv-flag" src="\/letterati\/fvg-bandiera\.webp"/);
+  assert.match(w, /"fvg-bandiera": "UklGR/);
+  assert.equal((w.match(/ flagQ: "/g) || []).length, 4);
+  assert.equal((w.match(/ flagAlt: "/g) || []).length, 4);
+  assert.ok(w.includes('settimo vessillo più antico d’Europa'));
+  assert.ok(w.includes('seventh oldest banner in Europe'));
+  assert.ok(w.includes('siebtälteste Banner Europas'));
+  assert.ok(w.includes('sedmi najstarejši prapor v Evropi'));
+});

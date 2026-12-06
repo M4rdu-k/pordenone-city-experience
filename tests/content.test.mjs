@@ -697,3 +697,12 @@ test('Meteo e Informazioni: pagina 4 lingue, menu, sitemap, iframe sicuro e a11y
   assert.match(w, /rt\[1\] !== "meteo"/);
   assert.match(w, /\.mt-c a\{display:inline-flex;align-items:center;min-height:44px/);
 });
+
+test('FVG: inno del Friuli con player YouTube a caricamento al clic (nocookie, a11y, 4 lingue)', () => {
+  assert.ok(w.includes('data-id="25Khs8ajEKY"'));
+  assert.ok(w.includes("https://www.youtube-nocookie.com/embed/'+w.getAttribute('data-id')"));
+  assert.match(w, /<script>\$\{__FVGAN_JS\}<\/script>/);
+  assert.equal((w.match(/ anT: "/g) || []).length, 4);
+  assert.match(w, /<button type="button" class="fv-anb" aria-label=/);
+  assert.ok(!/<iframe[^>]*youtube[^>]*>/.test(w.split("const __FVGAN_JS")[0].split("fv-an-h")[1] || ""));
+});

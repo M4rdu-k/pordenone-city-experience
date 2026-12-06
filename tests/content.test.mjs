@@ -722,14 +722,19 @@ test('FVG: galleria, didascalie Lago di Sauris e Lago di Doberdò', () => {
   assert.ok(!w.includes("Specchio d'acqua alpino") && !w.includes("Lago carsico"));
 });
 
-test('FVG Live: animazioni meteo, 3 notizie ANSA (API same-origin) e 5 eventi con fonte e link sicuri', () => {
+test('FVG Live: icone meteo giorno/notte, 5 notizie e 5 eventi per provincia, fonti e link sicuri', () => {
   assert.ok(w.includes('"/api/fvg-news"') && w.includes('ansa.it/friuliveneziagiulia/notizie/friuliveneziagiulia_rss.xml'));
-  assert.ok(w.includes('.slice(0, 3)'));
+  assert.ok(w.includes('out[pv] = list.slice(0, 5)'));
+  for (const k of ['night:', 'partn:', 'hail:', 'snow:', 'rain:']) assert.ok(w.includes(k), k);
+  assert.ok(w.includes('c===96||c===99'));
+  assert.ok(w.includes('current=is_day,'));
   assert.match(w, /@keyframes fl-fall/);
   assert.match(w, /prefers-reduced-motion:reduce\)\{\.fl-k-clear/);
+  assert.ok(w.includes('function __fvgProv(p)'));
+  assert.ok(w.includes('class="fl-ls fl-evl" data-p="${pv}"'));
   assert.ok(w.includes('rel="noopener noreferrer">${E(e.t)}'));
-  assert.ok(w.includes('/^https:\\/\\/www\\.ansa\\.it\\//'));
-  for (const t of ['Tre notizie dal Friuli Venezia Giulia', 'Three news stories from Friuli Venezia Giulia', 'Drei Nachrichten aus Friaul-Julisch Venetien', 'Tri novice iz Furlanije - Julijske krajine', 'Cinque eventi in arrivo', 'Five upcoming events', 'Fünf bevorstehende Veranstaltungen', 'Pet prihajajočih prireditev']) assert.ok(w.includes(t), t);
+  assert.ok(w.includes('__NW_OK = /^https:'));
+  for (const t of ['Cinque notizie', 'Five news stories', 'Fünf Nachrichten', 'Pet novic', 'Cinque eventi in arrivo', 'Five upcoming events', 'Fünf bevorstehende Veranstaltungen', 'Pet prihajajočih prireditev', 'Grandine', 'Hail', 'Hagel', 'Toča']) assert.ok(w.includes(t), t);
 });
 
 test('Scheda Comune: link LinkedIn ufficiale della pagina aziendale', () => {

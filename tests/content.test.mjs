@@ -425,10 +425,17 @@ test("Famiglia Benedetti: link Storia di Pordenone (PDF) tra le fonti", () => {
   assert.ok(w.includes('name: "Storia di Pordenone di Andrea Benedetti (PDF)", url: "https://archive.org/details/261455/page/n5/mode/1up"'));
 });
 
-test("Mappa: scheda Patrimonio UNESCO FVG con 5 siti, coordinate e link ufficiali", () => {
+test("Mappa: niente scheda UNESCO, solo un link alla pagina del Friuli Venezia Giulia", () => {
   assert.ok(w.includes("const __UNESCO_JS = ") && w.includes('__WEBCAM_JS + "</script><script>" + __UNESCO_JS'));
-  for (const k of ["whc.unesco.org/en/list/1363/", "whc.unesco.org/en/list/825/", "whc.unesco.org/en/list/1318/", "whc.unesco.org/en/list/1237/", "whc.unesco.org/en/list/1533/", "46.021742", "45.768333", "46.094167", "45.906111"])
-    assert.ok(w.includes(k), k);
+  assert.ok(w.includes('pce-fvg-link') && w.includes('"scopri-il-friuli-venezia-giulia"') && w.includes('"discover-friuli-venezia-giulia"'));
+  assert.ok(!w.includes('pce-unesco-wrap') && !w.includes("whc.unesco.org/en/list/1363/"));
+});
+
+test("Home: inno del Friuli accanto al video del drone (click per caricare, nocookie, 4 lingue)", () => {
+  assert.ok(w.includes("AID='25Khs8ajEKY'"));
+  assert.ok(w.includes("pce-vid-r") && w.includes("pce-an-b"));
+  assert.ok(w.includes("youtube-nocookie.com/embed/'+AID+'?autoplay=1"));
+    for (const t of ["inno del Friuli", "The anthem of Friuli", "Die Hymne des Friaul", "Himna Furlanije"]) assert.ok(w.includes(t), t);
 });
 
 test("Muoversi > Autobus: link agli orari PDF del servizio urbano di Pordenone", () => {

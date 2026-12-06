@@ -711,3 +711,8 @@ test('FVG: galleria, didascalia del Lago di Cornino', () => {
   assert.ok(w.includes("Lago di Cornino (Forgaria nel Friuli, UD)"));
   assert.ok(!w.includes("Lago turchese a forma di cuore visto dall'alto"));
 });
+
+test('FVG: galleria, didascalie Lago di Barcis e Lago di Cavazzo', () => {
+  for (const t of ['"Lago di Barcis"', '"Lago di Cavazzo"', '"Lake Barcis"', '"Cavazzo-See"', '"Jezero Barcis"']) assert.ok(w.includes(t), t);
+  assert.ok(!w.includes("Lago artificiale con diga"));
+});

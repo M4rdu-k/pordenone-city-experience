@@ -689,9 +689,11 @@ test('Meteo e Informazioni: pagina 4 lingue, menu, sitemap, iframe sicuro e a11y
   assert.ok(w.includes('["meteo-informazioni", "weather-information"]'));
   assert.equal((w.match(/"locali-storici", ?"meteo-informazioni", ?"giunta"/g) || []).length, 3);
   for (const l of ["Meteo e notizie", "Weather and news", "Wetter und Nachrichten", "Vreme in novice"]) assert.ok(w.includes(l), l);
-  assert.match(w, /<iframe src="\$\{__MT_URL\}" title="\$\{E\(T\.wI\)\}" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox">/);
-  assert.ok(w.includes('const __MT_URL = "https://pordenone-meteo-tgafqg.freebuff.site/"'));
-  assert.ok(w.includes("e.origin!==O||e.source!==f.contentWindow"));
+  assert.ok(!w.includes('<iframe src="${__MT_URL}"'));
+  assert.ok(!w.includes('__MTW_JS'));
+  assert.ok(w.includes('${__fvgLive(loc, T, ev, { t: T.wT, p: T.wP })}'));
+  assert.ok(w.includes('src="/letterati/pn-stemma.webp"'));
+  assert.match(w, /"pn-stemma": "UklGR/);
   assert.match(w, /rt\[1\] !== "meteo"/);
   assert.match(w, /\.mt-c a\{display:inline-flex;align-items:center;min-height:44px/);
 });

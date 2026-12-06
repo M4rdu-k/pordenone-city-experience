@@ -676,3 +676,11 @@ test('FVG: FVG Live incorporato sotto i contatori (iframe sicuro, a11y, 4 lingue
   assert.ok(w.includes('dati dimostrativi, non in tempo reale'));
   assert.ok(!/<iframe[^>]*friuli-venezia-giulia-live[^>]*sandbox="[^"]*allow-top-navigation/.test(w));
 });
+
+test('FVG Live: altezza completa (breakpoint) e auto-ridimensionamento via postMessage con origine verificata', () => {
+  assert.match(w, /\.fv-live iframe\{display:block;width:100%;height:2560px;/);
+  assert.match(w, /@media\(max-width:370px\)\{\.fv-live iframe\{height:2780px\}\}/);
+  assert.match(w, /<script>\$\{__FVGLV_JS\}<\/script>/);
+  assert.ok(w.includes("e.origin!==O||e.source!==f.contentWindow"));
+  assert.ok(w.includes("h>=400&&h<=8000"));
+});

@@ -669,20 +669,18 @@ test('FVG: galleria scorrevole nel patrimonio UNESCO (CC 4.0, a11y, 4 lingue)', 
   assert.match(w, /scroll-snap-type:x mandatory/);
 });
 
-test('FVG: FVG Live incorporato sotto i contatori (iframe sicuro, a11y, 4 lingue)', () => {
-  assert.match(w, /<ul class="fv-facts">\$\{facts\}<\/ul><section class="fv-live"/);
-  assert.match(w, /<iframe src="https:\/\/friuli-venezia-giulia-live-t61xd4\.freebuff\.site\/" title="\$\{E\(T\.lvI\)\}" loading="lazy" referrerpolicy="no-referrer" sandbox="/);
-  assert.equal((w.match(/ lvN: "/g) || []).length, 4);
-  assert.ok(w.includes('dati dimostrativi, non in tempo reale'));
-  assert.ok(!/<iframe[^>]*friuli-venezia-giulia-live[^>]*sandbox="[^"]*allow-top-navigation/.test(w));
-});
-
-test('FVG Live: altezza completa (breakpoint) e auto-ridimensionamento via postMessage con origine verificata', () => {
-  assert.match(w, /\.fv-live iframe\{display:block;width:100%;height:2560px;/);
-  assert.match(w, /@media\(max-width:370px\)\{\.fv-live iframe\{height:2780px\}\}/);
-  assert.match(w, /<script>\$\{__FVGLV_JS\}<\/script>/);
-  assert.ok(w.includes("e.origin!==O||e.source!==f.contentWindow"));
-  assert.ok(w.includes("h>=400&&h<=8000"));
+test('FVG Live nativo: niente iframe, niente viabilità, 4 lingue, dati Open-Meteo, a11y', () => {
+  assert.match(w, /<ul class="fv-facts">\$\{facts\}<\/ul>\$\{__fvgLive\(loc, T\)\}/);
+  assert.ok(!w.includes('friuli-venezia-giulia-live-t61xd4'));
+  assert.ok(!w.includes('__FVGLV_JS'));
+  assert.ok(w.includes('<script>${__FVGL_JS}</script>'));
+  assert.ok(w.includes('https://api.open-meteo.com/v1/forecast'));
+  assert.ok(w.includes('https://air-quality-api.open-meteo.com/v1/air-quality'));
+  for (const t of ["FVG Live: meteo e qualità dell'aria", "FVG Live: weather and air quality", "FVG Live: Wetter und Luftqualität", "FVG Live: vreme in kakovost zraka"]) assert.ok(w.includes(t), t);
+  assert.match(w, /aria-pressed/);
+  assert.match(w, /\.fl-c\{[^}]*min-height:44px/);
+  assert.match(w, /\.fl-h:focus-visible/);
+  assert.ok(!/viabilit|traffic/i.test(w.slice(w.indexOf('const __FVGL_TXT'), w.indexOf('function __fvgPageHtml'))));
 });
 
 test('Meteo e Informazioni: pagina 4 lingue, menu, sitemap, iframe sicuro e a11y', () => {

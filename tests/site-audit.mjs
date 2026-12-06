@@ -20,11 +20,21 @@ for (const block of xml.split("<url>").slice(1)) {
   for (const a of alts) if (!set.has(a[2])) bad(`${loc}: alternativa ${a[1]} non in sitemap (${a[2]})`);
 }
 // ogni URL risponde 200, con lang coerente, titolo e un solo h1
-const pool = 8; let i = 0;
+const pool = 3; let i = 0;
+// i render a freddo (query unica) possono dare 5xx transitori: fino a 4 tentativi con attesa crescente
+async function get(u) {
+  let r;
+  for (let t = 0; t < 4; t++) {
+    r = await fetch(u + "?audit=" + Date.now() + t);
+    if (r.status < 500) return r;
+    await new Promise((ok) => setTimeout(ok, 1500 * (t + 1)));
+  }
+  return r;
+}
 await Promise.all(Array.from({ length: pool }, async () => {
   while (i < locs.length) {
     const u = locs[i++];
-    const r = await fetch(u + "?audit=" + Date.now());
+    const r = await get(u);
     if (r.status !== 200) { bad(`${r.status} ${u}`); continue; }
     const h = await r.text();
     const lang = u.replace(BASE, "").split("/")[1];

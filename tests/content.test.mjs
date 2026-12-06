@@ -642,3 +642,12 @@ test('FVG: bandiera con immagine, testi storici e box "Lo sapevate" in 4 lingue'
   assert.ok(w.includes('siebtälteste Banner Europas'));
   assert.ok(w.includes('sedmi najstarejši prapor v Evropi'));
 });
+
+test('FVG: calcari oolitici con foto e PDF consultabili in 4 lingue', () => {
+  assert.match(w, /class="fv-ooid" src="\/letterati\/fvg-oolitici\.webp"/);
+  assert.match(w, /"fvg-oolitici": "UklGR/);
+  assert.equal((w.match(/ ooD: \[\[/g) || []).length, 4);
+  assert.ok(w.includes('Note_illustrative_Carta_geologica_FVG.pdf'));
+  assert.ok(w.includes('/allegati/Geofvg.pdf'));
+  assert.match(w, /<a href="\$\{d\[1\]\}" target="_blank" rel="noopener noreferrer">/);
+});

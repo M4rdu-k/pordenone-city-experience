@@ -662,7 +662,7 @@ test('FVG: mappa 3D delle province in Identità e paesaggio, 4 lingue', () => {
 test('FVG: galleria scorrevole nel patrimonio UNESCO (CC 4.0, a11y, 4 lingue)', () => {
   assert.match(w, /\$\{__fvgGal\(loc\)\}<\/div><\/section>/);
   assert.match(w, /<script>\$\{__FVGAL_JS\}<\/script>/);
-  assert.equal((w.match(/"fvg-gal-[a-y]": "UklGR/g) || []).length, 25);
+  assert.equal((w.match(/"fvg-gal-[a-z-]+": "UklGR/g) || []).length, 29);
   for (const t of ["Immagini dal Friuli Venezia Giulia · CC 4.0", "Images from Friuli Venezia Giulia · CC 4.0", "Bilder aus Friaul-Julisch Venetien · CC 4.0", "Podobe iz Furlanije - Julijske krajine · CC 4.0"]) assert.ok(w.includes(t), t);
   assert.match(w, /aria-roledescription="carousel"/);
   assert.match(w, /\.fv-galb button\{width:44px;height:44px/);

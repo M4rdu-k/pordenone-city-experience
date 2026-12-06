@@ -651,3 +651,10 @@ test('FVG: calcari oolitici con foto e PDF consultabili in 4 lingue', () => {
   assert.ok(w.includes('/allegati/Geofvg.pdf'));
   assert.match(w, /<a href="\$\{d\[1\]\}" target="_blank" rel="noopener noreferrer">/);
 });
+
+test('FVG: mappa 3D delle province in Identità e paesaggio, 4 lingue', () => {
+  assert.match(w, /<figure class="fv-map"><img src="\/letterati\/fvg-province\.webp"/);
+  assert.match(w, /"fvg-province": "UklGR/);
+  assert.equal((w.match(/ mapCap: "/g) || []).length, 4);
+  assert.equal((w.match(/ mapTxt: "/g) || []).length, 4);
+});

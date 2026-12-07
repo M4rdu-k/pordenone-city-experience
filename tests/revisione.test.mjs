@@ -76,6 +76,13 @@ test("JS idratazione: ripristina il manifest dopo React", () => {
   assert.equal(added.length, 1); assert.equal(added[0].href, "/manifest.webmanifest");
 });
 
+test("JS revisione: parte solo a idratazione finita (evita errore React #418)", () => {
+  const js = literal("__REV_JS");
+  assert.match(js, /__reactFiber/);
+  assert.match(js, /readyState==='complete'/);
+  assert.doesNotMatch(js, /\)\(\);\nnew MutationObserver\(sync\)/, "decorate() non deve partire subito");
+});
+
 test("JS: menu con role=dialog, aria-modal, focus trap e inert", () => {
   const js = literal("__REV_JS");
   assert.match(js, /setAttribute\('role','dialog'\)/);

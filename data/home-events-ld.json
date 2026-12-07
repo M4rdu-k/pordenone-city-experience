@@ -1,0 +1,522 @@
+{
+ "it": [
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/it#event-inaugurazione-2027",
+   "name": "Inaugurazione di Pordenone Capitale italiana della Cultura 2027",
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-22",
+   "description": "Avvio ufficiale dell'anno da Capitale. Oltre 50 progetti e più di 30 mostre in programma.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Pordenone",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/it#event-inaugurazione-2027",
+   "inLanguage": "it"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/it#event-miro",
+   "name": "Joan Miró. La poesia degli oggetti e della materia",
+   "startDate": "2027-01-22",
+   "endDate": "2027-05-30",
+   "description": "In collaborazione con la Fundació Joan Miró di Barcellona: dipinti, sculture, grafiche, libri d'artista, fotografie e video.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Galleria Harry Bertoia — Palazzo Spelladi",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/it#event-miro",
+   "inLanguage": "it"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/it#event-simpson",
+   "name": "Mostra dedicata ai Simpson",
+   "startDate": "2027-05-22",
+   "endDate": "2027-10-03",
+   "description": "La serie animata e la sua satira della società contemporanea.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Palazzo del Fumetto",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/it#event-simpson",
+   "inLanguage": "it"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/it#event-pordenonelegge",
+   "name": "Pordenonelegge — Festa del Libro con gli Autori",
+   "startDate": "2027-09-15",
+   "endDate": "2027-09-19",
+   "description": "Il grande festival letterario della città.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Centro città e sedi diffuse",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/it#event-pordenonelegge",
+   "inLanguage": "it",
+   "sameAs": "https://www.pordenonelegge.it/"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/it#event-cinema-muto",
+   "name": "Le Giornate del Cinema Muto",
+   "startDate": "2027-10-02",
+   "endDate": "2027-10-09",
+   "description": "Festival internazionale del cinema muto.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Pordenone",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/it#event-cinema-muto",
+   "inLanguage": "it",
+   "sameAs": "https://www.giornatedelcinemamuto.it/"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/it#event-giro",
+   "name": "Giro d'Italia — partenza della penultima tappa",
+   "startDate": "2027-05-29",
+   "endDate": "2027-05-29",
+   "description": "La penultima tappa parte da Pordenone.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Pordenone",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/it#event-giro",
+   "inLanguage": "it"
+  }
+ ],
+ "en": [
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/en#event-inaugurazione-2027",
+   "name": "Inaugurazione di Pordenone Capitale italiana della Cultura 2027",
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-22",
+   "description": "Official start of the Capital year. More than 50 projects and over 30 exhibitions planned.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Pordenone",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/en#event-inaugurazione-2027",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/en#event-miro",
+   "name": "Joan Miró. La poesia degli oggetti e della materia",
+   "startDate": "2027-01-22",
+   "endDate": "2027-05-30",
+   "description": "With the Fundació Joan Miró, Barcelona: paintings, sculptures, prints, artist's books, photographs and video.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Galleria Harry Bertoia — Palazzo Spelladi",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/en#event-miro",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/en#event-simpson",
+   "name": "Mostra dedicata ai Simpson",
+   "startDate": "2027-05-22",
+   "endDate": "2027-10-03",
+   "description": "The animated series and its satire of contemporary society.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Palazzo del Fumetto",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/en#event-simpson",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/en#event-pordenonelegge",
+   "name": "Pordenonelegge — Festa del Libro con gli Autori",
+   "startDate": "2027-09-15",
+   "endDate": "2027-09-19",
+   "description": "The city's major literary festival.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "City centre and various venues",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/en#event-pordenonelegge",
+   "inLanguage": "en",
+   "sameAs": "https://www.pordenonelegge.it/"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/en#event-cinema-muto",
+   "name": "Le Giornate del Cinema Muto",
+   "startDate": "2027-10-02",
+   "endDate": "2027-10-09",
+   "description": "International silent film festival.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Pordenone",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/en#event-cinema-muto",
+   "inLanguage": "en",
+   "sameAs": "https://www.giornatedelcinemamuto.it/"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/en#event-giro",
+   "name": "Giro d'Italia — partenza della penultima tappa",
+   "startDate": "2027-05-29",
+   "endDate": "2027-05-29",
+   "description": "The penultimate stage starts in Pordenone.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Pordenone",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/en#event-giro",
+   "inLanguage": "en"
+  }
+ ],
+ "de": [
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/de#event-inaugurazione-2027",
+   "name": "Inaugurazione di Pordenone Capitale italiana della Cultura 2027",
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-22",
+   "description": "Offizieller Start des Kulturhauptstadtjahres. Mehr als 50 Projekte und über 30 Ausstellungen geplant.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Pordenone",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/de#event-inaugurazione-2027",
+   "inLanguage": "de"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/de#event-miro",
+   "name": "Joan Miró. La poesia degli oggetti e della materia",
+   "startDate": "2027-01-22",
+   "endDate": "2027-05-30",
+   "description": "Mit der Fundació Joan Miró, Barcelona: Gemälde, Skulpturen, Druckgrafiken, Künstlerbücher, Fotografien und Video.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Galleria Harry Bertoia — Palazzo Spelladi",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/de#event-miro",
+   "inLanguage": "de"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/de#event-simpson",
+   "name": "Mostra dedicata ai Simpson",
+   "startDate": "2027-05-22",
+   "endDate": "2027-10-03",
+   "description": "Die Zeichentrickserie und ihre Satire auf die heutige Gesellschaft.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Palazzo del Fumetto",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/de#event-simpson",
+   "inLanguage": "de"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/de#event-pordenonelegge",
+   "name": "Pordenonelegge — Festa del Libro con gli Autori",
+   "startDate": "2027-09-15",
+   "endDate": "2027-09-19",
+   "description": "Das große Literaturfestival der Stadt.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Stadtzentrum und verschiedene Orte",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/de#event-pordenonelegge",
+   "inLanguage": "de",
+   "sameAs": "https://www.pordenonelegge.it/"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/de#event-cinema-muto",
+   "name": "Le Giornate del Cinema Muto",
+   "startDate": "2027-10-02",
+   "endDate": "2027-10-09",
+   "description": "Internationales Stummfilmfestival.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Pordenone",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/de#event-cinema-muto",
+   "inLanguage": "de",
+   "sameAs": "https://www.giornatedelcinemamuto.it/"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/de#event-giro",
+   "name": "Giro d'Italia — partenza della penultima tappa",
+   "startDate": "2027-05-29",
+   "endDate": "2027-05-29",
+   "description": "Die vorletzte Etappe startet in Pordenone.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Pordenone",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/de#event-giro",
+   "inLanguage": "de"
+  }
+ ],
+ "sl": [
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/sl#event-inaugurazione-2027",
+   "name": "Inaugurazione di Pordenone Capitale italiana della Cultura 2027",
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-22",
+   "description": "Uradni začetek leta prestolnice kulture. Načrtovanih je več kot 50 projektov in več kot 30 razstav.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Pordenone",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/sl#event-inaugurazione-2027",
+   "inLanguage": "sl"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/sl#event-miro",
+   "name": "Joan Miró. La poesia degli oggetti e della materia",
+   "startDate": "2027-01-22",
+   "endDate": "2027-05-30",
+   "description": "S Fundació Joan Miró iz Barcelone: slike, skulpture, grafike, umetniške knjige, fotografije in video.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Galleria Harry Bertoia — Palazzo Spelladi",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/sl#event-miro",
+   "inLanguage": "sl"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/sl#event-simpson",
+   "name": "Mostra dedicata ai Simpson",
+   "startDate": "2027-05-22",
+   "endDate": "2027-10-03",
+   "description": "Animirana serija in njena satira sodobne družbe.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Palazzo del Fumetto",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/sl#event-simpson",
+   "inLanguage": "sl"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/sl#event-pordenonelegge",
+   "name": "Pordenonelegge — Festa del Libro con gli Autori",
+   "startDate": "2027-09-15",
+   "endDate": "2027-09-19",
+   "description": "Veliki literarni festival mesta.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Središče mesta in razpršene lokacije",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/sl#event-pordenonelegge",
+   "inLanguage": "sl",
+   "sameAs": "https://www.pordenonelegge.it/"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/sl#event-cinema-muto",
+   "name": "Le Giornate del Cinema Muto",
+   "startDate": "2027-10-02",
+   "endDate": "2027-10-09",
+   "description": "Mednarodni festival nemega filma.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Pordenone",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/sl#event-cinema-muto",
+   "inLanguage": "sl",
+   "sameAs": "https://www.giornatedelcinemamuto.it/"
+  },
+  {
+   "@type": "Event",
+   "@id": "https://pordenonecityexperience.com/sl#event-giro",
+   "name": "Giro d'Italia — partenza della penultima tappa",
+   "startDate": "2027-05-29",
+   "endDate": "2027-05-29",
+   "description": "Predzadnja etapa se začne v Pordenonu.",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Pordenone",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pordenone",
+     "addressCountry": "IT"
+    }
+   },
+   "url": "https://pordenonecityexperience.com/sl#event-giro",
+   "inLanguage": "sl"
+  }
+ ]
+}

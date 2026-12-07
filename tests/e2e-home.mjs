@@ -1,0 +1,86 @@
+// E2E della home (4 lingue): skip link, menu accessibile, cifre lining, manifest, JSON-LD Event, hero, contatori, mobile.
+// Richiede: npm i --no-save puppeteer-core
+// Uso: CHROME=/usr/bin/google-chrome node tests/e2e-home.mjs   (SITE=https://... per un altro host)
+import puppeteer from "puppeteer-core";
+
+const BASE = process.env.SITE || "https://pordenonecityexperience.com";
+const LANGS = ["it", "en", "de", "sl"];
+const b = await puppeteer.launch({ executablePath: process.env.CHROME || "/usr/bin/google-chrome", args: ["--no-sandbox"] });
+let fail = 0;
+const check = (ok, msg) => { if (!ok) fail++; console.log(`${ok ? "OK  " : "FAIL"} ${msg}`); };
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function open(lang, w = 1280, h = 900) {
+  const pg = await b.newPage();
+  await pg.setViewport({ width: w, height: h });
+  await pg.goto(`${BASE}/${lang}`, { waitUntil: "networkidle2", timeout: 90000 });
+  await wait(2500);
+  return pg;
+}
+
+for (const lang of LANGS) {
+  const pg = await open(lang);
+  const tag = `/${lang}`;
+
+  // skip link: primo Tab, poi Invio porta a #main
+  await pg.keyboard.press("Tab");
+  const skip = await pg.evaluate(() => { const a = document.activeElement; return { href: a.getAttribute("href"), visible: a.getBoundingClientRect().top >= 0 }; });
+  check(skip.href === "#main" && skip.visible, `${tag} skip link raggiungibile con Tab e visibile`);
+
+  // cifre lining sui titoli e nelle date
+  const lnum = await pg.evaluate(() => getComputedStyle(document.querySelector("h2")).fontFeatureSettings);
+  check(/lnum/.test(lnum), `${tag} cifre lining attive (${lnum})`);
+
+  // manifest + icone
+  const man = await pg.evaluate(async () => {
+    const l = document.querySelector('link[rel="manifest"]'); if (!l) return null;
+    const r = await fetch(l.href); const j = await r.json();
+    const ic = await Promise.all(j.icons.map(async (i) => (await fetch(i.src)).status));
+    return { status: r.status, name: j.name, icons: ic };
+  });
+  check(man && man.status === 200 && man.icons.every((s) => s === 200), `${tag} manifest e icone servite`);
+
+  // JSON-LD
+  const ld = await pg.evaluate(() => [...document.querySelectorAll('script[type="application/ld+json"]')].flatMap((s) => JSON.parse(s.textContent)["@graph"] || []).filter((n) => n["@type"] === "Event").length);
+  check(ld === 6, `${tag} JSON-LD con 6 Event (trovati ${ld})`);
+
+  // hero
+  const hero = await pg.evaluate(() => { const i = document.querySelector("img[fetchpriority=high]"); return i && { srcset: i.getAttribute("srcset"), sizes: i.getAttribute("sizes") }; });
+  check(hero && /1280w/.test(hero.srcset) && hero.sizes === "min(100vw, 1280px)", `${tag} hero con srcset 960/1280/1920`);
+
+  // contatori: valore finale per screen reader
+  const cnt = await pg.evaluate(() => [...document.querySelectorAll('[data-gsap="count"]')].every((n) => n.getAttribute("aria-hidden") === "true" && n.nextElementSibling?.textContent === n.getAttribute("data-value")));
+  check(cnt, `${tag} contatori con valore finale accessibile`);
+
+  // menu: dialog, trap, Esc
+  await pg.click('header button[aria-controls="mobile-menu"]');
+  await wait(1200);
+  const menu = await pg.evaluate(() => { const m = document.getElementById("mobile-menu"); return m && { role: m.getAttribute("role"), modal: m.getAttribute("aria-modal"), label: m.getAttribute("aria-label"), main: document.querySelector("main").inert }; });
+  check(menu && menu.role === "dialog" && menu.modal === "true" && menu.label && menu.main, `${tag} menu: role=dialog, aria-modal, etichetta, main inert`);
+  let leaked = 0;
+  for (let i = 0; i < 30; i++) {
+    await pg.keyboard.press("Tab");
+    if (!(await pg.evaluate(() => { const m = document.getElementById("mobile-menu"); const t = document.querySelector('header button[aria-controls="mobile-menu"]'); return !!m && (m.contains(document.activeElement) || document.activeElement === t); }))) leaked++;
+  }
+  check(leaked === 0, `${tag} focus trap: nessuna fuga dal menu in 30 Tab`);
+  await pg.keyboard.press("Escape");
+  await wait(800);
+  const closed = await pg.evaluate(() => ({ open: !!document.getElementById("mobile-menu"), inert: document.querySelector("main").inert, focus: document.activeElement.getAttribute("aria-controls") }));
+  check(!closed.open && !closed.inert && closed.focus === "mobile-menu", `${tag} Esc chiude il menu e restituisce il focus al pulsante`);
+  await pg.close();
+}
+
+// mobile 390: niente scorrimento orizzontale, etichetta statistiche corretta (it)
+{
+  const pg = await open("it", 390, 844);
+  await pg.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); } });
+  await wait(1500);
+  const r = await pg.evaluate(() => ({ over: document.documentElement.scrollWidth - innerWidth, labels: [...document.querySelectorAll('section[aria-label$="in numeri"] .label')].map((l) => l.textContent.trim()) }));
+  check(r.over <= 1, `/it mobile: nessuno scorrimento orizzontale (${r.over}px)`);
+  check(r.labels[1] === "Luoghi in mappa", `/it statistiche: etichetta "${r.labels[1]}"`);
+  await pg.close();
+}
+
+await b.close();
+console.log(fail ? `\n${fail} controlli falliti` : "\nE2E home: tutti i controlli superati");
+process.exit(fail ? 1 : 0);

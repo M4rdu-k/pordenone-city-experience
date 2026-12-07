@@ -3,9 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test tests/worker.test.mjs tests/content.test.mjs tests/widget.test.mjs",
+    "test": "node --test tests/worker.test.mjs tests/content.test.mjs tests/widget.test.mjs tests/revisione.test.mjs",
     "audit": "node tests/site-audit.mjs",
-    "a11y": "node tests/a11y.mjs"
+    "a11y": "node tests/a11y.mjs",
+    "e2e": "node tests/e2e-home.mjs"
   },
   "devDependencies": { "axe-core": "^4.10.0", "puppeteer-core": "^26.0.0" }
 }

@@ -1,0 +1,125 @@
+// Test unitari della revisione 2026-12-07 (CSS, JS, manifest, JSON-LD, testi). Nessuna rete, nessuna dipendenza.
+// Uso: node --test tests/revisione.test.mjs
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const worker = readFileSync(join(root, "worker/worker.patched.mjs"), "utf8");
+
+/** Legge il letterale (stringa o oggetto JSON) assegnato a `const NAME = ...;` nel Worker. */
+function literal(name) {
+  const key = `const ${name} = `;
+  const at = worker.indexOf(key);
+  assert.ok(at >= 0, `${name} mancante nel Worker`);
+  const start = at + key.length;
+  if (worker[start] === '"') {
+    let i = start + 1;
+    while (worker[i] !== '"') i += worker[i] === "\\" ? 2 : 1;
+    return JSON.parse(worker.slice(start, i + 1));
+  }
+  const open = worker[start], close = open === "{" ? "}" : "]";
+  let depth = 0, inStr = false;
+  for (let i = start; i < worker.length; i++) {
+    const c = worker[i];
+    if (inStr) { if (c === "\\") i++; else if (c === '"') inStr = false; continue; }
+    if (c === '"') inStr = true;
+    else if (c === open) depth++;
+    else if (c === close && --depth === 0) return JSON.parse(worker.slice(start, i + 1));
+  }
+  throw new Error(`${name}: letterale non chiuso`);
+}
+
+const lum = (hex) => {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+};
+const contrast = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
+
+test("CSS: colori con contrasto WCAG AA (>= 4.5:1) su avorio e bianco", () => {
+  const css = literal("__REV_CSS");
+  const gold = /--color-gold-deep:(#[0-9a-f]{6})/i.exec(css)?.[1];
+  const slate = /--color-slate:(#[0-9a-f]{6})/i.exec(css)?.[1];
+  assert.ok(gold && slate, "variabili colore mancanti");
+  for (const bg of ["#f4f1ea", "#ffffff"]) {
+    assert.ok(contrast(gold, bg) >= 4.5, `oro scuro ${gold} su ${bg}: ${contrast(gold, bg).toFixed(2)}`);
+    assert.ok(contrast(slate, bg) >= 4.5, `ardesia ${slate} su ${bg}: ${contrast(slate, bg).toFixed(2)}`);
+  }
+});
+
+test("CSS: cifre lining, maschera titoli senza tagli, area di tocco 44px", () => {
+  const css = literal("__REV_CSS");
+  assert.match(css, /font-feature-settings:"lnum" 1/);
+  assert.match(css, /\[data-gsap="split"\] span:has\(>\.gsap-word\)\{padding-block:\.14em!important/);
+  assert.match(css, /article\.card summary\{[^}]*min-height:2\.75rem/);
+});
+
+test("JS: compila, niente backtick né ${} (sta dentro una stringa del Worker), idempotente", () => {
+  const js = literal("__REV_JS");
+  assert.doesNotThrow(() => new Function(js));
+  assert.ok(!js.includes("`") && !js.includes("${"));
+  assert.match(js, /window\.__rev/);
+  for (const lang of ["it", "en", "de", "sl"]) assert.match(js, new RegExp(`${lang}:'`), `testi ${lang} mancanti`);
+});
+
+test("JS: menu con role=dialog, aria-modal, focus trap e inert", () => {
+  const js = literal("__REV_JS");
+  assert.match(js, /setAttribute\('role','dialog'\)/);
+  assert.match(js, /setAttribute\('aria-modal','true'\)/);
+  assert.match(js, /e\.key!=='Tab'/);
+  assert.match(js, /\.inert=open/);
+});
+
+test("Manifest: campi richiesti, icone raggiungibili e PNG validi", () => {
+  const m = literal("__REV_MANIFEST");
+  const icons = literal("__REV_ICONS");
+  for (const k of ["name", "short_name", "start_url", "scope", "display", "theme_color", "background_color", "icons"]) assert.ok(m[k], k);
+  assert.equal(m.display, "standalone");
+  assert.ok(m.icons.some((i) => i.sizes === "192x192") && m.icons.some((i) => i.sizes === "512x512"));
+  assert.ok(m.icons.some((i) => i.purpose === "maskable"));
+  for (const i of m.icons) {
+    assert.ok(icons[i.src], `icona ${i.src} non servita`);
+    const bytes = Buffer.from(icons[i.src], "base64");
+    assert.deepEqual([...bytes.subarray(0, 4)], [0x89, 0x50, 0x4e, 0x47], `${i.src} non è un PNG`);
+    assert.equal(bytes.readUInt32BE(16), parseInt(i.sizes, 10), `${i.src}: larghezza diversa da ${i.sizes}`);
+  }
+  assert.match(worker, /rel=\\"manifest\\" href=\\"\/manifest\.webmanifest\\"|rel="manifest" href="\/manifest\.webmanifest"/);
+});
+
+test("JSON-LD Event: 6 eventi x 4 lingue, date ISO coerenti, coincide con data/home-events-ld.json", () => {
+  const ev = literal("__REV_EV");
+  const file = JSON.parse(readFileSync(join(root, "data/home-events-ld.json"), "utf8"));
+  assert.deepEqual(ev, file);
+  for (const lang of ["it", "en", "de", "sl"]) {
+    assert.equal(ev[lang].length, 6, lang);
+    for (const e of ev[lang]) {
+      assert.equal(e["@type"], "Event");
+      assert.match(e.startDate, /^\d{4}-\d{2}-\d{2}$/);
+      assert.ok(e.endDate >= e.startDate, e.name);
+      assert.ok(e.name && e.description && e.location?.name && e.url.includes(`/${lang}#event-`), e.name);
+      assert.ok(!Number.isNaN(Date.parse(e.startDate)));
+    }
+  }
+});
+
+test("Testi: itinerari non più segnaposto in it/en/de/sl", () => {
+  assert.ok(!worker.includes("Gli itinerari saranno costruiti"));
+  assert.ok(!worker.includes("Itineraries will be built"));
+  assert.ok(!worker.includes("Die Routen werden auf Grundlage"));
+  assert.ok(!worker.includes("Poti bodo zgrajene"));
+  assert.ok(worker.includes("Tre percorsi culturali"));
+  assert.ok(worker.includes("Three cultural routes"));
+  assert.ok(worker.includes("Drei Kulturrouten"));
+  assert.ok(worker.includes("Tri kulturne poti"));
+});
+
+test("Hero: srcset 960/1280/1920 e sizes limitato a 1280px", () => {
+  assert.match(worker, /\+ "px-"\)|"\/" \+ w \+ "px-"/);
+  assert.match(worker, /min\(100vw, 1280px\)/);
+});
+
+test("Cache di bordo: BUILD_ID presente e numerico", () => {
+  assert.match(worker, /const __BUILD_ID = "\d{10}";/);
+});

@@ -11,7 +11,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Test prima del rilascio
-        run: node --test tests/worker.test.mjs tests/content.test.mjs tests/widget.test.mjs
+        run: node --test tests/worker.test.mjs tests/content.test.mjs tests/widget.test.mjs tests/revisione.test.mjs
       - name: Deploy su Cloudflare
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -31,3 +31,7 @@ jobs:
           name: a11y-report
           path: a11y-report.txt
           if-no-files-found: ignore
+      - name: E2E home (skip link, menu accessibile, cifre, manifest, JSON-LD, mobile)
+        run: |
+          npm install --no-save --ignore-scripts puppeteer-core
+          CHROME=$(which google-chrome) node tests/e2e-home.mjs

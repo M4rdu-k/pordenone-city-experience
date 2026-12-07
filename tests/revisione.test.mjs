@@ -64,20 +64,16 @@ test("JS: compila, niente backtick né ${} (sta dentro una stringa del Worker), 
   for (const lang of ["it", "en", "de", "sl"]) assert.match(js, new RegExp(`${lang}:'`), `testi ${lang} mancanti`);
 });
 
-test("JS idratazione: ripristina manifest e srcset hero dopo React", () => {
+test("JS idratazione: ripristina il manifest dopo React", () => {
   const js = literal("__REV_JS2");
   assert.doesNotThrow(() => new Function(js));
   assert.ok(!js.includes("`") && !js.includes("${"));
   assert.match(js, /link\[rel="manifest"\]/);
-  assert.match(js, /min\(100vw, 1280px\)/);
   assert.match(js, /MutationObserver/);
-  // simulazione: DOM finto dopo idratazione
-  const attrs = { src: "/x/1920px-A.JPG", sizes: "100vw" }; const added = [];
-  const img = { getAttribute: (k) => attrs[k] ?? null, setAttribute: (k, v) => { attrs[k] = v; } };
-  const doc = { querySelector: (q) => (q.startsWith("img") ? img : null), createElement: () => ({}), head: { appendChild: (n) => added.push(n) }, addEventListener() {}, documentElement: {} };
+  const added = [];
+  const doc = { querySelector: () => null, createElement: () => ({}), head: { appendChild: (n) => added.push(n) }, addEventListener() {}, documentElement: {} };
   new Function("document", "window", "MutationObserver", "setTimeout", "clearTimeout", js)(doc, { addEventListener() {} }, class { observe() {} disconnect() {} }, () => 0, () => {});
   assert.equal(added.length, 1); assert.equal(added[0].href, "/manifest.webmanifest");
-  assert.equal(attrs.sizes, "min(100vw, 1280px)"); assert.match(attrs.srcset, /960px-A\.JPG 960w, .*1280px-A\.JPG 1280w, .*1920px-A\.JPG 1920w/);
 });
 
 test("JS: menu con role=dialog, aria-modal, focus trap e inert", () => {
@@ -132,8 +128,16 @@ test("Testi: itinerari non più segnaposto in it/en/de/sl", () => {
 });
 
 test("Hero: srcset 960/1280/1920 e sizes limitato a 1280px", () => {
-  assert.match(worker, /\+ "px-"\)|"\/" \+ w \+ "px-"/);
-  assert.match(worker, /min\(100vw, 1280px\)/);
+  // generato dal componente React (server e client coerenti): niente rewrite HTMLRewriter, che causava l'errore #418
+  assert.equal((worker.match(/\/1920px-", "\/1280px-"/g) || []).length, 3);
+  assert.equal((worker.match(/e && c2 === "100vw" \? "min\(100vw, 1280px\)" : c2/g) || []).length, 3);
+  assert.ok(!worker.includes('.on("img[fetchpriority=high]"'), "rewrite server dell'hero reintrodotto: rompe l'idratazione");
+});
+
+test("Pulsante Accessibilita': in basso a destra, non copre i CTA a sinistra", () => {
+  assert.match(worker, /#a11y-fab\{position:fixed;right:max\(\.75rem/);
+  assert.match(worker, /#a11y-p\{position:fixed;right:max\(\.75rem/);
+  assert.ok(!/#a11y-fab\{position:fixed;left/.test(worker));
 });
 
 test("Cache di bordo: BUILD_ID presente e numerico", () => {

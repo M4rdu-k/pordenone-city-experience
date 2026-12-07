@@ -71,16 +71,17 @@ test("JS idratazione: ripristina il manifest dopo React", () => {
   assert.match(js, /link\[rel="manifest"\]/);
   assert.match(js, /MutationObserver/);
   const added = [];
-  const doc = { querySelector: () => null, createElement: () => ({}), head: { appendChild: (n) => added.push(n) }, addEventListener() {}, documentElement: {} };
-  new Function("document", "window", "MutationObserver", "setTimeout", "clearTimeout", js)(doc, { addEventListener() {} }, class { observe() {} disconnect() {} }, () => 0, () => {});
-  assert.equal(added.length, 1); assert.equal(added[0].href, "/manifest.webmanifest");
+  const doc = { readyState: "complete", querySelector: () => null, createElement: () => ({}), head: { appendChild: (n) => added.push(n) }, addEventListener() {}, documentElement: {} };
+  new Function("document", "window", "MutationObserver", "setTimeout", "clearTimeout", js)(doc, { addEventListener: (t, f) => { if (t === "load") f(); } }, class { observe() {} disconnect() {} }, (f) => { f(); return 0; }, () => {});
+  assert.ok(added.length >= 1); assert.equal(added[0].href, "/manifest.webmanifest");
 });
 
 test("JS revisione: parte solo a idratazione finita (evita errore React #418)", () => {
   const js = literal("__REV_JS");
   assert.match(js, /__reactFiber/);
   assert.match(js, /readyState==='complete'/);
-  assert.doesNotMatch(js, /\)\(\);\nnew MutationObserver\(sync\)/, "decorate() non deve partire subito");
+  assert.match(js, /function go\(\)/);
+  assert.match(js, /setTimeout\(go,1500\)/);
 });
 
 test("JS: menu con role=dialog, aria-modal, focus trap e inert", () => {

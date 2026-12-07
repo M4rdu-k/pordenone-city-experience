@@ -137738,7 +137738,7 @@ function __orPageHtml(loc, css) {
 
 // ==== Sitemap completa (pagine Next.js + pagine standalone), con hreflang ====
 const __SM_BASE = "https://pordenonecityexperience.com";
-const __SM_LASTMOD = "2026-12-02";
+const __SM_LASTMOD = "2026-12-07";
 const __SM_CORE = ["", "discover", "map", "events", "culture", "itineraries", "gallery", "guide", "transport", "places", "toffolo", "teatro-verdi", "palazzo-del-fumetto", "galleria-bertoia", "about"];
 // [slug it, slug en/de/sl]
 const __SM_PAGES = [["atlante-poesia", "poetry-atlas"], ["scrittori", "writers"], ["artisti", "artists"], ["locali-storici", "historic-venues"], ["giunta", "city-council"], ["fiere", "trade-fair"], ["ospitalita", "hospitality"], ["musica", "music"], ["radio", "radio"], ["cinema-fotografia", "cinema-photography"], ["ricerca-scienza", "research-science"], ["canale-youtube", "youtube-channel"], ["musei-mostre", "museums-exhibitions"], ["origini-della-citta", "city-origins"], ["scopri-il-friuli-venezia-giulia", "discover-friuli-venezia-giulia"], ["meteo-informazioni", "weather-information"], ["autorita-di-pordenone", "pordenone-authorities"], ["luoghi-di-interesse", "places-of-interest"], ["privacy", "privacy"], ["accessibilita", "accessibility"], ["note-legali", "legal-notes"], ["informativa-gdpr", "gdpr-notice"], ["termini-e-condizioni", "terms-and-conditions"]];

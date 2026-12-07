@@ -126,13 +126,13 @@ test("JSON-LD Event: 6 eventi x 4 lingue, date ISO coerenti, coincide con data/h
 
 test("Testi: itinerari non più segnaposto in it/en/de/sl", () => {
   assert.ok(!worker.includes("Gli itinerari saranno costruiti"));
-  assert.ok(!worker.includes("Itineraries will be built"));
   assert.ok(!worker.includes("Die Routen werden auf Grundlage"));
   assert.ok(!worker.includes("Poti bodo zgrajene"));
-  assert.ok(worker.includes("Tre percorsi culturali"));
-  assert.ok(worker.includes("Three cultural routes"));
-  assert.ok(worker.includes("Drei Kulturrouten"));
-  assert.ok(worker.includes("Tri kulturne poti"));
+  assert.ok(!worker.includes("Itineraries will be built"));
+  assert.ok(worker.includes("Diciassette percorsi"));
+  assert.ok(worker.includes("Seventeen routes"));
+  assert.ok(worker.includes("Siebzehn Routen"));
+  assert.ok(worker.includes("Sedemnajst poti"));
 });
 
 test("Hero: srcset 960/1280/1920 e sizes limitato a 1280px", () => {

@@ -1,6 +1,6 @@
 // Controllo del sito pubblicato (solo lettura). Uso: node tests/live-smoke.mjs
 const BASE = process.env.SITE || "https://pordenonecityexperience.com";
-const ok = ["/it", "/en", "/it/gallery", "/it/ricerca-scienza", "/it/scrittori", "/robots.txt"];
+const ok = ["/it", "/en", "/it/gallery", "/it/ricerca-scienza", "/it/scrittori", "/robots.txt", "/llms.txt", "/sitemap.xml"];
 let fail = 0;
 for (const p of ok) {
   const r = await fetch(BASE + p, { redirect: "follow" });

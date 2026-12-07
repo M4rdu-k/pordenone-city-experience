@@ -38,3 +38,15 @@ test("le impostazioni di deploy sono JSON valido", () => {
   const s = JSON.parse(readFileSync(join(root, "worker", "settings.json"), "utf8"));
   assert.ok(Array.isArray(s.bindings));
 });
+
+test("serve /llms.txt con titolo, lingue e link alla sitemap", () => {
+  assert.match(src, /pathname === "\/llms\.txt"\) return __llmsResponse/);
+  const m = src.match(/function __llmsResponse\(request\) \{\s*return new Response\(request\.method === "HEAD" \? null : ("(?:[^"\\]|\\.)*")/);
+  assert.ok(m, "funzione __llmsResponse non trovata");
+  const txt = JSON.parse(m[1]);
+  assert.match(txt, /^# Pordenone City Experience/);
+  assert.match(txt, /\/sitemap\.xml/);
+  for (const l of ["/it", "/en", "/de", "/sl"]) assert.ok(txt.includes(l), `lingua mancante: ${l}`);
+  const urls = [...txt.matchAll(/\]\((https:\/\/pordenonecityexperience\.com\/it\/[a-z-]+)\)/g)];
+  assert.ok(urls.length >= 20, "attesi almeno 20 link a sezioni");
+});

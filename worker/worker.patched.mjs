@@ -137758,6 +137758,9 @@ function __smXml(d) {
 function __sitemapResponse(request) {
   return new Response(request.method === "HEAD" ? null : __smXml(), { headers: { "content-type": "application/xml; charset=utf-8", "cache-control": "public, max-age=600, s-maxage=600", "x-content-type-options": "nosniff" } });
 }
+function __llmsResponse(request) {
+  return new Response(request.method === "HEAD" ? null : "# Pordenone City Experience\n\n> Guida digitale indipendente a persone, luoghi, cultura ed eventi di Pordenone (solo Comune di Pordenone), con una programmazione speciale per il 2027. Non è un sito istituzionale.\n\n- Lingue: italiano (/it), inglese (/en), tedesco (/de), sloveno (/sl)\n- Immagini: licenza CC BY 4.0, crediti in /it/about\n- Mappa: dati OpenStreetMap\n- Sitemap: https://pordenonecityexperience.com/sitemap.xml\n\n## Sezioni\n\n- [Eventi](https://pordenonecityexperience.com/it/events): calendario degli eventi a Pordenone\n- [Origini](https://pordenonecityexperience.com/it/origini-della-citta): storia e origini della città\n- [Scopri](https://pordenonecityexperience.com/it/discover): luoghi e percorsi da scoprire\n- [Mappa](https://pordenonecityexperience.com/it/map): mappa interattiva con punti di interesse, filtri e indicazioni\n- [Cultura e Arti](https://pordenonecityexperience.com/it/culture): panoramica culturale\n- [Musei e mostre](https://pordenonecityexperience.com/it/musei-mostre): musei, gallerie e mostre\n- [Itinerari](https://pordenonecityexperience.com/it/itineraries): itinerari tematici\n- [Poeti](https://pordenonecityexperience.com/it/atlante-poesia): atlante della poesia\n- [Scrittori](https://pordenonecityexperience.com/it/scrittori): scrittori legati al territorio\n- [Artisti](https://pordenonecityexperience.com/it/artisti): artisti legati al territorio\n- [Cinema e Fotografia](https://pordenonecityexperience.com/it/cinema-fotografia): cinema e fotografia\n- [Musica](https://pordenonecityexperience.com/it/musica): musicisti e musica\n- [Radio](https://pordenonecityexperience.com/it/radio): radio\n- [Scienza](https://pordenonecityexperience.com/it/ricerca-scienza): ricerca e scienza\n- [Locali](https://pordenonecityexperience.com/it/locali-storici): locali storici\n- [Meteo e notizie](https://pordenonecityexperience.com/it/meteo-informazioni): meteo e informazioni\n- [Giunta](https://pordenonecityexperience.com/it/giunta): giunta e amministrazione\n- [Fiere](https://pordenonecityexperience.com/it/fiere): Pordenone Fiere\n- [Gallery](https://pordenonecityexperience.com/it/gallery): galleria fotografica\n- [Guida alla città](https://pordenonecityexperience.com/it/guide): guida pratica\n- [Mobilità e trasporti](https://pordenonecityexperience.com/it/transport): mobilità e trasporti\n- [Dove dormire](https://pordenonecityexperience.com/it/ospitalita): ospitalità\n- [Luoghi di interesse](https://pordenonecityexperience.com/it/luoghi-di-interesse): luoghi di interesse\n- [Il progetto](https://pordenonecityexperience.com/it/about): chi siamo, fonti e crediti\n\n## Note legali\n\n- [Privacy e cookie](https://pordenonecityexperience.com/it/privacy)\n- [Accessibilità](https://pordenonecityexperience.com/it/accessibilita)\n- [Note legali](https://pordenonecityexperience.com/it/note-legali)\n- [Termini e condizioni](https://pordenonecityexperience.com/it/termini-e-condizioni)\n", { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600, s-maxage=3600", "x-content-type-options": "nosniff" } });
+}
 // ==== fine sitemap ====
 
 // ==== Proxy immagini first-party (nessuna connessione del visitatore verso Wikimedia/YouTube per le immagini) ====
@@ -140234,7 +140237,7 @@ function __secHeaders(request, res) {
 }
 
 // ==== Cache di bordo delle pagine: evita di rieseguire il rendering a ogni visita (limite CPU del Worker) ====
-const __BUILD_ID = "1796279894";
+const __BUILD_ID = "1796279895";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();
@@ -140300,6 +140303,7 @@ var __worker_inner = {
     if (new URL(request.url).pathname === "/api/webcam/pordenone.jpg") return __webcamImage();
     if (new URL(request.url).pathname === "/api/arpa-aria") return __arpaAria();
     if (new URL(request.url).pathname === "/sitemap.xml") return __sitemapResponse(request);
+    if (new URL(request.url).pathname === "/llms.txt") return __llmsResponse(request);
     if (/^\/img\/(wc|yt)\//.test(new URL(request.url).pathname)) { const __ip = await __ipImage(request); if (__ip) return __ip; }
     if (request.method === "GET" && new URL(request.url).pathname === "/api/fvg-news") return __fvgNewsApi(request);
     if (new URL(request.url).pathname.startsWith("/api/censimento/")) { const __ocf = __ocFragment(request); if (__ocf) return __ocf; }

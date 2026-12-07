@@ -64,6 +64,22 @@ test("JS: compila, niente backtick né ${} (sta dentro una stringa del Worker), 
   for (const lang of ["it", "en", "de", "sl"]) assert.match(js, new RegExp(`${lang}:'`), `testi ${lang} mancanti`);
 });
 
+test("JS idratazione: ripristina manifest e srcset hero dopo React", () => {
+  const js = literal("__REV_JS2");
+  assert.doesNotThrow(() => new Function(js));
+  assert.ok(!js.includes("`") && !js.includes("${"));
+  assert.match(js, /link\[rel="manifest"\]/);
+  assert.match(js, /min\(100vw, 1280px\)/);
+  assert.match(js, /MutationObserver/);
+  // simulazione: DOM finto dopo idratazione
+  const attrs = { src: "/x/1920px-A.JPG", sizes: "100vw" }; const added = [];
+  const img = { getAttribute: (k) => attrs[k] ?? null, setAttribute: (k, v) => { attrs[k] = v; } };
+  const doc = { querySelector: (q) => (q.startsWith("img") ? img : null), createElement: () => ({}), head: { appendChild: (n) => added.push(n) }, addEventListener() {}, documentElement: {} };
+  new Function("document", "window", "MutationObserver", "setTimeout", "clearTimeout", js)(doc, { addEventListener() {} }, class { observe() {} disconnect() {} }, () => 0, () => {});
+  assert.equal(added.length, 1); assert.equal(added[0].href, "/manifest.webmanifest");
+  assert.equal(attrs.sizes, "min(100vw, 1280px)"); assert.match(attrs.srcset, /960px-A\.JPG 960w, .*1280px-A\.JPG 1280w, .*1920px-A\.JPG 1920w/);
+});
+
 test("JS: menu con role=dialog, aria-modal, focus trap e inert", () => {
   const js = literal("__REV_JS");
   assert.match(js, /setAttribute\('role','dialog'\)/);

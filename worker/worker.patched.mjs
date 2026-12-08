@@ -140189,7 +140189,7 @@ async function __plannerChunk(request, env) {
 function __chunkRename(response) {
   const ct = response.headers.get("content-type") || "";
   if (!response.body || !(ct.includes("text/html") || ct.includes("text/x-component"))) return response;
-  const FROM = "3qon-egcubcce.js", TO = "3qon-egcubcce-p13.js", KEEP = 40;
+  const FROM = "3qon-egcubcce.js", TO = __NAV_CHUNK_NEW.split("/").pop(), KEEP = 40;
   const PF = "1ewv4ska0707x.js", PT = "1ewv4ska0707x-p1.js";
   const rep = (x) => x.split(FROM).join(TO).split(PF).join(PT).split("23yk88nqaf3lv.js").join("23yk88nqaf3lv-c3.js").split("31hpjp8vdsb62.js").join("31hpjp8vdsb62-c3.js").split("338za-4bfe5xt.js").join("338za-4bfe5xt-c3.js");
   const dec = new TextDecoder(), enc = new TextEncoder(); let carry = "";

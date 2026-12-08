@@ -39,3 +39,10 @@ test("Worker: sorgente incorporato, rotta, menu n. 22, sitemap, voce Radio intat
   assert.match(w, /__SM_CORE = \["natura-parchi"/);
   assert.ok(!w.includes(`'/$1/almanacco"');`));
 });
+
+// regressione: l'HTML deve puntare allo stesso chunk menu che il worker serve
+{
+  const w = (await import("node:fs")).readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  const names = new Set(w.match(/3qon-egcubcce-p\d+\.js/g));
+  if (names.size !== 1) throw new Error("nome chunk menu incoerente: " + [...names].join(", "));
+}

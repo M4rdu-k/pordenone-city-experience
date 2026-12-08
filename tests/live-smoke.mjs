@@ -16,4 +16,9 @@ for (const k of ["strict-transport-security", "x-content-type-options"]) {
   const v = h.headers.get(k);
   console.log(v ? "OK  " : "WARN", "header", k, v ?? "assente");
 }
+// ogni script richiamato dalla home deve esistere (un 404 blocca menu e interazioni)
+for (const src of new Set((await h.text()).match(/\/_next\/static\/[^"'\\ ]+\.js/g))) {
+  const s = (await fetch(BASE + src)).status;
+  if (s !== 200) { console.log("FAIL", s, src); fail++; }
+}
 process.exit(fail ? 1 : 0);

@@ -93,6 +93,8 @@ test("senza lingua preferita il passaggio a /it è permanente, per i browser no"
 test("tasto accessibilità: verticale, con la scritta visibile", () => {
   const css = readFileSync(new URL("../tools/pce-skin.css", import.meta.url), "utf8");
   assert.ok(css.includes("html #a11y-fab{writing-mode:vertical-rl;text-orientation:upright"));
+  assert.ok(css.includes("width:1.5rem;min-width:1.5rem")); // 24px: minimo WCAG 2.5.8
+  assert.ok(css.includes("width:1.125rem!important"));
   assert.ok(!/#a11y-fab[^{]*\{[^}]*font-size:0/.test(css));
 });
 test("video: descrizione sempre presente e uploadDate con fuso orario", () => {

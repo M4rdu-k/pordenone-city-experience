@@ -52,8 +52,10 @@ html.a11y-hc main>header.on-dark::after,html.a11y-hc main>.atl-hero::after{displ
 html main>:is(header.on-dark,.atl-hero):has(+:is(.mm-sec,.yc-sec,.or-nf,.fl-dk,.pce-sat))::after{display:none}
 @media print{html main>header.on-dark::after,html main>.atl-hero::after{display:none}}
 /* tasto accessibilità: icona sopra, lettere in colonna; pannello al suo fianco */
-html #a11y-fab{writing-mode:vertical-rl;text-orientation:upright;text-transform:uppercase;font-size:.75rem;right:max(.4rem,env(safe-area-inset-right));padding:.85rem .5rem}
-html #a11y-p{right:calc(max(.4rem,env(safe-area-inset-right)) + 3.5rem);bottom:max(.75rem,env(safe-area-inset-bottom));width:min(22rem,calc(100vw - 4.75rem))}
+html #a11y-fab{writing-mode:vertical-rl;text-orientation:upright;text-transform:uppercase;font-size:.6875rem;right:env(safe-area-inset-right,0px);width:1.5rem;min-width:1.5rem;padding:.5rem 0;gap:.3rem;justify-content:center;border-width:1px;border-right-width:0;border-radius:.6rem 0 0 .6rem}
+html #a11y-fab svg{width:1.125rem!important;height:1.125rem!important}
+html #a11y-fab:focus-visible{outline-offset:-4px}
+html #a11y-p{right:calc(env(safe-area-inset-right,0px) + 2rem);bottom:max(.75rem,env(safe-area-inset-bottom));width:min(22rem,calc(100vw - 3rem))}
 html.ck-on body #a11y-p{bottom:calc(var(--ckh,6rem) + .75rem);max-height:calc(100svh - var(--ckh,6rem) - 1.5rem)}
 /* schermi da 320px: intestazione senza sforare a destra */
 @media (max-width:359px){
@@ -64,3 +66,5 @@ html.ck-on body #a11y-p{bottom:calc(var(--ckh,6rem) + .75rem);max-height:calc(10
 }
 /* elenco fiere: le parole composte lunghe vanno a capo */
 @media (max-width:359px){html section.on-dark li>*{min-width:0;overflow-wrap:anywhere}}
+/* indirizzi web scritti per esteso: vanno a capo invece di sforare */
+html main a[href^="http"]{overflow-wrap:anywhere}

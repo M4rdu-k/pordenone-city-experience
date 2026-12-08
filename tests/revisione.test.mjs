@@ -154,3 +154,6 @@ test("Pulsante Accessibilita': nell'intestazione dopo l'idratazione, pannello so
 test("Cache di bordo: BUILD_ID presente e numerico", () => {
   assert.match(worker, /const __BUILD_ID = "\d{10}";/);
 });
+test("deploy: se Cloudflare rifiuta il caricamento la pipeline fallisce", () => {
+  assert.ok(readFileSync(join(root, "tools/deploy.sh"), "utf8").includes('sys.exit(0 if d.get("success") else 1)'));
+});

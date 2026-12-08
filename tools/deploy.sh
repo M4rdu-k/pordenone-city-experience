@@ -13,5 +13,5 @@ META='{"main_module":"worker.patched.mjs","compatibility_date":"2026-11-01","com
 curl -sS -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
   -F "metadata=$META;type=application/json" \
   -F "worker.patched.mjs=@$TMP/worker.patched.mjs;type=application/javascript+module;filename=worker.patched.mjs" \
-  "$API/accounts/$ACC/workers/scripts/$NAME" | python3 -I -c 'import sys,json;d=json.load(sys.stdin);print("success:",d.get("success"),d.get("errors"));print("etag:",(d.get("result") or {}).get("etag"))'
+  "$API/accounts/$ACC/workers/scripts/$NAME" | python3 -I -c 'import sys,json;d=json.load(sys.stdin);print("success:",d.get("success"),d.get("errors"));print("etag:",(d.get("result") or {}).get("etag"));sys.exit(0 if d.get("success") else 1)'
 curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$API/accounts/$ACC/workers/scripts/$NAME/settings" | python3 -I -c 'import sys,json;d=json.load(sys.stdin)["result"];print("bindings:",[(b["name"],b["type"]) for b in d.get("bindings",[])])'

@@ -45,3 +45,6 @@ test("idratazione e nomi accessibili", () => {
   assert.ok(worker.includes('aria-label="${T.call} ${__atlEsc(phone)} – ${__atlEsc(name)}">'));
   assert.ok(!worker.includes('aria-roledescription="slide"'));
 });
+test("rifiniture: testo minimo, pausa della striscia, titoli eventi", () => {
+  for (const k of ['{font-size:.6875rem!important}', "b.className='pce-mq-b'", 'el(\\"h2\\", \\"\\", u.h)']) assert.ok(worker.includes(k), k);
+});

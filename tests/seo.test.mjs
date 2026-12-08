@@ -90,3 +90,7 @@ test("senza lingua preferita il passaggio a /it è permanente, per i browser no"
   assert.equal(run("/", "https://altro.test/it"), 307);
   assert.ok(worker.includes("return __permLang(request, await __edgeCached("));
 });
+test("tasto accessibilità: la veste non nasconde la scritta", () => {
+  const css = readFileSync(new URL("../tools/pce-skin.css", import.meta.url), "utf8");
+  assert.ok(!css.includes("#a11y-fab"));
+});

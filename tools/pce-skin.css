@@ -41,12 +41,10 @@ html .oc-list>li.oc-p{border-color:#8f6612}
 html .card,html .os-grid li,html .pce-ev article{transition:box-shadow .2s ease-out,border-color .2s ease-out}
 html .card:hover,html .os-grid li:hover,html .pce-ev article:hover{box-shadow:0 14px 30px -18px rgba(12,22,33,.45);border-color:rgba(143,102,18,.5)}
 
-/* telefono: avviso cookie compatto e pulsante accessibilità solo icona (il testo resta per gli screen reader) */
+/* telefono: avviso cookie compatto */
 @media (max-width:640px){
   html #ck-b{padding:.6rem .9rem;gap:.35rem .9rem;font-size:.8125rem;line-height:1.4}
   html #ck-b p{flex-basis:100%}
-  html #a11y-fab{width:3.25rem;height:3.25rem;padding:0;justify-content:center;font-size:0}
-  html #a11y-fab svg{width:2.25rem!important;height:2.25rem!important}
 }
 @media (prefers-reduced-motion:reduce){html .card,html .os-grid li,html .pce-ev article{transition:none}}
 @media (forced-colors:active){html main>header.on-dark::after,html main>.atl-hero::after,html .rule-gold.w-40,html .atl-h2::after{display:none}}

@@ -51,8 +51,8 @@ html .card:hover,html .os-grid li:hover,html .pce-ev article:hover{box-shadow:0 
 html.a11y-hc main>header.on-dark::after,html.a11y-hc main>.atl-hero::after{display:none}
 html main>:is(header.on-dark,.atl-hero):has(+:is(.mm-sec,.yc-sec,.or-nf,.fl-dk,.pce-sat))::after{display:none}
 @media print{html main>header.on-dark::after,html main>.atl-hero::after{display:none}}
-/* tasto accessibilità verticale sul bordo destro, pannello al suo fianco */
-html #a11y-fab{writing-mode:vertical-rl;right:max(.4rem,env(safe-area-inset-right));padding:.85rem .5rem}
+/* tasto accessibilità: icona sopra, lettere in colonna; pannello al suo fianco */
+html #a11y-fab{writing-mode:vertical-rl;text-orientation:upright;text-transform:uppercase;font-size:.75rem;right:max(.4rem,env(safe-area-inset-right));padding:.85rem .5rem}
 html #a11y-p{right:calc(max(.4rem,env(safe-area-inset-right)) + 3.5rem);bottom:max(.75rem,env(safe-area-inset-bottom));width:min(22rem,calc(100vw - 4.75rem))}
 html.ck-on body #a11y-p{bottom:calc(var(--ckh,6rem) + .75rem);max-height:calc(100svh - var(--ckh,6rem) - 1.5rem)}
 /* schermi da 320px: intestazione senza sforare a destra */
@@ -60,7 +60,7 @@ html.ck-on body #a11y-p{bottom:calc(var(--ckh,6rem) + .75rem);max-height:calc(10
   html header .container-page.h-20{gap:.5rem}
   html header a[aria-label="Pordenone City Experience"]{gap:.5rem}
   html header a[aria-label="Pordenone City Experience"] .font-display{font-size:1.25rem;letter-spacing:.14em}
-  html header a[aria-label="Pordenone City Experience"] .label{white-space:nowrap;letter-spacing:.1em}
+  html header a[aria-label="Pordenone City Experience"] .label{white-space:nowrap;letter-spacing:.02em}
 }
 /* elenco fiere: le parole composte lunghe vanno a capo */
 @media (max-width:359px){html section.on-dark li>*{min-width:0;overflow-wrap:anywhere}}

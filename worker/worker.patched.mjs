@@ -140318,7 +140318,7 @@ function __igFar(jsx, jsxs, loc) {
 }
 // ==== fine itinerari foto ====
 
-const __BUILD_ID = "1796279913";
+const __BUILD_ID = "1796279914";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

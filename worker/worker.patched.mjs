@@ -140318,7 +140318,7 @@ function __igFar(jsx, jsxs, loc) {
 }
 // ==== fine itinerari foto ====
 
-const __BUILD_ID = "1796279926";
+const __BUILD_ID = "1796279927";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();
@@ -140671,10 +140671,11 @@ function __sfHtml(html, pathname) {
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Rome" }).format(new Date());
   return __sfLd(head + skin + body, today);
 }
-async function __seoFix(request, response) {
+async function __seoFix(request, response, extra) {
   if (request.method !== "GET" || response.status !== 200 || !(response.headers.get("content-type") || "").includes("text/html")) return response;
   const headers = new Headers(response.headers); headers.delete("content-length");
-  return new Response(__sfHtml(await response.text(), new URL(request.url).pathname), { status: 200, headers });
+  const p = new URL(request.url).pathname, h = __sfHtml(await response.text(), p);
+  return new Response(extra ? await extra(h, p) : h, { status: 200, headers });
 }
 // ==== fine rifinitura SEO ====
 
@@ -140901,16 +140902,14 @@ async function __gpFetch(request, env, build, inner) {
   const read = request.method === "GET" || request.method === "HEAD";
   if (read && path === "/pce-gap.js") return plain(__GP_JS, "text/javascript");
   if (read && path === "/llms-full.txt") return plain(__gpLlmsFull(await __gpDaily(env)), "text/markdown");
-  const res = await inner();
-  if (request.method !== "GET" || res.status !== 200) return res;
-  const type = res.headers.get("content-type") || "";
+  // le pagine HTML si ritoccano dentro __seoFix: una sola lettura del corpo (limite CPU del piano gratuito)
+  const extra = async (html, p) => __gpHtml(html, p, /^\/it\/events\/?$/.test(p) ? await __gpDaily(env) : [], build);
+  const res = await inner(request.method === "GET" ? extra : undefined);
+  if (request.method !== "GET" || res.status !== 200 || (path !== "/sitemap.xml" && path !== "/llms.txt")) return res;
   const headers = new Headers(res.headers); headers.delete("content-length");
   const out = (body) => new Response(body, { status: 200, headers });
   if (path === "/sitemap.xml") return out(__gpSitemap(await res.text(), await __gpDaily(env), __SM_LASTMOD));
-  if (path === "/llms.txt") return out((await res.text()) + "\n## Approfondimenti\n\n- [Versione estesa per LLM](" + __GP_ORIGIN + "/llms-full.txt)\n- [Schede eventi](" + __GP_ORIGIN + "/it/eventi)\n- [Schede luoghi](" + __GP_ORIGIN + "/it/mappa)\n");
-  if (!type.includes("text/html")) return res;
-  const daily = /^\/it\/events\/?$/.test(path) ? await __gpDaily(env) : [];
-  return out(__gpHtml(await res.text(), path, daily, build));
+  return out((await res.text()) + "\n## Approfondimenti\n\n- [Versione estesa per LLM](" + __GP_ORIGIN + "/llms-full.txt)\n- [Schede eventi](" + __GP_ORIGIN + "/it/eventi)\n- [Schede luoghi](" + __GP_ORIGIN + "/it/mappa)\n");
 }
 // ==== fine schede e FAQ ====
 var __worker_inner = {
@@ -140976,7 +140975,7 @@ function __permLang(request, res) {
   return out;
 }
 // ==== fine reindirizzamento stabile ====
-var worker_default = { async fetch(request, env, ctx) { const __g = __edgeGuard(request); if (__g) return __g; return __permLang(request, await __edgeCached(request, ctx, async () => __secHeaders(request, await __gpFetch(request, env, __BUILD_ID, async () => await __seoFix(request, await __worker_inner.fetch(request, env, ctx)))))); } };
+var worker_default = { async fetch(request, env, ctx) { const __g = __edgeGuard(request); if (__g) return __g; return __permLang(request, await __edgeCached(request, ctx, async () => __secHeaders(request, await __gpFetch(request, env, __BUILD_ID, async (extra) => await __seoFix(request, await __worker_inner.fetch(request, env, ctx), extra))))); } };
 export {
   BucketCachePurge,
   DOQueueHandler,

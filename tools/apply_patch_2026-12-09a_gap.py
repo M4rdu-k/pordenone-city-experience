@@ -23,8 +23,15 @@ if "// ==== inizio dati schede ====" in s:
 else:
     once("var __worker_inner = {", block + "var __worker_inner = {", "blocco")
 once("{ const __nm = /^\\/(it|en|de|sl)\\/natura-parchi", "{ const __gpr = await __gpPage(request, env); if (__gpr) return __gpr; }\n    { const __nm = /^\\/(it|en|de|sl)\\/natura-parchi", "route")
-once("await __seoFix(request, await __worker_inner.fetch(request, env, ctx))",
-     "await __gpFetch(request, env, __BUILD_ID, async () => await __seoFix(request, await __worker_inner.fetch(request, env, ctx)))", "pipeline")
+# pipeline: __gpFetch passa il suo ritocco HTML a __seoFix
+once("async function __seoFix(request, response) {", "async function __seoFix(request, response, extra) {", "seofix-firma")
+once("return new Response(__sfHtml(await response.text(), new URL(request.url).pathname), { status: 200, headers });",
+     "const p = new URL(request.url).pathname, h = __sfHtml(await response.text(), p);\n  return new Response(extra ? await extra(h, p) : h, { status: 200, headers });", "seofix-corpo")
+final = "await __gpFetch(request, env, __BUILD_ID, async (extra) => await __seoFix(request, await __worker_inner.fetch(request, env, ctx), extra))"
+if final not in s:
+    plain = "await __seoFix(request, await __worker_inner.fetch(request, env, ctx))"
+    wrapped = "await __gpFetch(request, env, __BUILD_ID, async () => " + plain + ")"
+    once(wrapped if wrapped in s else plain, final, "pipeline")
 once(r"const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;", r"const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;", "cache schede")
 # nastro: una sola copia nel render del server
 once('"data-gsap": "marquee", children: [e2, e2] })', '"data-gsap": "marquee", children: [e2] })', "marquee-ssr")

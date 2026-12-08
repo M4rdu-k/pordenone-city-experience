@@ -89,9 +89,10 @@ function __sfHtml(html, pathname) {
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Rome" }).format(new Date());
   return __sfLd(head + skin + body, today);
 }
-async function __seoFix(request, response) {
+async function __seoFix(request, response, extra) {
   if (request.method !== "GET" || response.status !== 200 || !(response.headers.get("content-type") || "").includes("text/html")) return response;
   const headers = new Headers(response.headers); headers.delete("content-length");
-  return new Response(__sfHtml(await response.text(), new URL(request.url).pathname), { status: 200, headers });
+  const p = new URL(request.url).pathname, h = __sfHtml(await response.text(), p);
+  return new Response(extra ? await extra(h, p) : h, { status: 200, headers });
 }
 // ==== fine rifinitura SEO ====

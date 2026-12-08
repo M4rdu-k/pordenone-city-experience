@@ -217,15 +217,13 @@ async function __gpFetch(request, env, build, inner) {
   const read = request.method === "GET" || request.method === "HEAD";
   if (read && path === "/pce-gap.js") return plain(__GP_JS, "text/javascript");
   if (read && path === "/llms-full.txt") return plain(__gpLlmsFull(await __gpDaily(env)), "text/markdown");
-  const res = await inner();
-  if (request.method !== "GET" || res.status !== 200) return res;
-  const type = res.headers.get("content-type") || "";
+  // le pagine HTML si ritoccano dentro __seoFix: una sola lettura del corpo (limite CPU del piano gratuito)
+  const extra = async (html, p) => __gpHtml(html, p, /^\/it\/events\/?$/.test(p) ? await __gpDaily(env) : [], build);
+  const res = await inner(request.method === "GET" ? extra : undefined);
+  if (request.method !== "GET" || res.status !== 200 || (path !== "/sitemap.xml" && path !== "/llms.txt")) return res;
   const headers = new Headers(res.headers); headers.delete("content-length");
   const out = (body) => new Response(body, { status: 200, headers });
   if (path === "/sitemap.xml") return out(__gpSitemap(await res.text(), await __gpDaily(env), __SM_LASTMOD));
-  if (path === "/llms.txt") return out((await res.text()) + "\n## Approfondimenti\n\n- [Versione estesa per LLM](" + __GP_ORIGIN + "/llms-full.txt)\n- [Schede eventi](" + __GP_ORIGIN + "/it/eventi)\n- [Schede luoghi](" + __GP_ORIGIN + "/it/mappa)\n");
-  if (!type.includes("text/html")) return res;
-  const daily = /^\/it\/events\/?$/.test(path) ? await __gpDaily(env) : [];
-  return out(__gpHtml(await res.text(), path, daily, build));
+  return out((await res.text()) + "\n## Approfondimenti\n\n- [Versione estesa per LLM](" + __GP_ORIGIN + "/llms-full.txt)\n- [Schede eventi](" + __GP_ORIGIN + "/it/eventi)\n- [Schede luoghi](" + __GP_ORIGIN + "/it/mappa)\n");
 }
 // ==== fine schede e FAQ ====

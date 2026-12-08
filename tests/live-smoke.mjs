@@ -21,4 +21,10 @@ for (const src of new Set((await h.text()).match(/\/_next\/static\/[^"'\\ ]+\.js
   const s = (await fetch(BASE + src)).status;
   if (s !== 200) { console.log("FAIL", s, src); fail++; }
 }
+// indicizzazione: senza lingua preferita / porta a /it in modo permanente, con la lingua resta temporaneo
+for (const [al, want] of [["", 308], ["de", 307]]) {
+  const r = await fetch(BASE + "/", { redirect: "manual", headers: { "accept-language": al } });
+  console.log(r.status === want ? "OK  " : "FAIL", r.status, `/ accept-language="${al}" (atteso ${want})`);
+  if (r.status !== want) fail++;
+}
 process.exit(fail ? 1 : 0);

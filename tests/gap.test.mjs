@@ -43,3 +43,9 @@ test("sitemap, llms-full e nastro scorrevole", () => {
   assert.ok(worker.includes('"data-gsap": "marquee", children: [e2] })') && worker.includes("ul.inert=true") && worker.includes("Pausa animazione"));
   assert.ok(worker.includes("await __gpFetch(request, env, __BUILD_ID"));
 });
+
+test("museo di storia naturale: foto nuova con autore e licenza, vecchia rimossa", () => {
+  assert.ok(!worker.includes("Museo_Civico_di_Storia_Naturale.JPG"));
+  assert.ok(worker.includes("/img/wc/a/ad/4384PordenoneMuseoStoriaNaturale.JPG"));
+  assert.ok(worker.includes('"artist": "Geobia", "page": "https://commons.wikimedia.org/wiki/File:4384PordenoneMuseoStoriaNaturale.JPG"'));
+});

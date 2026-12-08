@@ -94,3 +94,13 @@ test("tasto accessibilità: la veste non nasconde la scritta", () => {
   const css = readFileSync(new URL("../tools/pce-skin.css", import.meta.url), "utf8");
   assert.ok(!css.includes("#a11y-fab"));
 });
+test("video: descrizione sempre presente e uploadDate con fuso orario", () => {
+  const code = worker.slice(worker.indexOf("function __ytDecode"), worker.indexOf("function __ytMonth"));
+  const { parse, ld } = new Function(code + "; return { parse: __ytParse, ld: __ytLd };")();
+  const [v] = parse("<entry><yt:videoId>abcdefghijk</yt:videoId><title>T</title><published>2026-12-05T14:47:34+00:00</published><media:description>Uno\n\n&amp; due</media:description></entry>");
+  assert.equal(v.published, "2026-12-05");
+  assert.deepEqual(ld(v, "S"), { description: "Uno & due", uploadDate: "2026-12-05T14:47:34+00:00" });
+  assert.deepEqual(ld({ title: "T", published: "2026-12-05" }, "S"), { description: "T — S", uploadDate: "2026-12-05T00:00:00+00:00" });
+  assert.deepEqual(ld({ title: "T", published: null }, "S"), { description: "T — S" });
+  assert.ok(worker.includes("...__ytLd(v, T.title)"));
+});

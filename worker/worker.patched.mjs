@@ -136912,16 +136912,22 @@ function __ytDecode(s) { return s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").r
 function __ytParse(xml) {
   const out = [];
   for (const m of xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)) {
-    const e = m[1], id = /<yt:videoId>([\w-]{11})<\/yt:videoId>/.exec(e), t = /<title>([\s\S]*?)<\/title>/.exec(e), p = /<published>([^<]+)<\/published>/.exec(e);
-    if (id && t) out.push({ id: id[1], title: __ytDecode(t[1]).trim().slice(0, 140), published: p ? p[1].slice(0, 10) : null });
+    const e = m[1], id = /<yt:videoId>([\w-]{11})<\/yt:videoId>/.exec(e), t = /<title>([\s\S]*?)<\/title>/.exec(e), p = /<published>([^<]+)<\/published>/.exec(e), d = /<media:description>([\s\S]*?)<\/media:description>/.exec(e);
+    if (id && t) out.push({ id: id[1], title: __ytDecode(t[1]).trim().slice(0, 140), published: p ? p[1].slice(0, 10) : null, at: p ? p[1] : null, desc: d ? __ytDecode(d[1]).replace(/\s+/g, " ").trim().slice(0, 300) : "" });
     if (out.length >= 15) break;
   }
   return out;
 }
+// description e uploadDate (con fuso) richiesti dai dati strutturati; le copie vecchie hanno solo il giorno.
+function __ytLd(v, source) {
+  const at = v.at || (v.published ? v.published + "T00:00:00+00:00" : "");
+  return { description: v.desc || v.title + " \u2014 " + source, ...(at ? { uploadDate: at } : {}) };
+}
 function __ytMonth(d) { return d.getUTCFullYear() + "-" + String(d.getUTCMonth() + 1).padStart(2, "0"); }
 async function __ytLoad() {
   const now = new Date(), month = __ytMonth(now), prev = __ytMonth(new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - 1, 1)));
-  const key = (m) => new Request("https://pce-cache.internal/youtube/" + m);
+  const key = (m) => new Request("https://pce-cache.internal/youtube/v2/" + m);
+  const oldKey = (m) => new Request("https://pce-cache.internal/youtube/" + m);
   const CH = "https://www.youtube.com/@comunedipordenone";
   let cache = null; try { cache = caches.default; } catch (e) { }
   if (cache) { try { const hit = await cache.match(key(month)); if (hit) return await hit.json(); } catch (e) { } }
@@ -136936,7 +136942,7 @@ async function __ytLoad() {
       }
     }
   } catch (e) { }
-  if (cache) { try { const old = await cache.match(key(prev)); if (old) { const o = await old.json(); return { ...o, live: false }; } } catch (e) { } }
+  if (cache) { for (const k of [key(prev), oldKey(month), oldKey(prev)]) { try { const old = await cache.match(k); if (old) { const o = await old.json(); return { ...o, live: false }; } } catch (e) { } } }
   return { month, live: false, channel: CH, videos: __YT_SNAP };
 }
 async function __ytApi() {
@@ -136982,7 +136988,7 @@ function __ycPage(loc, css, data) {
     let dt = ""; if (v.published) { try { dt = df.format(new Date(v.published + "T00:00:00Z")); } catch (e) { } }
     return `<li><a class="yc-c" href="https://youtu.be/${v.id}" data-id="${v.id}" data-t="${__atlEsc(v.title)}" data-f="${__atlEsc(T.fail)}" target="_blank" rel="noopener noreferrer"><span class="yc-th"><img src="/img/yt/${v.id}.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><i aria-hidden="true"></i></span><span class="yc-t">${__atlEsc(v.title)}</span>${dt ? `<span class="yc-d">${dt}</span>` : ""}<span class="sr-only">${__atlEsc(T.play)}: ${__atlEsc(v.title)} (${T.ext})</span></a></li>`;
   }).join("");
-  const ld = JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", name: T.title, itemListElement: vids.map((v, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "VideoObject", name: v.title, thumbnailUrl: `/img/yt/${v.id}.jpg`, embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, url: `https://youtu.be/${v.id}`, ...(v.published ? { uploadDate: v.published } : {}) } })) }).replace(/</g, "\\u003c");
+  const ld = JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", name: T.title, itemListElement: vids.map((v, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "VideoObject", name: v.title, thumbnailUrl: `/img/yt/${v.id}.jpg`, embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, url: `https://youtu.be/${v.id}`, ...__ytLd(v, T.title) } })) }).replace(/</g, "\\u003c");
   const alt = ["it", "en", "de", "sl"].map((l) => `<link rel="alternate" hreflang="${l}" href="__ATL_ORIGIN__/${l}/${__YC_SLUG[l] || __YC_SLUG.en}"/>`).join("");
   const ext = (h, t, c) => `<a class="${c || "yc-btn"}" href="${h}" target="_blank" rel="noopener noreferrer">${__atlEsc(t)}<span class="sr-only"> (${T.ext})</span></a>`;
   return `<!DOCTYPE html><html lang="${loc}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>${__atlEsc(T.title)} | Pordenone City Experience</title><meta name="description" content="${__atlEsc(T.desc)}"/><meta name="theme-color" content="#0c1621"/><link rel="icon" type="image/png" sizes="192x192" href="/letterati/logo-icon.png?v=9"/><link rel="apple-touch-icon" href="/letterati/logo-apple.png?v=9"/><meta property="og:image" content="__ATL_ORIGIN__/letterati/logo-og.jpg?v=9"/><link rel="canonical" href="${url}"/>${alt}<meta property="og:title" content="${__atlEsc(T.title)}"/><meta property="og:description" content="${__atlEsc(T.desc)}"/><meta property="og:type" content="website"/><meta property="og:url" content="${url}"/><meta name="twitter:card" content="summary"/><link rel="stylesheet" href="${css}"/><style>${__ATL_STYLE}${__YC_STYLE}${__NAV_FIT_CSS}</style><script type="application/ld+json">${ld}</script></head><body class="flex min-h-svh flex-col"><a href="#main" class="label fixed left-4 top-4 z-50 -translate-y-24 bg-gold px-4 py-3 text-navy focus:translate-y-0">${T.skip}</a>${__atlHeader(loc, T, __YC_SLUG)}<main id="main" class="flex-1"><div class="atl-hero"><div class="container-page"><div class="inner">${__atlContours()}<p class="atl-eyebrow label">${T.eyebrow}</p><div id="yc-lead"><h1 class="atl-h1" style="max-width:14ch">${__atlEsc(T.h1)}</h1><p class="atl-lead">${__atlEsc(T.lead)}</p></div><div style="margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.75rem">${ext(CH, T.chan, "yc-btn p")}${ext(CH + "?sub_confirmation=1", T.subs)}</div><div style="margin-top:1.4rem">${__atlBtn(T, "yc-lead")}</div></div></div></div><section class="yc-sec" aria-labelledby="yc-h"><div class="container-page"><div class="yc-top"><div><h2 id="yc-h">${__atlEsc(T.listT)}</h2><p class="yc-upd">${mo ? __atlEsc(T.upd) + " " + mo + " · " : ""}${__atlEsc(T.monthly)}</p></div></div><ul class="yc-g">${cards}</ul>${!data.live || vids.length <= 1 ? `<p class="yc-note">${__atlEsc(T.snap)}</p>` : ""}<p class="yc-note">${__atlEsc(T.priv)}</p></div></section><section class="atl-sec" style="border-bottom:0"><div class="container-page"><a class="wr-more" href="/${loc}">${__atlEsc(T.back)} &rarr;</a></div></section></main>${__ATL_FOOTER[loc]}<dialog class="yc-dlg" aria-label="YouTube"><button type="button" class="yc-x">${__atlEsc(T.close)}</button><div class="yc-fr"></div></dialog><script>${__LIT_TTS}</script><script>${__MO_JS}</script><script>${__YC_JS}</script></body></html>`;
@@ -140312,7 +140318,7 @@ function __igFar(jsx, jsxs, loc) {
 }
 // ==== fine itinerari foto ====
 
-const __BUILD_ID = "1796279912";
+const __BUILD_ID = "1796279913";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:34:05Z",
+ "updated": "2026-12-08T07:38:19Z",
  "items": [
   {
    "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -2221,6 +2221,60 @@
    "end": "2026-12-11",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "n2026-canto-di-natale-metamorphosen-duo-2026-12-11",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "Canto di Natale – Metamorphosen Duo",
+    "en": "Canto di Natale – Metamorphosen Duo",
+    "de": "Canto di Natale – Metamorphosen Duo",
+    "sl": "Canto di Natale – Metamorphosen Duo"
+   },
+   "who": {
+    "it": "Ensemble Armonia APS; Giulia Freschi e Michele Toffoli (violini)",
+    "en": "Ensemble Armonia APS; Giulia Freschi and Michele Toffoli (violins)",
+    "de": "Ensemble Armonia APS; Giulia Freschi und Michele Toffoli (Violinen)",
+    "sl": "Ensemble Armonia APS; Giulia Freschi in Michele Toffoli (violini)"
+   },
+   "what": {
+    "it": "Spettacolo musicale natalizio con due violini.",
+    "en": "Christmas music show with two violins.",
+    "de": "Weihnachtliche Musikaufführung mit zwei Violinen.",
+    "sl": "Božična glasbena predstava z dvema violinama."
+   },
+   "where": {
+    "it": "Biblioteca civica, sala Teresina Degan, Piazza XX Settembre, Pordenone",
+    "en": "Biblioteca civica, sala Teresina Degan, Piazza XX Settembre, Pordenone",
+    "de": "Biblioteca civica, sala Teresina Degan, Piazza XX Settembre, Pordenone",
+    "sl": "Biblioteca civica, sala Teresina Degan, Piazza XX Settembre, Pordenone"
+   },
+   "how": {
+    "it": "Fonte: calendario Natale a Pordenone del Comune (data, ora, organizzatore); sala e interpreti da segnalazione diretta.",
+    "en": "Source: Municipality Christmas calendar (date, time, organiser); room and performers from a direct report.",
+    "de": "Quelle: Weihnachtskalender der Gemeinde (Datum, Uhrzeit, Veranstalter); Saal und Mitwirkende laut direkter Mitteilung.",
+    "sl": "Vir: občinski božični koledar (datum, ura, organizator); dvorana in izvajalci po neposrednem obvestilu."
+   },
+   "hours": {
+    "it": "20:45",
+    "en": "20:45",
+    "de": "20:45",
+    "sl": "20:45"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
    "id": "il-mercante-di-bambini-2026-12-12",

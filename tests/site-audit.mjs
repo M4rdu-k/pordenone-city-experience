@@ -2,7 +2,7 @@
 // Uso: node tests/site-audit.mjs   (SITE=https://... per un altro indirizzo)
 const BASE = process.env.SITE || "https://pordenonecityexperience.com";
 const LANGS = ["it", "en", "de", "sl"];
-const CARD = /\/it\/(eventi|mappa)\//;
+const CARD = /\/it\/(eventi|mappa)(\/|$)/;
 let fail = 0;
 const bad = (m) => { console.log("FAIL", m); fail++; };
 const xml = await (await fetch(BASE + "/sitemap.xml")).text();

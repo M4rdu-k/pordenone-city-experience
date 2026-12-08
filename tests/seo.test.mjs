@@ -56,3 +56,11 @@ test("telefoni hotel e anteprime satellitari: nome accessibile coerente", () => 
   assert.ok(!worker.includes('aria-label="${T.call} ${__atlEsc(h.name)}">'));
   assert.ok(worker.includes('im.alt = u.view + \\": \\" + nm(key, l)'));
 });
+test("pelle grafica: incorporata, allineata al sorgente e rispettosa delle preferenze", () => {
+  const css = readFileSync(new URL("../tools/pce-skin.css", import.meta.url), "utf8");
+  assert.ok(worker.includes("const __PCE_SKIN = ") && worker.includes('<style id="pce-skin">'));
+  const line = worker.slice(worker.indexOf("const __PCE_SKIN = ") + 19).split("\n")[0].replace(/;$/, "");
+  assert.equal(JSON.parse(line), css, "rilanciare apply_patch_2026-12-08i_pelle.py");
+  for (const k of ["prefers-reduced-motion", "forced-colors", "a11y-hc", "max-width:640px"]) assert.ok(css.includes(k), k);
+  assert.ok(!/https?:\/\/(?!www\.w3\.org)/.test(css), "nessuna risorsa esterna (CSP)");
+});

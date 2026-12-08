@@ -1,0 +1,33 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+const src = readFileSync(new URL("../tools/seo-fix.js", import.meta.url), "utf8");
+const worker = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+const sfHtml = new Function("__SM_CORE", "__SM_PAGES", "__SM_BASE", "__LOGO_OG", src + "; return __sfHtml;")(
+  ["", "about", "guide"], [["scrittori", "writers"], ["ospitalita", "hospitality"], ["meteo-informazioni", "weather-information"]], "https://x.test", "https://x.test/og.jpg");
+const doc = (head, body = "") => `<html><head>${head}</head><body>${body}</body></html>`;
+
+test("canonical, hreflang, og e JSON-LD completi e senza doppioni", () => {
+  const out = sfHtml(doc('<title>Writers</title><meta name="description" content="d"/><link rel="canonical" href="https://x.test/en/writers"/><link rel="alternate" hreflang="it" href="https://x.test/it/scrittori"/><meta property="og:url" content="https://x.test/en/writers"/>'), "/de/writers");
+  assert.equal(out.match(/rel="canonical"/g).length, 1);
+  assert.ok(out.includes('rel="canonical" href="https://x.test/de/writers"'));
+  assert.equal(out.match(/hreflang=/g).length, 5);
+  assert.ok(out.includes('property="og:url" content="https://x.test/de/writers"'));
+  assert.ok(out.includes("twitter:card") && out.includes("application/ld+json"));
+});
+test("titolo e descrizione lunghi accorciati, JSON-LD a prova di </script>", () => {
+  const out = sfHtml(doc(`<title>${"A".repeat(60)} | Pordenone City Experience</title><meta name="description" content="&lt;/script&gt; ${"parola ".repeat(40)}"/>`), "/it/scrittori");
+  assert.ok(out.includes(`<title>${"A".repeat(60)}</title>`));
+  assert.ok(/name="description" content="[^"]{1,175}…"/.test(out));
+  assert.equal(out.split("</script>").length, 2);
+});
+test("link corretti nel corpo", () => {
+  const out = sfHtml(doc("", '<a href="/de/about">a</a><a href="/de/scrittori#x">b</a><a href="http://www.hotelsantin.it">c</a><a href="http://evil.test">d</a><a href="#eventi">e</a>'), "/de/weather-information");
+  assert.ok(out.includes('href="/en/about"') && out.includes('href="/de/writers#x"') && out.includes('href="https://www.hotelsantin.it"'));
+  assert.ok(out.includes('href="http://evil.test"') && out.includes('href="/de/discover-friuli-venezia-giulia#eventi"'));
+});
+test("percorsi senza lingua restano invariati", () => assert.equal(sfHtml(doc("<title>x</title>"), "/api/x"), doc("<title>x</title>")));
+test("il worker incorpora la rifinitura e non ha link morti diretti", () => {
+  assert.ok(worker.includes(src) && worker.includes("await __seoFix(request"));
+  assert.ok(!/"https:\/\/(biblioteca|farmacie|puntoeuropa)\.comune\.pordenone\.it\/citta\//.test(worker));
+});

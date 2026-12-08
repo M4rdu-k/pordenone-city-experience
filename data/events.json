@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:38:19Z",
+ "updated": "2026-12-08T08:20:03Z",
  "items": [
   {
    "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -576,16 +576,16 @@
     "sl": "Piazza XX Settembre, Pordenone"
    },
    "how": {
-    "it": "Prenotazioni al 327 2159160.",
-    "en": "Bookings at +39 327 2159160.",
-    "de": "Reservierungen unter +39 327 2159160.",
-    "sl": "Rezervacije na +39 327 2159160."
+    "it": "Info e prenotazioni: 327 2159160. Fonte: Pordenone Oggi",
+    "en": "Info and bookings: +39 327 2159160. Source: Pordenone Oggi",
+    "de": "Info und Reservierung: +39 327 2159160. Quelle: Pordenone Oggi",
+    "sl": "Informacije in rezervacije: +39 327 2159160. Vir: Pordenone Oggi"
    },
    "hours": {
-    "it": "dalle 15:00 (orari dettagliati non indicati)",
-    "en": "dalle 15:00 (orari dettagliati non indicati)",
-    "de": "dalle 15:00 (orari dettagliati non indicati)",
-    "sl": "dalle 15:00 (orari dettagliati non indicati)"
+    "it": "Fino al 23/12: feriali 15-21, sabato e festivi 10-12 e 15-23. Dal 24/12: 10-12 e 15-23",
+    "en": "Until 23 Dec: weekdays 15-21, Sat and holidays 10-12 and 15-23. From 24 Dec: 10-12 and 15-23",
+    "de": "Bis 23.12.: werktags 15-21, Sa und feiertags 10-12 und 15-23. Ab 24.12.: 10-12 und 15-23",
+    "sl": "Do 23. 12.: delavniki 15-21, sobote in prazniki 10-12 in 15-23. Od 24. 12.: 10-12 in 15-23"
    },
    "price": {
     "it": "",
@@ -595,7 +595,7 @@
    },
    "start": "2026-11-27",
    "end": "2027-01-06",
-   "sourceUrl": "https://natale.comune.pordenone.it/"
+   "sourceUrl": "https://pordenoneoggi.it/pordenone/pordenone-accende-il-natale-oltre-300-eventi-verso-la-capitale-della-cultura-2027/"
   },
   {
    "id": "n26-balconi-de-nadal-2026-11-29",
@@ -948,32 +948,33 @@
     "sl": "Razstava jaslic v prazničnem času."
    },
    "where": {
-    "it": "Sala espositiva, Pordenone",
-    "en": "Sala espositiva, Pordenone",
-    "de": "Sala espositiva, Pordenone",
-    "sl": "Sala espositiva, Pordenone"
+    "it": "Sala Esposizioni, Biblioteca civica, Piazza XX Settembre, Pordenone",
+    "en": "Sala Esposizioni, Biblioteca civica, Piazza XX Settembre, Pordenone",
+    "de": "Sala Esposizioni, Biblioteca civica, Piazza XX Settembre, Pordenone",
+    "sl": "Sala Esposizioni, Biblioteca civica, Piazza XX Settembre, Pordenone"
    },
    "how": {
-    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
-    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
-    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
-    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+    "it": "Giorni di apertura nell’articolo. Fonte: Pordenone Oggi",
+    "en": "Opening days listed in the article. Source: Pordenone Oggi",
+    "de": "Öffnungstage im Artikel. Quelle: Pordenone Oggi",
+    "sl": "Dnevi odprtja so v članku. Vir: Pordenone Oggi"
    },
    "hours": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "10-12 e/o 15-18 in giorni selezionati",
+    "en": "10-12 and/or 15-18 on selected days",
+    "de": "10-12 und/oder 15-18 Uhr an ausgewählten Tagen",
+    "sl": "10-12 in/ali 15-18 ob izbranih dneh"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso gratuito",
+    "en": "Free entry",
+    "de": "Freier Eintritt",
+    "sl": "Prost vstop"
    },
    "start": "2026-12-05",
    "end": "2027-01-06",
-   "sourceUrl": "https://natale.comune.pordenone.it/"
+   "sourceUrl": "https://pordenoneoggi.it/pordenone/inaugurata-la-mostra-di-presepi-artigianali-in-biblioteca-civica/",
+   "free": true
   },
   {
    "id": "n2026-natale-nel-quartiere-sacro-cuore-2026-12-05",
@@ -1626,6 +1627,60 @@
    "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/la-tombola-del-libro"
   },
   {
+   "id": "n2026-il-mondo-magico-della-lettura-creativa-2026-12-08",
+   "cat": {
+    "it": "Famiglia",
+    "en": "Family",
+    "de": "Familie",
+    "sl": "Družina"
+   },
+   "title": {
+    "it": "Il mondo magico della lettura creativa",
+    "en": "Il mondo magico della lettura creativa",
+    "de": "Il mondo magico della lettura creativa",
+    "sl": "Il mondo magico della lettura creativa"
+   },
+   "who": {
+    "it": "Seminar Libri",
+    "en": "Seminar Libri",
+    "de": "Seminar Libri",
+    "sl": "Seminar Libri"
+   },
+   "what": {
+    "it": "Pomeriggio per bambini con letture e torta.",
+    "en": "Children’s afternoon with readings and cake.",
+    "de": "Kindernachmittag mit Lesungen und Kuchen.",
+    "sl": "Otroško popoldne z branjem in torto."
+   },
+   "where": {
+    "it": "Centro Meduna, Pordenone",
+    "en": "Centro Meduna, Pordenone",
+    "de": "Centro Meduna, Pordenone",
+    "sl": "Centro Meduna, Pordenone"
+   },
+   "how": {
+    "it": "Fonte: Pordenone Oggi",
+    "en": "Source: Pordenone Oggi",
+    "de": "Quelle: Pordenone Oggi",
+    "sl": "Vir: Pordenone Oggi"
+   },
+   "hours": {
+    "it": "16:00",
+    "en": "16:00",
+    "de": "16:00",
+    "sl": "16:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "sourceUrl": "https://pordenoneoggi.it/pordenone/natale-a-misura-di-bambino-al-centro-meduna-letture-spettacoli-e-mascotte-in-galleria/"
+  },
+  {
    "id": "n26-rose-giappone-2026-12-09",
    "cat": {
     "it": "Libri e incontri",
@@ -1815,16 +1870,16 @@
     "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
    },
    "where": {
-    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
-    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
-    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
-    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+    "it": "Spazio Due, Teatro Verdi, Viale Martelli 2, Pordenone",
+    "en": "Spazio Due, Teatro Verdi, Viale Martelli 2, Pordenone",
+    "de": "Spazio Due, Teatro Verdi, Viale Martelli 2, Pordenone",
+    "sl": "Spazio Due, Teatro Verdi, Viale Martelli 2, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito ufficiale del teatro.",
-    "en": "Tickets on the theatre's official website.",
-    "de": "Tickets auf der offiziellen Website des Theaters.",
-    "sl": "Vstopnice na uradni spletni strani gledališča."
+    "it": "Biglietti al Teatro Verdi. Fonte: Pordenone Oggi",
+    "en": "Tickets at Teatro Verdi. Source: Pordenone Oggi",
+    "de": "Tickets im Teatro Verdi. Quelle: Pordenone Oggi",
+    "sl": "Vstopnice v Teatro Verdi. Vir: Pordenone Oggi"
    },
    "hours": {
     "it": "10 dic 19:30; 11 dic 17:00; 12 dic 17:30; 13 dic 10:30",
@@ -1833,15 +1888,16 @@
     "sl": "10 Dec 19:30; 11 Dec 17:00; 12 Dec 17:30; 13 Dec 10:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "5 €",
+    "en": "€5",
+    "de": "5 €",
+    "sl": "5 €"
    },
    "start": "2026-12-10",
    "end": "2026-12-13",
-   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "sourceUrl": "https://pordenoneoggi.it/pordenone/teatro-verdi-presentata-edizione-invernale-montagna-teatro-festival-2026/",
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "n26-nonis-10-2026-12-10",
@@ -2020,10 +2076,10 @@
     "sl": "It's Christmas Time! - Accendi la magia"
    },
    "who": {
-    "it": "It's Christmas Time! - Accendi la magia",
-    "en": "It's Christmas Time! - Accendi la magia",
-    "de": "It's Christmas Time! - Accendi la magia",
-    "sl": "It's Christmas Time! - Accendi la magia"
+    "it": "Thymos Production; SOMSI, UNICEF",
+    "en": "Thymos Production; SOMSI, UNICEF",
+    "de": "Thymos Production; SOMSI, UNICEF",
+    "sl": "Thymos Production; SOMSI, UNICEF"
    },
    "what": {
     "it": "Visita guidata.",
@@ -2032,16 +2088,16 @@
     "sl": "Voden ogled."
    },
    "where": {
-    "it": "Pordenone",
-    "en": "Pordenone",
-    "de": "Pordenone",
-    "sl": "Pordenone"
+    "it": "Auditorium Concordia, Pordenone",
+    "en": "Auditorium Concordia, Pordenone",
+    "de": "Auditorium Concordia, Pordenone",
+    "sl": "Auditorium Concordia, Pordenone"
    },
    "how": {
-    "it": "Dettagli di partecipazione non indicati dalla fonte: vedi la scheda ufficiale del Comune.",
-    "en": "Participation details not stated by the source: see the official municipal page.",
-    "de": "Teilnahmedetails von der Quelle nicht angegeben: siehe offizielle Seite der Gemeinde.",
-    "sl": "Podrobnosti o udeležbi v viru niso navedene: glej uradno stran občine."
+    "it": "Biglietti: Musicatelli (Piazza XX Settembre 7), UNICEF, SOMSI, Emporio Cossetti. Fonte: Pordenone Oggi",
+    "en": "Tickets: Musicatelli (Piazza XX Settembre 7), UNICEF, SOMSI, Emporio Cossetti. Source: Pordenone Oggi",
+    "de": "Tickets: Musicatelli (Piazza XX Settembre 7), UNICEF, SOMSI, Emporio Cossetti. Quelle: Pordenone Oggi",
+    "sl": "Vstopnice: Musicatelli (Piazza XX Settembre 7), UNICEF, SOMSI, Emporio Cossetti. Vir: Pordenone Oggi"
    },
    "hours": {
     "it": "20:45-22:45",
@@ -2050,14 +2106,15 @@
     "sl": "20:45-22:45"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "20 € intero, 15 € ridotto (fino a 12 anni)",
+    "en": "€20 full, €15 reduced (up to age 12)",
+    "de": "20 €, ermäßigt 15 € (bis 12 Jahre)",
+    "sl": "20 €, znižana 15 € (do 12 let)"
    },
    "start": "2026-12-11",
    "end": "2026-12-11",
-   "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/its-christmas-time-accendi-la-magia"
+   "sourceUrl": "https://pordenoneoggi.it/pordenone/a-pordenone-torna-la-magia-del-natale-con-its-christmas-time-accendi-la-magia/",
+   "free": false
   },
   {
    "id": "n26-dancemania-90-2000-dj-pierfedeli-haiducii-2026-12-11",
@@ -2275,6 +2332,61 @@
    "start": "2026-12-11",
    "end": "2026-12-11",
    "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
+   "id": "montagne-per-il-turismo-o-turismi-per-la-montagna-2026-12-11",
+   "cat": {
+    "it": "Libri e incontri",
+    "en": "Books & talks",
+    "de": "Bücher & Gespräche",
+    "sl": "Knjige in srečanja"
+   },
+   "title": {
+    "it": "Montagne per il turismo o turismi per la montagna?",
+    "en": "Montagne per il turismo o turismi per la montagna?",
+    "de": "Montagne per il turismo o turismi per la montagna?",
+    "sl": "Montagne per il turismo o turismi per la montagna?"
+   },
+   "who": {
+    "it": "Luca Mercalli, Cristiana Compagno",
+    "en": "Luca Mercalli, Cristiana Compagno",
+    "de": "Luca Mercalli, Cristiana Compagno",
+    "sl": "Luca Mercalli, Cristiana Compagno"
+   },
+   "what": {
+    "it": "Tavola rotonda su montagna e turismo.",
+    "en": "Round table on mountains and tourism.",
+    "de": "Podiumsgespräch über Berge und Tourismus.",
+    "sl": "Okrogla miza o gorah in turizmu."
+   },
+   "where": {
+    "it": "Ridotto, Teatro Verdi, Viale Martelli 2, Pordenone",
+    "en": "Ridotto, Teatro Verdi, Viale Martelli 2, Pordenone",
+    "de": "Ridotto, Teatro Verdi, Viale Martelli 2, Pordenone",
+    "sl": "Ridotto, Teatro Verdi, Viale Martelli 2, Pordenone"
+   },
+   "how": {
+    "it": "Ingresso gratuito con prenotazione al Teatro Verdi. Fonte: Pordenone Oggi",
+    "en": "Free with booking at Teatro Verdi. Source: Pordenone Oggi",
+    "de": "Gratis mit Reservierung im Teatro Verdi. Quelle: Pordenone Oggi",
+    "sl": "Brezplačno z rezervacijo v Teatro Verdi. Vir: Pordenone Oggi"
+   },
+   "hours": {
+    "it": "18:00",
+    "en": "18:00",
+    "de": "18:00",
+    "sl": "18:00"
+   },
+   "price": {
+    "it": "Ingresso gratuito",
+    "en": "Free entry",
+    "de": "Freier Eintritt",
+    "sl": "Prost vstop"
+   },
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "sourceUrl": "https://pordenoneoggi.it/pordenone/teatro-verdi-presentata-edizione-invernale-montagna-teatro-festival-2026/",
+   "free": true
   },
   {
    "id": "il-mercante-di-bambini-2026-12-12",
@@ -2984,6 +3096,170 @@
    "free": true
   },
   {
+   "id": "la-montagna-racconta-rocce-minerali-e-fossili-2026-12-12",
+   "cat": {
+    "it": "Famiglia",
+    "en": "Family",
+    "de": "Familie",
+    "sl": "Družina"
+   },
+   "title": {
+    "it": "La montagna racconta: rocce, minerali e fossili",
+    "en": "La montagna racconta: rocce, minerali e fossili",
+    "de": "La montagna racconta: rocce, minerali e fossili",
+    "sl": "La montagna racconta: rocce, minerali e fossili"
+   },
+   "who": {
+    "it": "Eupolis Studio Associato",
+    "en": "Eupolis Studio Associato",
+    "de": "Eupolis Studio Associato",
+    "sl": "Eupolis Studio Associato"
+   },
+   "what": {
+    "it": "Laboratorio per bambini di 5-10 anni.",
+    "en": "Workshop for children aged 5-10.",
+    "de": "Workshop für Kinder von 5 bis 10 Jahren.",
+    "sl": "Delavnica za otroke od 5 do 10 let."
+   },
+   "where": {
+    "it": "Foyer, Teatro Verdi, Viale Martelli 2, Pordenone",
+    "en": "Foyer, Teatro Verdi, Viale Martelli 2, Pordenone",
+    "de": "Foyer, Teatro Verdi, Viale Martelli 2, Pordenone",
+    "sl": "Foyer, Teatro Verdi, Viale Martelli 2, Pordenone"
+   },
+   "how": {
+    "it": "Fonte: Pordenone Oggi",
+    "en": "Source: Pordenone Oggi",
+    "de": "Quelle: Pordenone Oggi",
+    "sl": "Vir: Pordenone Oggi"
+   },
+   "hours": {
+    "it": "10:30",
+    "en": "10:30",
+    "de": "10:30",
+    "sl": "10:30"
+   },
+   "price": {
+    "it": "5 €",
+    "en": "€5",
+    "de": "5 €",
+    "sl": "5 €"
+   },
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "sourceUrl": "https://pordenoneoggi.it/pordenone/teatro-verdi-presentata-edizione-invernale-montagna-teatro-festival-2026/",
+   "free": false
+  },
+  {
+   "id": "visite-guidate-a-piedi-rotary-2026-12-12",
+   "cat": {
+    "it": "Tradizioni",
+    "en": "Traditions",
+    "de": "Traditionen",
+    "sl": "Tradicije"
+   },
+   "title": {
+    "it": "Visita guidata a piedi di Pordenone",
+    "en": "Guided walking tour of Pordenone",
+    "de": "Stadtführung zu Fuß in Pordenone",
+    "sl": "Voden sprehod po Pordenonu"
+   },
+   "who": {
+    "it": "Rotary Club Pordenone",
+    "en": "Rotary Club Pordenone",
+    "de": "Rotary Club Pordenone",
+    "sl": "Rotary Club Pordenone"
+   },
+   "what": {
+    "it": "Passeggiata guidata nel centro, proposta ogni sabato.",
+    "en": "Guided walk in the centre, offered every Saturday.",
+    "de": "Geführter Spaziergang im Zentrum, jeden Samstag.",
+    "sl": "Voden sprehod po središču, vsako soboto."
+   },
+   "where": {
+    "it": "Partenza dalla Loggia del Municipio, Pordenone",
+    "en": "Partenza dalla Loggia del Municipio, Pordenone",
+    "de": "Partenza dalla Loggia del Municipio, Pordenone",
+    "sl": "Partenza dalla Loggia del Municipio, Pordenone"
+   },
+   "how": {
+    "it": "Prenotazione: Pordenone Turismo, 0434 549422. Fonte: Pordenone Oggi",
+    "en": "Booking: Pordenone Turismo, +39 0434 549422. Source: Pordenone Oggi",
+    "de": "Buchung: Pordenone Turismo, +39 0434 549422. Quelle: Pordenone Oggi",
+    "sl": "Rezervacija: Pordenone Turismo, +39 0434 549422. Vir: Pordenone Oggi"
+   },
+   "hours": {
+    "it": "11:00",
+    "en": "11:00",
+    "de": "11:00",
+    "sl": "11:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "sourceUrl": "https://pordenoneoggi.it/pordenone/pordenone-si-racconta-camminando-le-visite-guidate-festeggiano-dieci-anni/"
+  },
+  {
+   "id": "il-canto-della-foresta-2026-12-12",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Shows",
+    "de": "Aufführungen",
+    "sl": "Prireditve"
+   },
+   "title": {
+    "it": "Il canto della foresta",
+    "en": "Il canto della foresta",
+    "de": "Il canto della foresta",
+    "sl": "Il canto della foresta"
+   },
+   "who": {
+    "it": "Film di Vincent Munier",
+    "en": "Film by Vincent Munier",
+    "de": "Film von Vincent Munier",
+    "sl": "Film Vincenta Muniera"
+   },
+   "what": {
+    "it": "Proiezione per il Montagna Teatro Festival.",
+    "en": "Screening for the Montagna Teatro Festival.",
+    "de": "Vorführung zum Montagna Teatro Festival.",
+    "sl": "Projekcija v okviru Montagna Teatro Festivala."
+   },
+   "where": {
+    "it": "Cinemazero, Pordenone",
+    "en": "Cinemazero, Pordenone",
+    "de": "Cinemazero, Pordenone",
+    "sl": "Cinemazero, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti su cinemazero.it. Fonte: Pordenone Oggi",
+    "en": "Tickets on cinemazero.it. Source: Pordenone Oggi",
+    "de": "Tickets auf cinemazero.it. Quelle: Pordenone Oggi",
+    "sl": "Vstopnice na cinemazero.it. Vir: Pordenone Oggi"
+   },
+   "hours": {
+    "it": "18:30",
+    "en": "18:30",
+    "de": "18:30",
+    "sl": "18:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "sourceUrl": "https://pordenoneoggi.it/pordenone/teatro-verdi-presentata-edizione-invernale-montagna-teatro-festival-2026/",
+   "ticketUrl": "https://cinemazero.it/"
+  },
+  {
    "id": "coro-scaligero-dell-alpe-2026-12-13",
    "cat": {
     "it": "Musica",
@@ -3363,6 +3639,61 @@
    "end": "2026-12-13",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
    "free": true
+  },
+  {
+   "id": "va-sentiero-2026-12-13",
+   "cat": {
+    "it": "Spettacolo",
+    "en": "Shows",
+    "de": "Aufführungen",
+    "sl": "Prireditve"
+   },
+   "title": {
+    "it": "Va' Sentiero",
+    "en": "Va' Sentiero",
+    "de": "Va' Sentiero",
+    "sl": "Va' Sentiero"
+   },
+   "who": {
+    "it": "Andrea Buonopane, Emanuele Mercurio",
+    "en": "Andrea Buonopane, Emanuele Mercurio",
+    "de": "Andrea Buonopane, Emanuele Mercurio",
+    "sl": "Andrea Buonopane, Emanuele Mercurio"
+   },
+   "what": {
+    "it": "Documentario per il Montagna Teatro Festival.",
+    "en": "Documentary for the Montagna Teatro Festival.",
+    "de": "Dokumentarfilm zum Montagna Teatro Festival.",
+    "sl": "Dokumentarec v okviru Montagna Teatro Festivala."
+   },
+   "where": {
+    "it": "Cinemazero, Pordenone",
+    "en": "Cinemazero, Pordenone",
+    "de": "Cinemazero, Pordenone",
+    "sl": "Cinemazero, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti su cinemazero.it. Fonte: Pordenone Oggi",
+    "en": "Tickets on cinemazero.it. Source: Pordenone Oggi",
+    "de": "Tickets auf cinemazero.it. Quelle: Pordenone Oggi",
+    "sl": "Vstopnice na cinemazero.it. Vir: Pordenone Oggi"
+   },
+   "hours": {
+    "it": "16:00",
+    "en": "16:00",
+    "de": "16:00",
+    "sl": "16:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "sourceUrl": "https://pordenoneoggi.it/pordenone/teatro-verdi-presentata-edizione-invernale-montagna-teatro-festival-2026/",
+   "ticketUrl": "https://cinemazero.it/"
   },
   {
    "id": "n2026-d-amore-e-ombra-di-isabel-allende-gruppo-di-lettur-2026-12-14",

@@ -125,6 +125,7 @@
     if (!self.__next_f) return true; // pagine senza React
     var f = document.querySelector("footer"); return !!f && Object.keys(f).some(function (k) { return k.indexOf("__reactFiber") === 0; });
   }
+  window.__pceReady = function () { return performance.now() > 10000 || hydrated(); };
   function tick() {
     if (!hydrated() && ++tries < 40) { clearTimeout(timer); timer = setTimeout(tick, 250); return; }
     repair(); setup(); counters(); catLabels();

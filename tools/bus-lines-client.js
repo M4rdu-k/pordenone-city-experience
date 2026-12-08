@@ -90,6 +90,7 @@
     if (o2) o2.addEventListener("click", function () { open(o2); });
   }
   function build() {
+    if (window.__pceReady && !window.__pceReady()) return;
     if (document.getElementById("pce-buslines")) return;
     var sec = document.querySelector('section[aria-labelledby="bus-title"]'); if (!sec) return;
     var head = sec.querySelector(".mb-10"); if (!head) return;

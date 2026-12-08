@@ -48,3 +48,7 @@ test("idratazione e nomi accessibili", () => {
 test("rifiniture: testo minimo, pausa della striscia, titoli eventi", () => {
   for (const k of ['{font-size:.6875rem!important}', "b.className='pce-mq-b'", 'el(\\"h2\\", \\"\\", u.h)']) assert.ok(worker.includes(k), k);
 });
+test("i riquadri aggiunti dal browser aspettano React", () => {
+  assert.ok(worker.includes("window.__pceReady = function"));
+  assert.equal(worker.split("!window.__pceReady()) return;").length - 1, 5);
+});

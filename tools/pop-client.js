@@ -63,6 +63,7 @@
     return sec;
   }
   function go() {
+    if (window.__pceReady && !window.__pceReady()) return;
     try {
       var m = PATH.exec(location.pathname), cur = document.getElementById("popolazione");
       if (!m) { if (cur) { try { speechSynthesis.cancel(); } catch (e) {} cur.remove(); } return; }

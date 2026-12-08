@@ -64,3 +64,17 @@ test("pelle grafica: incorporata, allineata al sorgente e rispettosa delle prefe
   for (const k of ["prefers-reduced-motion", "forced-colors", "a11y-hc", "max-width:640px"]) assert.ok(css.includes(k), k);
   assert.ok(!/https?:\/\/(?!www\.w3\.org)/.test(css), "nessuna risorsa esterna (CSP)");
 });
+test("eventi conclusi fuori dai dati strutturati, gli altri restano", () => {
+  const ld = new Function("__SM_CORE", "__SM_PAGES", "__SM_BASE", "__LOGO_OG", src + "; return __sfLd;")([], [], "", "");
+  const tag = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
+  const ev = (name, startDate, endDate) => ({ "@type": "Event", name, startDate, endDate });
+  const out = ld(tag([ev("finito", "2026-12-03", "2026-12-04"), ev("oggi", "2026-12-08"), ev("</script>", "2027-01-01")]), "2026-12-08");
+  assert.ok(!out.includes("finito") && out.includes("oggi") && out.split("</script>").length === 2);
+  assert.equal(ld(tag([ev("finito", "2020-01-01")]), "2026-12-08"), "");
+  assert.equal(ld(tag({ "@type": "WebPage" }), "2026-12-08"), tag({ "@type": "WebPage" }));
+});
+test("titoli accorciati e llms.txt con l'eccezione di licenza", () => {
+  const head = sfHtml(doc("<title>x</title>"), "/de");
+  assert.ok(head.includes("<title>Pordenone City Experience — Reiseführer: Menschen, Orte, Events</title>"));
+  assert.ok(worker.includes("mantengono la licenza indicata alla fonte"));
+});

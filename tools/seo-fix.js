@@ -6,6 +6,25 @@ const __SF_DESC = {
   about: { it: "Il progetto Pordenone City Experience: chi lo realizza, fonti, crediti delle immagini e indipendenza dalle istituzioni.", en: "About Pordenone City Experience: who makes it, sources, image credits and its independence from public institutions." }
 };
 const __SF_LIST = { it: "Elenco delle strutture", en: "List of places to stay", de: "Verzeichnis der Unterkünfte", sl: "Seznam nastanitev" };
+const __SF_TITLE = {
+  "de/": "Pordenone City Experience — Reiseführer: Menschen, Orte, Events",
+  "en/artists": "Artists of Pordenone: painters, sculptors, comics artists",
+  "de/artists": "Künstler aus Pordenone: Maler, Bildhauer, Comiczeichner"
+};
+// Toglie dai dati strutturati gli eventi finiti prima di oggi (data di Roma).
+function __sfLd(html, today) {
+  return html.replace(/(<script type="application\/ld\+json"[^>]*>)([\s\S]*?)<\/script>/g, (all, open, json) => {
+    let data;
+    try { data = JSON.parse(json); } catch (e) { return all; }
+    const live = (e) => !(e && e["@type"] === "Event" && (e.endDate || e.startDate) && String(e.endDate || e.startDate).slice(0, 10) < today);
+    const list = Array.isArray(data) ? data : data["@graph"] || [data];
+    const kept = list.filter(live);
+    if (kept.length === list.length) return all;
+    if (!kept.length) return "";
+    const out = Array.isArray(data) ? kept : { ...data, "@graph": kept };
+    return open + JSON.stringify(out).replace(/</g, "\\u003c") + "</script>";
+  });
+}
 function __sfPages() {
   const map = new Map();
   const items = [...__SM_CORE.map((s) => [s, s]), ...__SM_PAGES];
@@ -26,6 +45,11 @@ function __sfHead(head, page, url) {
     if (meta(k).test(head)) head = head.replace(meta(k), () => tag); else head += tag;
   };
   let title = (/<title>([^<]*)<\/title>/.exec(head) || [])[1] || "";
+  const fixed = __SF_TITLE[page.lang + "/" + page.key];
+  if (fixed) {
+    head = head.replace("<title>" + title + "</title>", () => "<title>" + fixed + "</title>"); title = fixed;
+    set("property", "og:title", fixed);
+  }
   if (__sfPlain(title).length > 70) {
     const short = title.replace(/\s*[|·]\s*Pordenone City Experience\s*$/, "");
     head = head.replace("<title>" + title + "</title>", () => "<title>" + short + "</title>"); title = short;
@@ -62,7 +86,8 @@ function __sfHtml(html, pathname) {
   if (page && page.key === "weather-information") body = body.split('href="#eventi"').join('href="/' + lang + "/" + (lang === "it" ? "scopri-il-friuli-venezia-giulia" : "discover-friuli-venezia-giulia") + '#eventi"');
   if (page && page.key === "hospitality") body = body.replace('<ul class="os-grid oc-list">', () => '<h3 class="sr-only">' + __SF_LIST[lang] + '</h3><ul class="os-grid oc-list">');
   const skin = typeof __PCE_SKIN === "string" ? '<style id="pce-skin">' + __PCE_SKIN + "</style>" : "";
-  return head + skin + body;
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Rome" }).format(new Date());
+  return __sfLd(head + skin + body, today);
 }
 async function __seoFix(request, response) {
   if (request.method !== "GET" || response.status !== 200 || !(response.headers.get("content-type") || "").includes("text/html")) return response;

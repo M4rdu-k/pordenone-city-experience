@@ -49,3 +49,10 @@ deploy verificato da questo repository.
 Il sorgente Next.js originale è andato perso con la sessione che lo aveva creato.
 Le modifiche successive sono state fatte patchando il Worker compilato, ed è questo
 che il repository conserva.
+
+## Schede, FAQ e menu a categorie (dicembre 2026)
+
+- Sorgenti: `tools/gap-layer.js` (server), `tools/gap-client.js`, `tools/gap.css`; dati in `data/pages.json`.
+- Dopo una modifica: `python3 tools/apply_patch_2026-12-09a_gap.py && npm test`.
+- Se cambiano eventi compilati, punti mappa o itinerari: `python3 tools/snapshot_pages.py` (serve Playwright), poi come sopra.
+- Le risposte FAQ sono scritte a mano in `__GP_Q`: vanno aggiornate quando cambiano date o orari.

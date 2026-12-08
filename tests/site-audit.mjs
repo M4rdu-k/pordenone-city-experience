@@ -2,6 +2,7 @@
 // Uso: node tests/site-audit.mjs   (SITE=https://... per un altro indirizzo)
 const BASE = process.env.SITE || "https://pordenonecityexperience.com";
 const LANGS = ["it", "en", "de", "sl"];
+const CARD = /\/it\/(eventi|mappa)\//;
 let fail = 0;
 const bad = (m) => { console.log("FAIL", m); fail++; };
 const xml = await (await fetch(BASE + "/sitemap.xml")).text();
@@ -15,11 +16,14 @@ for (const block of xml.split("<url>").slice(1)) {
   const loc = block.match(/<loc>([^<]+)/)[1];
   const alts = [...block.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)];
   // /about esiste solo in it/en (de e sl rimandano a /en/about)
-  const need = /\/(it|en)\/about$/.test(loc) ? ["it", "en"] : LANGS;
+  // le schede evento/luogo esistono solo in italiano
+  const need = CARD.test(loc) ? ["it"] : /\/(it|en)\/about$/.test(loc) ? ["it", "en"] : LANGS;
   for (const l of need) if (!alts.some((a) => a[1] === l)) bad(`${loc}: manca hreflang ${l}`);
   for (const a of alts) if (!set.has(a[2])) bad(`${loc}: alternativa ${a[1]} non in sitemap (${a[2]})`);
 }
-// ogni URL risponde 200, con lang coerente, titolo e un solo h1
+// ogni URL risponde 200, con lang coerente, titolo e un solo h1 (delle schede, tutte dallo stesso modello, una ogni 40)
+let n40 = 0;
+const todo = locs.filter((u) => !CARD.test(u) || n40++ % 40 === 0);
 const pool = 3; let i = 0;
 // i render a freddo (query unica) possono dare 5xx transitori: fino a 4 tentativi con attesa crescente
 async function get(u) {
@@ -32,8 +36,8 @@ async function get(u) {
   return r;
 }
 await Promise.all(Array.from({ length: pool }, async () => {
-  while (i < locs.length) {
-    const u = locs[i++];
+  while (i < todo.length) {
+    const u = todo[i++];
     const r = await get(u);
     if (r.status !== 200) { bad(`${r.status} ${u}`); continue; }
     const h = await r.text();

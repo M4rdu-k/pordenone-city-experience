@@ -64,3 +64,15 @@ test("pelle grafica: incorporata, allineata al sorgente e rispettosa delle prefe
   for (const k of ["prefers-reduced-motion", "forced-colors", "a11y-hc", "max-width:640px"]) assert.ok(css.includes(k), k);
   assert.ok(!/https?:\/\/(?!www\.w3\.org)/.test(css), "nessuna risorsa esterna (CSP)");
 });
+test("senza lingua preferita il passaggio a /it è permanente, per i browser no", () => {
+  const code = worker.slice(worker.indexOf("function __permLang"), worker.indexOf("// ==== fine reindirizzamento stabile"));
+  const fix = new Function(code + "; return __permLang;")();
+  const run = (path, location, headers = {}) => fix(new Request("https://x.test" + path, { headers }), new Response(null, { status: 307, headers: { location } })).status;
+  assert.equal(run("/", "/it"), 308);
+  assert.equal(run("/transport", "https://x.test/it/transport"), 308);
+  assert.equal(run("/", "/de", { "accept-language": "de" }), 307);
+  assert.equal(run("/", "/it", { "accept-language": "it" }), 307);
+  assert.equal(run("/", "/de"), 307);
+  assert.equal(run("/", "https://altro.test/it"), 307);
+  assert.ok(worker.includes("return __permLang(request, await __edgeCached("));
+});

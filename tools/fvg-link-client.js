@@ -12,7 +12,12 @@
   if (!T) return;
   var tries = 0;
   if (isEv) tries = 999;
+  function hydrated() {
+    var f = document.querySelector("footer");
+    return !self.__next_f || performance.now() > 10000 || (!!f && Object.keys(f).some(function (k) { return k.indexOf("__reactFiber") === 0; }));
+  }
   function build() {
+    if (!hydrated()) return false;
     if (document.getElementById("fvg-card")) return true;
     var main = document.querySelector("main");
     if (!main) return false;
@@ -38,7 +43,7 @@
     var iv2 = setInterval(function () {
       if (++n2 > 60) { clearInterval(iv2); return; }
       var main = document.querySelector("main");
-      if (!main || !main.children.length) return;
+      if (!main || !main.children.length || !hydrated()) return;
       /* Ordine voluto: intestazione, meteo, link Eventi in Regione, riquadro di ricerca eventi. */
       var anchor = document.getElementById("pce-meteo-wrap") || main.querySelector(":scope > header") || main.children[0];
       var d = document.getElementById("fvg-ev-link");

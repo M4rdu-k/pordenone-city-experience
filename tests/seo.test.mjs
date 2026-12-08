@@ -31,3 +31,17 @@ test("il worker incorpora la rifinitura e non ha link morti diretti", () => {
   assert.ok(worker.includes(src) && worker.includes("await __seoFix(request"));
   assert.ok(!/"https:\/\/(biblioteca|farmacie|puntoeuropa)\.comune\.pordenone\.it\/citta\//.test(worker));
 });
+
+test("Almanacco: nome e link sostituiti anche nel payload RSC", async () => {
+  const code = worker.slice(worker.indexOf("async function __almanaccoNavFix"), worker.indexOf("// ==== fine Almanacco"));
+  const fix = new Function("__AL_OLD", "__AL_NAME", code + "; return __almanaccoNavFix;")(
+    { it: "Cultura e Arti", en: "Culture & Arts", de: "Kultur & Kunst", sl: "Kultura in umetnost" }, "Almanacco di Pordenone");
+  const html = String.raw`<a href="/en/culture">Culture &amp; Arts</a> culture\":\"Culture \u0026 Arts\" {\"href\":\"/de/culture\",\"className\":\"x\",\"children\":\"Kultur \u0026 Kunst\"}`;
+  const out = await (await fix(new Response(html, { headers: { "content-type": "text/html" } }))).text();
+  assert.ok(!/Arts|Kunst|\/culture/.test(out), out);
+});
+test("idratazione e nomi accessibili", () => {
+  assert.ok(worker.includes("if (!hydrated() && ++tries < 40)") && worker.includes("!main.children.length || !hydrated()"));
+  assert.ok(worker.includes('aria-label="${T.call} ${__atlEsc(phone)} – ${__atlEsc(name)}">'));
+  assert.ok(!worker.includes('aria-roledescription="slide"'));
+});

@@ -119,7 +119,15 @@
       }
     }
   }
-  function tick() { repair(); setup(); counters(); catLabels(); }
+  var tries = 0;
+  function hydrated() {
+    if (!self.__next_f) return true; // pagine senza React
+    var f = document.querySelector("footer"); return !!f && Object.keys(f).some(function (k) { return k.indexOf("__reactFiber") === 0; });
+  }
+  function tick() {
+    if (!hydrated() && ++tries < 40) { clearTimeout(timer); timer = setTimeout(tick, 250); return; }
+    repair(); setup(); counters(); catLabels();
+  }
   if (document.readyState === "complete") setTimeout(tick, 300); else addEventListener("load", function () { setTimeout(tick, 300); });
   var timer = null;
   try { new MutationObserver(function () { clearTimeout(timer); timer = setTimeout(tick, 250); }).observe(document.body, { childList: true, subtree: true }); } catch (e) {}

@@ -142,10 +142,13 @@ test("Hero: srcset 960/1280/1920 e sizes limitato a 1280px", () => {
   assert.ok(!worker.includes('.on("img[fetchpriority=high]"'), "rewrite server dell'hero reintrodotto: rompe l'idratazione");
 });
 
-test("Pulsante Accessibilita': in basso a destra, non copre i CTA a sinistra", () => {
-  assert.match(worker, /#a11y-fab\{position:fixed;right:max\(\.75rem/);
-  assert.match(worker, /#a11y-p\{position:fixed;right:max\(\.75rem/);
-  assert.ok(!/#a11y-fab\{position:fixed;left/.test(worker));
+test("Pulsante Accessibilita': nell'intestazione dopo l'idratazione, pannello sotto l'intestazione", () => {
+  const js = readFileSync(new URL("../tools/a11y-panel.js", import.meta.url), "utf8");
+  assert.equal(JSON.parse(worker.match(/^const __A11Y_JS = (.*);$/m)[1]), js);
+  assert.match(js, /__pceReady/);
+  assert.match(js, /g\.insertBefore\(fab, g\.lastElementChild\)/);
+  assert.match(js, /#a11y-fab\{flex:none;min-width:2\.75rem;min-height:2\.75rem/);
+  assert.match(js, /#a11y-p\{position:fixed;right:max\(\.75rem[^}]*top:5\.25rem/);
 });
 
 test("Cache di bordo: BUILD_ID presente e numerico", () => {

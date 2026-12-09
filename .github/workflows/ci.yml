@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --test tests/worker.test.mjs tests/content.test.mjs tests/widget.test.mjs tests/revisione.test.mjs tests/almanacco.test.mjs tests/natura.test.mjs tests/seo.test.mjs tests/gap.test.mjs
+      - run: node --test tests/worker.test.mjs tests/content.test.mjs tests/widget.test.mjs tests/revisione.test.mjs tests/almanacco.test.mjs tests/natura.test.mjs tests/media.test.mjs tests/seo.test.mjs tests/gap.test.mjs
       - name: Sintassi del Worker
         run: node --check worker/worker.patched.mjs
 

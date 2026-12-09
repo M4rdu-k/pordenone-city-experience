@@ -8,7 +8,7 @@ import { createRequire } from "node:module";
 const BASE = process.env.SITE || "https://pordenonecityexperience.com";
 const CONC = Number(process.env.CONC || 4);
 const axeSrc = readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
-const pages = ["", "/natura-parchi", "/events", "/discover", "/map", "/guide", "/places", "/itineraries", "/gallery", "/transport", "/privacy", "/accessibility", "/legal-notes", "/gdpr-notice", "/terms-and-conditions", "/music", "/cinema-photography", "/poetry-atlas"];
+const pages = ["", "/natura-parchi", "/media-locali", "/events", "/discover", "/map", "/guide", "/places", "/itineraries", "/gallery", "/transport", "/privacy", "/accessibility", "/legal-notes", "/gdpr-notice", "/terms-and-conditions", "/music", "/cinema-photography", "/poetry-atlas"];
 const it = { "/accessibility": "/accessibilita", "/legal-notes": "/note-legali", "/gdpr-notice": "/informativa-gdpr", "/terms-and-conditions": "/termini-e-condizioni", "/music": "/musica", "/cinema-photography": "/cinema-fotografia", "/poetry-atlas": "/atlante-poesia" };
 const VIEWS = [[1280, 900, "desktop"], [390, 844, "mobile"]];
 const jobs = [];

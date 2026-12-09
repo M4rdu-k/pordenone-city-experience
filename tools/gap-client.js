@@ -6,7 +6,8 @@
   var GROUPS = [
     ["Scopri la città", ["discover", "origini-della-citta", "almanacco", "culture", "locali-storici", "natura-parchi"]],
     ["Eventi e fiere", ["events", "fiere"]],
-    ["Cultura e musei", ["musei-mostre", "atlante-poesia", "scrittori", "artisti", "cinema-fotografia", "musica", "radio", "ricerca-scienza"]],
+    ["Cultura e musei", ["musei-mostre", "atlante-poesia", "scrittori", "artisti", "cinema-fotografia", "musica", "ricerca-scienza"]],
+    ["Media locali", ["media-locali", "radio"]],
     ["Itinerari e mappa", ["itineraries", "map", "gallery"]],
     ["Guida pratica", ["guide", "transport", "meteo-informazioni", "giunta"]]
   ];
@@ -21,6 +22,10 @@
       var label = [].filter.call(a.childNodes, function (n) { return !(n.nodeType === 1 && /^\d+$/.test(n.textContent)); }).map(function (n) { return n.textContent; }).join("").trim();
       lists[i < GROUPS.length ? i : GROUPS.length - 1].push([slug === "culture" ? "/it/almanacco" : a.getAttribute("href"), label]);
     });
+    // «Media locali»: sotto-voci Testate, Radio (pagina esistente), TV
+    var mi = GROUPS.length, k; for (k = 0; k < GROUPS.length; k++) if (GROUPS[k][0] === "Media locali") mi = k;
+    var med = lists[mi].filter(function (x) { return /\/media-locali$/.test(x[0]); })[0], rad = lists[mi].filter(function (x) { return /\/radio$/.test(x[0]); })[0];
+    if (med) lists[mi] = [[med[0] + "#testate", "Testate editoriali locali"], rad ? [rad[0], "Radio locali"] : null, [med[0] + "#tv", "TV locale"]].filter(Boolean);
     return lists;
   }
   function build(lists) {

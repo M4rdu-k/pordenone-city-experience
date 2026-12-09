@@ -1,0 +1,45 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+
+const read = (p) => readFileSync(new URL(p, import.meta.url), "utf8");
+const w = read("../worker/worker.patched.mjs");
+const src = read("../tools/media-page.js");
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const { main, TXT, PAPERS, SOCIAL } = new Function("__atlEsc", "__LIT_VER", src + "\nreturn { main: __mlMain, TXT: __ML_TXT, PAPERS: __ML_PAPERS, SOCIAL: __ML_SOCIAL };")(esc, "1");
+
+test("pagina: 4 lingue, un h1, tre sezioni, audio, link alle 4 testate, radio verso pagina esistente", () => {
+  for (const l of ["it", "en", "de", "sl"]) {
+    const h = main(l);
+    assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, l);
+    for (const id of ["testate", "radio", "tv"]) assert.ok(h.includes(`id="${id}"`), l + id);
+    assert.ok(h.includes(`href="/${l}/radio"`), l);
+    assert.ok(h.includes("data-tts="), l);
+    for (const p of PAPERS) assert.ok(h.includes(`href="${p[2]}"`), p[1]);
+    assert.equal(TXT[l].pd.length, PAPERS.length, l);
+    assert.ok(h.includes(`href="/${l}/discover#person-di-meo"`), l);
+    assert.ok(h.includes("Realised by MNC Software Development"));
+    for (const m of h.matchAll(/target="_blank"([^>]*)>/g)) assert.match(m[1], /noopener/);
+  }
+});
+
+test("testate: solo le quattro richieste, link https", () => {
+  assert.deepEqual(PAPERS.map((p) => p[1]), ["PordenoneToday", "PordenoneOggi", "Il Gazzettino", "Messaggero Veneto"]);
+  for (const p of PAPERS) assert.match(p[2], /^https:\/\//);
+  for (const s of SOCIAL) assert.match(s[2], /^https:\/\//);
+});
+
+test("Worker: sorgente incorporato, rotta, menu n. 23, sitemap, gruppo menu, scheda Di Meo in 4 lingue", () => {
+  assert.ok(w.includes(src.trim()), "rigenerare la patch");
+  assert.match(w, /__mediaPage\(request, __mm\[1\]\)/);
+  for (const ui of ["it", "en", "de", "sl"]) assert.ok(w.includes(`{"href": "/${ui}/media-locali", "n": "23"`), ui);
+  assert.match(w, /__SM_CORE = \["natura-parchi", "media-locali"/);
+  assert.equal((w.match(/"transport", "natura-parchi", "media-locali"\]/g) || []).length, 3);
+  assert.ok(w.includes(String.raw`[\"Media locali\", [\"media-locali\", \"radio\"]]`));
+  assert.ok(w.includes('"id": "di-meo", "name": "Gigi Di Meo", "group": "media"'));
+  assert.ok(w.includes('"media":"Journalists and media"') && w.includes('"media":"Giornalisti e media"'));
+  assert.ok(w.includes('\\"media\\": \\"Journalisten und Medien\\"') && w.includes('\\"media\\": \\"Novinarji in mediji\\"'));
+  assert.ok(w.includes('"media-di-meo": "'));
+  const names = new Set(w.match(/3qon-egcubcce-p\d+\.js/g));
+  assert.equal(names.size, 1);
+});

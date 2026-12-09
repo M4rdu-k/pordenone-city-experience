@@ -157,3 +157,7 @@ test("Cache di bordo: BUILD_ID presente e numerico", () => {
 test("deploy: se Cloudflare rifiuta il caricamento la pipeline fallisce", () => {
   assert.ok(readFileSync(join(root, "tools/deploy.sh"), "utf8").includes('sys.exit(0 if d.get("success") else 1)'));
 });
+test("deploy: la cache si scalda prima dell'audit", () => {
+  const y = readFileSync(join(root, ".github/workflows/deploy.yml"), "utf8");
+  assert.ok(y.indexOf("tools/warm.mjs") > 0 && y.indexOf("tools/warm.mjs") < y.indexOf("tests/site-audit.mjs"));
+});

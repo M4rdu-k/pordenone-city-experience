@@ -25,6 +25,7 @@ jobs:
       - name: Accessibilità online (axe WCAG 2.2 AA, desktop e mobile)
         run: |
           npm install --no-save --ignore-scripts puppeteer-core axe-core
+          set -o pipefail
           CHROME=$(which google-chrome) node tests/a11y.mjs | tee a11y-report.txt
       - name: Report accessibilità
         if: always()

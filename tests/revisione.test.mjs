@@ -161,3 +161,6 @@ test("deploy: la cache si scalda prima dell'audit", () => {
   const y = readFileSync(join(root, ".github/workflows/deploy.yml"), "utf8");
   assert.ok(y.indexOf("tools/warm.mjs") > 0 && y.indexOf("tools/warm.mjs") < y.indexOf("tests/site-audit.mjs"));
 });
+test("link lingua: il nome accessibile inizia col testo visibile (WCAG 2.5.3)", () => {
+  assert.match(readFileSync(join(root, "tools/a11y-panel.js"), "utf8"), /a\[hreflang\]\[aria-label\][\s\S]{0,400}v \+ " - " \+ l/);
+});

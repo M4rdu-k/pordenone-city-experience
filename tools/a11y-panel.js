@@ -116,6 +116,10 @@
     if (!ready && tries < 100) { setTimeout(function () { place(tries + 1); }, 100); return; }
     var c = D.querySelector("body header .container-page"), g = c && c.lastElementChild;
     if (g && g.tagName === "DIV") g.insertBefore(fab, g.lastElementChild); else D.body.appendChild(fab);
+    D.querySelectorAll("a[hreflang][aria-label]").forEach(function (a) {
+      var v = (a.textContent || "").trim(), l = a.getAttribute("aria-label");
+      if (v && !new RegExp("^" + v.replace(/[^\wÀ-ÿ]/g, "") + "(?![A-Za-zÀ-ÿ])", "i").test(l)) a.setAttribute("aria-label", v + " - " + l);
+    });
     if (!place.o) { place.o = new MutationObserver(function () { if (!fab.isConnected) place(0); }); place.o.observe(D.body, { childList: true, subtree: true }); }
   }
   function banner() {

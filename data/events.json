@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:36:05Z",
+ "updated": "2026-12-10T06:39:20Z",
  "items": [
   {
    "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -162,60 +162,6 @@
    "start": "2026-10-17",
    "end": "2027-03-29",
    "sourceUrl": "https://pordenonemusei.it/notizie-ed-eventi/notizie/verso-pordenone-2027-un-biennio-di-mostre-verso-capitale-italiana-della-cultura-le-esposizioni-in-programma-nel-2026-e-nel-2027/"
-  },
-  {
-   "id": "ugo-di-noi-2026-10-24",
-   "cat": {
-    "it": "Mostre",
-    "en": "Exhibitions",
-    "de": "Ausstellungen",
-    "sl": "Razstave"
-   },
-   "title": {
-    "it": "Ugo di Noi: un'eredità fuori dagli schemi",
-    "en": "Ugo di Noi: un'eredità fuori dagli schemi",
-    "de": "Ugo di Noi: un'eredità fuori dagli schemi",
-    "sl": "Ugo di Noi: un'eredità fuori dagli schemi"
-   },
-   "who": {
-    "it": "A cura di Marco Dionisi Carducci",
-    "en": "Curated by Marco Dionisi Carducci",
-    "de": "Kuratiert von Marco Dionisi Carducci",
-    "sl": "Kustos Marco Dionisi Carducci"
-   },
-   "what": {
-    "it": "Mostra a Villa Cattaneo, in chiusura il 9 dicembre.",
-    "en": "Exhibition at Villa Cattaneo, closing on 9 December.",
-    "de": "Ausstellung in der Villa Cattaneo, bis 9. Dezember.",
-    "sl": "Razstava v Villi Cattaneo, odprta do 9. decembra."
-   },
-   "where": {
-    "it": "Villa Cattaneo, Pordenone",
-    "en": "Villa Cattaneo, Pordenone",
-    "de": "Villa Cattaneo, Pordenone",
-    "sl": "Villa Cattaneo, Pordenone"
-   },
-   "how": {
-    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
-    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
-    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
-    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
-   },
-   "hours": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "start": "2026-10-24",
-   "end": "2026-12-09",
-   "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
    "id": "mostra-fuoriserie-2026-11-07",
@@ -1138,114 +1084,6 @@
    "end": "2027-01-06",
    "sourceUrl": "https://natale.comune.pordenone.it/",
    "free": true
-  },
-  {
-   "id": "n26-rose-giappone-2026-12-09",
-   "cat": {
-    "it": "Libri e incontri",
-    "en": "Books & talks",
-    "de": "Bücher & Vorträge",
-    "sl": "Knjige in srečanja"
-   },
-   "title": {
-    "it": "Tutte le rose del mondo: le rose del Giappone",
-    "en": "Tutte le rose del mondo: le rose del Giappone",
-    "de": "Tutte le rose del mondo: le rose del Giappone",
-    "sl": "Tutte le rose del mondo: le rose del Giappone"
-   },
-   "who": {
-    "it": "Tutte le rose del mondo: le rose del Giappone",
-    "en": "Tutte le rose del mondo: le rose del Giappone",
-    "de": "Tutte le rose del mondo: le rose del Giappone",
-    "sl": "Tutte le rose del mondo: le rose del Giappone"
-   },
-   "what": {
-    "it": "Incontro culturale aperto al pubblico.",
-    "en": "Cultural talk open to the public.",
-    "de": "Öffentlicher Kulturabend.",
-    "sl": "Kulturno srečanje, odprto za javnost."
-   },
-   "where": {
-    "it": "Pordenone",
-    "en": "Pordenone",
-    "de": "Pordenone",
-    "sl": "Pordenone"
-   },
-   "how": {
-    "it": "Dettagli di partecipazione non indicati dalla fonte: vedi la scheda ufficiale del Comune.",
-    "en": "Participation details not stated by the source: see the official municipal page.",
-    "de": "Teilnahmedetails von der Quelle nicht angegeben: siehe offizielle Seite der Gemeinde.",
-    "sl": "Podrobnosti o udeležbi v viru niso navedene: glej uradno stran občine."
-   },
-   "hours": {
-    "it": "17:00-19:00",
-    "en": "17:00-19:00",
-    "de": "17:00-19:00",
-    "sl": "17:00-19:00"
-   },
-   "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/tutte-le-rose-del-mondo-le-rose-del-giappone"
-  },
-  {
-   "id": "n26-sibille-2026-12-09",
-   "cat": {
-    "it": "Libri e incontri",
-    "en": "Books & talks",
-    "de": "Bücher & Vorträge",
-    "sl": "Knjige in srečanja"
-   },
-   "title": {
-    "it": "Presentazione del libro \"Una voce carpita e sommersa. Bruna Sibille-Sizia\"",
-    "en": "Presentazione del libro \"Una voce carpita e sommersa. Bruna Sibille-Sizia\"",
-    "de": "Presentazione del libro \"Una voce carpita e sommersa. Bruna Sibille-Sizia\"",
-    "sl": "Presentazione del libro \"Una voce carpita e sommersa. Bruna Sibille-Sizia\""
-   },
-   "who": {
-    "it": "Martina Delpiccolo",
-    "en": "Martina Delpiccolo",
-    "de": "Martina Delpiccolo",
-    "sl": "Martina Delpiccolo"
-   },
-   "what": {
-    "it": "Incontro culturale aperto al pubblico.",
-    "en": "Cultural talk open to the public.",
-    "de": "Öffentlicher Kulturabend.",
-    "sl": "Kulturno srečanje, odprto za javnost."
-   },
-   "where": {
-    "it": "Pordenone",
-    "en": "Pordenone",
-    "de": "Pordenone",
-    "sl": "Pordenone"
-   },
-   "how": {
-    "it": "Dettagli di partecipazione non indicati dalla fonte: vedi la scheda ufficiale del Comune.",
-    "en": "Participation details not stated by the source: see the official municipal page.",
-    "de": "Teilnahmedetails von der Quelle nicht angegeben: siehe offizielle Seite der Gemeinde.",
-    "sl": "Podrobnosti o udeležbi v viru niso navedene: glej uradno stran občine."
-   },
-   "hours": {
-    "it": "18:00",
-    "en": "18:00",
-    "de": "18:00",
-    "sl": "18:00"
-   },
-   "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/una-voce-carpita-e-sommessa-bruna-sibille-sizia"
   },
   {
    "id": "il-pendio-bianco-2026-12-10",
@@ -6019,6 +5857,61 @@
    "start": "2027-01-14",
    "end": "2027-04-11",
    "sourceUrl": "https://pordenonemusei.it/notizie-ed-eventi/notizie/verso-pordenone-2027-un-biennio-di-mostre-verso-capitale-italiana-della-cultura-le-esposizioni-in-programma-nel-2026-e-nel-2027/"
+  },
+  {
+   "id": "soul-legacy-2027-01-14",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "Soul Legacy: a celebration of soul and r&b",
+    "en": "Soul Legacy: a celebration of soul and r&b",
+    "de": "Soul Legacy: a celebration of soul and r&b",
+    "sl": "Soul Legacy: a celebration of soul and r&b"
+   },
+   "who": {
+    "it": "Cantanti e band (artisti non indicati)",
+    "en": "Singers and band (performers not named)",
+    "de": "Sänger und Band (Künstler nicht genannt)",
+    "sl": "Pevci in skupina (izvajalci niso navedeni)"
+   },
+   "what": {
+    "it": "Concerto tributo ai classici soul e R&B, con cantanti, band e coreografie.",
+    "en": "Tribute show celebrating soul and R&B classics, with singers, a band and choreography.",
+    "de": "Tributshow zu Soul- und R&B-Klassikern mit Sängern, Band und Choreografien.",
+    "sl": "Poklonski show klasikom soula in R&B z pevci, skupino in koreografijami."
+   },
+   "where": {
+    "it": "Auditorium Concordia, Pordenone",
+    "en": "Auditorium Concordia, Pordenone",
+    "de": "Auditorium Concordia, Pordenone",
+    "sl": "Auditorium Concordia, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti online presso il venditore indicato (Happyticket); fonte: Mentelocale.",
+    "en": "Tickets online from the listed seller (Happyticket); source: Mentelocale.",
+    "de": "Tickets online beim genannten Anbieter (Happyticket); Quelle: Mentelocale.",
+    "sl": "Vstopnice na spletu pri navedenem prodajalcu (Happyticket); vir: Mentelocale."
+   },
+   "hours": {
+    "it": "Ore 20.30",
+    "en": "8.30 pm",
+    "de": "20.30 Uhr",
+    "sl": "20.30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "ticketUrl": "https://www.happyticket.com/pordenone/acquista-biglietti/1-310741-soul-legacy-a-celebration-of-soul-and-r-b.htm",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/132711-soul-legacy-a-celebration-of-soul-and-r-b.htm"
   },
   {
    "id": "il-sogno-di-tartaruga-2027-01-17",

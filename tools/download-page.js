@@ -1,5 +1,5 @@
 // ==== Pagina "Download": foto 9:16 per cellulare (MNC Software Development) ====
-// Sorgente: tools/download-page.js; immagini da assets/site/download (tools/make_download_images.py).
+// Sorgente: tools/download-page.js; immagini da assets/site/download (tools/make_download_images.py, make_posters.py, make_logo.py), servite dal KV.
 const __DL_SLUG = "download";
 const __DL_PHOTOS = [
   // [file, it, en, de, sl]
@@ -87,12 +87,15 @@ function __dlMain(lang) {
   }).join("");
   return `<main id="main" class="flex-1 dl"><style>${__DL_STYLE}</style><div class="dl-w"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p><p class="dl-hint">${x(T.hint)} ${x(T.lic)}</p>${__dlSong(lang)}${__dlPosters(lang)}<h2 class="dl-photos">${x((__DL_SONG[lang] || __DL_SONG.en).ph)}</h2><ul class="dl-grid">${items}</ul></div>${__DL_PLAY}</main>`;
 }
-function __dlImage(pathname) {
+// Le immagini stanno nel KV (chiavi dl:<nome>, tools/upload_download_kv.py); si leggono solo nomi noti.
+const __DL_NAMES = new Set(["pordenone-nostra", ...__DL_PHOTOS.map((p) => p[0]), ...__DL_POSTERS.map((p) => "poster-" + p[0])].flatMap((n) => [n, n + ".thumb"]));
+async function __dlImage(pathname, env) {
   const v = /^\/download\/([a-z0-9-]+)\.svg$/.exec(pathname);
   if (v) return Object.hasOwn(__DL_SVG, v[1]) ? new Response(__DL_SVG[v[1]], { headers: { "content-type": "image/svg+xml; charset=utf-8", "content-disposition": "attachment", "content-security-policy": "default-src 'none'; sandbox", "cache-control": "public, max-age=86400", "x-content-type-options": "nosniff" } }) : null;
   const m = /^\/download\/([a-z0-9-]+(?:\.thumb)?)\.jpg$/.exec(pathname);
-  if (!m || !Object.hasOwn(__DL_IMG, m[1])) return null;
-  return new Response(__litB64(__DL_IMG[m[1]]), { headers: { "content-type": "image/jpeg", "cache-control": "public, max-age=86400", "x-content-type-options": "nosniff" } });
+  if (!m || !__DL_NAMES.has(m[1])) return null;
+  const body = await env.EVENTS.get("dl:" + m[1], { type: "stream", cacheTtl: 3600 });
+  return body && new Response(body, { headers: { "content-type": "image/jpeg", "cache-control": "public, max-age=86400", "x-content-type-options": "nosniff" } });
 }
 function __dlJsonLd(lang, origin) {
   const T = __DL_TXT[lang] || __DL_TXT.en;

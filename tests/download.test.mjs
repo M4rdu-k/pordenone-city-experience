@@ -6,9 +6,9 @@ const read = (p) => readFileSync(new URL(p, import.meta.url), "utf8");
 const w = read("../worker/worker.patched.mjs");
 const src = read("../tools/download-page.js");
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const b64 = (s) => Uint8Array.from(Buffer.from(s, "base64"));
-const { main, image, PHOTOS, TXT, POSTERS, jsonLd } = new Function("__atlEsc", "__litB64", "__DL_IMG", "__DL_SVG",
-  src + "\nreturn { main: __dlMain, image: __dlImage, PHOTOS: __DL_PHOTOS, TXT: __DL_TXT, POSTERS: __DL_POSTERS, jsonLd: __dlJsonLd };")(esc, b64, { a: "/9j/" }, { p: "<svg/>" });
+const kv = { EVENTS: { get: async (k) => (k === "dl:selciato" ? "jpg" : null) } };
+const { main, image, PHOTOS, TXT, POSTERS, jsonLd } = new Function("__atlEsc", "__DL_SVG",
+  src + "\nreturn { main: __dlMain, image: __dlImage, PHOTOS: __DL_PHOTOS, TXT: __DL_TXT, POSTERS: __DL_POSTERS, jsonLd: __dlJsonLd };")(esc, { p: "<svg/>" });
 
 test("pagina: 4 lingue, un h1, 19 foto con alt e link di download", () => {
   assert.equal(PHOTOS.length, 19);
@@ -33,7 +33,7 @@ test("canzone: poster 9:16 scaricabile, player al clic, testo accessibile", () =
   assert.ok(existsSync(new URL("../assets/site/download/pordenone-nostra.jpg", import.meta.url)));
 });
 
-test("poster: 8 grafiche vettoriali 9:16 con logo, JPG e SVG scaricabili e sicuri", () => {
+test("poster: 8 grafiche vettoriali 9:16 con logo, JPG e SVG scaricabili e sicuri", async () => {
   assert.equal(POSTERS.length, 8);
   for (const [slug] of POSTERS) {
     const file = (f) => new URL("../assets/site/download/poster-" + slug + f, import.meta.url);
@@ -42,12 +42,12 @@ test("poster: 8 grafiche vettoriali 9:16 con logo, JPG e SVG scaricabili e sicur
     assert.match(svg, /viewBox="0 0 1080 1920"/);
     assert.match(svg, /<title>[^<]+<\/title>/);
     assert.doesNotMatch(svg, /<script|<text|<image|<foreignObject| on\w+=|href=/i, slug);
-    assert.ok(w.includes(`"poster-${slug}": "`), "rigenerare la patch: " + slug);
+    assert.ok(w.includes(`"poster-${slug}": "<svg`), "rigenerare la patch: " + slug);
   }
-  const r = image("/download/p.svg");
+  const r = await image("/download/p.svg", kv);
   assert.equal(r.headers.get("content-type"), "image/svg+xml; charset=utf-8");
   assert.equal(r.headers.get("content-disposition"), "attachment");
-  for (const bad of ["/download/x.svg", "/download/constructor.svg"]) assert.equal(image(bad), null, bad);
+  for (const bad of ["/download/x.svg", "/download/constructor.svg"]) assert.equal(await image(bad, kv), null, bad);
 });
 
 test("SEO e GEO: JSON-LD ImageGallery per lingua e riga in llms.txt", () => {
@@ -61,13 +61,13 @@ test("SEO e GEO: JSON-LD ImageGallery per lingua e riga in llms.txt", () => {
   assert.match(w, /poster tipografici \(JPG e SVG\)/);
 });
 
-test("immagini: file presenti, solo nomi noti", () => {
-  for (const p of PHOTOS) for (const f of [p[0] + ".jpg", p[0] + ".thumb.jpg"]) {
-    assert.ok(existsSync(new URL("../assets/site/download/" + f, import.meta.url)), f);
-    assert.ok(w.includes(`"${f.slice(0, -4)}": "`), "rigenerare la patch: " + f);
-  }
-  assert.equal(image("/download/a.jpg").headers.get("content-type"), "image/jpeg");
-  for (const bad of ["/download/x.jpg", "/download/constructor.jpg", "/download/../a.jpg", "/it/download"]) assert.equal(image(bad), null, bad);
+test("immagini: file presenti, caricate nel KV, solo nomi noti e fuori dal Worker", async () => {
+  for (const p of PHOTOS) for (const f of [p[0] + ".jpg", p[0] + ".thumb.jpg"]) assert.ok(existsSync(new URL("../assets/site/download/" + f, import.meta.url)), f);
+  assert.doesNotMatch(w, /const __DL_IMG = /);
+  assert.equal((await image("/download/selciato.jpg", kv)).headers.get("content-type"), "image/jpeg");
+  for (const bad of ["/download/x.jpg", "/download/constructor.jpg", "/download/../a.jpg", "/it/download", "/download/cantieri.jpg"]) assert.equal(await image(bad, kv), null, bad);
+  assert.match(w, /await __dlImage\(new URL\(request\.url\)\.pathname, env\)/);
+  assert.match(readFileSync(new URL("../tools/deploy.sh", import.meta.url), "utf8"), /upload_download_kv\.py "\$ACC"[\s\S]*workers\/scripts/);
 });
 
 test("Worker: sorgente incorporato, rotta, menu n. 24, sitemap; sotto il limite di 64 MiB", () => {

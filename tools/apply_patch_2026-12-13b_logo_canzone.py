@@ -30,10 +30,13 @@ if "logo-stemma.webp?v=9" in s:  # solo la prima volta
     m = re.search(r'__BUILD_ID = "(\d+)"', s)
     s = s.replace(m.group(0), '__BUILD_ID = "%d"' % (int(m.group(1)) + 1), 1)
 
-imgs = {p.name[:-4]: b64(p) for p in sorted((SITE / "download").glob("*.jpg"))}
 svgs = {p.name[:-4]: p.read_text(encoding="utf8") for p in sorted((SITE / "download").glob("*.svg"))}
-block = "const __DL_IMG = " + json.dumps(imgs) + ";\nconst __DL_SVG = " + json.dumps(svgs) + ";\n" + (ROOT / "tools" / "download-page.js").read_text(encoding="utf8")
-start, end = s.index("const __DL_IMG = "), "// ==== fine Download ====\n"
+block = "const __DL_SVG = " + json.dumps(svgs) + ";\n" + (ROOT / "tools" / "download-page.js").read_text(encoding="utf8")
+start = s.index("const __DL_IMG = " if "const __DL_IMG = " in s else "const __DL_SVG = ")
+end = "// ==== fine Download ====\n"
 s = s[:start] + block + s[s.index(end, start) + len(end):]
 s = s.replace("foto di Pordenone in formato 9:16 per cellulare", "foto, poster tipografici (JPG e SVG) e testo con video della canzone Pordenone Nostra, in formato 9:16")
+s = s.replace("const __di = __dlImage(new URL(request.url).pathname);", "const __di = await __dlImage(new URL(request.url).pathname, env);")
+# sigillo in home più raccolto, per non rubare la scena all'hero
+s = s.replace("width:min(20rem,100%);height:auto}", "width:min(15rem,64%);height:auto}")
 SRC.write_text(s, encoding="utf8"); print("ok")

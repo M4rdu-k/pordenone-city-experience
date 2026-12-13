@@ -5,6 +5,8 @@ set -euo pipefail
 NAME="${WORKER_NAME:-pordenone-city-experience}"
 API=https://api.cloudflare.com/client/v4
 ACC=$(curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$API/accounts" | python3 -I -c 'import sys,json;d=json.load(sys.stdin);print(d["result"][0]["id"])')
+# prima le immagini di /download nel KV, poi il Worker che le legge
+python3 tools/upload_download_kv.py "$ACC"
 # lastmod della sitemap = data del rilascio (copia temporanea, il sorgente non cambia)
 TMP=$(mktemp -d)
 sed -E "s/const __SM_LASTMOD = \"[0-9]{4}-[0-9]{2}-[0-9]{2}\"/const __SM_LASTMOD = \"$(date -u +%F)\"/" worker/worker.patched.mjs > "$TMP/worker.patched.mjs"

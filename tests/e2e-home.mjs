@@ -81,6 +81,26 @@ for (const lang of LANGS) {
   await pg.close();
 }
 
+// download: poster scaricabili, player del brano solo al clic, 4 lingue
+for (const lang of ["it", "en", "de", "sl"]) {
+  const pg = await b.newPage();
+  await pg.setViewport({ width: 390, height: 844 });
+  await pg.goto(`${BASE}/${lang}/download`, { waitUntil: "networkidle2", timeout: 90000 });
+  const d = await pg.evaluate(async () => {
+    const links = [...document.querySelectorAll("a[download]")];
+    const svg = await fetch(document.querySelector('a[download$=".svg"]').href);
+    return { links: links.length, iframe: !!document.querySelector(".dl-player iframe"), svg: svg.status + " " + svg.headers.get("content-type"), over: document.documentElement.scrollWidth - innerWidth };
+  });
+  check(d.links === 36 && d.over <= 1, `/${lang}/download: ${d.links} download, scorrimento ${d.over}px`);
+  check(d.svg.startsWith("200 image/svg+xml"), `/${lang}/download: SVG servito (${d.svg})`);
+  check(!d.iframe, `/${lang}/download: nessun iframe prima del clic`);
+  await pg.focus(".dl-play");
+  await pg.keyboard.press("Enter");
+  const src = await pg.evaluate(() => document.querySelector(".dl-player iframe")?.src || "");
+  check(src.startsWith("https://www.youtube-nocookie.com/embed/"), `/${lang}/download: player avviato da tastiera`);
+  await pg.close();
+}
+
 await b.close();
 console.log(fail ? `\n${fail} controlli falliti` : "\nE2E home: tutti i controlli superati");
 process.exit(fail ? 1 : 0);

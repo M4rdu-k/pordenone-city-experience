@@ -24,33 +24,81 @@ const __DL_PHOTOS = [
   ["cantieri", "Gru e cantieri", "Cranes and building sites", "Kräne und Baustellen", "Žerjavi in gradbišča"]
 ];
 const __DL_TXT = {
-  it: { title: "Foto da scaricare", desc: "Le foto di Pordenone in formato 9:16 per il cellulare, da scaricare gratis. Grafica di MNC, curatore del sito.", lead: "Pordenone sullo schermo del tuo telefono: immagini in formato 9:16 realizzate da MNC, curatore del sito.", hint: "Tocca «Scarica». Su iPhone, per salvare in Foto: apri l’immagine, tienila premuta e scegli «Salva in Foto».", get: "Scarica", open: "Apri l’immagine", lic: "Per uso personale." },
-  en: { title: "Photos to download", desc: "Photos of Pordenone in 9:16 format for your phone, free to download. Design by MNC, curator of the site.", lead: "Pordenone on your phone screen: 9:16 images made by MNC, curator of the site.", hint: "Tap “Download”. On iPhone, to save to Photos: open the image, press and hold it and choose “Save to Photos”.", get: "Download", open: "Open the image", lic: "For personal use." },
-  de: { title: "Fotos zum Herunterladen", desc: "Fotos von Pordenone im Format 9:16 für das Handy, kostenlos zum Herunterladen. Gestaltung: MNC, Kurator der Website.", lead: "Pordenone auf dem Handybildschirm: Bilder im Format 9:16, gestaltet von MNC, Kurator der Website.", hint: "Tippen Sie auf „Herunterladen“. Auf dem iPhone: Bild öffnen, gedrückt halten und „Zu Fotos hinzufügen“ wählen.", get: "Herunterladen", open: "Bild öffnen", lic: "Zur persönlichen Nutzung." },
-  sl: { title: "Fotografije za prenos", desc: "Fotografije Pordenona v formatu 9:16 za telefon, za brezplačen prenos. Oblikovanje: MNC, skrbnik spletne strani.", lead: "Pordenone na zaslonu vašega telefona: slike v formatu 9:16, ki jih je pripravil MNC, skrbnik spletne strani.", hint: "Tapnite »Prenesi«. Na iPhonu za shranjevanje med fotografije: odprite sliko, jo pridržite in izberite »Shrani med fotografije«.", get: "Prenesi", open: "Odpri sliko", lic: "Za osebno uporabo." }
+  it: { title: "Foto, poster e canzone da scaricare", desc: "Foto e poster tipografici di Pordenone e il testo della canzone Pordenone Nostra, in formato 9:16 da scaricare gratis. Grafica di MNC, curatore del sito.", lead: "Pordenone sullo schermo del tuo telefono: immagini in formato 9:16 realizzate da MNC, curatore del sito.", hint: "Tocca «Scarica». Su iPhone, per salvare in Foto: apri l’immagine, tienila premuta e scegli «Salva in Foto».", get: "Scarica", open: "Apri l’immagine", lic: "Per uso personale." },
+  en: { title: "Photos, posters and song to download", desc: "Photos and typographic posters of Pordenone and the lyrics of the song Pordenone Nostra, in 9:16 format, free to download. Design by MNC, curator of the site.", lead: "Pordenone on your phone screen: 9:16 images made by MNC, curator of the site.", hint: "Tap “Download”. On iPhone, to save to Photos: open the image, press and hold it and choose “Save to Photos”.", get: "Download", open: "Open the image", lic: "For personal use." },
+  de: { title: "Fotos, Poster und Lied zum Herunterladen", desc: "Fotos und typografische Poster von Pordenone und der Text des Liedes Pordenone Nostra im Format 9:16, kostenlos. Gestaltung: MNC, Kurator der Website.", lead: "Pordenone auf dem Handybildschirm: Bilder im Format 9:16, gestaltet von MNC, Kurator der Website.", hint: "Tippen Sie auf „Herunterladen“. Auf dem iPhone: Bild öffnen, gedrückt halten und „Zu Fotos hinzufügen“ wählen.", get: "Herunterladen", open: "Bild öffnen", lic: "Zur persönlichen Nutzung." },
+  sl: { title: "Fotografije, plakati in pesem za prenos", desc: "Fotografije in tipografski plakati Pordenona ter besedilo pesmi Pordenone Nostra v formatu 9:16, brezplačno. Oblikovanje: MNC, skrbnik spletne strani.", lead: "Pordenone na zaslonu vašega telefona: slike v formatu 9:16, ki jih je pripravil MNC, skrbnik spletne strani.", hint: "Tapnite »Prenesi«. Na iPhonu za shranjevanje med fotografije: odprite sliko, jo pridržite in izberite »Shrani med fotografije«.", get: "Prenesi", open: "Odpri sliko", lic: "Za osebno uporabo." }
 };
+// Poster tipografici vettoriali (tools/make_posters.py): [file, titolo, testo nel poster, per l'alternativa testuale]
+const __DL_POSTERS = [
+  ["portus-naonis", "Portus Naonis", "PORTUS NAONIS, il porto sul Noncello"],
+  ["noncello", "Noncello", "NONCELLO, il fiume di Pordenone"],
+  ["sillabe", "Por·de·no·ne", "PORDENONE scomposta in sillabe, Friuli Venezia Giulia"],
+  ["portici", "Sotto i portici", "Sotto i PORTICI di Corso Vittorio Emanuele II: passeggiare, guardare, sostare"],
+  ["citta-dipinta", "La città dipinta", "La città DIPINTA: facciate affrescate nel centro storico di Pordenone"],
+  ["campanile", "Campanile di parole", "Il campanile di San Marco composto con le parole della città"],
+  ["pordenone-2027", "Pordenone 2027", "PORDENONE 2027, Capitale italiana della cultura"],
+  ["il-pordenone", "Il Pordenone", "Il Pordenone, pittore: Giovanni Antonio de’ Sacchis, 1483/1484–1539"]
+];
+const __DL_PTXT = {
+  it: ["Poster tipografici", "Grafiche vettoriali su Pordenone in formato 9:16: JPG per il telefono, SVG per stampare a qualsiasi misura.", "SVG vettoriale"],
+  en: ["Typographic posters", "Vector artwork about Pordenone in 9:16 format: JPG for your phone, SVG to print at any size. Text in Italian.", "Vector SVG"],
+  de: ["Typografische Poster", "Vektorgrafiken über Pordenone im Format 9:16: JPG für das Handy, SVG zum Drucken in jeder Größe. Text auf Italienisch.", "Vektor-SVG"],
+  sl: ["Tipografski plakati", "Vektorske grafike o Pordenonu v formatu 9:16: JPG za telefon, SVG za tisk v poljubni velikosti. Besedilo je v italijanščini.", "Vektorski SVG"]
+};
+function __dlPosters(lang) {
+  const P = __DL_PTXT[lang] || __DL_PTXT.en, T = __DL_TXT[lang] || __DL_TXT.en, x = __atlEsc;
+  const items = __DL_POSTERS.map(([slug, name, alt]) => {
+    const base = "/download/poster-" + slug, n = x(name);
+    return `<li><a href="${base}.jpg" aria-label="${x(T.open)}: ${n}"><img src="${base}.thumb.jpg" alt="${x(alt)}" width="360" height="640" loading="lazy" decoding="async"></a><h3 lang="it">${n}</h3><a class="dl-get" href="${base}.jpg" download="pordenone-poster-${slug}.jpg" aria-label="${x(T.get)}: ${n} (JPG)">${x(T.get)}</a><a class="dl-get" href="${base}.svg" download="pordenone-poster-${slug}.svg" aria-label="${x(P[2])}: ${n}">${x(P[2])}</a></li>`;
+  }).join("");
+  return `<h2 class="dl-photos">${x(P[0])}</h2><p>${x(P[1])}</p><ul class="dl-grid">${items}</ul>`;
+}
+const __DL_VIDEO = "_OgSNy7hdZs";
+const __DL_LYRICS = [["Sotto l’arco il Noncello scorre lento", "Col Meduna che abbraccia la città", "La corona pedemontana veglia", "Su una terra che non si fermerà", "Rosso, giallo dorato, bianco e azzurro", "Nei colori che brillano quassù", "La corona turrita d’oro splende", "Tra la quercia e l’alloro di virtù"], ["I suoi palazzi iconici e gli scorci storici", "E la porta è sempre aperta a chi verrà", "Un approdo sicuro e accogliente", "Per chi cerca futuro e dignità"], ["Canta forte la nostra Pordenone", "Nel retaggio friulano che ci dà", "Tra altruismo, coraggio e passione", "E una grande generosità", "Vivi a pieno la nostra Pordenone", "Tra territorio, lavoro e cultura", "Sulla strada dell’innovazione", "Per costruire una casa sicura"], ["Dalla terra con l’anima contadina", "Alle mani operaie del mattin", "Spinge forte lo slancio industriale", "Con lo studio accademico vicin", "Imprenditori e commercianti uniti", "Fanno vivo il respiro della via", "Tutti insieme a costruire il domani", "Nella forza di questa armonia"], ["Voci unite tra il fiume e la montagna", "Da ogni piazza risuona un solo sì", "Una mano che accoglie e accompagna", "Dal passato al più luminoso dì"], ["Canta forte la nostra Pordenone", "Nel retaggio friulano che ci dà", "Tra altruismo, coraggio e passione", "E una grande generosità", "Vivi a pieno la nostra Pordenone", "Tra territorio, lavoro e cultura", "Sulla strada dell’innovazione", "Per costruire una casa sicura"]];
+const __DL_SONG = {"it": {"sh": "La canzone", "sp": "Il testo in formato 9:16, da leggere e scaricare; sotto, il video da ascoltare.", "sa": "Pergamena con il testo della canzone Pordenone Nostra; il testo completo è qui sotto", "sg": "Scarica il testo", "play": "Riproduci il video", "yt": "Guarda su YouTube", "ly": "Testo della canzone", "ph": "Le foto"}, "en": {"sh": "The song", "sp": "The lyrics in 9:16 format, to read and download; below, the video to listen to. Lyrics in Italian.", "sa": "Parchment with the lyrics of the song Pordenone Nostra; full text below", "sg": "Download the lyrics", "play": "Play the video", "yt": "Watch on YouTube", "ly": "Song lyrics (Italian)", "ph": "The photos"}, "de": {"sh": "Das Lied", "sp": "Der Text im Format 9:16 zum Lesen und Herunterladen; darunter das Video zum Anhören. Liedtext auf Italienisch.", "sa": "Pergament mit dem Text des Liedes Pordenone Nostra; vollständiger Text darunter", "sg": "Liedtext herunterladen", "play": "Video abspielen", "yt": "Auf YouTube ansehen", "ly": "Liedtext (Italienisch)", "ph": "Die Fotos"}, "sl": {"sh": "Pesem", "sp": "Besedilo v formatu 9:16 za branje in prenos; spodaj videoposnetek za poslušanje. Besedilo je v italijanščini.", "sa": "Pergament z besedilom pesmi Pordenone Nostra; celotno besedilo je spodaj", "sg": "Prenesi besedilo", "play": "Predvajaj video", "yt": "Poglej na YouTubu", "ly": "Besedilo pesmi (italijanščina)", "ph": "Fotografije"}};
+// Player "al clic": nessuna connessione a YouTube finché non si preme il tasto.
+const __DL_PLAY = `<script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".dl-play");if(!b)return;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(b.dataset.video)+"?autoplay=1&rel=0";f.title=b.dataset.title;f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.referrerPolicy="strict-origin-when-cross-origin";b.replaceWith(f);f.focus()})</script>`;
+function __dlSong(lang) {
+  const S = __DL_SONG[lang] || __DL_SONG.en, x = __atlEsc, src = "/download/pordenone-nostra.jpg", id = __DL_VIDEO;
+  const text = __DL_LYRICS.map((v) => "<p>" + v.map(x).join("<br>") + "</p>").join("");
+  return `<section class="dl-song" aria-labelledby="dl-song"><h2 id="dl-song">${x(S.sh)}: <span lang="it">Pordenone Nostra</span></h2><p>${x(S.sp)}</p><a class="dl-poster" href="${src}"><img src="${src}" alt="${x(S.sa)}" width="756" height="1344" decoding="async"></a><a class="dl-get" href="${src}" download="pordenone-nostra-testo.jpg">${x(S.sg)}</a><div class="dl-player"><button type="button" class="dl-play" data-video="${id}" data-title="Pordenone Nostra" aria-label="${x(S.play)}: Pordenone Nostra"><img src="/img/yt/${id}.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span aria-hidden="true">▶</span></button></div><p><a class="dl-link" href="https://youtu.be/${id}" rel="noopener noreferrer">${x(S.yt)}: <span lang="it">Pordenone Nostra</span></a></p><details><summary>${x(S.ly)}</summary><div lang="it">${text}</div></details></section>`;
+}
 const __DL_STYLE = `
-.dl{background:#0c1621;color:#f4f1ea}.dl a:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
+.dl-song{max-width:26rem;margin-top:2.5rem}.dl-poster img{display:block;width:100%;height:auto;margin:1.25rem 0 .75rem;border:1px solid rgba(227,180,95,.4)}
+.dl-player{margin-top:1.25rem;aspect-ratio:16/9;background:#000}.dl-player iframe,.dl-play{width:100%;height:100%;border:0;padding:0}.dl-play{position:relative;cursor:pointer;background:#000}.dl-play img{width:100%;height:100%;object-fit:cover}
+.dl-play span{position:absolute;inset:0;margin:auto;width:3.5rem;height:3.5rem;display:grid;place-items:center;border-radius:99px;background:#0c1621;color:#f4f1ea;border:2px solid #e3b45f;font-size:1.25rem}
+.dl-link{color:#e3b45f}.dl details{margin-top:1.25rem}.dl summary{cursor:pointer;min-height:2.75rem}.dl .dl-photos{margin-top:3.5rem}
+.dl h3{font-family:var(--font-display,Georgia,serif);font-weight:400;font-size:1.05rem;line-height:1.1;margin:0;flex:1}
+.dl{background:#0c1621;color:#f4f1ea}.dl a:focus-visible,.dl button:focus-visible,.dl summary:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
 .dl-w{width:min(100% - 2rem,76rem);margin-inline:auto;padding:clamp(2.5rem,7vw,5rem) 0}
-.dl h1,.dl h2{font-family:var(--font-display,Georgia,serif);font-weight:400;line-height:1.1;margin:0}.dl h1{font-size:clamp(2.4rem,7vw,4.5rem)}.dl h2{font-size:1.05rem}
+.dl h1,.dl h2{font-family:var(--font-display,Georgia,serif);font-weight:400;line-height:1.1;margin:0}.dl h1{font-size:clamp(2.4rem,7vw,4.5rem)}.dl h2{font-size:clamp(1.6rem,4vw,2.25rem)}
 .dl p{line-height:1.6;margin:1rem 0 0;max-width:40rem}.dl-hint{color:#d7dbe2;font-size:.95rem}
 .dl-grid{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,10rem),1fr))}
-.dl-grid li{display:flex;flex-direction:column;gap:.6rem}.dl-grid h2{flex:1}
+.dl-grid li{display:flex;flex-direction:column;gap:.6rem}
 .dl-grid img{display:block;width:100%;height:auto;aspect-ratio:9/16;border:1px solid rgba(227,180,95,.4)}
 .dl-get{display:flex;align-items:center;justify-content:center;min-height:2.75rem;border:1px solid #e3b45f;border-radius:99px;color:#f4f1ea;text-decoration:none}.dl-get:hover{background:#e3b45f;color:#0c1621}
 `;
 function __dlMain(lang) {
-  const T = __DL_TXT[lang] || __DL_TXT.en, i = Math.max(1, ["it", "en", "de", "sl"].indexOf(lang) + 1 || 2), x = __atlEsc;
+  const T = __DL_TXT[lang] || __DL_TXT.en, i = Math.max(1, ["it", "en", "de", "sl"].indexOf(lang) + 1), x = __atlEsc;
   const items = __DL_PHOTOS.map((p) => {
     const src = "/download/" + p[0] + ".jpg", name = x(p[i]);
-    return `<li><a href="${src}" aria-label="${x(T.open)}: ${name}"><img src="/download/${p[0]}.thumb.jpg" alt="${name}" width="360" height="640" loading="lazy" decoding="async"></a><h2>${name}</h2><a class="dl-get" href="${src}" download="pordenone-${p[0]}.jpg" aria-label="${x(T.get)}: ${name}">${x(T.get)}</a></li>`;
+    return `<li><a href="${src}" aria-label="${x(T.open)}: ${name}"><img src="/download/${p[0]}.thumb.jpg" alt="${name}" width="360" height="640" loading="lazy" decoding="async"></a><h3>${name}</h3><a class="dl-get" href="${src}" download="pordenone-${p[0]}.jpg" aria-label="${x(T.get)}: ${name}">${x(T.get)}</a></li>`;
   }).join("");
-  return `<main id="main" class="flex-1 dl"><style>${__DL_STYLE}</style><div class="dl-w"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p><p class="dl-hint">${x(T.hint)} ${x(T.lic)}</p><ul class="dl-grid">${items}</ul></div></main>`;
+  return `<main id="main" class="flex-1 dl"><style>${__DL_STYLE}</style><div class="dl-w"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p><p class="dl-hint">${x(T.hint)} ${x(T.lic)}</p>${__dlSong(lang)}${__dlPosters(lang)}<h2 class="dl-photos">${x((__DL_SONG[lang] || __DL_SONG.en).ph)}</h2><ul class="dl-grid">${items}</ul></div>${__DL_PLAY}</main>`;
 }
 function __dlImage(pathname) {
+  const v = /^\/download\/([a-z0-9-]+)\.svg$/.exec(pathname);
+  if (v) return Object.hasOwn(__DL_SVG, v[1]) ? new Response(__DL_SVG[v[1]], { headers: { "content-type": "image/svg+xml; charset=utf-8", "content-disposition": "attachment", "content-security-policy": "default-src 'none'; sandbox", "cache-control": "public, max-age=86400", "x-content-type-options": "nosniff" } }) : null;
   const m = /^\/download\/([a-z0-9-]+(?:\.thumb)?)\.jpg$/.exec(pathname);
   if (!m || !Object.hasOwn(__DL_IMG, m[1])) return null;
   return new Response(__litB64(__DL_IMG[m[1]]), { headers: { "content-type": "image/jpeg", "cache-control": "public, max-age=86400", "x-content-type-options": "nosniff" } });
+}
+function __dlJsonLd(lang, origin) {
+  const T = __DL_TXT[lang] || __DL_TXT.en;
+  const img = (file, name) => ({ "@type": "ImageObject", name, contentUrl: origin + "/download/" + file + ".jpg", thumbnailUrl: origin + "/download/" + file + ".thumb.jpg", width: file === "pordenone-nostra" ? 756 : 1080, height: file === "pordenone-nostra" ? 1344 : 1920, creditText: "MNC" });
+  const list = [img("pordenone-nostra", "Pordenone Nostra"), ...__DL_POSTERS.map((p) => img("poster-" + p[0], p[2])), ...__DL_PHOTOS.map((p) => img(p[0], p[Math.max(1, ["it", "en", "de", "sl"].indexOf(lang) + 1)]))];
+  return '<script data-dl type="application/ld+json">' + JSON.stringify({ "@context": "https://schema.org", "@type": "ImageGallery", name: T.title, description: T.desc, inLanguage: lang, url: origin + "/" + lang + "/" + __DL_SLUG, associatedMedia: list }).replace(/</g, "\\u003c") + "</script>";
 }
 async function __downloadPage(request, ui) {
   const u = new URL(request.url);
@@ -66,6 +114,7 @@ async function __downloadPage(request, ui) {
     .replace(/<meta property="og:url" content="[^"]*"\/>/, () => '<meta property="og:url" content="' + url + '"/>')
     .replace(/<link rel="canonical" href="[^"]*"\/>/, () => '<link rel="canonical" href="' + url + '"/>')
     .replace(/<link rel="alternate" hreflang="[^"]*" href="[^"]*"\/>/g, "")
+    .replace("</head>", () => ["it", "en", "de", "sl", "x-default"].map((l) => '<link rel="alternate" hreflang="' + l + '" href="' + u.origin + "/" + (l === "x-default" ? "it" : l) + "/" + __DL_SLUG + '"/>').join("") + __dlJsonLd(ui, u.origin) + "</head>")
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, "")
     .replace(/(<a hreflang="[^>]*href="\/(?:it|en|de|sl)\/)radio"/g, "$1" + __DL_SLUG + '"');
   const hd = new Headers(base.headers); hd.delete("content-length");

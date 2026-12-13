@@ -2,11 +2,12 @@
 """Versioni 9:16 (1080x1920) delle foto con logo ufficiale, per /xx/download.
 Uso: python3 tools/make_download_images.py <cartella con foto e logo> (originali non versionati)."""
 import pathlib, sys
-from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC, OUT = pathlib.Path(sys.argv[1]), ROOT / "assets/site/download"
 W, H, TOP, PH = 1080, 1920, 300, 1520
-BG, GOLD, INK = (250, 247, 240), (196, 148, 58), (20, 28, 38)
+CREDIT, MUTED = "© MNC  PN 26/27", (110, 92, 58)
+BG, GOLD = (250, 247, 240), (196, 148, 58)
 # slug, file, taglio (alto, basso) per togliere i vecchi stemmi già stampati, centratura
 PHOTOS = [
     ("palazzo-1911", "791f6110", (0, 1), (.5, .55)), ("casa-rossa-busetto", "ed2fb273", (0, 1), (.4, .5)),
@@ -27,22 +28,25 @@ def find(stem):
     return next(SRC.glob(stem + "*"))
 
 def logo():
-    im = Image.open(find("0668ce30")).convert("RGBA")
-    flat = Image.alpha_composite(Image.new("RGBA", im.size, "white"), im).convert("RGB")
-    box = ImageChops.difference(flat, Image.new("RGB", im.size, "white")).convert("L").point(lambda p: 255 if p > 12 else 0).getbbox()
-    mark = ImageOps.contain(flat.crop(box), (940, 230), Image.LANCZOS)
-    # sfondo bianco del file -> colore della fascia (moltiplicazione)
-    return ImageChops.multiply(mark, Image.new("RGB", mark.size, BG))
+    seal = Image.open(ROOT / "assets/site/logo/sigillo.png").convert("RGBA").resize((272, 272), Image.LANCZOS)
+    return seal
+
+def credit(d, font, cx, y, fill, track):
+    """Dicitura piccola e spaziata, centrata."""
+    x = cx - (sum(d.textlength(c, font=font) for c in CREDIT) + track * (len(CREDIT) - 1)) / 2
+    for c in CREDIT:
+        d.text((x, y), c, font=font, fill=fill, anchor="lm")
+        x += d.textlength(c, font=font) + track
 
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     mark = logo()
-    font = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Medium.otf", 27)
+    font = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Regular.otf", 19)
     for slug, stem, (a, b), centre in PHOTOS:
         im = ImageOps.exif_transpose(Image.open(find(stem))).convert("RGB")
         im = im.crop((0, round(im.height * a), im.width, round(im.height * b)))
         canvas = Image.new("RGB", (W, H), BG)
-        canvas.paste(mark, ((W - mark.width) // 2, (TOP - mark.height) // 2))
+        canvas.paste(mark, ((W - mark.width) // 2, (TOP - 6 - mark.height) // 2), mark)
         if slug in POSTERS:  # i testi del manifesto arrivano ai bordi: niente ritaglio
             photo = ImageOps.pad(im, (W, PH), Image.LANCZOS, color=im.getpixel((4, 4)))
         else:
@@ -51,7 +55,7 @@ def build():
         d = ImageDraw.Draw(canvas)
         for y in (TOP - 6, TOP + PH + 1):
             d.rectangle((0, y, W, y + 5), fill=GOLD)
-        d.text((W / 2, (TOP + PH + H) / 2 + 3), "Realizzata da MNC · curatore del sito", font=font, fill=INK, anchor="mm")
+        credit(d, font, W / 2, (TOP + PH + H) / 2 + 3, MUTED, 4)
         canvas.save(OUT / f"{slug}.jpg", quality=82, optimize=True, progressive=True)
         canvas.resize((360, 640), Image.LANCZOS).save(OUT / f"{slug}.thumb.jpg", quality=78, optimize=True, progressive=True)
         assert Image.open(OUT / f"{slug}.jpg").size == (W, H)

@@ -749,3 +749,7 @@ test('Scheda Comune: link LinkedIn ufficiale della pagina aziendale', () => {
   assert.ok(w.includes('https://it.linkedin.com/company/comunedipordenone'));
   assert.ok(!w.includes('comune.pordenone.it/it/comune/comunicazione/social/linkedin'));
 });
+
+test("giunta regionale: scheda occupazione con immagine e testo alternativo", () => {
+  for (const k of ['"fvg-fedriga-occupazione": "', "/letterati/fvg-fedriga-occupazione.webp", "__FVG_OCC.alt[ix]", "<blockquote>${E(__FVG_OCC.quote[ix])}</blockquote>"]) assert.ok(w.includes(k), k);
+});

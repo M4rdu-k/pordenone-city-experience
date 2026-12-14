@@ -12,3 +12,8 @@ test("sigillo: icone del sito e della PWA incorporate, nessun riferimento alla v
   assert.doesNotMatch(w, /letterati\/logo-[a-z]+\.(png|jpg|webp)\?v=9/);
   assert.doesNotMatch(w, /width(: ?|=\\?")40(, ?|\\?" )height(: ?|=\\?")49/);
 });
+
+test("logo ingrandito in testata, pie' di pagina e home", () => {
+  assert.ok(w.includes('a.group>img[src^="/letterati/logo-stemma.webp"]{width:3.5rem;height:3.5rem'));
+  assert.ok(w.includes(".pce-logo-band img{display:block;width:min(22rem,82%)"));
+});

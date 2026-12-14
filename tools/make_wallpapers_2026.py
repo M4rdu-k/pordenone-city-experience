@@ -159,7 +159,45 @@ def pixel_art(stem, title, caption, centre):
         return im
     return draw
 
+def peratoner(W, H):
+    """Omaggio alla pasticceria: cornice di marmo (dalla facciata), vetrina ad arco, due medaglioni."""
+    k = W / 1080
+    def px(*v): return [round(n * k) for n in v]
+    def crop(stem, box):
+        p = load(stem)
+        return p.crop(tuple(round(v * p.size[i % 2]) for i, v in enumerate(box)))
+    tile = ImageOps.fit(crop("b85c6590", (.056, .15, .112, .46)), tuple(px(270, 480)), Image.LANCZOS)
+    im = Image.new("RGB", (W, H))
+    for x in range(0, W, tile.width):
+        for y in range(0, H, tile.height):
+            t = ImageOps.mirror(tile) if (x // tile.width) % 2 else tile
+            im.paste(ImageOps.flip(t) if (y // tile.height) % 2 else t, (x, y))
+    d = ImageDraw.Draw(im)
+    bottom = H - round(14 * k)
+    d.rectangle((*px(34, 34), W - round(34 * k), bottom), fill=CREAM, outline=GOLD, width=round(6 * k))
+    wine = (122, 30, 28)
+    line(d, W / 2, 98 * k, "PASTICCERIA · GELATERIA", serif(round(34 * k)), INK, 8 * k)
+    line(d, W / 2, 225 * k, "Peratoner", ImageFont.truetype(str(ROOT / "tools/Federant-Regular.ttf"), round(190 * k)), wine)
+    line(d, W / 2, 350 * k, "DAL 1873 · PORDENONE", serif(round(34 * k)), INK, 6 * k)
+    x0, y0, x1 = px(100, 405, 980); y1 = H - round(420 * k); ry = round(130 * k)
+    mask = Image.new("L", (x1 - x0, y1 - y0))
+    m = ImageDraw.Draw(mask); m.ellipse((0, 0, x1 - x0 - 1, 2 * ry), fill=255); m.rectangle((0, ry, x1 - x0, y1 - y0), fill=255)
+    # ritaglio largo quanto serve per avere l'insegna intera
+    im.paste(ImageOps.fit(crop("b85c6590", (.05, .06 if H / k > 1700 else .1, .965, .8 if H / k > 1700 else .7)), mask.size, Image.LANCZOS, centering=(1, .2)), (x0, y0), mask)
+    d.arc((x0, y0, x1, y0 + 2 * ry), 180, 360, fill=GOLD, width=round(8 * k))
+    d.line((x0, y0 + ry, x0, y1, x1, y1, x1, y0 + ry), fill=GOLD, width=round(8 * k))
+    size = round(300 * k)
+    round_mask = Image.new("L", (size * 3,) * 2); ImageDraw.Draw(round_mask).ellipse((0, 0, size * 3, size * 3), fill=255)
+    round_mask = round_mask.resize((size, size), Image.LANCZOS)
+    for cx, stem, box in ((270, "77d6484d", (.03, .48, .77, .88)), (810, "63ae1222", (.1, .47, .57, .79))):
+        x, y = round(cx * k) - size // 2, y1 - round(160 * k)
+        d.ellipse((x - 14 * k, y - 14 * k, x + size + 14 * k, y + size + 14 * k), fill=CREAM, outline=GOLD, width=round(7 * k))
+        im.paste(ImageOps.fit(crop(stem, box), (size, size), Image.LANCZOS), (x, y), round_mask)
+    signature(im, INK, wine, "foto MNC · 2026")
+    return im
+
 ART = {
+    "peratoner": peratoner,
     "sillabario": sillabario,
     "quadrante": quadrante,
     "ascii-san-marco": ascii_art("46e6673c", "SAN MARCO", NAVY, CREAM, GOLD, (.5, .3), (.1, .05, .65, .66)),

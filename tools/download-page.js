@@ -64,6 +64,7 @@ function __dlPosters(lang) {
 }
 // Poster tipografici, ASCII e pixel art in 9:16 e A4 (tools/make_wallpapers_2026.py): [file, titolo, alternativa testuale]
 const __DL_ART = [
+  ["peratoner", "Peratoner", "La pasticceria Peratoner di Pordenone: vetrina sotto i portici, croissant con sigillo rosso e vetrina di Natale"],
   ["sillabario", "Sillabario", "La parola PORDENONE ripetuta sette volte: Portus Naonis, il porto sul Noncello"],
   ["quadrante", "Quadrante", "I nomi della città disposti come il quadrante di un orologio"],
   ["ascii-san-marco", "ASCII · San Marco", "Il campanile di San Marco composto con le lettere di Pordenone"],
@@ -72,10 +73,10 @@ const __DL_ART = [
   ["pixel-natale", "Pixel art · Natale 2026", "L’arco di luci di Natale in pixel art"]
 ];
 const __DL_ATXT = {
-  it: ["Poster da stampare", "Tipografici, ASCII e pixel art, in formato telefono (9:16) e A4."],
-  en: ["Posters to print", "Typographic, ASCII and pixel art, in phone (9:16) and A4 size."],
-  de: ["Poster zum Drucken", "Typografie, ASCII und Pixel-Art im Handyformat (9:16) und in A4."],
-  sl: ["Plakati za tisk", "Tipografija, ASCII in pikselska umetnost v formatu za telefon (9:16) in A4."]
+  it: ["Poster da stampare", "Tipografici, fotografici, ASCII e pixel art, in formato telefono (9:16) e A4."],
+  en: ["Posters to print", "Typographic, photo, ASCII and pixel art, in phone (9:16) and A4 size."],
+  de: ["Poster zum Drucken", "Typografie, Foto, ASCII und Pixel-Art im Handyformat (9:16) und in A4."],
+  sl: ["Plakati za tisk", "Tipografija, fotografije, ASCII in pikselska umetnost v formatu za telefon (9:16) in A4."]
 };
 function __dlArt(lang) {
   const A = __DL_ATXT[lang] || __DL_ATXT.en, T = __DL_TXT[lang] || __DL_TXT.en, x = __atlEsc;

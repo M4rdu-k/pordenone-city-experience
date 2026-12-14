@@ -15,8 +15,8 @@ test("pagina: 4 lingue, un h1, 27 foto con alt e link di download", () => {
   for (const l of ["it", "en", "de", "sl"]) {
     const h = main(l);
     assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, l);
-    assert.equal((h.match(/ download="pordenone-/g) || []).length, 56, l);
-    assert.equal((h.match(/<img [^>]*alt="[^"]+"/g) || []).length, 42, l);
+    assert.equal((h.match(/ download="pordenone-/g) || []).length, 58, l);
+    assert.equal((h.match(/<img [^>]*alt="[^"]+"/g) || []).length, 43, l);
     assert.ok(h.includes(esc(TXT[l].hint)), l);
     assert.doesNotMatch(h, /MNC, (curator|Kurator|skrbnik)/, l);
   }
@@ -56,7 +56,7 @@ test("SEO e GEO: JSON-LD ImageGallery per lingua e riga in llms.txt", () => {
     const d = JSON.parse(jsonLd(l, "https://x.test").replace(/^<script[^>]*>|<\/script>$/g, ""));
     assert.equal(d["@type"], "ImageGallery");
     assert.equal(d.inLanguage, l);
-    assert.equal(d.associatedMedia.length, 42);
+    assert.equal(d.associatedMedia.length, 43);
     assert.ok(d.associatedMedia.every((m) => m.name && m.contentUrl.startsWith("https://x.test/download/")), l);
   }
   assert.match(w, /poster tipografici \(JPG e SVG\)/);
@@ -81,7 +81,7 @@ test("Worker: sorgente incorporato, rotta, menu n. 24, sitemap; sotto il limite 
 
 test("poster 9:16 e A4: file presenti e nomi serviti", async () => {
   const env = { EVENTS: { get: async () => "jpg" } };
-  for (const s of ["sillabario", "quadrante", "ascii-san-marco", "ascii-palazzo", "pixel-santissima", "pixel-natale"]) {
+  for (const s of ["peratoner", "sillabario", "quadrante", "ascii-san-marco", "ascii-palazzo", "pixel-santissima", "pixel-natale"]) {
     for (const f of [".jpg", "-a4.jpg", ".thumb.jpg"]) assert.ok(existsSync(new URL("../assets/site/download/art-" + s + f, import.meta.url)), s + f);
     assert.ok(await image("/download/art-" + s + "-a4.jpg", env), s);
     assert.ok(main("it").includes('download="pordenone-' + s + '-a4.jpg"'), s);

@@ -3,6 +3,13 @@
 const __DL_SLUG = "download";
 const __DL_PHOTOS = [
   // [file, it, en, de, sl]
+  ["natale-arco", "Natale: l’arco di luci", "Christmas: the arch of lights", "Weihnachten: der Lichterbogen", "Božič: lok luči"],
+  ["portici-luci", "I portici illuminati", "The arcades lit up", "Die beleuchteten Lauben", "Osvetljene arkade"],
+  ["galleria-biciclette", "La galleria delle biciclette", "The bicycle arcade", "Die Fahrradpassage", "Kolesarska pasaža"],
+  ["palazzo-orologio", "Il Palazzo Comunale e l’orologio", "The Town Hall and its clock", "Das Rathaus und seine Uhr", "Mestna hiša z uro"],
+  ["san-marco-noncello", "San Marco oltre il Noncello", "St Mark’s beyond the Noncello", "San Marco jenseits des Noncello", "Sv. Marko onkraj Noncella"],
+  ["borgo-meduna", "Pordenone, Borgo Meduna", "Pordenone, Borgo Meduna", "Pordenone, Borgo Meduna", "Pordenone, Borgo Meduna"],
+  ["santissima", "La chiesa della Santissima", "The church of the Santissima", "Die Kirche Santissima", "Cerkev Santissima"],
   ["murale-re-bianco", "Il Re Bianco, murale di Davide Toffolo", "The White King, mural by Davide Toffolo", "Der Weiße König, Wandbild von Davide Toffolo", "Beli kralj, poslikava Davida Toffola"],
   ["piazzetta-colore", "Piazzetta di Contrada Maggiore", "Little square in Contrada Maggiore", "Kleiner Platz an der Contrada Maggiore", "Trg v Contradi Maggiore"],
   ["piazzetta-bn", "La casa rossa, in bianco e nero", "The red house, black and white", "Das rote Haus in Schwarzweiß", "Rdeča hiša v črno-beli"],
@@ -55,6 +62,30 @@ function __dlPosters(lang) {
   }).join("");
   return `<h2 class="dl-photos">${x(P[0])}</h2><p>${x(P[1])}</p><ul class="dl-grid">${items}</ul>`;
 }
+// Poster tipografici, ASCII e pixel art in 9:16 e A4 (tools/make_wallpapers_2026.py): [file, titolo, alternativa testuale]
+const __DL_ART = [
+  ["sillabario", "Sillabario", "La parola PORDENONE ripetuta sette volte: Portus Naonis, il porto sul Noncello"],
+  ["quadrante", "Quadrante", "I nomi della città disposti come il quadrante di un orologio"],
+  ["ascii-san-marco", "ASCII · San Marco", "Il campanile di San Marco composto con le lettere di Pordenone"],
+  ["ascii-palazzo", "ASCII · Il Palazzo", "Il Palazzo Comunale composto con le lettere di Pordenone"],
+  ["pixel-santissima", "Pixel art · La Santissima", "La chiesa della Santissima in pixel art"],
+  ["pixel-natale", "Pixel art · Natale 2026", "L’arco di luci di Natale in pixel art"]
+];
+const __DL_ATXT = {
+  it: ["Poster da stampare", "Tipografici, ASCII e pixel art, in formato telefono (9:16) e A4."],
+  en: ["Posters to print", "Typographic, ASCII and pixel art, in phone (9:16) and A4 size."],
+  de: ["Poster zum Drucken", "Typografie, ASCII und Pixel-Art im Handyformat (9:16) und in A4."],
+  sl: ["Plakati za tisk", "Tipografija, ASCII in pikselska umetnost v formatu za telefon (9:16) in A4."]
+};
+function __dlArt(lang) {
+  const A = __DL_ATXT[lang] || __DL_ATXT.en, T = __DL_TXT[lang] || __DL_TXT.en, x = __atlEsc;
+  const items = __DL_ART.map(([slug, name, alt]) => {
+    const base = "/download/art-" + slug, n = x(name);
+    const get = (s, label) => `<a class="dl-get" href="${base}${s}.jpg" download="pordenone-${slug}${s}.jpg" aria-label="${x(T.get)}: ${n} ${label}">${x(T.get)} ${label}</a>`;
+    return `<li><a href="${base}.jpg" aria-label="${x(T.open)}: ${n}"><img src="${base}.thumb.jpg" alt="${x(alt)}" width="360" height="640" loading="lazy" decoding="async"></a><h3 lang="it">${n}</h3>${get("", "9:16")}${get("-a4", "A4")}</li>`;
+  }).join("");
+  return `<h2 class="dl-photos">${x(A[0])}</h2><p>${x(A[1])}</p><ul class="dl-grid">${items}</ul>`;
+}
 const __DL_VIDEO = "_OgSNy7hdZs";
 const __DL_LYRICS = [["Sotto l’arco il Noncello scorre lento", "Col Meduna che abbraccia la città", "La corona pedemontana veglia", "Su una terra che non si fermerà", "Rosso, giallo dorato, bianco e azzurro", "Nei colori che brillano quassù", "La corona turrita d’oro splende", "Tra la quercia e l’alloro di virtù"], ["I suoi palazzi iconici e gli scorci storici", "E la porta è sempre aperta a chi verrà", "Un approdo sicuro e accogliente", "Per chi cerca futuro e dignità"], ["Canta forte la nostra Pordenone", "Nel retaggio friulano che ci dà", "Tra altruismo, coraggio e passione", "E una grande generosità", "Vivi a pieno la nostra Pordenone", "Tra territorio, lavoro e cultura", "Sulla strada dell’innovazione", "Per costruire una casa sicura"], ["Dalla terra con l’anima contadina", "Alle mani operaie del mattin", "Spinge forte lo slancio industriale", "Con lo studio accademico vicin", "Imprenditori e commercianti uniti", "Fanno vivo il respiro della via", "Tutti insieme a costruire il domani", "Nella forza di questa armonia"], ["Voci unite tra il fiume e la montagna", "Da ogni piazza risuona un solo sì", "Una mano che accoglie e accompagna", "Dal passato al più luminoso dì"], ["Canta forte la nostra Pordenone", "Nel retaggio friulano che ci dà", "Tra altruismo, coraggio e passione", "E una grande generosità", "Vivi a pieno la nostra Pordenone", "Tra territorio, lavoro e cultura", "Sulla strada dell’innovazione", "Per costruire una casa sicura"]];
 const __DL_SONG = {"it": {"sh": "La canzone", "sp": "Il testo in formato 9:16, da leggere e scaricare; sotto, il video da ascoltare.", "sa": "Pergamena con il testo della canzone Pordenone Nostra; il testo completo è qui sotto", "sg": "Scarica il testo", "play": "Riproduci il video", "yt": "Guarda su YouTube", "ly": "Testo della canzone", "ph": "Le foto"}, "en": {"sh": "The song", "sp": "The lyrics in 9:16 format, to read and download; below, the video to listen to. Lyrics in Italian.", "sa": "Parchment with the lyrics of the song Pordenone Nostra; full text below", "sg": "Download the lyrics", "play": "Play the video", "yt": "Watch on YouTube", "ly": "Song lyrics (Italian)", "ph": "The photos"}, "de": {"sh": "Das Lied", "sp": "Der Text im Format 9:16 zum Lesen und Herunterladen; darunter das Video zum Anhören. Liedtext auf Italienisch.", "sa": "Pergament mit dem Text des Liedes Pordenone Nostra; vollständiger Text darunter", "sg": "Liedtext herunterladen", "play": "Video abspielen", "yt": "Auf YouTube ansehen", "ly": "Liedtext (Italienisch)", "ph": "Die Fotos"}, "sl": {"sh": "Pesem", "sp": "Besedilo v formatu 9:16 za branje in prenos; spodaj videoposnetek za poslušanje. Besedilo je v italijanščini.", "sa": "Pergament z besedilom pesmi Pordenone Nostra; celotno besedilo je spodaj", "sg": "Prenesi besedilo", "play": "Predvajaj video", "yt": "Poglej na YouTubu", "ly": "Besedilo pesmi (italijanščina)", "ph": "Fotografije"}};
@@ -86,10 +117,10 @@ function __dlMain(lang) {
     const src = "/download/" + p[0] + ".jpg", name = x(p[i]);
     return `<li><a href="${src}" aria-label="${x(T.open)}: ${name}"><img src="/download/${p[0]}.thumb.jpg" alt="${name}" width="360" height="640" loading="lazy" decoding="async"></a><h3>${name}</h3><a class="dl-get" href="${src}" download="pordenone-${p[0]}.jpg" aria-label="${x(T.get)}: ${name}">${x(T.get)}</a></li>`;
   }).join("");
-  return `<main id="main" class="flex-1 dl"><style>${__DL_STYLE}</style><div class="dl-w"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p><p class="dl-hint">${x(T.hint)} ${x(T.lic)}</p>${__dlSong(lang)}${__dlPosters(lang)}<h2 class="dl-photos">${x((__DL_SONG[lang] || __DL_SONG.en).ph)}</h2><ul class="dl-grid">${items}</ul></div>${__DL_PLAY}</main>`;
+  return `<main id="main" class="flex-1 dl"><style>${__DL_STYLE}</style><div class="dl-w"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p><p class="dl-hint">${x(T.hint)} ${x(T.lic)}</p>${__dlSong(lang)}${__dlPosters(lang)}${__dlArt(lang)}<h2 class="dl-photos">${x((__DL_SONG[lang] || __DL_SONG.en).ph)}</h2><ul class="dl-grid">${items}</ul></div>${__DL_PLAY}</main>`;
 }
 // Le immagini stanno nel KV (chiavi dl:<nome>, tools/upload_download_kv.py); si leggono solo nomi noti.
-const __DL_NAMES = new Set(["pordenone-nostra", ...__DL_PHOTOS.map((p) => p[0]), ...__DL_POSTERS.map((p) => "poster-" + p[0])].flatMap((n) => [n, n + ".thumb"]));
+const __DL_NAMES = new Set(["pordenone-nostra", ...__DL_PHOTOS.map((p) => p[0]), ...__DL_POSTERS.map((p) => "poster-" + p[0]), ...__DL_ART.flatMap((p) => ["art-" + p[0], "art-" + p[0] + "-a4"])].flatMap((n) => [n, n + ".thumb"]));
 async function __dlImage(pathname, env) {
   const v = /^\/download\/([a-z0-9-]+)\.svg$/.exec(pathname);
   if (v) return Object.hasOwn(__DL_SVG, v[1]) ? new Response(__DL_SVG[v[1]], { headers: { "content-type": "image/svg+xml; charset=utf-8", "content-disposition": "attachment", "content-security-policy": "default-src 'none'; sandbox", "cache-control": "public, max-age=86400", "x-content-type-options": "nosniff" } }) : null;
@@ -101,7 +132,7 @@ async function __dlImage(pathname, env) {
 function __dlJsonLd(lang, origin) {
   const T = __DL_TXT[lang] || __DL_TXT.en;
   const img = (file, name) => ({ "@type": "ImageObject", name, contentUrl: origin + "/download/" + file + ".jpg", thumbnailUrl: origin + "/download/" + file + ".thumb.jpg", width: file === "pordenone-nostra" ? 756 : 1080, height: file === "pordenone-nostra" ? 1344 : 1920, creditText: "MNC" });
-  const list = [img("pordenone-nostra", "Pordenone Nostra"), ...__DL_POSTERS.map((p) => img("poster-" + p[0], p[2])), ...__DL_PHOTOS.map((p) => img(p[0], p[Math.max(1, ["it", "en", "de", "sl"].indexOf(lang) + 1)]))];
+  const list = [img("pordenone-nostra", "Pordenone Nostra"), ...__DL_POSTERS.map((p) => img("poster-" + p[0], p[2])), ...__DL_ART.map((p) => img("art-" + p[0], p[2])), ...__DL_PHOTOS.map((p) => img(p[0], p[Math.max(1, ["it", "en", "de", "sl"].indexOf(lang) + 1)]))];
   return '<script data-dl type="application/ld+json">' + JSON.stringify({ "@context": "https://schema.org", "@type": "ImageGallery", name: T.title, description: T.desc, inLanguage: lang, url: origin + "/" + lang + "/" + __DL_SLUG, associatedMedia: list }).replace(/</g, "\\u003c") + "</script>";
 }
 async function __downloadPage(request, ui) {

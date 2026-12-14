@@ -140320,7 +140320,7 @@ function __igFar(jsx, jsxs, loc) {
 }
 // ==== fine itinerari foto ====
 
-const __BUILD_ID = "1796279936";
+const __BUILD_ID = "1796279937";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();
@@ -141030,6 +141030,7 @@ const __DL_SVG = {"poster-campanile": "<svg xmlns=\"http://www.w3.org/2000/svg\"
 const __DL_SLUG = "download";
 const __DL_PHOTOS = [
   // [file, it, en, de, sl]
+  ["murale-re-bianco", "Il Re Bianco, murale di Davide Toffolo", "The White King, mural by Davide Toffolo", "Der Weiße König, Wandbild von Davide Toffolo", "Beli kralj, poslikava Davida Toffola"],
   ["piazzetta-colore", "Piazzetta di Contrada Maggiore", "Little square in Contrada Maggiore", "Kleiner Platz an der Contrada Maggiore", "Trg v Contradi Maggiore"],
   ["piazzetta-bn", "La casa rossa, in bianco e nero", "The red house, black and white", "Das rote Haus in Schwarzweiß", "Rdeča hiša v črno-beli"],
   ["portici-affrescati", "Portici e facciate affrescate", "Arcades and frescoed façades", "Lauben und bemalte Fassaden", "Arkade in poslikane fasade"],

@@ -3,6 +3,7 @@
 const __DL_SLUG = "download";
 const __DL_PHOTOS = [
   // [file, it, en, de, sl]
+  ["murale-re-bianco", "Il Re Bianco, murale di Davide Toffolo", "The White King, mural by Davide Toffolo", "Der Weiße König, Wandbild von Davide Toffolo", "Beli kralj, poslikava Davida Toffola"],
   ["piazzetta-colore", "Piazzetta di Contrada Maggiore", "Little square in Contrada Maggiore", "Kleiner Platz an der Contrada Maggiore", "Trg v Contradi Maggiore"],
   ["piazzetta-bn", "La casa rossa, in bianco e nero", "The red house, black and white", "Das rote Haus in Schwarzweiß", "Rdeča hiša v črno-beli"],
   ["portici-affrescati", "Portici e facciate affrescate", "Arcades and frescoed façades", "Lauben und bemalte Fassaden", "Arkade in poslikane fasade"],

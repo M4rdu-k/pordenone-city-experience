@@ -92,7 +92,7 @@ for (const lang of ["it", "en", "de", "sl"]) {
     const jpg = await Promise.all([...document.querySelectorAll(".dl img[src^='/download/'], a[download$='.jpg']")].map((e) => fetch(e.src || e.href).then((r) => r.status)));
     return { jpg: jpg.filter((s) => s !== 200).length, links: links.length, iframe: !!document.querySelector(".dl-player iframe"), svg: svg.status + " " + svg.headers.get("content-type"), over: document.documentElement.scrollWidth - innerWidth };
   });
-  check(d.links === 36 && d.over <= 1, `/${lang}/download: ${d.links} download, scorrimento ${d.over}px`);
+  check(d.links === 56 && d.over <= 1, `/${lang}/download: ${d.links} download, scorrimento ${d.over}px`);
   check(d.svg.startsWith("200 image/svg+xml"), `/${lang}/download: SVG servito (${d.svg})`);
   check(d.jpg === 0, `/${lang}/download: immagini JPG servite (${d.jpg} mancanti)`);
   check(!d.iframe, `/${lang}/download: nessun iframe prima del clic`);

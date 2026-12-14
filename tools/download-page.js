@@ -81,7 +81,7 @@ function __dlArt(lang) {
   const A = __DL_ATXT[lang] || __DL_ATXT.en, T = __DL_TXT[lang] || __DL_TXT.en, x = __atlEsc;
   const items = __DL_ART.map(([slug, name, alt]) => {
     const base = "/download/art-" + slug, n = x(name);
-    const get = (s, label) => `<a class="dl-get" href="${base}${s}.jpg" download="pordenone-${slug}${s}.jpg" aria-label="${x(T.get)}: ${n} ${label}">${x(T.get)} ${label}</a>`;
+    const get = (s, label) => `<a class="dl-get" href="${base}${s}.jpg" download="pordenone-${slug}${s}.jpg" aria-label="${x(T.get)} ${label}: ${n}">${x(T.get)} ${label}</a>`;
     return `<li><a href="${base}.jpg" aria-label="${x(T.open)}: ${n}"><img src="${base}.thumb.jpg" alt="${x(alt)}" width="360" height="640" loading="lazy" decoding="async"></a><h3 lang="it">${n}</h3>${get("", "9:16")}${get("-a4", "A4")}</li>`;
   }).join("");
   return `<h2 class="dl-photos">${x(A[0])}</h2><p>${x(A[1])}</p><ul class="dl-grid">${items}</ul>`;

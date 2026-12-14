@@ -87,3 +87,9 @@ test("poster 9:16 e A4: file presenti e nomi serviti", async () => {
     assert.ok(main("it").includes('download="pordenone-' + s + '-a4.jpg"'), s);
   }
 });
+
+test("nome accessibile: contiene il testo visibile (WCAG 2.5.3)", () => {
+  for (const l of ["it", "en", "de", "sl"])
+    for (const [, name, text] of main(l).matchAll(/<a class="dl-get"[^>]*aria-label="([^"]*)">([^<]*)<\/a>/g))
+      if (/9:16|A4/.test(text)) assert.ok(name.startsWith(text), name + " / " + text);
+});

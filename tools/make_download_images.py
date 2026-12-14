@@ -4,9 +4,9 @@ Uso: python3 tools/make_download_images.py <cartella con foto e logo> (originali
 import pathlib, sys
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SRC, OUT = pathlib.Path(sys.argv[1]), ROOT / "assets/site/download"
+SRC, OUT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "."), ROOT / "assets/site/download"
 W, H, TOP, PH = 1080, 1920, 300, 1520
-CREDIT, MUTED = "© MNC  PN 26/27", (110, 92, 58)
+CREDIT, MUTED = "MNC", (110, 92, 58)
 BG, GOLD = (250, 247, 240), (196, 148, 58)
 # slug, file, taglio (alto, basso) per togliere i vecchi stemmi già stampati, centratura
 PHOTOS = [
@@ -41,7 +41,7 @@ def credit(d, font, cx, y, fill, track):
 def build():
     OUT.mkdir(parents=True, exist_ok=True)
     mark = logo()
-    font = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Regular.otf", 19)
+    font = ImageFont.truetype("/usr/share/fonts/truetype/google-fonts/ofl/cardo/Cardo-Regular.ttf", 26)
     for slug, stem, (a, b), centre in PHOTOS:
         im = ImageOps.exif_transpose(Image.open(find(stem))).convert("RGB")
         im = im.crop((0, round(im.height * a), im.width, round(im.height * b)))
@@ -55,7 +55,7 @@ def build():
         d = ImageDraw.Draw(canvas)
         for y in (TOP - 6, TOP + PH + 1):
             d.rectangle((0, y, W, y + 5), fill=GOLD)
-        credit(d, font, W / 2, (TOP + PH + H) / 2 + 3, MUTED, 4)
+        credit(d, font, W / 2, (TOP + PH + H) / 2 + 3, MUTED, 9)
         canvas.save(OUT / f"{slug}.jpg", quality=82, optimize=True, progressive=True)
         canvas.resize((360, 640), Image.LANCZOS).save(OUT / f"{slug}.thumb.jpg", quality=78, optimize=True, progressive=True)
         assert Image.open(OUT / f"{slug}.jpg").size == (W, H)

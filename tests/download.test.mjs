@@ -17,7 +17,8 @@ test("pagina: 4 lingue, un h1, 19 foto con alt e link di download", () => {
     assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, l);
     assert.equal((h.match(/ download="pordenone-/g) || []).length, 36, l);
     assert.equal((h.match(/<img [^>]*alt="[^"]+"/g) || []).length, 28, l);
-    assert.ok(h.includes(esc(TXT[l].hint)) && h.includes("MNC"), l);
+    assert.ok(h.includes(esc(TXT[l].hint)), l);
+    assert.doesNotMatch(h, /MNC, (curator|Kurator|skrbnik)/, l);
   }
   assert.ok(main("sl").includes("Levji vodnjak"));
 });

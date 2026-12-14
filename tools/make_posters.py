@@ -60,7 +60,7 @@ def mark(x=920, y=64, s=96):
             f'<path fill="none" stroke="#000" stroke-width="1.6" d="{shield}"/></g>')
 
 def svg(title, bg, body, ink):
-    foot = text("© MNC  PN 26/27", "inter", 17, W / 2, 1872, ink, track=5)
+    foot = text("MNC", "cardo", 26, W / 2, 1874, ink, track=9)
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img">'
             f'<title>{title}</title><rect width="{W}" height="{H}" fill="{bg}"/>{body}{mark()}{foot}</svg>')
 

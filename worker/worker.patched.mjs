@@ -140857,8 +140857,10 @@ function __gpLlmsFull(daily) {
   return l.join("\n");
 }
 
+// Schede con solo nome, indirizzo e categoria: restano online ma fuori dal sitemap (Google le scartava come "Crawled - currently not indexed").
+const __GP_THIN = new Set(["Ristorante", "Bar", "Ente di formazione", "Pasticceria", "Parcheggi", "Trasporti pubblici"]);
 function __gpSitemap(xml, daily, lastmod) {
-  const paths = ["/it/eventi", "/it/mappa", ...__gpEvents(daily).map((e) => "/it/eventi/" + e.id), ...__GP_DATA.places.map((p) => "/it/mappa/" + p.id)];
+  const paths = ["/it/eventi", "/it/mappa", ...__gpEvents(daily).map((e) => "/it/eventi/" + e.id), ...__GP_DATA.places.filter((p) => !__GP_THIN.has(p.c)).map((p) => "/it/mappa/" + p.id)];
   return xml.replace("</urlset>", () => paths.map((p) => "<url>\n<loc>" + __GP_ORIGIN + p + "</loc>\n<lastmod>" + lastmod + "</lastmod>\n" + ["it", "x-default"].map((l) => '<xhtml:link rel="alternate" hreflang="' + l + '" href="' + __GP_ORIGIN + p + '" />').join("\n") + "\n</url>").join("\n") + "\n</urlset>");
 }
 

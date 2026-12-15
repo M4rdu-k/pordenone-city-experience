@@ -38,7 +38,9 @@ test("FAQ, dati strutturati, etichette lingua e SearchAction", () => {
 });
 test("sitemap, llms-full e nastro scorrevole", () => {
   const xml = gp.__gpSitemap("<urlset></urlset>", [], "2026-12-09");
-  assert.equal(xml.match(/<loc>/g).length, 2 + data.events.length + data.places.length);
+  const thin = new Set(["Ristorante", "Bar", "Ente di formazione", "Pasticceria", "Parcheggi", "Trasporti pubblici"]);
+  assert.equal(xml.match(/<loc>/g).length, 2 + data.events.length + data.places.filter((p) => !thin.has(p.c)).length);
+  assert.ok(!xml.includes("/it/mappa/micco-s-bar"));
   assert.ok(gp.__gpLlmsFull([]).includes("22 gennaio 2027"));
   assert.ok(worker.includes('"data-gsap": "marquee", children: [e2] })') && worker.includes("ul.inert=true") && worker.includes("Pausa animazione"));
   assert.ok(worker.includes("await __gpFetch(request, env, __BUILD_ID"));

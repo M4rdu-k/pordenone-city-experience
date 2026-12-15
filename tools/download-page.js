@@ -43,8 +43,6 @@ const __DL_PHOTOS = [
   ["archi-mattone-uno", "Archi in mattoni (1)", "Brick arches (1)", "Backsteinbögen (1)", "Opečni loki (1)"],
   ["archi-mattone-due", "Archi in mattoni (2)", "Brick arches (2)", "Backsteinbögen (2)", "Opečni loki (2)"],
   ["san-marco-luci", "San Marco e le luci di Natale", "St Mark’s and the Christmas lights", "San Marco und die Weihnachtslichter", "Sv. Marko in božične lučke"],
-  ["fontana-leone", "Fontana: il leone", "Fountain: the lion", "Brunnen: der Löwe", "Vodnjak: lev"],
-  ["fontana-campanile", "La fontana e il campanile", "The fountain and the bell tower", "Brunnen und Glockenturm", "Vodnjak in zvonik"],
   ["fontana-getto", "Il getto della fontana", "The fountain’s spout", "Der Wasserstrahl des Brunnens", "Curek vodnjaka"],
   ["statua-pilastro", "Statua sul pilastro", "Statue on the pillar", "Statue auf dem Pfeiler", "Kip na stebru"],
   ["statua-tramonto", "Statua al tramonto", "Statue at sunset", "Statue bei Sonnenuntergang", "Kip ob sončnem zahodu"],
@@ -66,7 +64,9 @@ const __DL_POSTERS = [
   ["citta-dipinta", "La città dipinta", "La città DIPINTA: facciate affrescate nel centro storico di Pordenone"],
   ["campanile", "Campanile di parole", "Il campanile di San Marco composto con le parole della città"],
   ["pordenone-2027", "Pordenone 2027", "PORDENONE 2027, Capitale italiana della cultura"],
-  ["il-pordenone", "Il Pordenone", "Il Pordenone, pittore: Giovanni Antonio de’ Sacchis, 1483/1484–1539"]
+  ["il-pordenone", "Il Pordenone", "Il Pordenone, pittore: Giovanni Antonio de’ Sacchis, 1483/1484–1539"],
+  ["mandi", "Mandi", "MANDI, ciao e arrivederci in friulano, da Pordenone"],
+  ["teatro-verdi", "Teatro Verdi", "Teatro VERDI: sipario su Pordenone"]
 ];
 const __DL_PTXT = {
   it: ["Poster tipografici", "Grafiche vettoriali su Pordenone in formato 9:16: JPG per il telefono, SVG per stampare a qualsiasi misura.", "SVG vettoriale"],

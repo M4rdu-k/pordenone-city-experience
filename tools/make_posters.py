@@ -146,8 +146,28 @@ def pittore():
     b += text("maestro del Rinascimento", "italic", 50, W / 2, 1690, GOLD)
     return "Il Pordenone, pittore: Giovanni Antonio de’ Sacchis, 1483/1484–1539", svg("Il Pordenone pittore", "#4a0f17", b, CREAM)
 
+def mandi():
+    b = text("IN FRIULANO SI DICE", "inter", 28, 80, 130, GOLD, "start", 7)
+    b += text("Mandi", "anton", 700, W / 2, 1000, CREAM, fit=920, cap=640)
+    b += f'<path stroke="{GOLD}" stroke-width="6" d="M80 1110H1000"/>'
+    b += text("ciao, e arrivederci", "italic", 80, W / 2, 1240, CREAM)
+    b += text("da", "italic", 70, W / 2, 1500, GOLD) + text("PORDENONE", "anton", 200, W / 2, 1690, GOLD, fit=920, cap=150)
+    return "MANDI, ciao e arrivederci in friulano, da Pordenone", svg("Mandi da Pordenone", "#7a1020", b, CREAM)
+
+def teatro():
+    b = ""
+    for i in range(9):
+        b += f'<path fill="{"#8f1020" if i % 2 else "#b3162a"}" d="M{i * 120} 0h120V1460q-60 -60 -120 0z"/>'
+    b += f'<rect y="0" width="{W}" height="150" fill="{NAVY}"/><path stroke="{GOLD}" stroke-width="8" d="M0 150H1080"/>'
+    b += text("SIPARIO SU PORDENONE", "inter", 30, 480, 96, GOLD, track=9, fit=700)
+    b += f'<rect x="70" y="560" width="940" height="560" fill="{NAVY}" stroke="{GOLD}" stroke-width="6"/>'
+    b += text("Teatro", "italic", 150, W / 2, 740, CREAM) + text("VERDI", "anton", 330, W / 2, 1060, GOLD, fit=820, cap=260)
+    b += f'<rect y="1460" width="{W}" height="460" fill="{INK}"/><path stroke="{GOLD}" stroke-width="6" d="M0 1466H1080"/>'
+    b += text("Si spengono le luci,", "italic", 74, W / 2, 1620, CREAM) + text("comincia la città.", "italic", 74, W / 2, 1720, GOLD)
+    return "Teatro VERDI: sipario su Pordenone", svg("Teatro Verdi", INK, b, CREAM)
+
 POSTERS = {"portus-naonis": portus, "noncello": noncello, "sillabe": sillabe, "portici": portici,
-           "citta-dipinta": affreschi, "campanile": campanile, "pordenone-2027": cultura, "il-pordenone": pittore}
+           "citta-dipinta": affreschi, "campanile": campanile, "pordenone-2027": cultura, "il-pordenone": pittore, "mandi": mandi, "teatro-verdi": teatro}
 
 def build():
     with sync_playwright() as p:

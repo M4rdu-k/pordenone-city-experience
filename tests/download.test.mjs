@@ -10,12 +10,12 @@ const kv = { EVENTS: { get: async (k) => (k === "dl:selciato" ? "jpg" : null) } 
 const { main, image, PHOTOS, TXT, POSTERS, jsonLd } = new Function("__atlEsc", "__DL_SVG",
   src + "\nreturn { main: __dlMain, image: __dlImage, PHOTOS: __DL_PHOTOS, TXT: __DL_TXT, POSTERS: __DL_POSTERS, jsonLd: __dlJsonLd };")(esc, { p: "<svg/>" });
 
-test("pagina: 4 lingue, un h1, 47 foto con alt e link di download", () => {
-  assert.equal(PHOTOS.length, 47);
+test("pagina: 4 lingue, un h1, 45 foto con alt e link di download", () => {
+  assert.equal(PHOTOS.length, 45);
   for (const l of ["it", "en", "de", "sl"]) {
     const h = main(l);
     assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, l);
-    assert.equal((h.match(/ download="pordenone-/g) || []).length, 78, l);
+    assert.equal((h.match(/ download="pordenone-/g) || []).length, 80, l);
     assert.equal((h.match(/<img [^>]*alt="[^"]+"/g) || []).length, 63, l);
     assert.ok(h.includes(esc(TXT[l].hint)), l);
     assert.doesNotMatch(h, /MNC, (curator|Kurator|skrbnik)/, l);
@@ -34,8 +34,8 @@ test("canzone: poster 9:16 scaricabile, player al clic, testo accessibile", () =
   assert.ok(existsSync(new URL("../assets/site/download/pordenone-nostra.jpg", import.meta.url)));
 });
 
-test("poster: 8 grafiche vettoriali 9:16 con logo, JPG e SVG scaricabili e sicuri", async () => {
-  assert.equal(POSTERS.length, 8);
+test("poster: 10 grafiche vettoriali 9:16 con logo, JPG e SVG scaricabili e sicuri", async () => {
+  assert.equal(POSTERS.length, 10);
   for (const [slug] of POSTERS) {
     const file = (f) => new URL("../assets/site/download/poster-" + slug + f, import.meta.url);
     for (const f of [".jpg", ".thumb.jpg", ".svg"]) assert.ok(existsSync(file(f)), slug + f);

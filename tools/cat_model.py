@@ -21,6 +21,8 @@ CATS = {
  "annuale": ("e", 95, ["Evento annuale ricorrente", "Annual recurring event", "Jährlich wiederkehrende Veranstaltung", "Vsakoletni ponavljajoči se dogodek"]),
  "fiera": ("e", 168, ["Fiera", "Trade fair", "Messe", "Sejem"]),
  "bar": ("p", 30, ["Bar", "Bar", "Bar", "Bar"]),
+ "pub": ("p", 75, ["Pub", "Pub", "Pub", "Pub"]),
+ "enoteca": ("p", 350, ["Enoteche e wine bar", "Wine shops and wine bars", "Weinbars und Enotheken", "Vinoteke in vinski bari"]),
  "pasticceria": ("p", 336, ["Pasticceria", "Pastry shop", "Konditorei", "Slaščičarna"]),
  "ristorante": ("p", 0, ["Ristorante", "Restaurant", "Restaurant", "Restavracija"]),
  "locale-storico": ("p", 50, ["Locale storico", "Historic venue", "Historisches Lokal", "Zgodovinski lokal"]),

@@ -1,0 +1,1157 @@
+{
+ "updated": "2026-12-15T10:21:48Z",
+ "items": [
+  {
+   "id": "cinemazero",
+   "group": "formazione",
+   "cat": {
+    "it": "Cinema",
+    "en": "Cinema",
+    "de": "Kino",
+    "sl": "Kino"
+   },
+   "catKey": "cinema",
+   "name": "Cinemazero",
+   "municipality": "Pordenone",
+   "address": "Piazza Maestri del Lavoro 3",
+   "what": {
+    "it": "Cinema e centro culturale con mediateca: percorsi sul linguaggio audiovisivo per le scuole, laboratorio multimediale e un gruppo gratuito per giovani under 30.",
+    "en": "Cinema and cultural centre with a media library: audiovisual-language programmes for schools, a multimedia lab and a free group for under-30s.",
+    "de": "Kino und Kulturzentrum mit Mediathek: Programme zur audiovisuellen Sprache für Schulen, Multimedia-Labor und eine kostenlose Gruppe für unter 30-Jährige.",
+    "sl": "Kino in kulturni center z mediateko: programi o avdiovizualnem jeziku za šole, multimedijski laboratorij in brezplačna skupina za mlade do 30 let."
+   },
+   "website": "https://cinemazero.it",
+   "phone": "+39 0434 520404",
+   "email": "cinemazero@cinemazero.it",
+   "sourceUrl": "https://cinemazero.it/cinemazero-nelle-scuole/"
+  },
+  {
+   "id": "craf-spilimbergo",
+   "group": "formazione",
+   "cat": {
+    "it": "Fotografia",
+    "en": "Photography",
+    "de": "Fotografie",
+    "sl": "Fotografija"
+   },
+   "catKey": "fotografia",
+   "name": "CRAF - Centro di Ricerca e Archiviazione della Fotografia",
+   "municipality": "Spilimbergo",
+   "address": "Palazzo Tadea, Piazza Castello 4",
+   "what": {
+    "it": "Centro con archivio, biblioteca e mostre; offre workshop di fotografia analogica e digitale, corsi di aggiornamento e attività per le scuole.",
+    "en": "Centre with archive, library and exhibitions; offers analogue and digital photography workshops, professional courses and activities for schools.",
+    "de": "Zentrum mit Archiv, Bibliothek und Ausstellungen; bietet Workshops zu analoger und digitaler Fotografie, Fortbildungen und Schulangebote.",
+    "sl": "Center z arhivom, knjižnico in razstavami; ponuja delavnice analogne in digitalne fotografije, izpopolnjevanja in dejavnosti za šole."
+   },
+   "website": "https://www.craf-fvg.it",
+   "phone": "0427 91453",
+   "email": "info@craf-fvg.it",
+   "sourceUrl": "https://www.craf-fvg.it/formazione"
+  },
+  {
+   "id": "teatro-verdi-laboratori",
+   "group": "formazione",
+   "cat": {
+    "it": "Teatro",
+    "en": "Theatre",
+    "de": "Theater",
+    "sl": "Gledališče"
+   },
+   "catKey": "teatro",
+   "name": "Teatro Comunale Giuseppe Verdi - laboratori teatrali",
+   "municipality": "Pordenone",
+   "address": "Via Roma 3",
+   "what": {
+    "it": "Il teatro organizza laboratori estivi curati da Campo Teatrale, basati su gioco, improvvisazione e scrittura scenica, e un programma educational per le scuole.",
+    "en": "The theatre runs summer workshops led by Campo Teatrale, based on play, improvisation and stage writing, plus an educational programme for schools.",
+    "de": "Das Theater veranstaltet Sommerworkshops von Campo Teatrale zu Spiel, Improvisation und Bühnenschreiben sowie ein Bildungsprogramm für Schulen.",
+    "sl": "Gledališče prireja poletne delavnice Campo Teatrale (igra, improvizacija, odrsko pisanje) in izobraževalni program za šole."
+   },
+   "website": "https://teatroverdipordenone.it",
+   "phone": "0434 247610",
+   "email": "info@teatroverdipordenone.it",
+   "sourceUrl": "https://teatroverdipordenone.it/laboratori-teatrali-estate-2026/laboratorio-estivo-molto-rumore-per-nulla-giovani"
+  },
+  {
+   "id": "fadiesis",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Scuola di Musica Fadiesis",
+   "municipality": "Pordenone",
+   "address": "Via Rive Fontane 34 (sede anche a Malnisio di Montereale Valcellina)",
+   "what": {
+    "it": "Percorso classico e amatoriale: strumento, canto, teoria, musica d'insieme, musicoterapia e propedeutica per la prima infanzia.",
+    "en": "Classical and amateur paths: instrument, singing, theory, ensemble music, music therapy and early-years introduction.",
+    "de": "Klassischer und Amateurweg: Instrument, Gesang, Theorie, Ensemblemusik, Musiktherapie und Früherziehung.",
+    "sl": "Klasična in ljubiteljska pot: inštrument, petje, teorija, igranje v skupini, glasbena terapija in uvod za najmlajše."
+   },
+   "website": "https://www.fadiesis.org/scuola-fadiesis/",
+   "phone": "0434 43693",
+   "email": "segreteria@fadiesis.org",
+   "sourceUrl": "https://www.fadiesis.org/scuola-fadiesis/"
+  },
+  {
+   "id": "polinote",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Polinote",
+   "municipality": "Pordenone",
+   "address": "Via Concordia 7 (Casa Zanussi)",
+   "what": {
+    "it": "Cooperativa sociale con scuola di musica: strumento e canto, musica d'insieme, workshop, masterclass e campus estivi, in classico e moderno.",
+    "en": "Social cooperative with a music school: instrument and singing, ensemble music, workshops, masterclasses and summer camps, classical and modern.",
+    "de": "Sozialgenossenschaft mit Musikschule: Instrument und Gesang, Ensemblemusik, Workshops, Meisterkurse und Sommercamps, klassisch und modern.",
+    "sl": "Socialna zadruga z glasbeno šolo: inštrument in petje, igranje v skupini, delavnice, mojstrski tečaji in poletni tabori."
+   },
+   "website": "https://polinote.it/",
+   "phone": "0434 520754",
+   "email": "info@polinote.it",
+   "sourceUrl": "https://polinote.it/iscrizioni/"
+  },
+  {
+   "id": "soundcem",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Accordo SoundCem - Scuola di Musica Città di Pordenone",
+   "municipality": "Pordenone",
+   "address": "Viale Grigoletti 72/e (sede legale)",
+   "what": {
+    "it": "Corsi individuali e collettivi di strumento, canto, DJ, sound design e propedeutica, con laboratori e masterclass; sedi anche in altri comuni.",
+    "en": "Individual and group courses in instrument, singing, DJ, sound design and early music, with workshops and masterclasses; other venues in nearby towns.",
+    "de": "Einzel- und Gruppenkurse in Instrument, Gesang, DJ, Sounddesign und Früherziehung, mit Workshops und Meisterkursen; weitere Standorte in der Umgebung.",
+    "sl": "Individualni in skupinski tečaji inštrumenta, petja, DJ-ja, zvočnega oblikovanja ter delavnice; lokacije tudi v drugih občinah."
+   },
+   "website": "https://www.soundcem.it/",
+   "phone": "0434 966812",
+   "email": null,
+   "sourceUrl": "https://www.soundcem.it/"
+  },
+  {
+   "id": "vocem",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "VoCem Evolution",
+   "municipality": "Pordenone",
+   "address": "Viale Cossetti 20A (sede legale)",
+   "what": {
+    "it": "Accademia di canto moderno con corsi di pianoforte, chitarra e coro, laboratori, masterclass e concerti.",
+    "en": "Modern-singing academy with piano, guitar and choir courses, workshops, masterclasses and concerts.",
+    "de": "Akademie für modernen Gesang mit Klavier-, Gitarren- und Chorkursen, Workshops, Meisterkursen und Konzerten.",
+    "sl": "Akademija sodobnega petja s tečaji klavirja, kitare in zbora, delavnicami, mojstrskimi tečaji in koncerti."
+   },
+   "website": "https://www.cemculturaemusica.it/vocem/",
+   "phone": "335 6262167",
+   "email": "info@cemculturaemusica.it",
+   "sourceUrl": "https://www.cemculturaemusica.it/vocem/"
+  },
+  {
+   "id": "altoliventina",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Scuola di Musica Altoliventina",
+   "municipality": "Prata di Pordenone",
+   "address": "Via Martiri della Libertà 16/1",
+   "what": {
+    "it": "Canto classico e contemporaneo e strumenti (fiati, archi, chitarra, basso, organo, pianoforte, percussioni); corsi anche a Pasiano di Pordenone.",
+    "en": "Classical and contemporary singing and instruments (winds, strings, guitar, bass, organ, piano, percussion); courses also in Pasiano di Pordenone.",
+    "de": "Klassischer und zeitgenössischer Gesang und Instrumente (Blas-, Streich-, Zupfinstrumente, Orgel, Klavier, Schlagzeug); Kurse auch in Pasiano di Pordenone.",
+    "sl": "Klasično in sodobno petje ter inštrumenti (pihala, godala, kitara, bas, orgle, klavir, tolkala); tečaji tudi v Pasianu di Pordenone."
+   },
+   "website": "https://www.altolivenzacultura.it/scuola-di-musica/",
+   "phone": "0434 1834786",
+   "email": "info@altolivenzacultura.it",
+   "sourceUrl": "https://www.altolivenzacultura.it/scuola-di-musica/"
+  },
+  {
+   "id": "circolo-verdi-fontanafredda",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Circolo Culturale Musicale Giuseppe Verdi",
+   "municipality": "Fontanafredda",
+   "address": "Via Anello del Sole 265",
+   "what": {
+    "it": "Scuola di musica con propedeutica per bambini, corsi di strumento e canto e laboratori collettivi.",
+    "en": "Music school with introduction for children, instrument and singing courses and group workshops.",
+    "de": "Musikschule mit Früherziehung für Kinder, Instrumental- und Gesangskursen und Gruppenworkshops.",
+    "sl": "Glasbena šola z uvodom za otroke, tečaji inštrumenta in petja ter skupinske delavnice."
+   },
+   "website": "https://www.circolomusicaleverdi.it/",
+   "phone": "334 9320961",
+   "email": "circolomusicaleverdi@gmail.com",
+   "sourceUrl": "https://www.circolomusicaleverdi.it/"
+  },
+  {
+   "id": "ruffo-sacile",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Associazione Musicale Vincenzo Ruffo (Scuola di Musica Ruffo)",
+   "municipality": "Sacile",
+   "address": "Via Mercato 2/A (sede legale)",
+   "what": {
+    "it": "Corsi di strumento (anche moderno), canto moderno, teoria e armonia, propedeutica ed ensemble, dai 3 anni.",
+    "en": "Instrument courses (also modern), modern singing, theory and harmony, introductory classes and ensembles, from age 3.",
+    "de": "Instrumentalkurse (auch modern), moderner Gesang, Theorie und Harmonielehre, Früherziehung und Ensembles, ab 3 Jahren.",
+    "sl": "Tečaji inštrumenta (tudi sodobnega), sodobno petje, teorija in harmonija, uvod in ansambli, od 3. leta."
+   },
+   "website": "https://www.musicaruffo.com/",
+   "phone": "371 3774709",
+   "email": null,
+   "sourceUrl": "https://www.musicaruffo.com/"
+  },
+  {
+   "id": "filarmonico-sacile",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Istituto Filarmonico Città di Sacile",
+   "municipality": "Sacile",
+   "address": "Via Carducci 18",
+   "what": {
+    "it": "Banda cittadina con scuola di musica per strumentisti e progetti musicali nelle scuole.",
+    "en": "Town band with a music school for instrumentalists and music projects in schools.",
+    "de": "Stadtkapelle mit Musikschule für Instrumentalisten und Musikprojekten in Schulen.",
+    "sl": "Mestna godba z glasbeno šolo za inštrumentaliste in glasbeni projekti v šolah."
+   },
+   "website": "https://www.filarmonicasacile.it/",
+   "phone": "376 23 99 702",
+   "email": "bandasacile@libero.it",
+   "sourceUrl": "https://www.filarmonicasacile.it/"
+  },
+  {
+   "id": "accademia-sacile",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Accademia Musicale di Sacile (Ensemble Serenissima)",
+   "municipality": "Sacile",
+   "address": "Viale Zancanaro 52 e 10; Viale Garibaldi 56",
+   "what": {
+    "it": "Avvio alla musica 0-3 anni, propedeutica, sezione classica e moderna e laboratorio di musica antica; iscrizione solo online.",
+    "en": "Music start for ages 0-3, introductory classes, classical and modern sections and an early-music workshop; online enrolment only.",
+    "de": "Musikstart für 0-3-Jährige, Früherziehung, klassische und moderne Sektion und Alte-Musik-Werkstatt; Anmeldung nur online.",
+    "sl": "Uvod v glasbo za 0-3 leta, klasični in sodobni oddelek ter delavnica stare glasbe; vpis samo prek spleta."
+   },
+   "website": "https://www.ensembleserenissima.com/site_new/accademia-musicale-di-sacile.html",
+   "phone": "347 2184731",
+   "email": null,
+   "sourceUrl": "https://www.ensembleserenissima.com/site_new/accademia-musicale-di-sacile.html"
+  },
+  {
+   "id": "filarmonica-maniago",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Filarmonica Maniago",
+   "municipality": "Maniago",
+   "address": "Via Vittorio Emanuele 28",
+   "what": {
+    "it": "Banda con scuola di musica: strumento, canto, teoria e musica d'insieme, dai 4 anni.",
+    "en": "Band with a music school: instrument, singing, theory and ensemble music, from age 4.",
+    "de": "Blasorchester mit Musikschule: Instrument, Gesang, Theorie und Ensemblemusik, ab 4 Jahren.",
+    "sl": "Godba z glasbeno šolo: inštrument, petje, teorija in igranje v skupini, od 4. leta."
+   },
+   "website": "https://www.filarmonicamaniago.it/",
+   "phone": "0427 731098",
+   "email": "info@filarmonicamaniago.it",
+   "sourceUrl": "https://www.filarmonicamaniago.it/"
+  },
+  {
+   "id": "banda-azzano",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Banda Comunale di Azzano Decimo - Filarmonica di Tiezzo 1901",
+   "municipality": "Azzano Decimo",
+   "address": "Via Corva 26, Tiezzo",
+   "what": {
+    "it": "Banda con scuola di musica: fiati, percussioni, pianoforte, chitarra, propedeutica e musica d'insieme.",
+    "en": "Band with a music school: winds, percussion, piano, guitar, introductory classes and ensemble music.",
+    "de": "Blasorchester mit Musikschule: Blasinstrumente, Schlagzeug, Klavier, Gitarre, Früherziehung und Ensemblemusik.",
+    "sl": "Godba z glasbeno šolo: pihala, tolkala, klavir, kitara, uvod in igranje v skupini."
+   },
+   "website": "https://www.bandacomunaleazzanox.it/scuola-di-musica/corsi",
+   "phone": "0434 647643",
+   "email": "info@bandacomunaleazzanox.it",
+   "sourceUrl": "https://www.bandacomunaleazzanox.it/scuola-di-musica/corsi"
+  },
+  {
+   "id": "istituto-fano",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Istituto Musicale Guido Alberto Fano",
+   "municipality": "Spilimbergo",
+   "address": "Via Udine 3",
+   "what": {
+    "it": "Lezioni individuali di strumento e canto moderno, teoria, educazione musicale dai 4 anni e musica d'insieme; gestisce la Filarmonica di Spilimbergo.",
+    "en": "Individual instrument and modern-singing lessons, theory, music education from age 4 and ensemble music; runs the Spilimbergo Philharmonic.",
+    "de": "Einzelunterricht in Instrument und modernem Gesang, Theorie, Musikerziehung ab 4 Jahren und Ensemblemusik; betreibt die Filarmonica Spilimbergo.",
+    "sl": "Individualne ure inštrumenta in sodobnega petja, teorija, glasbena vzgoja od 4. leta in igranje v skupini; vodi spilimberško filharmonijo."
+   },
+   "website": "https://istitutofano.com/it/content/offerta-formativa",
+   "phone": "339 8692203",
+   "email": "istitutofano@gmail.com",
+   "sourceUrl": "https://istitutofano.com/it/content/offerta-formativa"
+  },
+  {
+   "id": "verdi-brugnera",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Istituto Musicale Giuseppe Verdi",
+   "municipality": "Brugnera",
+   "address": "Via Cesare Battisti 1, San Cassiano",
+   "what": {
+    "it": "Corsi a indirizzo classico e moderno (jazz, rock, blues, pop) e corsi per bambini piccoli; la prima lezione è gratuita.",
+    "en": "Classical and modern courses (jazz, rock, blues, pop) and courses for young children; the first lesson is free.",
+    "de": "Klassische und moderne Kurse (Jazz, Rock, Blues, Pop) sowie Kurse für Kleinkinder; die erste Stunde ist kostenlos.",
+    "sl": "Klasični in sodobni tečaji (jazz, rock, blues, pop) ter tečaji za male otroke; prva ura je brezplačna."
+   },
+   "website": "https://www.scuolamusicaverdi.it/",
+   "phone": "340 5925 077",
+   "email": "s.musicaverdi@gmail.com",
+   "sourceUrl": "https://www.scuolamusicaverdi.it/"
+  },
+  {
+   "id": "arte-musica-zoppola",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "L'Arte della Musica",
+   "municipality": "Zoppola",
+   "address": "Via Leonardo da Vinci 1 (Teatro Comunale)",
+   "what": {
+    "it": "Corsi classici e moderni, ensemble e propedeutica, per hobby o formazione professionale; educazione musicale nelle scuole.",
+    "en": "Classical and modern courses, ensembles and introductory classes, for leisure or professional training; music education in schools.",
+    "de": "Klassische und moderne Kurse, Ensembles und Früherziehung, für Hobby oder Berufsausbildung; Musikerziehung an Schulen.",
+    "sl": "Klasični in sodobni tečaji, ansambli in uvod, za hobi ali poklicno izobraževanje; glasbena vzgoja v šolah."
+   },
+   "website": "https://www.lartedellamusica.it/chi-siamo/",
+   "phone": "353 432 8700",
+   "email": "info@lartedellamusica.it",
+   "sourceUrl": "https://www.lartedellamusica.it/chi-siamo/"
+  },
+  {
+   "id": "armonia-cordenons",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Scuola di musica Città di Cordenons (Ensemble Armonia)",
+   "municipality": "Cordenons",
+   "address": "Centro Culturale Aldo Moro, Via Traversagna 4",
+   "what": {
+    "it": "Lezioni di strumento e canto, teoria, composizione, musicoterapia e progetto School Band; i corsi possono richiedere la tessera socio.",
+    "en": "Instrument and singing lessons, theory, composition, music therapy and the School Band project; courses may require membership.",
+    "de": "Instrument- und Gesangsunterricht, Theorie, Komposition, Musiktherapie und das Projekt School Band; für Kurse kann eine Mitgliedschaft nötig sein.",
+    "sl": "Ure inštrumenta in petja, teorija, kompozicija, glasbena terapija in projekt School Band; za tečaje je lahko potrebno članstvo."
+   },
+   "website": "https://www.ensemblearmonia.com/scuola-di-musica-citta-di-cordenons/",
+   "phone": "353 430 6458",
+   "email": "info@ensemblearmonia.com",
+   "sourceUrl": "https://www.ensemblearmonia.com/scuola-di-musica-citta-di-cordenons/"
+  },
+  {
+   "id": "filarmonica-cordenons",
+   "group": "formazione",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "catKey": "musica",
+   "name": "Filarmonica di Cordenons - scuola",
+   "municipality": "Cordenons",
+   "address": "Centro Culturale A. Moro",
+   "what": {
+    "it": "Scuola di fiati e percussioni con avviamento alla musica 0-8 anni e banda giovanile; alcuni strumenti sono prestati ai nuovi allievi.",
+    "en": "School of winds and percussion with introduction to music for ages 0-8 and a youth band; some instruments are lent to new students.",
+    "de": "Schule für Blasinstrumente und Schlagzeug mit Musikstart für 0-8-Jährige und Jugendkapelle; einige Instrumente werden an neue Schüler verliehen.",
+    "sl": "Šola pihal in tolkal z uvodom v glasbo za 0-8 let in mladinsko godbo; nekaj inštrumentov novim učencem posodijo."
+   },
+   "website": "http://www.filarmonicacordenons.it/scuola-di-musica/",
+   "phone": "327 6818310",
+   "email": "info@filarmonicacordenons.it",
+   "sourceUrl": "http://www.filarmonicacordenons.it/scuola-di-musica/"
+  },
+  {
+   "id": "scuola-mosaicisti",
+   "group": "formazione",
+   "cat": {
+    "it": "Mosaico",
+    "en": "Mosaic",
+    "de": "Mosaik",
+    "sl": "Mozaik"
+   },
+   "catKey": "mosaico",
+   "name": "Scuola Mosaicisti del Friuli",
+   "municipality": "Spilimbergo",
+   "address": "Avenue Corridoni 6",
+   "what": {
+    "it": "Scuola di mosaico e terrazzo con corso professionale triennale e seminari con esperti, designer e artisti; età 18-40 anni, massimo 40 posti l'anno.",
+    "en": "Mosaic and terrazzo school with a three-year professional course and seminars with experts, designers and artists; ages 18-40, maximum 40 places a year.",
+    "de": "Schule für Mosaik und Terrazzo mit dreijähriger Berufsausbildung und Seminaren mit Experten, Designern und Künstlern; 18-40 Jahre, höchstens 40 Plätze pro Jahr.",
+    "sl": "Šola mozaika in terraca s triletnim poklicnim tečajem ter seminarji; starost 18-40 let, največ 40 mest na leto."
+   },
+   "website": "https://scuolamosaicistifriuli.it/",
+   "phone": "+39 0427 2077",
+   "email": null,
+   "sourceUrl": "https://scuolamosaicistifriuli.it/?p=712"
+  },
+  {
+   "id": "lumpy-lab",
+   "group": "formazione",
+   "cat": {
+    "it": "Arte",
+    "en": "Art",
+    "de": "Kunst",
+    "sl": "Umetnost"
+   },
+   "catKey": "arte",
+   "name": "LuMPY-LAB",
+   "municipality": "Pordenone",
+   "address": null,
+   "what": {
+    "it": "Laboratori artistici, soprattutto di ceramica creativa: corso base, laboratori tematici, tornio e scrittura gotica medievale; per adulti, ragazzi e famiglie.",
+    "en": "Art workshops, mainly creative ceramics: basic course, themed workshops, wheel throwing and medieval gothic calligraphy; for adults, young people and families.",
+    "de": "Kunstworkshops, vor allem kreative Keramik: Grundkurs, Themenworkshops, Töpferscheibe und gotische Schrift; für Erwachsene, Jugendliche und Familien.",
+    "sl": "Umetniške delavnice, predvsem ustvarjalna keramika: osnovni tečaj, tematske delavnice, lončarsko kolo in gotska pisava; za odrasle, mlade in družine."
+   },
+   "website": "https://www.lumpylab.com/laboratori",
+   "phone": null,
+   "email": null,
+   "sourceUrl": "https://www.lumpylab.com/laboratori"
+  },
+  {
+   "id": "cicp-casa-zanussi",
+   "group": "club",
+   "cat": {
+    "it": "Circolo culturale",
+    "en": "Cultural club",
+    "de": "Kulturverein",
+    "sl": "Kulturno društvo"
+   },
+   "catKey": "circolo-culturale",
+   "name": "Centro Iniziative Culturali Pordenone (Casa Zanussi)",
+   "municipality": "Pordenone",
+   "address": "Via Concordia 7",
+   "what": {
+    "it": "Iniziative di arti visive, musica, cinema e storia locale; propone anche laboratori di disegno e pittura e conversazioni di storia dell'arte.",
+    "en": "Visual arts, music, cinema and local history initiatives; also offers drawing and painting workshops and art-history talks.",
+    "de": "Initiativen zu bildender Kunst, Musik, Kino und Ortsgeschichte; bietet auch Zeichen- und Malworkshops und kunsthistorische Gespräche.",
+    "sl": "Pobude s področja likovne umetnosti, glasbe, kina in lokalne zgodovine; ponuja tudi delavnice risanja in slikanja ter pogovore o umetnostni zgodovini."
+   },
+   "website": "https://centroculturapordenone.it/cicp",
+   "phone": "0434 1751570",
+   "email": "cicp@centroculturapordenone.it",
+   "sourceUrl": "https://centroculturapordenone.it/cicp"
+  },
+  {
+   "id": "biblio-gruppo-lettura",
+   "group": "club",
+   "cat": {
+    "it": "Club del libro",
+    "en": "Book club",
+    "de": "Buchclub",
+    "sl": "Bralni klub"
+   },
+   "catKey": "club-del-libro",
+   "name": "Gruppo di lettura #BiblioPN",
+   "municipality": "Pordenone",
+   "address": "Biblioteca Civica, Piazza XX Settembre 11",
+   "what": {
+    "it": "Classici, premi letterari e novità con percorsi tematici; ogni secondo lunedì del mese, 17:30-18:30. Partecipazione gratuita e libera.",
+    "en": "Classics, literary prizes and new releases in themed paths; every second Monday of the month, 17:30-18:30. Free and open participation.",
+    "de": "Klassiker, Literaturpreise und Neuerscheinungen in Themenreihen; jeden zweiten Montag im Monat, 17:30-18:30. Teilnahme frei und kostenlos.",
+    "sl": "Klasiki, literarne nagrade in novosti po temah; vsak drugi ponedeljek v mesecu, 17.30-18.30. Udeležba prosta in brezplačna."
+   },
+   "website": "https://biblioteca.comune.pordenone.it/attivita/gruppi-di-lettura",
+   "phone": "0434 392970",
+   "email": "biblioteca@comune.pordenone.it",
+   "sourceUrl": "https://biblioteca.comune.pordenone.it/attivita/gruppi-di-lettura"
+  },
+  {
+   "id": "biblio-english-book-club",
+   "group": "club",
+   "cat": {
+    "it": "Club del libro",
+    "en": "Book club",
+    "de": "Buchclub",
+    "sl": "Bralni klub"
+   },
+   "catKey": "club-del-libro",
+   "name": "Library English Book Club",
+   "municipality": "Pordenone",
+   "address": "Biblioteca Civica, Piazza XX Settembre 11",
+   "what": {
+    "it": "Romanzi letti e commentati in inglese con moderatore madrelingua; ogni ultimo giovedì del mese, 17:45-18:45.",
+    "en": "Novels read and discussed in English with a native-speaker moderator; every last Thursday of the month, 17:45-18:45.",
+    "de": "Romane auf Englisch gelesen und besprochen, mit muttersprachlicher Moderation; jeden letzten Donnerstag im Monat, 17:45-18:45.",
+    "sl": "Romani, brani in obravnavani v angleščini z moderatorjem, ki mu je angleščina materni jezik; vsak zadnji četrtek v mesecu, 17.45-18.45."
+   },
+   "website": "https://biblioteca.comune.pordenone.it/attivita/gruppi-di-lettura",
+   "phone": "0434 392970",
+   "email": "biblioteca@comune.pordenone.it",
+   "sourceUrl": "https://biblioteca.comune.pordenone.it/attivita/gruppi-di-lettura"
+  },
+  {
+   "id": "biblio-fuori-dai-radar",
+   "group": "club",
+   "cat": {
+    "it": "Club del libro",
+    "en": "Book club",
+    "de": "Buchclub",
+    "sl": "Bralni klub"
+   },
+   "catKey": "club-del-libro",
+   "name": "La biblioteca legge fuori dai radar",
+   "municipality": "Pordenone",
+   "address": "Biblioteca Civica, Piazza XX Settembre",
+   "what": {
+    "it": "Autori meno noti, generi poco frequentati e novità poco pubblicizzate, per giovani 18-34 anni; ogni terzo giovedì del mese, 17:30-18:30.",
+    "en": "Lesser-known authors, rarely read genres and little-advertised new books, for ages 18-34; every third Thursday of the month, 17:30-18:30.",
+    "de": "Weniger bekannte Autoren, selten gelesene Genres und wenig beworbene Neuerscheinungen, für 18-34-Jährige; jeden dritten Donnerstag im Monat, 17:30-18:30.",
+    "sl": "Manj znani avtorji, redko brani žanri in slabo oglaševane novosti, za mlade 18-34 let; vsak tretji četrtek v mesecu, 17.30-18.30."
+   },
+   "website": "https://biblioteca.comune.pordenone.it/attivita/gruppi-di-lettura",
+   "phone": "0434 392970",
+   "email": "biblioteca@comune.pordenone.it",
+   "sourceUrl": "https://biblioteca.comune.pordenone.it/attivita/gruppi-di-lettura"
+  },
+  {
+   "id": "biblio-ragazzi-11-14",
+   "group": "club",
+   "cat": {
+    "it": "Club del libro",
+    "en": "Book club",
+    "de": "Buchclub",
+    "sl": "Bralni klub"
+   },
+   "catKey": "club-del-libro",
+   "name": "Gruppo di lettura per ragazzi 11-14 anni",
+   "municipality": "Pordenone",
+   "address": "Biblioteca Civica, Sezione Ragazzi",
+   "what": {
+    "it": "Avventure e storie per chi comincia a leggere in autonomia; ogni secondo sabato del mese, 11:00-12:00.",
+    "en": "Adventures and stories for those starting to read independently; every second Saturday of the month, 11:00-12:00.",
+    "de": "Abenteuer und Geschichten für alle, die selbstständig zu lesen beginnen; jeden zweiten Samstag im Monat, 11:00-12:00.",
+    "sl": "Dogodivščine in zgodbe za tiste, ki začenjajo brati samostojno; vsako drugo soboto v mesecu, 11.00-12.00."
+   },
+   "website": "https://biblioteca.comune.pordenone.it/attivita/gruppi-di-lettura",
+   "phone": "0434 392970",
+   "email": "biblioteca@comune.pordenone.it",
+   "sourceUrl": "https://biblioteca.comune.pordenone.it/attivita/gruppi-di-lettura"
+  },
+  {
+   "id": "biblio-ragazzi-14-17",
+   "group": "club",
+   "cat": {
+    "it": "Club del libro",
+    "en": "Book club",
+    "de": "Buchclub",
+    "sl": "Bralni klub"
+   },
+   "catKey": "club-del-libro",
+   "name": "Gruppo di lettura per ragazzi 14-17 anni",
+   "municipality": "Pordenone",
+   "address": "Biblioteca Civica, Sezione Ragazzi",
+   "what": {
+    "it": "Spazio di ascolto e confronto attraverso le storie; ogni terzo lunedì del mese, 14:30-15:30.",
+    "en": "A space for listening and sharing through stories; every third Monday of the month, 14:30-15:30.",
+    "de": "Raum zum Zuhören und Austauschen über Geschichten; jeden dritten Montag im Monat, 14:30-15:30.",
+    "sl": "Prostor za poslušanje in izmenjavo skozi zgodbe; vsak tretji ponedeljek v mesecu, 14.30-15.30."
+   },
+   "website": "https://biblioteca.comune.pordenone.it/attivita/gruppi-di-lettura",
+   "phone": "0434 392970",
+   "email": "biblioteca@comune.pordenone.it",
+   "sourceUrl": "https://biblioteca.comune.pordenone.it/attivita/gruppi-di-lettura"
+  },
+  {
+   "id": "gaspe-letture-condivise",
+   "group": "club",
+   "cat": {
+    "it": "Club del libro",
+    "en": "Book club",
+    "de": "Buchclub",
+    "sl": "Bralni klub"
+   },
+   "catKey": "club-del-libro",
+   "name": "Letture condivise (GASPE, Biblioteca di Quartiere Nord)",
+   "municipality": "Pordenone",
+   "address": "Via Mameli 32",
+   "what": {
+    "it": "Ognuno sceglie il proprio libro e ne parla, senza vincoli di genere; si può anche solo ascoltare. Di norma il primo lunedì del mese dalle 17:30.",
+    "en": "Everyone picks their own book and talks about it, with no genre limits; you can also just listen. Usually the first Monday of the month from 17:30.",
+    "de": "Jeder wählt sein eigenes Buch und spricht darüber, ohne Genrevorgaben; man kann auch nur zuhören. In der Regel am ersten Montag im Monat ab 17:30.",
+    "sl": "Vsak izbere svojo knjigo in jo predstavi, brez omejitev žanra; lahko tudi samo poslušate. Praviloma prvi ponedeljek v mesecu od 17.30."
+   },
+   "website": "https://www.gaspe.it/gruppo-di-lettura/",
+   "phone": "0434 542202",
+   "email": "biblogaspe@libero.it",
+   "sourceUrl": "https://www.gaspe.it/gruppo-di-lettura/"
+  },
+  {
+   "id": "pnleggebooklovers",
+   "group": "club",
+   "cat": {
+    "it": "Club del libro",
+    "en": "Book club",
+    "de": "Buchclub",
+    "sl": "Bralni klub"
+   },
+   "catKey": "club-del-libro",
+   "name": "pnleggebooklovers (pordenonelegge)",
+   "municipality": "Pordenone",
+   "address": "Palazzo Badini",
+   "what": {
+    "it": "Club del libro della Fondazione pordenonelegge: ultimo mercoledì del mese, un libro diverso a incontro, a volte con autori e librai; partecipazione a pagamento, posti limitati.",
+    "en": "Book club of the pordenonelegge Foundation: last Wednesday of the month, a different book each meeting, sometimes with authors and booksellers; paid participation, limited places.",
+    "de": "Buchclub der Stiftung pordenonelegge: letzter Mittwoch im Monat, jedes Mal ein anderes Buch, manchmal mit Autoren und Buchhändlern; kostenpflichtig, begrenzte Plätze.",
+    "sl": "Bralni klub fundacije pordenonelegge: zadnjo sredo v mesecu, vsakič druga knjiga, včasih z avtorji in knjigotržci; plačljivo, omejeno število mest."
+   },
+   "website": "https://www.pordenonelegge.it/tuttolanno/agenzia-culturale/pnleggebooklovers",
+   "phone": null,
+   "email": null,
+   "sourceUrl": "https://www.pordenonelegge.it/notizie/pnleggebooklovers-2026"
+  },
+  {
+   "id": "leggere-in-circolo-spilimbergo",
+   "group": "club",
+   "cat": {
+    "it": "Club del libro",
+    "en": "Book club",
+    "de": "Buchclub",
+    "sl": "Bralni klub"
+   },
+   "catKey": "club-del-libro",
+   "name": "Gruppo di lettura #leggereincircolo",
+   "municipality": "Spilimbergo",
+   "address": "Biblioteca, Via Piave 2",
+   "what": {
+    "it": "Gruppo di lettura in presenza presso la biblioteca civica, aperto a tutti; verificare date e libri con la biblioteca.",
+    "en": "In-person reading group at the town library, open to all; check dates and books with the library.",
+    "de": "Lesegruppe vor Ort in der Stadtbibliothek, offen für alle; Termine und Bücher bitte bei der Bibliothek erfragen.",
+    "sl": "Bralna skupina v mestni knjižnici, odprta za vse; datume in knjige preverite v knjižnici."
+   },
+   "website": "https://www.peraulis.net",
+   "phone": "0427 591170",
+   "email": "biblioteca@comune.spilimbergo.pn.it",
+   "sourceUrl": "https://www.gruppidilettura.it/profilo-pubblico/bibliospili/more_info/"
+  },
+  {
+   "id": "circolo-cultura-arti",
+   "group": "club",
+   "cat": {
+    "it": "Circolo culturale",
+    "en": "Cultural club",
+    "de": "Kulturverein",
+    "sl": "Kulturno društvo"
+   },
+   "catKey": "circolo-culturale",
+   "name": "Circolo della Cultura e delle Arti di Pordenone",
+   "municipality": "Pordenone",
+   "address": "Viale Grigoletti 6",
+   "what": {
+    "it": "Associazione fondata nel 1985 che porta in città personalità di cultura, letteratura, storia e scienza con incontri, eventi e visite guidate; quota annuale per i soci.",
+    "en": "Association founded in 1985 that brings figures from culture, literature, history and science to the city through talks, events and guided tours; annual membership fee.",
+    "de": "1985 gegründeter Verein, der Persönlichkeiten aus Kultur, Literatur, Geschichte und Wissenschaft mit Vorträgen, Veranstaltungen und Führungen in die Stadt holt; Jahresbeitrag.",
+    "sl": "Društvo, ustanovljeno leta 1985, ki v mesto vabi osebnosti s področja kulture, književnosti, zgodovine in znanosti prek srečanj, dogodkov in vodenih ogledov; letna članarina."
+   },
+   "website": "https://circoloculturapn.org/",
+   "phone": "+39 351 830 2661",
+   "email": "info@circoloculturapn.org",
+   "sourceUrl": "https://circoloculturapn.org/chi-siamo/"
+  },
+  {
+   "id": "circolo-eureka",
+   "group": "club",
+   "cat": {
+    "it": "Circolo culturale",
+    "en": "Cultural club",
+    "de": "Kulturverein",
+    "sl": "Kulturno društvo"
+   },
+   "catKey": "circolo-culturale",
+   "name": "Circolo Culturale Eureka",
+   "municipality": "Pordenone",
+   "address": "Via Brusafiera 20",
+   "what": {
+    "it": "Nato nel 1995, organizza dibattiti, conferenze, presentazioni di libri e laboratori; dal 2008 cura il festival PordenonePensa.",
+    "en": "Founded in 1995, it organises debates, conferences, book presentations and workshops; since 2008 it has run the PordenonePensa festival.",
+    "de": "1995 gegründet, veranstaltet Debatten, Konferenzen, Buchvorstellungen und Workshops; betreut seit 2008 das Festival PordenonePensa.",
+    "sl": "Ustanovljen leta 1995, prireja razprave, konference, predstavitve knjig in delavnice; od leta 2008 vodi festival PordenonePensa."
+   },
+   "website": "https://www.circoloeureka.it/",
+   "phone": null,
+   "email": "info@circoloeureka.it",
+   "sourceUrl": "https://www.circoloeureka.it/chi-siamo/"
+  },
+  {
+   "id": "circolo-sardi",
+   "group": "club",
+   "cat": {
+    "it": "Circolo culturale",
+    "en": "Cultural club",
+    "de": "Kulturverein",
+    "sl": "Kulturno društvo"
+   },
+   "catKey": "circolo-culturale",
+   "name": "Circolo Sardi Pordenone",
+   "municipality": "Pordenone",
+   "address": "Via Udine 36/B",
+   "what": {
+    "it": "Associazione culturale, sociale e ricreativa fondata nel 1977, con attività culturali, ricreative, formative e turistiche.",
+    "en": "Cultural, social and recreational association founded in 1977, with cultural, leisure, educational and tourism activities.",
+    "de": "1977 gegründeter Kultur-, Sozial- und Freizeitverein mit kulturellen, Freizeit-, Bildungs- und Tourismusaktivitäten.",
+    "sl": "Kulturno, socialno in rekreativno društvo, ustanovljeno leta 1977, s kulturnimi, prostočasnimi, izobraževalnimi in turističnimi dejavnostmi."
+   },
+   "website": "https://sites.google.com/site/circolosardipordenone",
+   "phone": "0434 29771",
+   "email": "circolosardipordenone@gmail.com",
+   "sourceUrl": "https://sites.google.com/site/circolosardipordenone"
+  },
+  {
+   "id": "caffe-municipio",
+   "group": "locali",
+   "cat": {
+    "it": "Bar",
+    "en": "Café-bar",
+    "de": "Café-Bar",
+    "sl": "Kavarna-bar"
+   },
+   "catKey": "bar",
+   "name": "Caffè Municipio",
+   "municipality": "Pordenone",
+   "address": "Corso Vittorio Emanuele II 58",
+   "what": {
+    "it": "Caffè elegante del Corso, fondato nel 1933 e inserito tra i locali storici; noto per l'aperitivo, il biliardo e i tavoli da carte.",
+    "en": "Elegant café on the Corso, founded in 1933 and listed among the historic venues; known for its aperitif, billiards and card tables.",
+    "de": "Elegantes Café am Corso, 1933 gegründet und unter den historischen Lokalen geführt; bekannt für Aperitif, Billard und Kartentische.",
+    "sl": "Elegantna kavarna na Corsu, ustanovljena leta 1933 in uvrščena med zgodovinske lokale; znana po aperitivu, biljardu in kartaških mizah."
+   },
+   "website": "https://www.caffemunicipiopn.it",
+   "phone": "0434 522786",
+   "email": null,
+   "sourceUrl": "https://www.pordenonewithlove.it/sites/default/files/CONCENTRO_Brochure%20Locali%20Storici_165x230mm_013_10082017_H1620_%28mail%29.pdf"
+  },
+  {
+   "id": "caffe-portorico",
+   "group": "locali",
+   "cat": {
+    "it": "Bar",
+    "en": "Café-bar",
+    "de": "Café-Bar",
+    "sl": "Kavarna-bar"
+   },
+   "catKey": "bar",
+   "name": "Caffè Portorico",
+   "municipality": "Pordenone",
+   "address": "Corso Vittorio Emanuele II 13",
+   "what": {
+    "it": "Bar storico nato come torrefazione di caffè, attento ai prodotti locali e regionali; chiuso il lunedì.",
+    "en": "Historic café that began as a coffee roastery, focused on local and regional products; closed on Mondays.",
+    "de": "Historisches Café, aus einer Kaffeerösterei hervorgegangen, mit lokalen und regionalen Produkten; montags geschlossen.",
+    "sl": "Zgodovinska kavarna, nastala kot pražarna kave, s poudarkom na lokalnih in deželnih izdelkih; ob ponedeljkih zaprto."
+   },
+   "website": null,
+   "phone": "0434 522206",
+   "email": null,
+   "sourceUrl": "https://www.pordenonewithlove.it/en/dove-mangiare/bar-caff%C3%A8-portorico"
+  },
+  {
+   "id": "caffe-nuovo",
+   "group": "locali",
+   "cat": {
+    "it": "Bar",
+    "en": "Café-bar",
+    "de": "Café-Bar",
+    "sl": "Kavarna-bar"
+   },
+   "catKey": "bar",
+   "name": "Caffè Nuovo",
+   "municipality": "Pordenone",
+   "address": "Via Mazzini 1",
+   "what": {
+    "it": "Caffè storico attivo dal 1910, tra Corso Vittorio Emanuele e Piazza Cavour.",
+    "en": "Historic café open since 1910, between Corso Vittorio Emanuele and Piazza Cavour.",
+    "de": "Historisches Café seit 1910, zwischen Corso Vittorio Emanuele und Piazza Cavour.",
+    "sl": "Zgodovinska kavarna, odprta od leta 1910, med Corsom Vittorio Emanuele in trgom Piazza Cavour."
+   },
+   "website": null,
+   "phone": "0434 247760",
+   "email": null,
+   "sourceUrl": "https://www.pordenonewithlove.it/sites/default/files/CONCENTRO_Brochure%20Locali%20Storici_165x230mm_013_10082017_H1620_%28mail%29.pdf"
+  },
+  {
+   "id": "grosmi-1958",
+   "group": "locali",
+   "cat": {
+    "it": "Bar",
+    "en": "Café-bar",
+    "de": "Café-Bar",
+    "sl": "Kavarna-bar"
+   },
+   "catKey": "bar",
+   "name": "Grosmi 1958",
+   "municipality": "Pordenone",
+   "address": "Corso Vittorio Emanuele II 6",
+   "what": {
+    "it": "Caffetteria con negozio annesso a una storica torrefazione; servizio solo al banco.",
+    "en": "Coffee bar with a shop attached to a historic roastery; counter service only.",
+    "de": "Kaffeebar mit Laden bei einer historischen Rösterei; nur Thekenservice.",
+    "sl": "Kavarna s trgovino ob zgodovinski pražarni; postrežba samo za pultom."
+   },
+   "website": "https://www.grosmicaffe.it",
+   "phone": "0434 522285",
+   "email": null,
+   "sourceUrl": "https://www.gamberorosso.it/attualita/dove-mangiare-pordenone-capitale-italiana-della-cultura-2027/"
+  },
+  {
+   "id": "diana-pasticceria",
+   "group": "locali",
+   "cat": {
+    "it": "Bar",
+    "en": "Café-bar",
+    "de": "Café-Bar",
+    "sl": "Kavarna-bar"
+   },
+   "catKey": "bar",
+   "name": "Diana - La Pasticceria",
+   "municipality": "Pordenone",
+   "address": "Corso Garibaldi 50",
+   "what": {
+    "it": "Pasticceria con angolo caffetteria nel centro di Pordenone.",
+    "en": "Pastry shop with a coffee corner in central Pordenone.",
+    "de": "Konditorei mit Kaffeeecke im Zentrum von Pordenone.",
+    "sl": "Slaščičarna s kotičkom za kavo v središču Pordenona."
+   },
+   "website": "https://la-pasticceria.com",
+   "phone": "0434 521489",
+   "email": null,
+   "sourceUrl": "https://www.gamberorosso.it/attualita/dove-mangiare-pordenone-capitale-italiana-della-cultura-2027/"
+  },
+  {
+   "id": "caffe-martelli",
+   "group": "locali",
+   "cat": {
+    "it": "Bar",
+    "en": "Café-bar",
+    "de": "Café-Bar",
+    "sl": "Kavarna-bar"
+   },
+   "catKey": "bar",
+   "name": "Caffè Martelli",
+   "municipality": "Pordenone",
+   "address": "Viale F. Martelli 3",
+   "what": {
+    "it": "Piccolo caffè in stile vintage di fronte al Teatro Verdi; la sera aperitivo e cocktail.",
+    "en": "Small vintage-style café opposite the Teatro Verdi; aperitifs and cocktails in the evening.",
+    "de": "Kleines Café im Vintage-Stil gegenüber dem Teatro Verdi; abends Aperitif und Cocktails.",
+    "sl": "Majhna kavarna v retro slogu nasproti gledališča Teatro Verdi; zvečer aperitivi in koktajli."
+   },
+   "website": null,
+   "phone": null,
+   "email": null,
+   "sourceUrl": "https://www.gamberorosso.it/attualita/dove-mangiare-pordenone-capitale-italiana-della-cultura-2027/"
+  },
+  {
+   "id": "bar-alla-posta",
+   "group": "locali",
+   "cat": {
+    "it": "Bar",
+    "en": "Café-bar",
+    "de": "Café-Bar",
+    "sl": "Kavarna-bar"
+   },
+   "catKey": "bar",
+   "name": "Bar Alla Posta",
+   "municipality": "Pordenone",
+   "address": "Piazzale XX Settembre 12",
+   "what": {
+    "it": "Caffetteria e american bar con tavola calda.",
+    "en": "Coffee shop and American bar with hot-food counter.",
+    "de": "Café und American Bar mit Warmgerichten.",
+    "sl": "Kavarna in ameriški bar s toplimi jedmi."
+   },
+   "website": null,
+   "phone": null,
+   "email": null,
+   "sourceUrl": "https://www.italia.it/it/friuli-venezia-giulia/pordenone/dove-mangiare/bar-alla-posta"
+  },
+  {
+   "id": "paff-caffetteria",
+   "group": "locali",
+   "cat": {
+    "it": "Bar",
+    "en": "Café-bar",
+    "de": "Café-Bar",
+    "sl": "Kavarna-bar"
+   },
+   "catKey": "bar",
+   "name": "PAFF! caffetteria",
+   "municipality": "Pordenone",
+   "address": "Parco Galvani, Viale Dante 33",
+   "what": {
+    "it": "Caffetteria all'interno del museo del fumetto PAFF!, in un ambiente pieno di fumetti.",
+    "en": "Café inside the PAFF! comics museum, in a setting full of comics.",
+    "de": "Café im Comic-Museum PAFF!, in einem Ambiente voller Comics.",
+    "sl": "Kavarna v muzeju stripa PAFF!, v prostoru, polnem stripov."
+   },
+   "website": null,
+   "phone": "+39 0434 392941",
+   "email": null,
+   "sourceUrl": "https://www.pordenonewithlove.it/sites/default/files/20210419_GUIDA-PORDENONE-2020_def.pdf"
+  },
+  {
+   "id": "vino-e-gola",
+   "group": "locali",
+   "cat": {
+    "it": "Enoteca",
+    "en": "Wine bar",
+    "de": "Weinbar",
+    "sl": "Vinoteka"
+   },
+   "catKey": "enoteca",
+   "name": "Vino e Gola Enoteca Wine Bar",
+   "municipality": "Pordenone",
+   "address": "Via Generale Antonio Cantore 41",
+   "what": {
+    "it": "Enoteca e wine bar aperto nel 2000 dalla famiglia Canton, con vini, distillati e specialità da tutto il mondo; chiuso il lunedì.",
+    "en": "Wine shop and wine bar opened in 2000 by the Canton family, with wines, spirits and specialities from around the world; closed on Mondays.",
+    "de": "Enothek und Weinbar, 2000 von der Familie Canton eröffnet, mit Weinen, Spirituosen und Spezialitäten aus aller Welt; montags geschlossen.",
+    "sl": "Vinoteka in vinski bar, ki ga je leta 2000 odprla družina Canton, z vini, žganimi pijačami in specialitetami z vsega sveta; ob ponedeljkih zaprto."
+   },
+   "website": null,
+   "phone": "+39 0434 081186",
+   "email": null,
+   "sourceUrl": "https://www.pordenonewithlove.it/it/dove-mangiare/vino-e-gola-enoteca-wine-bar-pordenone"
+  },
+  {
+   "id": "al-campanile",
+   "group": "locali",
+   "cat": {
+    "it": "Enoteca",
+    "en": "Wine bar",
+    "de": "Weinbar",
+    "sl": "Vinoteka"
+   },
+   "catKey": "enoteca",
+   "name": "Al Campanile",
+   "municipality": "Pordenone",
+   "address": "Vicolo del Campanile 1/C",
+   "what": {
+    "it": "Enoteca con specialità romane sotto il campanile di San Marco; chiusa la domenica.",
+    "en": "Wine bar with Roman specialities under the San Marco bell tower; closed on Sundays.",
+    "de": "Weinbar mit römischen Spezialitäten unter dem Campanile von San Marco; sonntags geschlossen.",
+    "sl": "Vinoteka z rimskimi specialitetami pod zvonikom San Marco; ob nedeljah zaprto."
+   },
+   "website": null,
+   "phone": "0434 520628",
+   "email": null,
+   "sourceUrl": "https://www.pordenonewithlove.it/it/dove-mangiare/al-campanile"
+  },
+  {
+   "id": "al-tramai",
+   "group": "locali",
+   "cat": {
+    "it": "Enoteca",
+    "en": "Wine bar",
+    "de": "Weinbar",
+    "sl": "Vinoteka"
+   },
+   "catKey": "enoteca",
+   "name": "Al Tramai",
+   "municipality": "Pordenone",
+   "address": "Via Ospedale Vecchio 15",
+   "what": {
+    "it": "Aperto nel 2009, propone cicchetti preparati al momento abbinati a vini del Collio e del Carso; chiuso il mercoledì.",
+    "en": "Opened in 2009, serves cicchetti made to order paired with wines from Collio and Carso; closed on Wednesdays.",
+    "de": "2009 eröffnet, serviert frisch zubereitete Cicchetti zu Weinen aus Collio und Karst; mittwochs geschlossen.",
+    "sl": "Odprt leta 2009, ponuja sproti pripravljene cicchetti z vini iz Brd in Krasa; ob sredah zaprto."
+   },
+   "website": null,
+   "phone": "0434 523686",
+   "email": null,
+   "sourceUrl": "https://www.pordenonewithlove.it/it/dove-mangiare/al-tramai"
+  },
+  {
+   "id": "degusteria-ferronato",
+   "group": "locali",
+   "cat": {
+    "it": "Enoteca",
+    "en": "Wine bar",
+    "de": "Weinbar",
+    "sl": "Vinoteka"
+   },
+   "catKey": "enoteca",
+   "name": "Degusteria Ferronato 1929",
+   "municipality": "Pordenone",
+   "address": "Corso Vittorio Emanuele II 55",
+   "what": {
+    "it": "Locale storico del Corso: negozio di liquori e sala degustazione con oltre mille etichette e vini al calice.",
+    "en": "Historic venue on the Corso: spirits shop and tasting room with over a thousand labels and wines by the glass.",
+    "de": "Historisches Lokal am Corso: Spirituosengeschäft und Verkostungsraum mit über tausend Etiketten und offenen Weinen.",
+    "sl": "Zgodovinski lokal na Corsu: trgovina z žganimi pijačami in degustacijska soba z več kot tisoč etiketami ter vini na kozarec."
+   },
+   "website": "http://www.ferronato1929.it",
+   "phone": null,
+   "email": null,
+   "sourceUrl": "https://www.pordenonewithlove.it/sites/default/files/CONCENTRO_Brochure%20Locali%20Storici_165x230mm_013_10082017_H1620_%28mail%29.pdf"
+  },
+  {
+   "id": "london-pub",
+   "group": "locali",
+   "cat": {
+    "it": "Pub",
+    "en": "Pub",
+    "de": "Pub",
+    "sl": "Pub"
+   },
+   "catKey": "pub",
+   "name": "London Pub",
+   "municipality": "Pordenone",
+   "address": "Corso Vittorio Emanuele II",
+   "what": {
+    "it": "Pub storico del Corso (dal 1927) con pareti in pietra, pavimenti in pietra d'Istria e vecchie travi di legno.",
+    "en": "Historic pub on the Corso (since 1927) with stone walls, Istrian-stone floors and old timber beams.",
+    "de": "Historischer Pub am Corso (seit 1927) mit Steinwänden, Böden aus istrischem Stein und alten Holzbalken.",
+    "sl": "Zgodovinski pub na Corsu (od leta 1927) s kamnitimi stenami, tlakom iz istrskega kamna in starimi lesenimi tramovi."
+   },
+   "website": null,
+   "phone": null,
+   "email": null,
+   "sourceUrl": "https://www.pordenonewithlove.it/sites/default/files/CONCENTRO_Brochure%20Locali%20Storici_165x230mm_013_10082017_H1620_%28mail%29.pdf"
+  },
+  {
+   "id": "king-pub",
+   "group": "locali",
+   "cat": {
+    "it": "Pub",
+    "en": "Pub",
+    "de": "Pub",
+    "sl": "Pub"
+   },
+   "catKey": "pub",
+   "name": "King Pub Pordenone",
+   "municipality": "Pordenone",
+   "address": "Via Ospedale Vecchio 6",
+   "what": {
+    "it": "Pub con hamburger, birre artigianali, posti all'aperto e Wi-Fi; aperto ogni giorno 17:00-01:30.",
+    "en": "Pub with burgers, craft beers, outdoor seating and Wi-Fi; open daily 17:00-01:30.",
+    "de": "Pub mit Burgern, Craft-Bieren, Außenplätzen und WLAN; täglich 17:00-01:30 geöffnet.",
+    "sl": "Pub s hamburgerji, obrtnimi pivi, zunanjimi mizami in Wi-Fi; odprt vsak dan 17.00-01.30."
+   },
+   "website": null,
+   "phone": "+390434317919",
+   "email": null,
+   "sourceUrl": "https://www.italia.it/en/friuli-venezia-giulia/pordenone/where-to-eat/king-pub-pordenone"
+  },
+  {
+   "id": "kings-arm-pub",
+   "group": "locali",
+   "cat": {
+    "it": "Pub",
+    "en": "Pub",
+    "de": "Pub",
+    "sl": "Pub"
+   },
+   "catKey": "pub",
+   "name": "The King's Arm Pub",
+   "municipality": "Pordenone",
+   "address": "Piazzale S. Lorenzo 15",
+   "what": {
+    "it": "Pub in piazzale San Lorenzo; chiuso il lunedì.",
+    "en": "Pub in Piazzale San Lorenzo; closed on Mondays.",
+    "de": "Pub am Piazzale San Lorenzo; montags geschlossen.",
+    "sl": "Pub na trgu Piazzale San Lorenzo; ob ponedeljkih zaprto."
+   },
+   "website": null,
+   "phone": "0434 360509",
+   "email": null,
+   "sourceUrl": "https://www.pordenonewithlove.it/en/dove-mangiare/kings-arm-pub-0"
+  }
+ ]
+}

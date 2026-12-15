@@ -34,7 +34,7 @@ test("Worker: sorgente incorporato, rotta, menu n. 23, sitemap, gruppo menu, sch
   assert.match(w, /__mediaPage\(request, __mm\[1\]\)/);
   for (const ui of ["it", "en", "de", "sl"]) assert.ok(w.includes(`{"href": "/${ui}/media-locali", "n": "23"`), ui);
   assert.match(w, /__SM_CORE = \["natura-parchi", "media-locali"/);
-  assert.equal((w.match(/"transport", "natura-parchi", "media-locali", "download"\]/g) || []).length, 3);
+  assert.equal((w.match(/"transport", "natura-parchi", "media-locali", "download", "scuole-circoli"\]/g) || []).length, 3);
   assert.ok(w.includes(String.raw`[\"Media locali\", [\"media-locali\", \"radio\"]]`));
   assert.ok(w.includes('"id": "di-meo", "name": "Gigi Di Meo", "group": "media"'));
   assert.ok(w.includes('"media":"Journalists and media"') && w.includes('"media":"Giornalisti e media"'));

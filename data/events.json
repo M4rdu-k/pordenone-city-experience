@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:38:53Z",
+ "updated": "2026-12-15T07:40:02Z",
  "items": [
   {
    "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -2041,10 +2041,10 @@
     "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
    },
    "how": {
-    "it": "Biglietti su Happyticket.",
-    "en": "Tickets on Happyticket.",
-    "de": "Tickets bei Happyticket.",
-    "sl": "Vstopnice na Happyticket."
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "20:30-23:00",
@@ -2053,15 +2053,16 @@
     "sl": "20:30-23:00"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2026-12-18",
    "end": "2026-12-18",
    "sourceUrl": "https://www.mentelocale.it/pordenone/148179-concerto-natale.htm",
-   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-326301-concerto-di-natale.htm"
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-326301-concerto-di-natale.htm",
+   "free": false
   },
   {
    "id": "n26-time-machine-2000-2010-con-cristian-marchi-2026-12-18",
@@ -4475,10 +4476,10 @@
     "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -4487,15 +4488,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-01-12",
    "end": "2027-01-12",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-321095-kjqfr5wxfjpevvq",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/143402-sawa-sawa-dall-asfalto-giungla.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/143402-sawa-sawa-dall-asfalto-giungla.htm",
+   "free": false
   },
   {
    "id": "mostra-dino-buzzati-poema-a-fumetti-orfeo-2027-01-14",
@@ -4584,10 +4586,10 @@
     "sl": "Auditorium Concordia, Pordenone"
    },
    "how": {
-    "it": "Biglietti online presso il venditore indicato (Happyticket); fonte: Mentelocale.",
-    "en": "Tickets online from the listed seller (Happyticket); source: Mentelocale.",
-    "de": "Tickets online beim genannten Anbieter (Happyticket); Quelle: Mentelocale.",
-    "sl": "Vstopnice na spletu pri navedenem prodajalcu (Happyticket); vir: Mentelocale."
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "Ore 20.30",
@@ -4596,15 +4598,16 @@
     "sl": "20.30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-01-14",
    "end": "2027-01-14",
    "ticketUrl": "https://www.happyticket.com/pordenone/acquista-biglietti/1-310741-soul-legacy-a-celebration-of-soul-and-r-b.htm",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/132711-soul-legacy-a-celebration-of-soul-and-r-b.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/132711-soul-legacy-a-celebration-of-soul-and-r-b.htm",
+   "free": false
   },
   {
    "id": "il-sogno-di-tartaruga-2027-01-17",
@@ -4694,10 +4697,10 @@
     "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -4706,15 +4709,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-01-17",
    "end": "2027-01-17",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-320627-tam-teatro-e-musica-frigorifero-lirico",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/142806-tam-teatro-musica-frigorifero-lirico.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/142806-tam-teatro-musica-frigorifero-lirico.htm",
+   "free": false
   },
   {
    "id": "turismo-e-comunicazione-2027-01-20",
@@ -4967,10 +4971,10 @@
     "sl": "Auditorium Concordia, Pordenone"
    },
    "how": {
-    "it": "Biglietti online presso il venditore indicato (Happyticket); fonte: Mentelocale.",
-    "en": "Tickets online from the listed seller (Happyticket); source: Mentelocale.",
-    "de": "Tickets online beim genannten Anbieter (Happyticket); Quelle: Mentelocale.",
-    "sl": "Vstopnice na spletu pri navedenem prodajalcu (Happyticket); vir: Mentelocale."
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -4979,15 +4983,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-01-23",
    "end": "2027-01-23",
    "ticketUrl": "https://www.happyticket.com/pordenone/acquista-biglietti/1-310739-long-live-the-queen-il-grande-tributo-queen.htm",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/132713-long-live-the-queen-il-grande-tributo-queen.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/132713-long-live-the-queen-il-grande-tributo-queen.htm",
+   "free": false
   },
   {
    "id": "divas-legacy-2027-01-23",
@@ -5022,10 +5027,10 @@
     "sl": "Auditorium Concordia, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -5034,15 +5039,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-01-23",
    "end": "2027-01-23",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-327415-divas-legacy",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/149095-divas-legacy.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/149095-divas-legacy.htm",
+   "free": false
   },
   {
    "id": "die-deutsche-kammerphilharmonie-2027-01-26",
@@ -5296,10 +5302,10 @@
     "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -5308,15 +5314,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-02-05",
    "end": "2027-02-05",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-321096-c7cr5m9tap227qq",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/143403-shakespeare-and-me.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/143403-shakespeare-and-me.htm",
+   "free": false
   },
   {
    "id": "fiera-extracon-2027-02-06",
@@ -5733,10 +5740,10 @@
     "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -5745,15 +5752,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-02-21",
    "end": "2027-02-21",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-320628-teatro-dell-orsa-gilgamesh-oltre-i-confini-del-mondo",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/142807-teatro-orsa-gilgamesh-oltre-confini-mondo.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/142807-teatro-orsa-gilgamesh-oltre-confini-mondo.htm",
+   "free": false
   },
   {
    "id": "turismo-e-cambiamenti-climatici-2027-02-24",
@@ -6008,10 +6016,10 @@
     "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -6020,15 +6028,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-03-04",
    "end": "2027-03-04",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-321092-eumenidi",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/143399-eumenidi.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/143399-eumenidi.htm",
+   "free": false
   },
   {
    "id": "dedica-festival-2027-03-06",
@@ -6336,10 +6345,10 @@
     "sl": "Auditorium Concordia, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -6348,15 +6357,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-03-14",
    "end": "2027-03-14",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-322052-il-terzo-segreto-di-satira-iliade-open-mic",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/144351-terzo-segreto-satira-iliade-open-mic.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/144351-terzo-segreto-satira-iliade-open-mic.htm",
+   "free": false
   },
   {
    "id": "turismo-e-natura-2027-03-17",
@@ -6501,10 +6511,10 @@
     "sl": "Auditorium Concordia, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "21:00",
@@ -6513,15 +6523,16 @@
     "sl": "21:00"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-03-22",
    "end": "2027-03-22",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-316771-v5zejo2mftx5l5g",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/138515-the-watch-plays-genesis.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/138515-the-watch-plays-genesis.htm",
+   "free": false
   },
   {
    "id": "scheda-bianca-2027-03-24",
@@ -6939,10 +6950,10 @@
     "sl": "Auditorium Concordia, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -6951,15 +6962,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-04-08",
    "end": "2027-04-08",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-323393-marco-e-pippo-incalmati",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/146372-marco-pippo-incalmati.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/146372-marco-pippo-incalmati.htm",
+   "free": false
   },
   {
    "id": "caro-lucio-tributo-lucio-dalla-2027-04-09",
@@ -6994,10 +7006,10 @@
     "sl": "Auditorium Concordia, Pordenone"
    },
    "how": {
-    "it": "Biglietti online presso il venditore indicato (Happyticket); fonte: Mentelocale.",
-    "en": "Tickets online from the listed seller (Happyticket); source: Mentelocale.",
-    "de": "Tickets online beim genannten Anbieter (Happyticket); Quelle: Mentelocale.",
-    "sl": "Vstopnice na spletu pri navedenem prodajalcu (Happyticket); vir: Mentelocale."
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -7006,15 +7018,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-04-09",
    "end": "2027-04-09",
    "ticketUrl": "https://www.happyticket.com/pordenone/acquista-biglietti/1-310738-caro-lucio-il-grande-tributo-a-lucio-dalla.htm",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/132714-caro-lucio-il-grande-tributo-a-lucio-dalla.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/132714-caro-lucio-il-grande-tributo-a-lucio-dalla.htm",
+   "free": false
   },
   {
    "id": "fiera-naonian-tattoo-motor-expo-2027-04-10",
@@ -7215,10 +7228,10 @@
     "sl": "Auditorium Concordia, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "20:30",
@@ -7227,15 +7240,16 @@
     "sl": "20:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-04-16",
    "end": "2027-04-16",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-310740-parole-di-faber-il-grande-tributo-a-fabrizio-de-andre",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/132712-parole-di-faber-il-grande-tributo-a-fabrizio-de-andre.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/132712-parole-di-faber-il-grande-tributo-a-fabrizio-de-andre.htm",
+   "free": false
   },
   {
    "id": "mostra-fiaba-libera-tutti-2027-04-17",
@@ -7599,10 +7613,10 @@
     "sl": "Auditorium Concordia, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -7611,15 +7625,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-04-24",
    "end": "2027-04-24",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-313868-vk7pijkmazs8vjm",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/135287-michelangelo-caravaggio-rebel-rock-musical-2026.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/135287-michelangelo-caravaggio-rebel-rock-musical-2026.htm",
+   "free": false
   },
   {
    "id": "le-nostre-donne-2027-04-29",
@@ -7710,10 +7725,10 @@
     "sl": "Auditorium Concordia, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -7722,15 +7737,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-05-05",
    "end": "2027-05-05",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-322051-qzj2h53i0iwrfya",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/144350-chiara-francini-alessandro-federico-coppia-aperta-quasi-spalancata.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/144350-chiara-francini-alessandro-federico-coppia-aperta-quasi-spalancata.htm",
+   "free": false
   },
   {
    "id": "sao-paulo-dance-company-2027-05-07",
@@ -7933,10 +7949,10 @@
     "sl": "Auditorium Concordia, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
-    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
-    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
-    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+    "it": "Biglietti in vendita su HappyTicket (link ufficiale di vendita indicato dalla fonte). Fonte: mentelocale.it",
+    "en": "Tickets on sale at HappyTicket (sales link given by the source). Source: mentelocale.it",
+    "de": "Tickets bei HappyTicket (Verkaufslink laut Quelle). Quelle: mentelocale.it",
+    "sl": "Vstopnice na HappyTicket (povezava za prodajo iz vira). Vir: mentelocale.it"
    },
    "hours": {
     "it": "",
@@ -7945,15 +7961,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte)",
+    "en": "Paid admission (price not stated by the source)",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben)",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena)"
    },
    "start": "2027-05-19",
    "end": "2027-05-19",
    "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-320192-il-matricomio-non-ti-prometto-niente",
-   "sourceUrl": "https://www.mentelocale.it/pordenone/142349-matricomio-non-ti-prometto-niente.htm"
+   "sourceUrl": "https://www.mentelocale.it/pordenone/142349-matricomio-non-ti-prometto-niente.htm",
+   "free": false
   },
   {
    "id": "mostra-i-simpson-2027-05-22",

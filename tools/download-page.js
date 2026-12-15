@@ -29,7 +29,27 @@ const __DL_PHOTOS = [
   ["targa-porta-trevigiana", "La targa per Ettore Busetto", "The plaque to Ettore Busetto", "Gedenktafel für Ettore Busetto", "Plošča Ettoreju Busettu"],
   ["palazzo-1911", "Il palazzo del 1911", "The 1911 building", "Das Haus von 1911", "Palača iz leta 1911"],
   ["selciato", "Il selciato in porfido", "Porphyry cobblestones", "Porphyrpflaster", "Tlak iz porfirja"],
-  ["cantieri", "Gru e cantieri", "Cranes and building sites", "Kräne und Baustellen", "Žerjavi in gradbišča"]
+  ["cantieri", "Gru e cantieri", "Cranes and building sites", "Kräne und Baustellen", "Žerjavi in gradbišča"],
+  ["piazza-luna-notte", "Piazza di notte con la luna", "Square at night under the moon", "Platz bei Nacht mit Mond", "Trg ponoči z luno"],
+  ["murale-gru", "Murale con le gru", "Mural with cranes", "Wandbild mit Kranichen", "Poslikava z žerjavi"],
+  ["palazzo-travertino", "Palazzo in travertino", "Travertine building", "Travertin-Gebäude", "Zgradba iz travertina"],
+  ["teatro-verdi-notte", "Il Teatro Verdi di notte", "Teatro Verdi at night", "Teatro Verdi bei Nacht", "Teatro Verdi ponoči"],
+  ["hotel-moderno-notte", "L’Hotel Moderno di notte", "Hotel Moderno at night", "Hotel Moderno bei Nacht", "Hotel Moderno ponoči"],
+  ["portale-ferro-battuto", "Il portale in ferro battuto", "The wrought-iron gateway", "Das schmiedeeiserne Tor", "Portal iz kovanega železa"],
+  ["pomodori-mercato", "Pomodori e verdure", "Tomatoes and vegetables", "Tomaten und Gemüse", "Paradižniki in zelenjava"],
+  ["palazzo-comunale-sera", "Palazzo Comunale al crepuscolo", "Town Hall at dusk", "Rathaus in der Dämmerung", "Mestna hiša ob mraku"],
+  ["palazzo-san-gregorio", "Palazzo San Gregorio a Natale", "Palazzo San Gregorio at Christmas", "Palazzo San Gregorio zu Weihnachten", "Palazzo San Gregorio ob božiču"],
+  ["museo-civico", "Museo Civico d’Arte, Palazzo Ricchieri", "Civic Art Museum, Palazzo Ricchieri", "Städtisches Kunstmuseum, Palazzo Ricchieri", "Mestni umetnostni muzej, Palazzo Ricchieri"],
+  ["archi-mattone-uno", "Archi in mattoni (1)", "Brick arches (1)", "Backsteinbögen (1)", "Opečni loki (1)"],
+  ["archi-mattone-due", "Archi in mattoni (2)", "Brick arches (2)", "Backsteinbögen (2)", "Opečni loki (2)"],
+  ["san-marco-luci", "San Marco e le luci di Natale", "St Mark’s and the Christmas lights", "San Marco und die Weihnachtslichter", "Sv. Marko in božične lučke"],
+  ["fontana-leone", "Fontana: il leone", "Fountain: the lion", "Brunnen: der Löwe", "Vodnjak: lev"],
+  ["fontana-campanile", "La fontana e il campanile", "The fountain and the bell tower", "Brunnen und Glockenturm", "Vodnjak in zvonik"],
+  ["fontana-getto", "Il getto della fontana", "The fountain’s spout", "Der Wasserstrahl des Brunnens", "Curek vodnjaka"],
+  ["statua-pilastro", "Statua sul pilastro", "Statue on the pillar", "Statue auf dem Pfeiler", "Kip na stebru"],
+  ["statua-tramonto", "Statua al tramonto", "Statue at sunset", "Statue bei Sonnenuntergang", "Kip ob sončnem zahodu"],
+  ["torre-tramonto", "La torre al tramonto", "The tower at sunset", "Der Turm bei Sonnenuntergang", "Stolp ob sončnem zahodu"],
+  ["strada-tramonto", "Il viale al tramonto", "The avenue at sunset", "Die Allee bei Sonnenuntergang", "Drevored ob sončnem zahodu"]
 ];
 const __DL_TXT = {
   it: { title: "Foto, poster e canzone da scaricare", desc: "Foto e poster tipografici di Pordenone e il testo della canzone Pordenone Nostra, in formato 9:16 da scaricare gratis.", lead: "Pordenone sullo schermo del tuo telefono: immagini in formato 9:16.", hint: "Tocca «Scarica». Su iPhone, per salvare in Foto: apri l’immagine, tienila premuta e scegli «Salva in Foto».", get: "Scarica", open: "Apri l’immagine", lic: "Per uso personale." },

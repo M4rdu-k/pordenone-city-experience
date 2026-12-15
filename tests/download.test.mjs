@@ -10,13 +10,13 @@ const kv = { EVENTS: { get: async (k) => (k === "dl:selciato" ? "jpg" : null) } 
 const { main, image, PHOTOS, TXT, POSTERS, jsonLd } = new Function("__atlEsc", "__DL_SVG",
   src + "\nreturn { main: __dlMain, image: __dlImage, PHOTOS: __DL_PHOTOS, TXT: __DL_TXT, POSTERS: __DL_POSTERS, jsonLd: __dlJsonLd };")(esc, { p: "<svg/>" });
 
-test("pagina: 4 lingue, un h1, 27 foto con alt e link di download", () => {
-  assert.equal(PHOTOS.length, 27);
+test("pagina: 4 lingue, un h1, 47 foto con alt e link di download", () => {
+  assert.equal(PHOTOS.length, 47);
   for (const l of ["it", "en", "de", "sl"]) {
     const h = main(l);
     assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, l);
-    assert.equal((h.match(/ download="pordenone-/g) || []).length, 58, l);
-    assert.equal((h.match(/<img [^>]*alt="[^"]+"/g) || []).length, 43, l);
+    assert.equal((h.match(/ download="pordenone-/g) || []).length, 78, l);
+    assert.equal((h.match(/<img [^>]*alt="[^"]+"/g) || []).length, 63, l);
     assert.ok(h.includes(esc(TXT[l].hint)), l);
     assert.doesNotMatch(h, /MNC, (curator|Kurator|skrbnik)/, l);
   }
@@ -56,7 +56,7 @@ test("SEO e GEO: JSON-LD ImageGallery per lingua e riga in llms.txt", () => {
     const d = JSON.parse(jsonLd(l, "https://x.test").replace(/^<script[^>]*>|<\/script>$/g, ""));
     assert.equal(d["@type"], "ImageGallery");
     assert.equal(d.inLanguage, l);
-    assert.equal(d.associatedMedia.length, 43);
+    assert.equal(d.associatedMedia.length, 63);
     assert.ok(d.associatedMedia.every((m) => m.name && m.contentUrl.startsWith("https://x.test/download/")), l);
   }
   assert.match(w, /poster tipografici \(JPG e SVG\)/);

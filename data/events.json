@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:09:29Z",
+ "updated": "2026-12-15T07:38:53Z",
  "items": [
   {
    "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -4443,6 +4443,61 @@
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
   },
   {
+   "id": "sawa-sawa-dall-asfalto-alla-giungla-2027-01-12",
+   "cat": {
+    "it": "Teatro",
+    "en": "Theatre",
+    "de": "Theater",
+    "sl": "Gledališče"
+   },
+   "title": {
+    "it": "Sawa Sawa. Dall'Asfalto alla Giungla",
+    "en": "Sawa Sawa. Dall'Asfalto alla Giungla",
+    "de": "Sawa Sawa. Dall'Asfalto alla Giungla",
+    "sl": "Sawa Sawa. Dall'Asfalto alla Giungla"
+   },
+   "who": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "what": {
+    "it": "Spettacolo in programma a Pordenone; la fonte non riporta una descrizione.",
+    "en": "Show scheduled in Pordenone; the source gives no description.",
+    "de": "Aufführung in Pordenone; die Quelle nennt keine Beschreibung.",
+    "sl": "Predstava v Pordenonu; vir ne navaja opisa."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-321095-kjqfr5wxfjpevvq",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/143402-sawa-sawa-dall-asfalto-giungla.htm"
+  },
+  {
    "id": "mostra-dino-buzzati-poema-a-fumetti-orfeo-2027-01-14",
    "cat": {
     "it": "Mostre",
@@ -4605,6 +4660,61 @@
    "end": "2027-01-17",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "tam-frigorifero-lirico-2027-01-17",
+   "cat": {
+    "it": "Teatro",
+    "en": "Theatre",
+    "de": "Theater",
+    "sl": "Gledališče"
+   },
+   "title": {
+    "it": "Tam Teatro e Musica - Frigorifero Lirico",
+    "en": "Tam Teatro e Musica - Frigorifero Lirico",
+    "de": "Tam Teatro e Musica - Frigorifero Lirico",
+    "sl": "Tam Teatro e Musica - Frigorifero Lirico"
+   },
+   "who": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "what": {
+    "it": "Spettacolo in programma a Pordenone; la fonte non riporta una descrizione.",
+    "en": "Show scheduled in Pordenone; the source gives no description.",
+    "de": "Aufführung in Pordenone; die Quelle nennt keine Beschreibung.",
+    "sl": "Predstava v Pordenonu; vir ne navaja opisa."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-320627-tam-teatro-e-musica-frigorifero-lirico",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/142806-tam-teatro-musica-frigorifero-lirico.htm"
   },
   {
    "id": "turismo-e-comunicazione-2027-01-20",
@@ -4880,6 +4990,61 @@
    "sourceUrl": "https://www.mentelocale.it/pordenone/132713-long-live-the-queen-il-grande-tributo-queen.htm"
   },
   {
+   "id": "divas-legacy-2027-01-23",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "Divas Legacy",
+    "en": "Divas Legacy",
+    "de": "Divas Legacy",
+    "sl": "Divas Legacy"
+   },
+   "who": {
+    "it": "Live band",
+    "en": "Live band",
+    "de": "Live-Band",
+    "sl": "Živa zasedba"
+   },
+   "what": {
+    "it": "Tributo dal vivo alle grandi voci femminili del pop e del soul.",
+    "en": "Live tribute to the great female voices of pop and soul.",
+    "de": "Live-Tribut an die großen weiblichen Stimmen des Pop und Soul.",
+    "sl": "Poklon v živo velikim ženskim glasovom popa in soula."
+   },
+   "where": {
+    "it": "Auditorium Concordia, Pordenone",
+    "en": "Auditorium Concordia, Pordenone",
+    "de": "Auditorium Concordia, Pordenone",
+    "sl": "Auditorium Concordia, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-327415-divas-legacy",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/149095-divas-legacy.htm"
+  },
+  {
    "id": "die-deutsche-kammerphilharmonie-2027-01-26",
    "cat": {
     "it": "Musica",
@@ -5097,6 +5262,61 @@
    "end": "2027-02-05",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "shakespeare-and-me-2027-02-05",
+   "cat": {
+    "it": "Teatro",
+    "en": "Theatre",
+    "de": "Theater",
+    "sl": "Gledališče"
+   },
+   "title": {
+    "it": "Shakespeare and Me",
+    "en": "Shakespeare and Me",
+    "de": "Shakespeare and Me",
+    "sl": "Shakespeare and Me"
+   },
+   "who": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "what": {
+    "it": "Spettacolo in programma a Pordenone; la fonte non riporta una descrizione.",
+    "en": "Show scheduled in Pordenone; the source gives no description.",
+    "de": "Aufführung in Pordenone; die Quelle nennt keine Beschreibung.",
+    "sl": "Predstava v Pordenonu; vir ne navaja opisa."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-321096-c7cr5m9tap227qq",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/143403-shakespeare-and-me.htm"
   },
   {
    "id": "fiera-extracon-2027-02-06",
@@ -5481,6 +5701,61 @@
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
   },
   {
+   "id": "teatro-dell-orsa-gilgamesh-2027-02-21",
+   "cat": {
+    "it": "Teatro",
+    "en": "Theatre",
+    "de": "Theater",
+    "sl": "Gledališče"
+   },
+   "title": {
+    "it": "Teatro dell'Orsa - Gilgamesh, Oltre i Confini del Mondo",
+    "en": "Teatro dell'Orsa - Gilgamesh, Oltre i Confini del Mondo",
+    "de": "Teatro dell'Orsa - Gilgamesh, Oltre i Confini del Mondo",
+    "sl": "Teatro dell'Orsa - Gilgamesh, Oltre i Confini del Mondo"
+   },
+   "who": {
+    "it": "Teatro dell'Orsa",
+    "en": "Teatro dell'Orsa",
+    "de": "Teatro dell'Orsa",
+    "sl": "Teatro dell'Orsa"
+   },
+   "what": {
+    "it": "Spettacolo in programma a Pordenone; la fonte non riporta una descrizione.",
+    "en": "Show scheduled in Pordenone; the source gives no description.",
+    "de": "Aufführung in Pordenone; die Quelle nennt keine Beschreibung.",
+    "sl": "Predstava v Pordenonu; vir ne navaja opisa."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-320628-teatro-dell-orsa-gilgamesh-oltre-i-confini-del-mondo",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/142807-teatro-orsa-gilgamesh-oltre-confini-mondo.htm"
+  },
+  {
    "id": "turismo-e-cambiamenti-climatici-2027-02-24",
    "cat": {
     "it": "Conferenza",
@@ -5699,6 +5974,61 @@
    "end": "2027-03-03",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "eumenidi-2027-03-04",
+   "cat": {
+    "it": "Teatro",
+    "en": "Theatre",
+    "de": "Theater",
+    "sl": "Gledališče"
+   },
+   "title": {
+    "it": "Eumenidi",
+    "en": "Eumenidi",
+    "de": "Eumenidi",
+    "sl": "Eumenidi"
+   },
+   "who": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "what": {
+    "it": "Spettacolo in programma a Pordenone; la fonte non riporta una descrizione.",
+    "en": "Show scheduled in Pordenone; the source gives no description.",
+    "de": "Aufführung in Pordenone; die Quelle nennt keine Beschreibung.",
+    "sl": "Predstava v Pordenonu; vir ne navaja opisa."
+   },
+   "where": {
+    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
+    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-321092-eumenidi",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/143399-eumenidi.htm"
   },
   {
    "id": "dedica-festival-2027-03-06",
@@ -5974,6 +6304,61 @@
    "ticketUrl": "https://teatroverdipordenone.ticka.it/dettaglio-spettacolo.php?negozio_spettacolo_id=1582"
   },
   {
+   "id": "il-terzo-segreto-di-satira-iliade-open-mic-2027-03-14",
+   "cat": {
+    "it": "Comicità",
+    "en": "Comedy",
+    "de": "Comedy",
+    "sl": "Komedija"
+   },
+   "title": {
+    "it": "Il Terzo Segreto di Satira - Iliade Open Mic",
+    "en": "Il Terzo Segreto di Satira - Iliade Open Mic",
+    "de": "Il Terzo Segreto di Satira - Iliade Open Mic",
+    "sl": "Il Terzo Segreto di Satira - Iliade Open Mic"
+   },
+   "who": {
+    "it": "Collettivo milanese Terzo Segreto di Satira (debutto a teatro)",
+    "en": "Milan collective Terzo Segreto di Satira (theatre debut)",
+    "de": "Mailänder Kollektiv Terzo Segreto di Satira (Theaterdebüt)",
+    "sl": "Milanski kolektiv Terzo Segreto di Satira (gledališki debi)"
+   },
+   "what": {
+    "it": "Stand-up in cui Achille, Ulisse e gli altri eroi dell'Iliade raccontano la guerra di Troia con la propria voce.",
+    "en": "Stand-up show in which Achilles, Ulysses and other heroes of the Iliad tell the Trojan War in their own voices.",
+    "de": "Stand-up, in dem Achilles, Odysseus und andere Helden der Ilias den Trojanischen Krieg mit eigener Stimme erzählen.",
+    "sl": "Stand-up, v katerem Ahil, Odisej in drugi junaki Iliade s svojim glasom pripovedujejo o trojanski vojni."
+   },
+   "where": {
+    "it": "Auditorium Concordia, Pordenone",
+    "en": "Auditorium Concordia, Pordenone",
+    "de": "Auditorium Concordia, Pordenone",
+    "sl": "Auditorium Concordia, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-322052-il-terzo-segreto-di-satira-iliade-open-mic",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/144351-terzo-segreto-satira-iliade-open-mic.htm"
+  },
+  {
    "id": "turismo-e-natura-2027-03-17",
    "cat": {
     "it": "Conferenza",
@@ -6082,6 +6467,61 @@
    "end": "2027-03-18",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
    "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+  },
+  {
+   "id": "the-watch-plays-genesis-2027-03-22",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "The Watch plays Genesis (the best from 1970-1976)",
+    "en": "The Watch plays Genesis (the best from 1970-1976)",
+    "de": "The Watch plays Genesis (the best from 1970-1976)",
+    "sl": "The Watch plays Genesis (the best from 1970-1976)"
+   },
+   "who": {
+    "it": "The Watch (band milanese)",
+    "en": "The Watch (Milan band)",
+    "de": "The Watch (Mailänder Band)",
+    "sl": "The Watch (milanska skupina)"
+   },
+   "what": {
+    "it": "Concerto tributo ai primi Genesis, dai dischi Trespass a Wind and Wuthering.",
+    "en": "Tribute concert to early Genesis, from Trespass to Wind and Wuthering.",
+    "de": "Tributkonzert an die frühen Genesis, von Trespass bis Wind and Wuthering.",
+    "sl": "Poklonski koncert zgodnjim Genesis, od Trespass do Wind and Wuthering."
+   },
+   "where": {
+    "it": "Auditorium Concordia, Pordenone",
+    "en": "Auditorium Concordia, Pordenone",
+    "de": "Auditorium Concordia, Pordenone",
+    "sl": "Auditorium Concordia, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "21:00",
+    "en": "21:00",
+    "de": "21:00",
+    "sl": "21:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-03-22",
+   "end": "2027-03-22",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-316771-v5zejo2mftx5l5g",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/138515-the-watch-plays-genesis.htm"
   },
   {
    "id": "scheda-bianca-2027-03-24",
@@ -6467,6 +6907,61 @@
    "ticketUrl": "https://teatroverdipordenone.ticka.it/dettaglio-spettacolo.php?negozio_spettacolo_id=1570"
   },
   {
+   "id": "marco-e-pippo-incalmati-2027-04-08",
+   "cat": {
+    "it": "Comicità",
+    "en": "Comedy",
+    "de": "Comedy",
+    "sl": "Komedija"
+   },
+   "title": {
+    "it": "Marco & Pippo - Incalmati",
+    "en": "Marco & Pippo - Incalmati",
+    "de": "Marco & Pippo - Incalmati",
+    "sl": "Marco & Pippo - Incalmati"
+   },
+   "who": {
+    "it": "Marco & Pippo",
+    "en": "Marco & Pippo",
+    "de": "Marco & Pippo",
+    "sl": "Marco & Pippo"
+   },
+   "what": {
+    "it": "Spettacolo comico ambientato in un condominio dove si intrecciano le storie dei personaggi, tra dialetto veneto e musica.",
+    "en": "Comedy show set in an apartment block where the characters' stories interlock, with Veneto dialect and music.",
+    "de": "Comedy-Show in einem Mietshaus, in dem sich die Geschichten der Figuren verflechten, mit venetischem Dialekt und Musik.",
+    "sl": "Komična predstava v stanovanjskem bloku, kjer se prepletajo zgodbe likov, z beneškim narečjem in glasbo."
+   },
+   "where": {
+    "it": "Auditorium Concordia, Pordenone",
+    "en": "Auditorium Concordia, Pordenone",
+    "de": "Auditorium Concordia, Pordenone",
+    "sl": "Auditorium Concordia, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-04-08",
+   "end": "2027-04-08",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-323393-marco-e-pippo-incalmati",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/146372-marco-pippo-incalmati.htm"
+  },
+  {
    "id": "caro-lucio-tributo-lucio-dalla-2027-04-09",
    "cat": {
     "it": "Musica",
@@ -6686,6 +7181,61 @@
    "sourceUrl": "https://teatroverdipordenone.ticka.it/dettaglio-spettacolo.php?negozio_spettacolo_id=1507",
    "free": false,
    "ticketUrl": "https://teatroverdipordenone.ticka.it/dettaglio-spettacolo.php?negozio_spettacolo_id=1507"
+  },
+  {
+   "id": "parole-di-faber-2027-04-16",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "Parole di Faber: il grande tributo a Fabrizio De André",
+    "en": "Parole di Faber: il grande tributo a Fabrizio De André",
+    "de": "Parole di Faber: il grande tributo a Fabrizio De André",
+    "sl": "Parole di Faber: il grande tributo a Fabrizio De André"
+   },
+   "who": {
+    "it": "Nuovo cast con voce solista",
+    "en": "New cast with a lead singer",
+    "de": "Neue Besetzung mit Leadsänger",
+    "sl": "Nova zasedba s solistom"
+   },
+   "what": {
+    "it": "Concerto dal vivo con le canzoni di Fabrizio De André, tra narrazione e proiezioni video.",
+    "en": "Live concert of Fabrizio De André songs with narration and video projections.",
+    "de": "Live-Konzert mit Liedern von Fabrizio De André, mit Erzählung und Videoprojektionen.",
+    "sl": "Koncert v živo s pesmimi Fabrizia De André, s pripovedjo in video projekcijami."
+   },
+   "where": {
+    "it": "Auditorium Concordia, Pordenone",
+    "en": "Auditorium Concordia, Pordenone",
+    "de": "Auditorium Concordia, Pordenone",
+    "sl": "Auditorium Concordia, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "20:30",
+    "en": "20:30",
+    "de": "20:30",
+    "sl": "20:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-04-16",
+   "end": "2027-04-16",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-310740-parole-di-faber-il-grande-tributo-a-fabrizio-de-andre",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/132712-parole-di-faber-il-grande-tributo-a-fabrizio-de-andre.htm"
   },
   {
    "id": "mostra-fiaba-libera-tutti-2027-04-17",
@@ -7017,6 +7567,61 @@
    "sourceUrl": "https://www.fierapordenone.it/pnf/eventi/"
   },
   {
+   "id": "michelangelo-da-caravaggio-rebel-rock-musical-2027-04-24",
+   "cat": {
+    "it": "Teatro",
+    "en": "Theatre",
+    "de": "Theater",
+    "sl": "Gledališče"
+   },
+   "title": {
+    "it": "Michelangelo da Caravaggio - A Rebel Rock Musical",
+    "en": "Michelangelo da Caravaggio - A Rebel Rock Musical",
+    "de": "Michelangelo da Caravaggio - A Rebel Rock Musical",
+    "sl": "Michelangelo da Caravaggio - A Rebel Rock Musical"
+   },
+   "who": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "what": {
+    "it": "Spettacolo teatrale in forma di musical rock.",
+    "en": "Stage show in the form of a rock musical.",
+    "de": "Theateraufführung als Rock-Musical.",
+    "sl": "Gledališka predstava v obliki rock muzikala."
+   },
+   "where": {
+    "it": "Auditorium Concordia, Pordenone",
+    "en": "Auditorium Concordia, Pordenone",
+    "de": "Auditorium Concordia, Pordenone",
+    "sl": "Auditorium Concordia, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-313868-vk7pijkmazs8vjm",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/135287-michelangelo-caravaggio-rebel-rock-musical-2026.htm"
+  },
+  {
    "id": "le-nostre-donne-2027-04-29",
    "cat": {
     "it": "Teatro",
@@ -7071,6 +7676,61 @@
    "sourceUrl": "https://teatroverdipordenone.ticka.it/dettaglio-spettacolo.php?negozio_spettacolo_id=1510",
    "free": false,
    "ticketUrl": "https://teatroverdipordenone.ticka.it/dettaglio-spettacolo.php?negozio_spettacolo_id=1510"
+  },
+  {
+   "id": "chiara-francini-coppia-aperta-quasi-spalancata-2027-05-05",
+   "cat": {
+    "it": "Teatro",
+    "en": "Theatre",
+    "de": "Theater",
+    "sl": "Gledališče"
+   },
+   "title": {
+    "it": "Chiara Francini / Alessandro Federico - Coppia Aperta Quasi Spalancata",
+    "en": "Chiara Francini / Alessandro Federico - Coppia Aperta Quasi Spalancata",
+    "de": "Chiara Francini / Alessandro Federico - Coppia Aperta Quasi Spalancata",
+    "sl": "Chiara Francini / Alessandro Federico - Coppia Aperta Quasi Spalancata"
+   },
+   "who": {
+    "it": "Chiara Francini e Alessandro Federico; regia di Alessandro Tedeschi; produzione Infinito",
+    "en": "Chiara Francini and Alessandro Federico; directed by Alessandro Tedeschi; produced by Infinito",
+    "de": "Chiara Francini und Alessandro Federico; Regie Alessandro Tedeschi; Produktion Infinito",
+    "sl": "Chiara Francini in Alessandro Federico; režija Alessandro Tedeschi; produkcija Infinito"
+   },
+   "what": {
+    "it": "Commedia da un testo di Franca Rame e Dario Fo su una moglie che tollera le infedeltà del marito, finché arriva un nuovo uomo.",
+    "en": "Comedy from a text by Franca Rame and Dario Fo about a wife who tolerates her husband's affairs until a new man appears.",
+    "de": "Komödie nach einem Text von Franca Rame und Dario Fo über eine Frau, die die Affären ihres Mannes duldet, bis ein neuer Mann auftaucht.",
+    "sl": "Komedija po besedilu Franche Rame in Daria Foja o ženi, ki prenaša možev pohajkovanja, dokler se ne pojavi nov moški."
+   },
+   "where": {
+    "it": "Auditorium Concordia, Pordenone",
+    "en": "Auditorium Concordia, Pordenone",
+    "de": "Auditorium Concordia, Pordenone",
+    "sl": "Auditorium Concordia, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-05-05",
+   "end": "2027-05-05",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-322051-qzj2h53i0iwrfya",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/144350-chiara-francini-alessandro-federico-coppia-aperta-quasi-spalancata.htm"
   },
   {
    "id": "sao-paulo-dance-company-2027-05-07",
@@ -7239,6 +7899,61 @@
    "sourceUrl": "https://teatroverdipordenone.ticka.it/dettaglio-spettacolo.php?negozio_spettacolo_id=1513",
    "free": false,
    "ticketUrl": "https://teatroverdipordenone.ticka.it/dettaglio-spettacolo.php?negozio_spettacolo_id=1513"
+  },
+  {
+   "id": "il-matricomio-non-ti-prometto-niente-2027-05-19",
+   "cat": {
+    "it": "Comicità",
+    "en": "Comedy",
+    "de": "Comedy",
+    "sl": "Komedija"
+   },
+   "title": {
+    "it": "Il Matricomio - Non Ti Prometto Niente",
+    "en": "Il Matricomio - Non Ti Prometto Niente",
+    "de": "Il Matricomio - Non Ti Prometto Niente",
+    "sl": "Il Matricomio - Non Ti Prometto Niente"
+   },
+   "who": {
+    "it": "Il Matricomio (Jack e Vale)",
+    "en": "Il Matricomio (Jack and Vale)",
+    "de": "Il Matricomio (Jack und Vale)",
+    "sl": "Il Matricomio (Jack in Vale)"
+   },
+   "what": {
+    "it": "Commedia su una coppia sposata da tempo e sulle cose non dette che affiorano in un momento importante.",
+    "en": "Comedy about a long-married couple and the unspoken things that surface at an important moment.",
+    "de": "Komödie über ein lange verheiratetes Paar und das Unausgesprochene, das in einem wichtigen Moment hochkommt.",
+    "sl": "Komedija o dolgoletnem paru in neizrečenih stvareh, ki privrejo na plan ob pomembnem trenutku."
+   },
+   "where": {
+    "it": "Auditorium Concordia, Pordenone",
+    "en": "Auditorium Concordia, Pordenone",
+    "de": "Auditorium Concordia, Pordenone",
+    "sl": "Auditorium Concordia, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti sul sito del venditore indicato dalla fonte. Fonte: mentelocale.it",
+    "en": "Tickets via the seller named by the source. Source: mentelocale.it",
+    "de": "Tickets über den in der Quelle genannten Anbieter. Quelle: mentelocale.it",
+    "sl": "Vstopnice pri prodajalcu, ki ga navaja vir. Vir: mentelocale.it"
+   },
+   "hours": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-05-19",
+   "end": "2027-05-19",
+   "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-320192-il-matricomio-non-ti-prometto-niente",
+   "sourceUrl": "https://www.mentelocale.it/pordenone/142349-matricomio-non-ti-prometto-niente.htm"
   },
   {
    "id": "mostra-i-simpson-2027-05-22",

@@ -55,3 +55,13 @@ test("mappa/elenco: categorie Bar, Pub, Enoteca separate e popolate", async () =
   assert.ok(bpe.some((x) => x.category === "pub" && /King's Arm/i.test(x.name)));
   assert.equal(new Set(bpe.map((x) => x.id)).size, bpe.length);
 });
+
+test("icone categorie: SVG inline decorative per alloggio, ristorante, bar, pasticceria, parcheggi, trasporti, formazione, ritrovo", async () => {
+  const w = (await import("node:fs")).readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  const m = w.match(/^const __CAT_ICO = (.*);$/m); const ico = JSON.parse(m[1]);
+  for (const k of ["alloggio", "ristorante", "bar", "pub", "enoteca", "pasticceria", "parcheggi", "trasporti", "formazione", "ritrovo"]) {
+    assert.match(ico[k] || "", /^<svg [^>]*aria-hidden='true'.*<\/svg>$/, k);
+    assert.ok(!/<script|on\w+=/i.test(ico[k]), k);
+  }
+  assert.ok(w.includes("__catIco(a3.c)") && w.includes(".cat-ico{"));
+});

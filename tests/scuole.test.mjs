@@ -46,3 +46,12 @@ test("Worker: route, menu, sitemap e dati incorporati", () => {
   assert.ok(w.includes('"scuole-circoli"'));
   assert.ok(w.includes('"n": "25"'));
 });
+
+test("mappa/elenco: categorie Bar, Pub, Enoteca separate e popolate", async () => {
+  const w = (await import("node:fs")).readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const k of ['"pub":"Pub"', '"enoteca":"Enoteche e wine bar"', '"enoteca":"Wine shops and wine bars"', "const __BPE = [", '"bar", "pub", "enoteca", "alloggio"', 'categories: ["alloggio", "bar", "pub", "enoteca"']) assert.ok(w.includes(k), k);
+  const m = w.match(/^const __BPE = (.*);$/m); const bpe = JSON.parse(m[1]);
+  for (const c of ["bar", "pub", "enoteca"]) assert.ok(bpe.filter((x) => x.category === c).length >= 3, c);
+  assert.ok(bpe.some((x) => x.category === "pub" && /King's Arm/i.test(x.name)));
+  assert.equal(new Set(bpe.map((x) => x.id)).size, bpe.length);
+});

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:40:02Z",
+ "updated": "2026-12-15T07:40:10Z",
  "items": [
   {
    "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -2757,15 +2757,16 @@
     "sl": "16:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2026-12-20",
    "end": "2026-12-20",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "n2026-c-era-una-volta-d-inverno-2026-12-20",
@@ -4108,15 +4109,16 @@
     "sl": ""
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-01-03",
    "end": "2027-01-03",
    "sourceUrl": "https://www.ilpais.it/2026/10/14/cera-una-voltadisney-a-pordenone-un-concerto-per-tutta-la-famiglia/",
-   "ticketUrl": "https://www.ticketone.it/event/cera-una-volta-disney-il-concerto-le-piu-belle-colonne-sonore-auditorium-concordia-22130307/"
+   "ticketUrl": "https://www.ticketone.it/event/cera-una-volta-disney-il-concerto-le-piu-belle-colonne-sonore-auditorium-concordia-22130307/",
+   "free": false
   },
   {
    "id": "n26-dinald-2027-01-03",
@@ -4433,15 +4435,16 @@
     "sl": "20:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-01-12",
    "end": "2027-01-13",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "sawa-sawa-dall-asfalto-alla-giungla-2027-01-12",
@@ -4654,15 +4657,16 @@
     "sl": "16:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-01-17",
    "end": "2027-01-17",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "tam-frigorifero-lirico-2027-01-17",
@@ -4820,15 +4824,16 @@
     "sl": "20:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-01-21",
    "end": "2027-01-21",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "inaugurazione-pordenone-2027-2027-01-22",
@@ -5095,15 +5100,16 @@
     "sl": "20:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-01-26",
    "end": "2027-01-26",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "fiera-mostra-del-disco-2027-01-30",
@@ -5204,15 +5210,16 @@
     "sl": "16:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-01-31",
    "end": "2027-01-31",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "autoritratto-2027-02-05",
@@ -5259,15 +5266,16 @@
     "sl": "20:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-02-05",
    "end": "2027-02-05",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "shakespeare-and-me-2027-02-05",
@@ -5424,15 +5432,16 @@
     "sl": "20:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-02-12",
    "end": "2027-02-12",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "mercati-culturali-debutto-con-alva-noto-hybr-id-un-2027-02-12",
@@ -5534,15 +5543,16 @@
     "sl": "16:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-02-14",
    "end": "2027-02-14",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "fiera-ho-re-ca-next-2027-02-15",
@@ -5697,15 +5707,16 @@
     "sl": "19-20 Feb 20:30; 21 Feb 16:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-02-19",
    "end": "2027-02-21",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "teatro-dell-orsa-gilgamesh-2027-02-21",
@@ -5863,15 +5874,16 @@
     "sl": "20:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-02-26",
    "end": "2027-02-26",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "biancaneve-2027-02-28",
@@ -5918,15 +5930,16 @@
     "sl": "16:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-02-28",
    "end": "2027-02-28",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "misurare-il-salto-delle-rane-2027-03-03",
@@ -5973,15 +5986,16 @@
     "sl": "20:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-03-03",
    "end": "2027-03-03",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "eumenidi-2027-03-04",
@@ -6246,15 +6260,16 @@
     "sl": "12-13 Mar 20:30; 14 Mar 16:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-03-12",
    "end": "2027-03-14",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "visite-guidate-al-teatro-verdi-2027-2027-03-14",
@@ -6468,15 +6483,16 @@
     "sl": "20:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-03-18",
    "end": "2027-03-18",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "the-watch-plays-genesis-2027-03-22",
@@ -6579,15 +6595,16 @@
     "sl": "20:30"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-03-24",
    "end": "2027-03-25",
    "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/"
+   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
+   "free": false
   },
   {
    "id": "fiera-cornacchia-world-cup-gallini-cup-2027-03-25",
@@ -7462,15 +7479,16 @@
     "sl": "21:00"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-04-22",
    "end": "2027-04-22",
    "sourceUrl": "https://www.happyticket.com/pordenone/acquista-biglietti/1-320193-pino-e-gli-anticorpi-pino-e-gli-i-a-nticorpi.htm",
-   "ticketUrl": "https://www.vivaticket.com/it/ticket/pino-e-gli-anticorpi-pino-e-gli-i-a-nticorpi/320193"
+   "ticketUrl": "https://www.vivaticket.com/it/ticket/pino-e-gli-anticorpi-pino-e-gli-i-a-nticorpi/320193",
+   "free": false
   },
   {
    "id": "fiera-motori-d-epoca-2027-04-23",
@@ -8513,15 +8531,16 @@
     "sl": "21:00"
    },
    "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
+    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
+    "en": "Paid admission (price not stated by the source); tickets at the official link",
+    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
+    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
    },
    "start": "2027-07-17",
    "end": "2027-07-17",
    "sourceUrl": "https://dalessandroegalli.com/events/34434/santana/",
-   "ticketUrl": "https://www.ticketone.it/artist/carlos-santana/?affiliate=DEG"
+   "ticketUrl": "https://www.ticketone.it/artist/carlos-santana/?affiliate=DEG",
+   "free": false
   },
   {
    "id": "prozac-2027-07-23",

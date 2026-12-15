@@ -14,6 +14,6 @@ test("sigillo: icone del sito e della PWA incorporate, nessun riferimento alla v
 });
 
 test("logo ingrandito in testata, pie' di pagina e home", () => {
-  assert.ok(w.includes('a.group>img[src^="/letterati/logo-stemma.webp"]{width:3.5rem;height:3.5rem'));
+  assert.ok(w.includes('a.group>img[src^="/letterati/logo-stemma.webp"]{width:4rem;height:4rem'));
   assert.ok(w.includes(".pce-logo-band img{display:block;width:min(22rem,82%)"));
 });

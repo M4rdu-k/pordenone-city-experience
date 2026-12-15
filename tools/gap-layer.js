@@ -19,7 +19,7 @@ const __gpKey = (t, d) => __gpDec(t).toLowerCase().replace(/[^a-z0-9à-ù]+/g, "
 
 // Eventi compilati + quelli aggiornati ogni giorno (KV e calendari esterni), nello stesso formato.
 function __gpEvents(daily) {
-  const seen = new Set(__GP_DATA.events.map((e) => e.id)), keys = new Set(__GP_DATA.events.map((e) => __gpKey(e.t, e.start)));
+  const seen = new Set(__GP_DATA.events.map((e) => e.id)), keys = new Set(__GP_DATA.events.map((e) => __gpKey(e.t, e.start))), undated = new Set(__GP_DATA.events.filter((e) => !e.start).map((e) => __gpKey(e.t, "")));
   const out = __GP_DATA.events.slice();
   for (const x of daily || []) {
     const id = x && String(x.id || "");
@@ -28,7 +28,7 @@ function __gpEvents(daily) {
     const it = (v) => __gpDec(v && typeof v === "object" ? v.it || "" : v || "");
     const start = /^\d{4}-\d{2}-\d{2}/.test(x.start || "") ? x.start.slice(0, 10) : "";
     const key = __gpKey(it(x.title), start);
-    if (keys.has(key)) continue; // stessa mostra/evento gia' presente con un altro id: niente scheda doppia
+    if (keys.has(key) || undated.has(__gpKey(it(x.title), ""))) continue; // stessa mostra/evento gia' presente con un altro id: niente scheda doppia
     keys.add(key);
     const end = /^\d{4}-\d{2}-\d{2}/.test(x.end || "") ? x.end.slice(0, 10) : start;
     const day = (d) => d.split("-").reverse().join("/");

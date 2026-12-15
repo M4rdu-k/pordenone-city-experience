@@ -60,3 +60,7 @@ test("eventi dal feed: entita' doppie decodificate, titolo breve, niente doppion
   assert.ok(!ev.some((e) => e.id === "dup-" + c.id));
   assert.equal(ev.find((e) => e.id === "new-1").t, "Concerto di prova");
 });
+test("evento curato senza data: la copia dal feed non crea una seconda scheda", () => {
+  const c = data.events.find((e) => !e.start);
+  assert.ok(!gp.__gpEvents([{ id: "dup-nodate", title: c.t, start: "2027-06-29" }]).some((e) => e.id === "dup-nodate"));
+});

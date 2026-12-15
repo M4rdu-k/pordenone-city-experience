@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 const read = (p) => readFileSync(new URL("../" + p, import.meta.url), "utf8");
 const data = JSON.parse(read("data/pages.json"));
 const worker = read("worker/worker.patched.mjs");
-const gp = new Function("__GP_DATA", "__GP_CSS", read("tools/gap-layer.js") + "; return { __gpContent, __gpEvents, __gpHtml, __gpSitemap, __gpLlmsFull };")(data, "");
+const gp = new Function("__GP_DATA", "__GP_CSS", read("tools/gap-layer.js") + "; return { __gpDec, __gpShort, __gpContent, __gpEvents, __gpHtml, __gpSitemap, __gpLlmsFull };")(data, "");
 
 test("dati: 17 itinerari, 220 luoghi, indirizzi univoci", () => {
   assert.equal(data.itineraries.length, 17);
@@ -50,4 +50,13 @@ test("museo di storia naturale: foto nuova con autore e licenza, vecchia rimossa
   assert.ok(!worker.includes("Museo_Civico_di_Storia_Naturale.JPG"));
   assert.ok(worker.includes("/img/wc/a/ad/4384PordenoneMuseoStoriaNaturale.JPG"));
   assert.ok(worker.includes('"artist": "Geobia", "page": "https://commons.wikimedia.org/wiki/File:4384PordenoneMuseoStoriaNaturale.JPG"'));
+});
+
+test("eventi dal feed: entita' doppie decodificate, titolo breve, niente doppioni", () => {
+  assert.equal(gp.__gpDec("All&#39;ex Convento &amp;nbsp;in &amp;ldquo;scena&amp;rdquo; &amp;amp; &amp;agrave;"), "All'ex Convento in “scena” & à");
+  assert.ok(gp.__gpShort("parola ".repeat(30)).length <= 59 && gp.__gpShort("parola ".repeat(30)).endsWith("…"));
+  const c = data.events.find((e) => e.start);
+  const ev = gp.__gpEvents([{ id: "dup-" + c.id, title: c.t, start: c.start }, { id: "new-1", title: "Concerto &amp;nbsp;di prova", start: "2027-01-02" }]);
+  assert.ok(!ev.some((e) => e.id === "dup-" + c.id));
+  assert.equal(ev.find((e) => e.id === "new-1").t, "Concerto di prova");
 });

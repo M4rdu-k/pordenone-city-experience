@@ -7,16 +7,29 @@ const __gpLd = (o) => '<script type="application/ld+json">' + JSON.stringify(o).
 const __gpUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
 const __gpIsId = (id) => /^[a-z0-9-]{1,140}$/.test(id);
 
+// Le notizie arrivano con entita' HTML anche doppie (&amp;nbsp;, &#39;): le decodifichiamo prima di ripulirle.
+const __GP_ENT = { amp: "&", quot: '"', apos: "'", lt: "<", gt: ">", nbsp: " ", ldquo: "“", rdquo: "”", lsquo: "‘", rsquo: "’", hellip: "…", ndash: "–", mdash: "—", agrave: "à", egrave: "è", eacute: "é", igrave: "ì", ograve: "ò", ugrave: "ù" };
+function __gpDec(s) {
+  let v = String(s == null ? "" : s);
+  for (let i = 0; i < 3 && /&#?\w+;/.test(v); i++) v = v.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, k) => (k[0] === "#" ? String.fromCodePoint(k[1] === "x" || k[1] === "X" ? parseInt(k.slice(2), 16) : +k.slice(1)) : __GP_ENT[k.toLowerCase()] ?? m));
+  return v.replace(/\s+/g, " ").trim();
+}
+const __gpShort = (t, n = 58) => (t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, "") + "…");
+const __gpKey = (t, d) => __gpDec(t).toLowerCase().replace(/[^a-z0-9à-ù]+/g, "") + "|" + (d || "");
+
 // Eventi compilati + quelli aggiornati ogni giorno (KV e calendari esterni), nello stesso formato.
 function __gpEvents(daily) {
-  const seen = new Set(__GP_DATA.events.map((e) => e.id));
+  const seen = new Set(__GP_DATA.events.map((e) => e.id)), keys = new Set(__GP_DATA.events.map((e) => __gpKey(e.t, e.start)));
   const out = __GP_DATA.events.slice();
   for (const x of daily || []) {
     const id = x && String(x.id || "");
     if (!id || !__gpIsId(id) || seen.has(id)) continue;
     seen.add(id);
-    const it = (v) => (v && typeof v === "object" ? v.it || "" : v || "");
+    const it = (v) => __gpDec(v && typeof v === "object" ? v.it || "" : v || "");
     const start = /^\d{4}-\d{2}-\d{2}/.test(x.start || "") ? x.start.slice(0, 10) : "";
+    const key = __gpKey(it(x.title), start);
+    if (keys.has(key)) continue; // stessa mostra/evento gia' presente con un altro id: niente scheda doppia
+    keys.add(key);
     const end = /^\d{4}-\d{2}-\d{2}/.test(x.end || "") ? x.end.slice(0, 10) : start;
     const day = (d) => d.split("-").reverse().join("/");
     out.push({
@@ -57,7 +70,7 @@ function __gpContent(path, daily) {
     const row = (k, v) => (v ? "<dt>" + k + "</dt><dd>" + E(v) + "</dd>" : "");
     const src = e.src.filter((s) => __gpUrl(s[1]));
     return {
-      title: e.t, desc: (e.t + " — " + [e.when, e.where].filter(Boolean).join(", ") + ".").slice(0, 165),
+      title: __gpShort(e.t), desc: (e.t + " — " + [e.when, e.where].filter(Boolean).join(", ") + ".").slice(0, 165),
       main: wrap(e.t, (e.ver ? '<p class="gp-tag">' + E(e.ver) + "</p>" : "") + "<dl>" + row("Quando", e.when) + row("Dove", e.where) + row("Categoria", e.cat) + row("A cura di", e.who) + "</dl>" + (e.d ? "<p>" + E(e.d) + "</p>" : "") +
         (src.length ? "<h2>Fonti</h2><ul>" + src.map((s) => '<li><a href="' + E(s[1]) + '" target="_blank" rel="noopener noreferrer">' + E(s[0]) + "</a></li>").join("") + "</ul>" : "")),
       ld: [__gpEventLd(e)].filter(Boolean)

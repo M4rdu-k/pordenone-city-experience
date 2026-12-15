@@ -47,7 +47,7 @@ function __fvgEvMerge(list) {
   for (const e of list) { const k = e.u + "|" + e.d; const o = by.get(k); if (o) o.g2.add(e.g); else by.set(k, { ...e, g2: new Set([e.g]) }); }
   return [...by.values()].map((e) => { const cs = new Set(); for (const g of e.g2) for (const c of __fvgEvCats({ ...e, g })) cs.add(c); if (cs.size > 1) cs.delete("evento"); return { t: e.t, d: e.d, p: e.p, u: e.u, s: e.s, c: [...cs] }; }).sort((a, b) => a.d.localeCompare(b.d) || a.t.localeCompare(b.t));
 }
-async function __fvgEvGet(url) { const r = await fetch(url, { headers: { accept: "text/html", "user-agent": __FVGEV_UA }, signal: AbortSignal.timeout(9000) }); if (!r.ok) throw new Error(String(r.status)); return r.text(); }
+async function __fvgEvGet(url) { const r = await fetch(url, { headers: { accept: "text/html", "user-agent": __FVGEV_UA }, signal: AbortSignal.timeout(3000) }); if (!r.ok) throw new Error(String(r.status)); return r.text(); }
 async function __fvgEvLive() {
   const now = new Date(), jobs = [];
   for (const g of __FVGEV_TF) for (const pg of [0, 1]) jobs.push(__fvgEvGet(`https://www.turismofvg.it/eventi/${g}${pg ? "?page=" + pg : ""}`).then((h) => __fvgEvParseTf(h, g, now)));

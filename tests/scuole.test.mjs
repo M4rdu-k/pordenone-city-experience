@@ -1,0 +1,48 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+
+const read = (p) => readFileSync(new URL(p, import.meta.url), "utf8");
+const w = read("../worker/worker.patched.mjs");
+const src = read("../tools/scuole-page.js");
+const data = JSON.parse(read("../data/scuole.json"));
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const { main, TXT } = new Function("__atlEsc", src + "\nreturn { main: __sclMain, TXT: __SCL_TXT };")(esc);
+const L = ["it", "en", "de", "sl"];
+
+test("dati: id univoci, 4 lingue, fonte http(s), gruppi validi, nessun HTML", () => {
+  assert.ok(data.items.length >= 40);
+  assert.equal(new Set(data.items.map((e) => e.id)).size, data.items.length);
+  for (const e of data.items) {
+    assert.match(e.sourceUrl, /^https?:\/\//, e.id);
+    assert.ok(["formazione", "club", "locali"].includes(e.group), e.id);
+    for (const l of L) { assert.ok(e.what[l] && e.cat[l], e.id + l); assert.doesNotMatch(e.what[l], /[<>]/, e.id); }
+    if (e.email) assert.match(e.email, /^[^\s@<>"]+@[^\s@<>"]+$/, e.id);
+  }
+});
+
+test("pagina: 4 lingue, un h1, una scheda per voce, nav con aria-label", () => {
+  for (const l of L) {
+    const h = main(l, data);
+    assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, l);
+    assert.equal((h.match(/<article /g) || []).length, data.items.length, l);
+    assert.ok(h.includes(`<nav class="sc-nav" aria-label="${esc(TXT[l].nav)}"`), l);
+    assert.equal((h.match(/<section /g) || []).length, 3, l);
+    assert.doesNotMatch(h, /\b(undefined|null)\b/, l);
+  }
+});
+
+test("sicurezza: testo ostile escapato, link esterni con rel", () => {
+  const evil = { updated: "2026-12-15", items: [{ id: 'x"><script>', group: "club", catKey: "bar", cat: { it: "<b>", en: "<b>", de: "<b>", sl: "<b>" }, name: "<img onerror=1>", municipality: "A&B", address: null,
+    what: { it: "<script>alert(1)</script>", en: "x", de: "x", sl: "x" }, website: "javascript:alert(1)", phone: "12<3", email: "a@b.it\"onmouseover=\"x", sourceUrl: "https://example.org/a" }] };
+  const h = main("it", evil);
+  assert.doesNotMatch(h, /<script>|<img onerror|href="javascript:/);
+  assert.ok(h.includes('rel="noopener noreferrer"'));
+});
+
+test("Worker: route, menu, sitemap e dati incorporati", () => {
+  assert.ok(w.includes("const __SCL_DATA = "));
+  assert.ok(w.includes("/scuole-circoli"));
+  assert.ok(w.includes('"scuole-circoli"'));
+  assert.ok(w.includes('"n": "25"'));
+});

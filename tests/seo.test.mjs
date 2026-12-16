@@ -50,7 +50,7 @@ test("rifiniture: testo minimo, pausa della striscia, titoli eventi", () => {
 });
 test("i riquadri aggiunti dal browser aspettano React", () => {
   assert.ok(worker.includes("window.__pceReady = function"));
-  assert.equal(worker.split("!window.__pceReady()) return;").length - 1, 5);
+  assert.equal(worker.split("!window.__pceReady()) return;").length - 1, 6);
 });
 test("telefoni hotel e anteprime satellitari: nome accessibile coerente", () => {
   assert.ok(!worker.includes('aria-label="${T.call} ${__atlEsc(h.name)}">'));

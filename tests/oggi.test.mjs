@@ -12,6 +12,7 @@ test("fascia Oggi: sintassi valida, solo home, Open-Meteo senza chiave", () => {
 test("fascia Oggi: niente innerHTML (XSS), link solo https, ARIA e 4 lingue", () => {
   assert.ok(!/innerHTML/.test(js));
   assert.ok(js.includes("^https:"));
+  assert.ok(js.includes("lnum"));
   for (const k of ["aria-labelledby", "aria-label", "it:", "en:", "de:", "sl:"]) assert.ok(js.includes(k), k);
 });
 test("fascia Oggi: inclusa nel Worker", () => {

@@ -18,8 +18,8 @@ test("Famiglie: scheda Gabelli con date verificate", () => {
 });
 
 test("Immagini nuove registrate e servibili", () => {
-  assert.ok(w.includes('"gabelli-infografica": "UklGR'));
-  assert.ok(w.includes('"pontrandolfo-spedizione": "UklGR'));
+  assert.ok(w.includes('"gabelli-infografica": "image/webp'));
+  assert.ok(w.includes('"pontrandolfo-spedizione": "image/webp'));
 });
 
 test("Cache di bordo invalidata (BUILD_ID nuovo)", () => {
@@ -130,17 +130,17 @@ test("Personaggi: gruppo Sport con Ottavio Bottecchia, traguardi e velodromo", (
   const i = w.indexOf('"id": "bottecchia"'), seg = w.slice(i, i + 9000);
   for (const t of ["1924", "1925", "maglia gialla", "velodromo", "Gemona del Friuli"]) assert.ok(seg.includes(t), t);
   assert.ok(seg.includes("it.wikipedia.org/wiki/Ottavio_Bottecchia"));
-  assert.ok(w.includes('"ottavio-bottecchia": "UklGR'));
+  assert.ok(w.includes('"ottavio-bottecchia": "image/webp'));
 });
 
 test("Scienza: Riccardo Brunetta con foto", () => {
   assert.ok(w.includes('{ g: "gio", img: "sci-brunetta", n: "Riccardo Brunetta"'));
-  assert.ok(w.includes('"sci-brunetta": "UklGR'));
+  assert.ok(w.includes('"sci-brunetta": "image/webp'));
 });
 
 test("Scienza: Pasquale Gabelli con ritratto", () => {
   assert.ok(w.includes('{ g: "mat", img: "sci-gabelli", n: "Pasquale Gabelli"'));
-  assert.ok(w.includes('"sci-gabelli": "UklGR'));
+  assert.ok(w.includes('"sci-gabelli": "image/webp'));
 });
 
 test("Cinema e fotografia: sezione sale di Pordenone e dintorni", () => {
@@ -157,7 +157,7 @@ test("Personaggi: sportivi pordenonesi (Molmenti, Zanni, Rossi, Moro, Trost) con
     const seg = w.slice(i, i + 12000);
     assert.ok(seg.includes('"group": "sport"') && seg.includes('"photo": {"src": "/letterati/sport-'), id);
     assert.ok((seg.match(/"url": "https:\/\//g) || []).length >= 3, id + " fonti");
-    assert.ok(w.includes(`"sport-${id === "giada-rossi" ? "rossi" : id}": "UklGR`), id + " img");
+    assert.ok(w.includes(`"sport-${id === "giada-rossi" ? "rossi" : id}": "image/webp`), id + " img");
   }
   assert.ok(w.includes("De Gennaro") && w.includes("322 kg") && w.includes("Liu Jing"));
 });
@@ -642,7 +642,7 @@ test('home: card City Guide collegate alle sezioni pertinenti con indicatore vis
 
 test('FVG: bandiera con immagine, testi storici e box "Lo sapevate" in 4 lingue', () => {
   assert.match(w, /class="fv-flag" src="\/letterati\/fvg-bandiera\.webp"/);
-  assert.match(w, /"fvg-bandiera": "UklGR/);
+  assert.match(w, /"fvg-bandiera": "image\/webp/);
   assert.equal((w.match(/ flagQ: "/g) || []).length, 4);
   assert.equal((w.match(/ flagAlt: "/g) || []).length, 4);
   assert.ok(w.includes('settimo vessillo più antico d’Europa'));
@@ -653,7 +653,7 @@ test('FVG: bandiera con immagine, testi storici e box "Lo sapevate" in 4 lingue'
 
 test('FVG: calcari oolitici con foto e PDF consultabili in 4 lingue', () => {
   assert.match(w, /class="fv-ooid" src="\/letterati\/fvg-oolitici\.webp"/);
-  assert.match(w, /"fvg-oolitici": "UklGR/);
+  assert.match(w, /"fvg-oolitici": "image\/webp/);
   assert.equal((w.match(/ ooD: \[\[/g) || []).length, 4);
   assert.ok(w.includes('Note_illustrative_Carta_geologica_FVG.pdf'));
   assert.ok(w.includes('/allegati/Geofvg.pdf'));
@@ -662,7 +662,7 @@ test('FVG: calcari oolitici con foto e PDF consultabili in 4 lingue', () => {
 
 test('FVG: mappa 3D delle province in Identità e paesaggio, 4 lingue', () => {
   assert.match(w, /<figure class="fv-map"><img src="\/letterati\/fvg-province\.webp"/);
-  assert.match(w, /"fvg-province": "UklGR/);
+  assert.match(w, /"fvg-province": "image\/webp/);
   assert.equal((w.match(/ mapCap: "/g) || []).length, 4);
   assert.equal((w.match(/ mapTxt: "/g) || []).length, 4);
 });
@@ -670,7 +670,7 @@ test('FVG: mappa 3D delle province in Identità e paesaggio, 4 lingue', () => {
 test('FVG: galleria scorrevole nel patrimonio UNESCO (CC 4.0, a11y, 4 lingue)', () => {
   assert.match(w, /\$\{__fvgGal\(loc\)\}<\/div><\/section>/);
   assert.match(w, /<script>\$\{__FVGAL_JS\}<\/script>/);
-  assert.equal((w.match(/"fvg-gal-[a-z-]+": "UklGR/g) || []).length, 29);
+  assert.equal((w.match(/"fvg-gal-[a-z-]+": "image\/webp/g) || []).length, 29);
   for (const t of ["Immagini dal Friuli Venezia Giulia · CC 4.0", "Images from Friuli Venezia Giulia · CC 4.0", "Bilder aus Friaul-Julisch Venetien · CC 4.0", "Podobe iz Furlanije - Julijske krajine · CC 4.0"]) assert.ok(w.includes(t), t);
   assert.match(w, /aria-roledescription="carousel"/);
   assert.match(w, /\.fv-galb button\{width:44px;height:44px/);
@@ -701,7 +701,7 @@ test('Meteo e Informazioni: pagina 4 lingue, menu, sitemap, iframe sicuro e a11y
   assert.ok(!w.includes('__MTW_JS'));
   assert.ok(w.includes('<section class="fl-dk"><div class="container-page">${__fvgLive(loc, T, ev, { t: T.wT, p: T.wP })}'));
   assert.ok(w.includes('src="/letterati/pn-stemma.webp"'));
-  assert.match(w, /"pn-stemma": "UklGR/);
+  assert.match(w, /"pn-stemma": "image\/webp/);
   assert.match(w, /rt\[1\] !== "meteo"/);
   assert.match(w, /\.mt-c a\{display:inline-flex;align-items:center;min-height:44px/);
 });

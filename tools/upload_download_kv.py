@@ -9,16 +9,25 @@ def entries(folder=ROOT / "assets/site/download"):
     return [{"key": "dl:" + p.stem, "value": base64.b64encode(p.read_bytes()).decode(), "base64": True}
             for p in sorted(folder.glob("*.jpg"))]
 
-def main(account):
-    ns = next(b["namespace_id"] for b in json.loads((ROOT / "worker/settings.json").read_text())["bindings"] if b["name"] == "EVENTS")
+def img_entries(folder=ROOT / "assets/kv"):
+    """Immagini un tempo incorporate nel Worker: assets/kv/<gruppo>/<nome>.<ext> -> chiave img:<gruppo>:<nome>."""
+    return [{"key": "img:%s:%s" % (p.parent.name, p.stem), "value": base64.b64encode(p.read_bytes()).decode(), "base64": True}
+            for p in sorted(folder.glob("*/*")) if p.suffix in (".webp", ".png", ".jpg")]
+
+def put(account, ns, items):
     req = urllib.request.Request(
         f"https://api.cloudflare.com/client/v4/accounts/{account}/storage/kv/namespaces/{ns}/bulk",
-        data=json.dumps(entries()).encode(), method="PUT",
+        data=json.dumps(items).encode(), method="PUT",
         headers={"Authorization": "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"], "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=180) as r:
         res = json.load(r)
     assert res.get("success") and not (res.get("result") or {}).get("unsuccessful_keys"), res.get("errors")
-    print(len(entries()), "immagini caricate nel KV")
+    return len(items)
+
+def main(account):
+    ns = next(b["namespace_id"] for b in json.loads((ROOT / "worker/settings.json").read_text())["bindings"] if b["name"] == "EVENTS")
+    print(put(account, ns, entries()), "immagini download caricate nel KV")
+    print(put(account, ns, img_entries()), "immagini del sito caricate nel KV")
 
 if __name__ == "__main__":
     main(sys.argv[1])

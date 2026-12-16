@@ -94,7 +94,8 @@ test("JS: menu con role=dialog, aria-modal, focus trap e inert", () => {
 
 test("Manifest: campi richiesti, icone raggiungibili e PNG validi", () => {
   const m = literal("__REV_MANIFEST");
-  const icons = literal("__REV_ICONS");
+  const icons = Object.fromEntries(["pce-icon-192", "pce-icon-512", "pce-icon-maskable-512"].map((n) => ["/" + n + ".png", readFileSync(join(root, "assets/kv/icon", n + ".png")).toString("base64")]));
+  assert.ok(worker.includes("__kvImage") && worker.includes('"icon": {'));
   for (const k of ["name", "short_name", "start_url", "scope", "display", "theme_color", "background_color", "icons"]) assert.ok(m[k], k);
   assert.equal(m.display, "standalone");
   assert.ok(m.icons.some((i) => i.sizes === "192x192") && m.icons.some((i) => i.sizes === "512x512"));

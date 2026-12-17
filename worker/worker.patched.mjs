@@ -140330,7 +140330,7 @@ const __FN_GROUPS = [
   ["culture", ["musei-mostre", "atlante-poesia", "scrittori", "artisti", "cinema-fotografia", "musica"]],
   ["events", ["map", "itineraries", "fiere", "meteo-informazioni"]],
   ["guide", ["transport", "giunta", "scuole-circoli", "media-locali", "radio"]],
-  [null, ["about", "download"]]
+  ["about", ["download"]]
 ];
 function __footNav(jsx, jsxs, A, t) {
   const cls = "inline-flex min-h-11 items-center hover:text-gold";
@@ -140350,7 +140350,7 @@ function __footNav(jsx, jsxs, A, t) {
   ] });
 }
 // ==== fine nav footer ====
-const __BUILD_ID = "1796280955";
+const __BUILD_ID = "1796280956";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

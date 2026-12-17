@@ -39,7 +39,7 @@ const __FN_GROUPS = [
   ["culture", ["musei-mostre", "atlante-poesia", "scrittori", "artisti", "cinema-fotografia", "musica"]],
   ["events", ["map", "itineraries", "fiere", "meteo-informazioni"]],
   ["guide", ["transport", "giunta", "scuole-circoli", "media-locali", "radio"]],
-  [null, ["about", "download"]]
+  ["about", ["download"]]
 ];
 function __footNav(jsx, jsxs, A, t) {
   const cls = "inline-flex min-h-11 items-center hover:text-gold";

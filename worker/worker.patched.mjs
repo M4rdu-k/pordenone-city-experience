@@ -140340,17 +140340,17 @@ function __footNav(jsx, jsxs, A, t) {
     jsx("ul", { className: "pce-fl", children: kids.map(li) })
   ] }, head || "project"));
   /*pce-legal*/
-  const legal = ["p", "a", "g", "t", "n"].map((c) => jsx("li", { children: jsx(A, { href: "/" + t("legal." + c + ".u"), prefetch: false, className: cls + " underline underline-offset-4", children: t("legal." + c + ".l") }) }, c));
+  const legal = ["p", "a", "g", "t", "n"].map((c) => jsx("li", { children: jsx(A, { href: "/" + t("footer.legal." + c + ".u"), prefetch: false, className: cls + " underline underline-offset-4", children: t("footer.legal." + c + ".l") }) }, c));
   return jsxs("div", { className: "pce-fnav", children: [
     jsxs("nav", { "aria-label": t("footer.explore"), children: [
       jsx("h2", { className: "label mb-5 text-gold", children: t("footer.explore") }),
       jsx("div", { className: "pce-fgrid", children: groups })
     ] }),
-    jsx("nav", { "aria-label": t("legal.title"), className: "pce-flegal", children: jsx("ul", { className: "pce-flegal-l", children: legal }) })
+    jsx("nav", { "aria-label": t("footer.legal.title"), className: "pce-flegal", children: jsx("ul", { className: "pce-flegal-l", children: legal }) })
   ] });
 }
 // ==== fine nav footer ====
-const __BUILD_ID = "1796280954";
+const __BUILD_ID = "1796280955";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

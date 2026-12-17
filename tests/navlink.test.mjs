@@ -11,12 +11,12 @@ const walk = (n) => { if (!n || typeof n !== "object") return; if (n.type === "A
 walk(tree);
 const SLUGS = ["events","origini-della-citta","discover","map","culture","musei-mostre","itineraries","atlante-poesia","scrittori","artisti","cinema-fotografia","musica","radio","ricerca-scienza","locali-storici","meteo-informazioni","giunta","fiere","gallery","guide","transport","natura-parchi","media-locali","download","scuole-circoli","about"];
 const navs = tree.props.children;
-test("footer: due nav con aria-label (esplora e legale)", () => { assert.deepEqual(navs.map((n) => [n.type, n.props["aria-label"]]), [["nav", "footer.explore"], ["nav", "legal.title"]]); });
+test("footer: due nav con aria-label (esplora e legale)", () => { assert.deepEqual(navs.map((n) => [n.type, n.props["aria-label"]]), [["nav", "footer.explore"], ["nav", "footer.legal.title"]]); });
 test("footer: privacy, accessibilita', GDPR, termini e note legali sempre presenti", () => {
-  for (const c of ["p", "a", "g", "t", "n"]) assert.ok(hrefs.includes("/legal." + c + ".u"), c);
+  for (const c of ["p", "a", "g", "t", "n"]) assert.ok(hrefs.includes("/footer.legal." + c + ".u"), c);
 });
 test("messaggi legali in tutte e 4 le lingue", () => { assert.equal((w.match(/legal\\?": ?\{/g) || []).length, 4); });
-test("footer: ogni pagina compare una sola volta", () => assert.deepEqual(hrefs.filter((h) => !h.startsWith("/legal.")).sort(), SLUGS.map((s) => "/" + s).sort()));
+test("footer: ogni pagina compare una sola volta", () => assert.deepEqual(hrefs.filter((h) => !h.startsWith("/footer.legal.")).sort(), SLUGS.map((s) => "/" + s).sort()));
 test("home: i quattro numeri sono link alle pagine giuste", () => {
   for (const h of ['href: "/events"', 'href: "/map"', 'href: "/discover"', 'href: "/itineraries"']) assert.ok(w.includes(h), h);
   assert.match(w, /className: "pce-stat p-8"/);
@@ -26,4 +26,9 @@ test("tema chiaro dichiarato in ogni pagina (niente scurimento automatico)", () 
   const vp = w.split('<meta name="viewport" content="width=device-width, initial-scale=1"/>').length - 1;
   assert.equal(w.split('<meta name="color-scheme" content="light"/>').length - 1, vp + 1); // + __REV_HEAD
   assert.match(w, /\/\*pce-light\*\/:root\{color-scheme:light\}/);
+});
+test("le etichette legali esistono davvero nei messaggi it/en (percorso footer.legal)", () => {
+  for (const intro of ['"footer":{"legal":{"title":"Informazioni legali"', '"footer":{"legal":{"title":"Legal information"']) assert.ok(w.includes(intro), intro);
+  for (const l of ["Rechtliche Informationen", "Pravne informacije"]) assert.ok(w.includes('\\"footer\\": {\\"legal\\": {\\"title\\": \\"' + l), l);
+  assert.doesNotMatch(w, /t\("legal\./);
 });

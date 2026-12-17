@@ -48,13 +48,13 @@ rep('''  return jsxs("nav", { "aria-label": t("footer.explore"), className: "pce
     jsx("div", { className: "pce-fgrid", children: groups })
   ] });''',
 '''  /*pce-legal*/
-  const legal = ["p", "a", "g", "t", "n"].map((c) => jsx("li", { children: jsx(A, { href: "/" + t("legal." + c + ".u"), prefetch: false, className: cls + " underline underline-offset-4", children: t("legal." + c + ".l") }) }, c));
+  const legal = ["p", "a", "g", "t", "n"].map((c) => jsx("li", { children: jsx(A, { href: "/" + t("footer.legal." + c + ".u"), prefetch: false, className: cls + " underline underline-offset-4", children: t("footer.legal." + c + ".l") }) }, c));
   return jsxs("div", { className: "pce-fnav", children: [
     jsxs("nav", { "aria-label": t("footer.explore"), children: [
       jsx("h2", { className: "label mb-5 text-gold", children: t("footer.explore") }),
       jsx("div", { className: "pce-fgrid", children: groups })
     ] }),
-    jsx("nav", { "aria-label": t("legal.title"), className: "pce-flegal", children: jsx("ul", { className: "pce-flegal-l", children: legal }) })
+    jsx("nav", { "aria-label": t("footer.legal.title"), className: "pce-flegal", children: jsx("ul", { className: "pce-flegal-l", children: legal }) })
   ] });''', "helper")
 css = '.pce-flegal{margin-top:2rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.1)}.pce-flegal-l{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 1.5rem;font-size:.875rem}'
 i = s.index("const __REV_CSS = "); j = s.index("\n", i)

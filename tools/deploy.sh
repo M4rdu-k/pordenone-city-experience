@@ -11,7 +11,7 @@ python3 tools/upload_download_kv.py "$ACC"
 TMP=$(mktemp -d)
 sed -E "s/const __SM_LASTMOD = \"[0-9]{4}-[0-9]{2}-[0-9]{2}\"/const __SM_LASTMOD = \"$(date -u +%F)\"/" worker/worker.patched.mjs > "$TMP/worker.patched.mjs"
 grep -q "__SM_LASTMOD = \"$(date -u +%F)\"" "$TMP/worker.patched.mjs"
-META='{"main_module":"worker.patched.mjs","compatibility_date":"2026-11-01","compatibility_flags":["nodejs_compat","global_fetch_strictly_public"],"keep_assets":true,"keep_bindings":["assets","kv_namespace"],"observability":{"enabled":true,"head_sampling_rate":1}}'
+META='{"main_module":"worker.patched.mjs","compatibility_date":"2026-11-01","compatibility_flags":["nodejs_compat","global_fetch_strictly_public"],"keep_assets":true,"keep_bindings":["assets","kv_namespace"],"bindings":[{"type":"d1","name":"SNAP","id":"55ef9bd1-8a97-47ed-8649-c3e50aea308b"}],"observability":{"enabled":true,"head_sampling_rate":1}}'
 curl -sS -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
   -F "metadata=$META;type=application/json" \
   -F "worker.patched.mjs=@$TMP/worker.patched.mjs;type=application/javascript+module;filename=worker.patched.mjs" \

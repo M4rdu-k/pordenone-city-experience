@@ -61,3 +61,35 @@ test("cache di bordo: 7 giorni e nessun render a freddo sui prefetch di Next", (
   assert.ok(f.indexOf("cache.match(key)") < f.indexOf("next-router-prefetch"), "il prefetch deve poter leggere la cache prima di essere saltato");
   assert.ok(f.indexOf("next-router-prefetch") < f.indexOf("await __ecRebuild(cache, key, produce, ctx)"), "salto prima del render");
 });
+test("copie delle pagine in D1: lettura prima del render, scrittura dopo, build nuova, binding in deploy", async () => {
+  assert.ok(w.includes("let __snapEnv = null;") && w.includes("__snapEnv = env;"));
+  const i = w.indexOf("async function __edgeCached("), j = w.indexOf("// ==== fine cache di bordo");
+  const f = w.slice(i, j);
+  assert.ok(f.indexOf("cache.match(key)") < f.indexOf("__snapGet(key.url)"), "prima la cache locale");
+  assert.ok(f.indexOf("__snapGet(key.url)") < f.indexOf("next-router-prefetch"), "D1 prima del salto prefetch");
+  assert.ok(f.indexOf("__snapGet(key.url)") < f.indexOf("await __ecRebuild(cache, key, produce, ctx)"), "D1 prima del render");
+  assert.ok(w.includes("__snapPut(key.url, sh, new TextDecoder().decode(buf))"));
+  assert.ok(Number(w.match(/__BUILD_ID = "(\d+)"/)[1]) > 1796280967, "build aggiornata");
+  const { readFileSync } = await import("node:fs");
+  assert.ok(readFileSync(new URL("../tools/deploy.sh", import.meta.url), "utf8").includes('"type":"d1","name":"SNAP"'));
+});
+test("D1: senza binding SNAP o con errore, __snapGet/__snapPut non rompono nulla", async () => {
+  const src = w.slice(w.indexOf("let __snapEnv = null;"), w.indexOf("// ==== fine cache di bordo"));
+  const fns = src.slice(0, src.indexOf("const __ecInflight") > 0 ? src.indexOf("const __ecInflight") : src.length);
+  const body = w.slice(w.indexOf("let __snapEnv = null;"), w.indexOf("function __ecStorable"));
+  const mk = new Function("__BUILD_ID", body + "; return { get: __snapGet, put: __snapPut, set: (e) => { __snapEnv = e; } };");
+  const m = mk("1");
+  assert.equal(await m.get("k"), null);
+  await m.put("k", new Headers({ "x-pce-cached-at": "1" }), "x");
+  const rows = new Map();
+  const db = { prepare: (q) => ({ bind: (...a) => ({
+    first: async () => rows.get(a[0]) || null,
+    run: async () => { if (/INSERT/.test(q)) rows.set(a[0], { t: a[1], h: a[2], b: a[3] }); } }) }) };
+  m.set({ SNAP: db });
+  await m.put("k2", new Headers({ "x-pce-cached-at": "5", "content-type": "text/html" }), "<p>è</p>");
+  const g = await m.get("k2");
+  assert.equal(g.t, 5); assert.equal(g.b, "<p>è</p>"); assert.equal(new Headers(g.h).get("content-type"), "text/html");
+  m.set({ SNAP: { prepare: () => { throw new Error("boom"); } } });
+  assert.equal(await m.get("k2"), null);
+  await m.put("k3", new Headers({ "x-pce-cached-at": "1" }), "x");
+});

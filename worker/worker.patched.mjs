@@ -140359,10 +140359,28 @@ function __footNav(jsx, jsxs, A, t) {
   ] });
 }
 // ==== fine nav footer ====
-const __BUILD_ID = "1796280967";
+const __BUILD_ID = "1796280968";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();
+/*snap-d1*/
+// ==== copie delle pagine in D1 (binding SNAP) ====
+let __snapEnv = null;
+async function __snapGet(k) {
+  try {
+    const db = __snapEnv && __snapEnv.SNAP; if (!db) return null;
+    const r = await db.prepare("SELECT t,h,b FROM pages WHERE k=?").bind(k).first();
+    return r ? { t: Number(r.t), h: JSON.parse(r.h), b: String(r.b) } : null;
+  } catch (e) { return null; }
+}
+async function __snapPut(k, headers, body) {
+  try {
+    const db = __snapEnv && __snapEnv.SNAP; if (!db || body.length > 900000) return;
+    await db.prepare("INSERT OR REPLACE INTO pages(k,t,h,b) VALUES(?,?,?,?)").bind(k, Number(headers.get("x-pce-cached-at")), JSON.stringify([...headers]), body).run();
+    // le righe di build vecchie non servono piu': pulizia occasionale (D1 gratis ha 5 GB)
+    if (Math.random() < 0.02) await db.prepare("DELETE FROM pages WHERE k NOT LIKE ?").bind("https://pce-cache.internal/page/" + __BUILD_ID + "/%").run();
+  } catch (e) { }
+}
 function __ecStorable(res) {
   const ct = res.headers.get("content-type") || "";
   return res.status === 200 && /text\/html|text\/x-component/.test(ct) && !/no-store|private/.test(res.headers.get("cache-control") || "");
@@ -140371,6 +140389,7 @@ async function __ecStore(cache, key, res) {
   const h = new Headers(res.headers);
   h.delete("set-cookie"); h.set("x-pce-cached-at", String(Date.now())); h.set("cache-control", "public, max-age=600, s-maxage=604800");
   await cache.put(key, new Response(res.body, { status: 200, headers: h }));
+  return h;
 }
 // Una sola rigenerazione per pagina per isolate: con molte visite simultanee su una pagina fredda o scaduta
 // il rendering (costoso in CPU) parte una volta sola e tutte le richieste ricevono lo stesso risultato.
@@ -140383,7 +140402,8 @@ function __ecRebuild(cache, key, produce, ctx) {
         if (!__ecStorable(r)) return { passthrough: r };
         const buf = await r.arrayBuffer();
         const headers = new Headers(r.headers);
-        await __ecStore(cache, key, new Response(buf, { status: 200, headers }));
+        const sh = await __ecStore(cache, key, new Response(buf, { status: 200, headers }));
+        if (ctx && ctx.waitUntil) ctx.waitUntil(__snapPut(key.url, sh, new TextDecoder().decode(buf)));
         return { status: 200, headers, buf };
       } catch (e) { return null; }
       finally { Promise.resolve().then(() => __ecInflight.delete(key.url)); }
@@ -140407,6 +140427,15 @@ async function __edgeCached(request, ctx, produce) {
       const out = new Response(hit.body, hit); out.headers.set("x-pce-cache", age > __EC_FRESH ? "STALE" : "HIT");
       return out;
     }
+  }
+  const sn = await __snapGet(key.url);
+  if (sn && Date.now() - sn.t < __EC_STALE) {
+    const hs = new Headers(sn.h); hs.delete("content-length"); hs.delete("content-encoding");
+    const age = Date.now() - sn.t;
+    if (ctx && ctx.waitUntil) ctx.waitUntil(cache.put(key, new Response(sn.b, { status: 200, headers: hs })));
+    if (age > __EC_FRESH) __ecRebuild(cache, key, produce, ctx);
+    const out = new Response(sn.b, { status: 200, headers: hs }); out.headers.set("x-pce-cache", "D1");
+    return out;
   }
   // prefetch a freddo: niente render (costoso in CPU); la visita reale della pagina la genera e la mette in cache
   if (request.headers.get("next-router-prefetch") || request.headers.get("next-router-segment-prefetch")) return new Response(null, { status: 204, headers: { "cache-control": "no-store", "x-pce-cache": "SKIP" } });
@@ -141439,7 +141468,7 @@ function __permLang(request, res) {
   return out;
 }
 // ==== fine reindirizzamento stabile ====
-var worker_default = { async fetch(request, env, ctx) { const __g = __edgeGuard(request); if (__g) return __g; return __permLang(request, await __edgeCached(request, ctx, async () => __secHeaders(request, await __gpFetch(request, env, __BUILD_ID, async (extra) => await __seoFix(request, await __worker_inner.fetch(request, env, ctx), extra))))); } };
+var worker_default = { async fetch(request, env, ctx) { __snapEnv = env; const __g = __edgeGuard(request); if (__g) return __g; return __permLang(request, await __edgeCached(request, ctx, async () => __secHeaders(request, await __gpFetch(request, env, __BUILD_ID, async (extra) => await __seoFix(request, await __worker_inner.fetch(request, env, ctx), extra))))); } };
 export {
   BucketCachePurge,
   DOQueueHandler,

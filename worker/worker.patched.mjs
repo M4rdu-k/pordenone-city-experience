@@ -140352,7 +140352,7 @@ function __footNav(jsx, jsxs, A, t) {
   ] });
 }
 // ==== fine nav footer ====
-const __BUILD_ID = "1796280960";
+const __BUILD_ID = "1796280961";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();
@@ -141191,16 +141191,21 @@ function __dlSong(lang) {
   const text = __DL_LYRICS.map((v) => "<p>" + v.map(x).join("<br>") + "</p>").join("");
   return `<section class="dl-song" aria-labelledby="dl-song"><h2 id="dl-song">${x(S.sh)}: <span lang="it">Pordenone Nostra</span></h2><p>${x(S.sp)}</p><a class="dl-poster" href="${src}"><img src="${src}" alt="${x(S.sa)}" width="756" height="1344" decoding="async"></a><a class="dl-get" href="${src}" download="pordenone-nostra-testo.jpg">${x(S.sg)}</a><div class="dl-player"><button type="button" class="dl-play" data-video="${id}" data-title="Pordenone Nostra" aria-label="${x(S.play)}: Pordenone Nostra"><img src="/img/yt/${id}.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span aria-hidden="true">▶</span></button></div><p><a class="dl-link" href="https://youtu.be/${id}" rel="noopener noreferrer">${x(S.yt)}: <span lang="it">Pordenone Nostra</span></a></p><details><summary>${x(S.ly)}</summary><div lang="it">${text}</div></details></section>`;
 }
-const __DL_VID = "video-bianco-nero";
-const __DL_VTXT = {"it": ["Il video", "Video verticale 9:16 di 4 secondi, in bianco e nero e senza audio: una fontana a testa di leone e la facciata del Duomo.", "Scarica il video (MP4)", "Pordenone in bianco e nero: video, una fontana a testa di leone e la facciata del Duomo"], "en": ["The video", "Vertical 9:16 video, 4 seconds, black and white, no sound: a lion-head fountain and the façade of the cathedral.", "Download the video (MP4)", "Pordenone in black and white: video of a lion-head fountain and the cathedral façade"], "de": ["Das Video", "Vertikales 9:16-Video, 4 Sekunden, Schwarzweiß, ohne Ton: ein Brunnen mit Löwenkopf und die Fassade des Doms.", "Video herunterladen (MP4)", "Pordenone in Schwarzweiß: Video eines Brunnens mit Löwenkopf und der Domfassade"], "sl": ["Videoposnetek", "Navpičen videoposnetek 9:16, 4 sekunde, črno-bel, brez zvoka: vodnjak z levjo glavo in pročelje stolnice.", "Prenesi videoposnetek (MP4)", "Pordenone v črno-beli tehniki: videoposnetek vodnjaka z levjo glavo in pročelja stolnice"]};
+const __DL_VIDS = [["video-bianco-nero", "pordenone-bianco-e-nero", "Pordenone in bianco e nero", {"it": ["Video verticale 9:16 di 4 secondi, in bianco e nero e senza audio: una fontana a testa di leone e la facciata del Duomo.", "Scarica il video (MP4)", "Pordenone in bianco e nero: video, una fontana a testa di leone e la facciata del Duomo"], "en": ["Vertical 9:16 video, 4 seconds, black and white, no sound: a lion-head fountain and the façade of the cathedral.", "Download the video (MP4)", "Pordenone in black and white: video of a lion-head fountain and the cathedral façade"], "de": ["Vertikales 9:16-Video, 4 Sekunden, Schwarzweiß, ohne Ton: ein Brunnen mit Löwenkopf und die Fassade des Doms.", "Video herunterladen (MP4)", "Pordenone in Schwarzweiß: Video eines Brunnens mit Löwenkopf und der Domfassade"], "sl": ["Navpičen videoposnetek 9:16, 4 sekunde, črno-bel, brez zvoka: vodnjak z levjo glavo in pročelje stolnice.", "Prenesi videoposnetek (MP4)", "Pordenone v črno-beli tehniki: videoposnetek vodnjaka z levjo glavo in pročelja stolnice"]}], ["video-fontana-colore", "pordenone-a-colori", "Pordenone a colori", {"it": ["Video verticale 9:16 di 7 secondi, a colori e senza audio: una fontana a testa di leone e i portici illuminati dalle luminarie natalizie.", "Scarica il video (MP4)", "Pordenone a colori: video, una fontana a testa di leone e i portici con le luminarie natalizie"], "en": ["Vertical 9:16 video, 7 seconds, in colour, no sound: a lion-head fountain and the arcades lit by Christmas lights.", "Download the video (MP4)", "Pordenone in colour: video of a lion-head fountain and the arcades with Christmas lights"], "de": ["Vertikales 9:16-Video, 7 Sekunden, in Farbe, ohne Ton: ein Brunnen mit Löwenkopf und die Arkaden im Schein der Weihnachtsbeleuchtung.", "Video herunterladen (MP4)", "Pordenone in Farbe: Video eines Brunnens mit Löwenkopf und der Arkaden mit Weihnachtsbeleuchtung"], "sl": ["Navpičen videoposnetek 9:16, 7 sekund, barven, brez zvoka: vodnjak z levjo glavo in arkade, osvetljene z božičnimi lučkami.", "Prenesi videoposnetek (MP4)", "Pordenone v barvah: videoposnetek vodnjaka z levjo glavo in arkad z božičnimi lučkami"]}]];
+const __DL_VH = {"it": "I video", "en": "The videos", "de": "Die Videos", "sl": "Videoposnetki"};
 function __dlVid(lang) {
-  const V = __DL_VTXT[lang] || __DL_VTXT.en, T = __DL_TXT[lang] || __DL_TXT.en, x = __atlEsc, src = "/download/pordenone-bianco-e-nero.mp4";
-  return `<section class="dl-vid" aria-labelledby="dl-vid"><h2 id="dl-vid">${x(V[0])}: <span lang="it">Pordenone in bianco e nero</span></h2><p id="dl-vid-d">${x(V[1])}</p><video controls playsinline preload="none" poster="/download/${__DL_VID}-poster.jpg" width="540" height="960" aria-label="${x(V[3])}" aria-describedby="dl-vid-d"><source src="${src}" type="video/mp4"></video><a class="dl-get" href="${src}" download="pordenone-bianco-e-nero.mp4">${x(V[2])}</a></section>`;
+  const x = __atlEsc;
+  const items = __DL_VIDS.map(([key, file, title, tx], i) => {
+    const V = tx[lang] || tx.en, src = `/download/${file}.mp4`;
+    return `<li><h3 lang="it">${x(title)}</h3><video controls playsinline preload="none" poster="/download/${key}-poster.jpg" width="540" height="960" aria-label="${x(V[2])}" aria-describedby="dl-vid-d${i}"><source src="${src}" type="video/mp4"></video><p id="dl-vid-d${i}">${x(V[0])}</p><a class="dl-get" href="${src}" download="${file}.mp4">${x(V[1])}</a></li>`;
+  }).join("");
+  return `<section class="dl-vid" aria-labelledby="dl-vid"><h2 id="dl-vid">${x(__DL_VH[lang] || __DL_VH.en)}</h2><ul class="dl-grid dl-vgrid">${items}</ul></section>`;
 }
 // MP4 dal KV (chiave dl:<nome>); Range obbligatorio per Safari/iOS.
 async function __dlVideo(request, env) {
-  if (new URL(request.url).pathname !== "/download/pordenone-bianco-e-nero.mp4" || (request.method !== "GET" && request.method !== "HEAD")) return null;
-  const buf = await env.EVENTS.get("dl:" + __DL_VID, { type: "arrayBuffer", cacheTtl: 3600 });
+  const path = new URL(request.url).pathname, f = __DL_VIDS.find((v) => path === `/download/${v[1]}.mp4`);
+  if (!f || (request.method !== "GET" && request.method !== "HEAD")) return null;
+  const buf = await env.EVENTS.get("dl:" + f[0], { type: "arrayBuffer", cacheTtl: 3600 });
   if (!buf) return null;
   const n = buf.byteLength, head = request.method === "HEAD", h = { "content-type": "video/mp4", "accept-ranges": "bytes", "cache-control": "public, max-age=86400", "x-content-type-options": "nosniff" };
   const r = /^bytes=(\d*)-(\d*)$/.exec(request.headers.get("range") || "");
@@ -141215,7 +141220,7 @@ const __DL_STYLE = `
 .dl-song{max-width:26rem;margin-top:2.5rem}.dl-poster img{display:block;width:100%;height:auto;margin:1.25rem 0 .75rem;border:1px solid rgba(227,180,95,.4)}
 .dl-player{margin-top:1.25rem;aspect-ratio:16/9;background:#000}.dl-player iframe,.dl-play{width:100%;height:100%;border:0;padding:0}.dl-play{position:relative;cursor:pointer;background:#000}.dl-play img{width:100%;height:100%;object-fit:cover}
 .dl-play span{position:absolute;inset:0;margin:auto;width:3.5rem;height:3.5rem;display:grid;place-items:center;border-radius:99px;background:#0c1621;color:#f4f1ea;border:2px solid #e3b45f;font-size:1.25rem}
-.dl-vid{max-width:26rem;margin-top:2.5rem}.dl-vid video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border:1px solid rgba(227,180,95,.4);margin:1.25rem 0 .75rem}.dl-link{color:#e3b45f}.dl details{margin-top:1.25rem}.dl summary{cursor:pointer;min-height:2.75rem}.dl .dl-photos{margin-top:3.5rem}
+.dl-vid{margin-top:2.5rem}.dl-vgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr))}.dl-vid video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border:1px solid rgba(227,180,95,.4);margin:1.25rem 0 .75rem}.dl-link{color:#e3b45f}.dl details{margin-top:1.25rem}.dl summary{cursor:pointer;min-height:2.75rem}.dl .dl-photos{margin-top:3.5rem}
 .dl h3{font-family:var(--font-display,Georgia,serif);font-weight:400;font-size:1.05rem;line-height:1.1;margin:0;flex:1}
 .dl{background:#0c1621;color:#f4f1ea}.dl a:focus-visible,.dl button:focus-visible,.dl summary:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
 .dl-w{width:min(100% - 2rem,76rem);margin-inline:auto;padding:clamp(2.5rem,7vw,5rem) 0}
@@ -141235,7 +141240,7 @@ function __dlMain(lang) {
   return `<main id="main" class="flex-1 dl"><style>${__DL_STYLE}</style><div class="dl-w"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p><p class="dl-hint">${x(T.hint)} ${x(T.lic)}</p>${__dlSong(lang)}${__dlVid(lang)}${__dlPosters(lang)}${__dlArt(lang)}<h2 class="dl-photos">${x((__DL_SONG[lang] || __DL_SONG.en).ph)}</h2><ul class="dl-grid">${items}</ul></div>${__DL_PLAY}</main>`;
 }
 // Le immagini stanno nel KV (chiavi dl:<nome>, tools/upload_download_kv.py); si leggono solo nomi noti.
-const __DL_NAMES = new Set(["pordenone-nostra", __DL_VID + "-poster", ...__DL_PHOTOS.map((p) => p[0]), ...__DL_POSTERS.map((p) => "poster-" + p[0]), ...__DL_ART.flatMap((p) => ["art-" + p[0], "art-" + p[0] + "-a4"])].flatMap((n) => [n, n + ".thumb"]));
+const __DL_NAMES = new Set(["pordenone-nostra", ...__DL_VIDS.map((v) => v[0] + "-poster"), ...__DL_PHOTOS.map((p) => p[0]), ...__DL_POSTERS.map((p) => "poster-" + p[0]), ...__DL_ART.flatMap((p) => ["art-" + p[0], "art-" + p[0] + "-a4"])].flatMap((n) => [n, n + ".thumb"]));
 async function __dlImage(pathname, env) {
   const v = /^\/download\/([a-z0-9-]+)\.svg$/.exec(pathname);
   if (v) return Object.hasOwn(__DL_SVG, v[1]) ? new Response(__DL_SVG[v[1]], { headers: { "content-type": "image/svg+xml; charset=utf-8", "content-disposition": "attachment", "content-security-policy": "default-src 'none'; sandbox", "cache-control": "public, max-age=86400", "x-content-type-options": "nosniff" } }) : null;

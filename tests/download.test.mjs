@@ -15,7 +15,7 @@ test("pagina: 4 lingue, un h1, 45 foto con alt e link di download", () => {
   for (const l of ["it", "en", "de", "sl"]) {
     const h = main(l);
     assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, l);
-    assert.equal((h.match(/ download="pordenone-/g) || []).length, 81, l); // +1 video
+    assert.equal((h.match(/ download="pordenone-/g) || []).length, 82, l); // +2 video
     assert.equal((h.match(/<img [^>]*alt="[^"]+"/g) || []).length, 63, l);
     assert.ok(h.includes(esc(TXT[l].hint)), l);
     assert.doesNotMatch(h, /MNC, (curator|Kurator|skrbnik)/, l);
@@ -97,8 +97,10 @@ test("nome accessibile: contiene il testo visibile (WCAG 2.5.3)", () => {
 test("video: sezione in 4 lingue con descrizione, poster e download; MP4 con Range", async () => {
   for (const l of ["it", "en", "de", "sl"]) {
     const h = main(l);
-    assert.ok(h.includes('<source src="/download/pordenone-bianco-e-nero.mp4" type="video/mp4">') && h.includes('download="pordenone-bianco-e-nero.mp4"'), l);
-    assert.ok(h.includes('aria-describedby="dl-vid-d"') && h.includes('poster="/download/video-bianco-nero-poster.jpg"'), l);
+    for (const [f, k, d] of [["pordenone-bianco-e-nero", "video-bianco-nero", 0], ["pordenone-a-colori", "video-fontana-colore", 1]]) {
+      assert.ok(h.includes(`<source src="/download/${f}.mp4" type="video/mp4">`) && h.includes(`download="${f}.mp4"`), l + f);
+      assert.ok(h.includes(`aria-describedby="dl-vid-d${d}"`) && h.includes(`poster="/download/${k}-poster.jpg"`), l + f);
+    }
   }
   const bytes = new Uint8Array(100).map((_, i) => i);
   const env = { EVENTS: { get: async (k) => (k === "dl:video-bianco-nero" ? bytes.buffer : null) } };
@@ -111,6 +113,7 @@ test("video: sezione in 4 lingue con descrizione, poster e download; MP4 con Ran
   r = await vid(rq("bytes=-5"), env); assert.equal(r.headers.get("content-range"), "bytes 95-99/100");
   assert.equal((await vid(rq("bytes=500-600"), env)).status, 416);
   assert.equal(await vid(new Request("https://x.test/download/altro.mp4"), env), null);
-  assert.ok(existsSync(new URL("../assets/site/download/video-bianco-nero.mp4", import.meta.url)));
+  for (const f of ["video-bianco-nero", "video-fontana-colore"]) for (const e of [".mp4", "-poster.jpg"]) assert.ok(existsSync(new URL(`../assets/site/download/${f}${e}`, import.meta.url)), f + e);
+  assert.equal((await vid(new Request("https://x.test/download/pordenone-a-colori.mp4"), { EVENTS: { get: async (k) => (k === "dl:video-fontana-colore" ? bytes.buffer : null) } })).status, 200);
   assert.ok(w.includes("const __dv = await __dlVideo(request, env)"));
 });

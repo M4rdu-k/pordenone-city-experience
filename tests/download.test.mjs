@@ -117,3 +117,8 @@ test("video: sezione in 4 lingue con descrizione, poster e download; MP4 con Ran
   assert.equal((await vid(new Request("https://x.test/download/pordenone-a-colori.mp4"), { EVENTS: { get: async (k) => (k === "dl:video-fontana-colore" ? bytes.buffer : null) } })).status, 200);
   assert.ok(w.includes("const __dv = await __dlVideo(request, env)"));
 });
+
+test("video: la regola della griglia video ha priorita' su .dl-grid", () => {
+  assert.match(src, /\.dl-vid \.dl-vgrid\{grid-template-columns/);
+  assert.match(src, /\.dl-vid h3,\.dl-vid p,\.dl-vid \.dl-get\{overflow-wrap:anywhere\}/);
+});

@@ -140352,7 +140352,7 @@ function __footNav(jsx, jsxs, A, t) {
   ] });
 }
 // ==== fine nav footer ====
-const __BUILD_ID = "1796280961";
+const __BUILD_ID = "1796280962";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();
@@ -141220,7 +141220,7 @@ const __DL_STYLE = `
 .dl-song{max-width:26rem;margin-top:2.5rem}.dl-poster img{display:block;width:100%;height:auto;margin:1.25rem 0 .75rem;border:1px solid rgba(227,180,95,.4)}
 .dl-player{margin-top:1.25rem;aspect-ratio:16/9;background:#000}.dl-player iframe,.dl-play{width:100%;height:100%;border:0;padding:0}.dl-play{position:relative;cursor:pointer;background:#000}.dl-play img{width:100%;height:100%;object-fit:cover}
 .dl-play span{position:absolute;inset:0;margin:auto;width:3.5rem;height:3.5rem;display:grid;place-items:center;border-radius:99px;background:#0c1621;color:#f4f1ea;border:2px solid #e3b45f;font-size:1.25rem}
-.dl-vid{margin-top:2.5rem}.dl-vgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr))}.dl-vid video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border:1px solid rgba(227,180,95,.4);margin:1.25rem 0 .75rem}.dl-link{color:#e3b45f}.dl details{margin-top:1.25rem}.dl summary{cursor:pointer;min-height:2.75rem}.dl .dl-photos{margin-top:3.5rem}
+.dl-vid{margin-top:2.5rem}.dl-vid .dl-vgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr))}.dl-vid li{min-width:0}.dl-vid h3,.dl-vid p,.dl-vid .dl-get{overflow-wrap:anywhere}.dl-vid video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border:1px solid rgba(227,180,95,.4);margin:1.25rem 0 .75rem}.dl-link{color:#e3b45f}.dl details{margin-top:1.25rem}.dl summary{cursor:pointer;min-height:2.75rem}.dl .dl-photos{margin-top:3.5rem}
 .dl h3{font-family:var(--font-display,Georgia,serif);font-weight:400;font-size:1.05rem;line-height:1.1;margin:0;flex:1}
 .dl{background:#0c1621;color:#f4f1ea}.dl a:focus-visible,.dl button:focus-visible,.dl summary:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
 .dl-w{width:min(100% - 2rem,76rem);margin-inline:auto;padding:clamp(2.5rem,7vw,5rem) 0}

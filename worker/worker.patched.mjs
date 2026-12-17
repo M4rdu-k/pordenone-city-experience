@@ -140370,7 +140370,7 @@ function __footNav(jsx, jsxs, A, t) {
   ] });
 }
 // ==== fine nav footer ====
-const __BUILD_ID = "1796280971";
+const __BUILD_ID = "1796280972";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();
@@ -140923,6 +140923,12 @@ function __gpJsonLd(path) {
   return out;
 }
 
+// Legenda dell'abbreviazione PCE, in fondo alla pagina (solo dove il titolo e' stato abbreviato).
+function __gpAddLegenda(html) {
+  const end = html.lastIndexOf("</body>");
+  const p = '<p class="pce-legenda" style="margin:0;padding:.75rem 1rem;text-align:center;font-size:.8rem;background:#fff;color:#1a2a4a"><abbr title="Pordenone City Experience">PCE</abbr> = Pordenone City Experience</p>';
+  return end > 0 ? html.slice(0, end) + p + html.slice(end) : html;
+}
 // Ritocchi alle pagine HTML gia' esistenti.
 function __gpHtml(html, pathname, daily, build) {
   const path = pathname.replace(/\/$/, "") || "/";
@@ -140932,7 +140938,7 @@ function __gpHtml(html, pathname, daily, build) {
     if (/aria-label=/.test(rest)) return m;
     return "<a " + a + ' aria-label="' + __GP_LANG[l] + (/aria-current="true"/.test(rest) ? " (" + __GP_CUR[l] + ")" : "") + '"' + rest + ">";
   });
-  if (!/^\/it(\/|$)/.test(path)) return html;
+  if (!/^\/it(\/|$)/.test(path)) return pceShort ? __gpAddLegenda(html) : html;
   const byId = new Map(__GP_DATA.events.map((e) => [e.id, e]));
   html = html.replace(/(<script type="application\/ld\+json"[^>]*>)([\s\S]*?)<\/script>/g, (all, open, json) => {
     let data, changed = false;
@@ -140954,9 +140960,8 @@ function __gpHtml(html, pathname, daily, build) {
   const at = html.lastIndexOf("<footer");
   if (block && at > 0) html = html.slice(0, at) + block + html.slice(at);
   const end = html.lastIndexOf("</body>");
-  const legenda = pceShort ? '<p class="pce-legenda" style="margin:0;padding:.75rem 1rem;text-align:center;font-size:.8rem;background:#fff;color:#1a2a4a"><abbr title="Pordenone City Experience">PCE</abbr> = Pordenone City Experience</p>' : "";
-  if (end > 0) html = html.slice(0, end) + legenda + '<script defer src="/pce-gap.js?v=' + build + '"></script>' + html.slice(end);
-  return html;
+  if (end > 0) html = html.slice(0, end) + '<script defer src="/pce-gap.js?v=' + build + '"></script>' + html.slice(end);
+  return pceShort ? __gpAddLegenda(html) : html;
 }
 
 function __gpLlmsFull(daily) {

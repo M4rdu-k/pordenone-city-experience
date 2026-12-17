@@ -7,7 +7,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 def entries(folder=ROOT / "assets/site/download"):
     return [{"key": "dl:" + p.stem, "value": base64.b64encode(p.read_bytes()).decode(), "base64": True}
-            for p in sorted(folder.glob("*.jpg"))]
+            for p in sorted([*folder.glob("*.jpg"), *folder.glob("*.mp4")])]
 
 def main(account):
     ns = next(b["namespace_id"] for b in json.loads((ROOT / "worker/settings.json").read_text())["bindings"] if b["name"] == "EVENTS")

@@ -2,10 +2,11 @@
 // Uso: SITE=https://... OUT=dist-static node tools/static/mirror.mjs
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
+const CANON = "https://pordenonecityexperience.com";
 const BASE = (process.env.SITE || "https://pordenonecityexperience.com").replace(/\/$/, "");
 const OUT = process.env.OUT || "dist-static";
 const POOL = Number(process.env.POOL || 4);
-const get = async (u, n = 4) => {
+const get = async (u, n = 8) => {
   let r;
   for (let t = 0; t < n; t++) {
     try { r = await fetch(u, { redirect: "manual", headers: { "user-agent": "pce-static-mirror/1" } }); if (r.status < 500) return r; } catch (e) { r = null; }
@@ -32,9 +33,9 @@ const collect = (text, from) => {
 let ok = 0;
 await pool(pages, async (p) => {
   const r = await get(BASE + p);
-  const html = r && r.status === 200 ? await r.text() : "";
+  let html = r && r.status === 200 ? await r.text() : "";
   if (!html.includes("<html") || /noindex/.test(r.headers.get("x-robots-tag") || "")) { skipped.push([p, r && r.status]); return; }
-  await save((p.slice(1) || "index") + ".html", html); ok++; collect(html);
+  html = html.replaceAll(BASE, CANON); await save((p.slice(1) || "index") + ".html", html); ok++; collect(html);
 });
 console.log("pagine salvate:", ok, "saltate:", skipped.length);
 if (skipped.length) console.log(JSON.stringify(skipped.slice(0, 20)));

@@ -140269,8 +140269,7 @@ function __secHeaders(request, res) {
   set("referrer-policy", "strict-origin-when-cross-origin");
   set("permissions-policy", "camera=(), microphone=(), geolocation=(self), payment=(), usb=(), interest-cohort=()");
   set("x-frame-options", "SAMEORIGIN");
-  set("content-security-policy", "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; upgrade-insecure-requests");
-  set("content-security-policy-report-only", "default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; font-src 'self' data: https:; connect-src 'self' https:; media-src 'self' blob: https:; frame-src https:; worker-src 'self' blob:; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'");
+  set("content-security-policy", "default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; font-src 'self' data: https:; connect-src 'self' https:; media-src 'self' blob: https:; frame-src https:; worker-src 'self' blob:; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; upgrade-insecure-requests");
   const sc = out.headers.getSetCookie ? out.headers.getSetCookie() : [];
   if (sc.some((c) => !/;\s*secure/i.test(c))) {
     out.headers.delete("set-cookie");
@@ -140371,7 +140370,7 @@ function __footNav(jsx, jsxs, A, t) {
   ] });
 }
 // ==== fine nav footer ====
-const __BUILD_ID = "1796280969";
+const __BUILD_ID = "1796280970";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();
@@ -140771,6 +140770,10 @@ const __GP_ORIGIN = "https://pordenonecityexperience.com";
 const __GP_LANG = { it: "Italiano", en: "English", de: "Deutsch", sl: "Slovenščina" };
 const __GP_CUR = { it: "lingua corrente", en: "current language", de: "aktuelle Sprache", sl: "trenutni jezik" };
 const __gpEsc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+function __gpShortTitle(t) {
+  const n = t.replace(/&#?\w+;/g, "x").length;
+  return n > 65 ? t.replace(/ (\||·) Pordenone City Experience$/, " $1 PCE") : t;
+}
 const __gpLd = (o) => '<script type="application/ld+json">' + JSON.stringify(o).replace(/</g, "\\u003c") + "</script>";
 const __gpUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
 const __gpIsId = (id) => /^[a-z0-9-]{1,140}$/.test(id);
@@ -140809,8 +140812,23 @@ function __gpEvents(daily) {
   return out.filter((e) => e.t);
 }
 
+const __GP_MESI = { gennaio: 1, febbraio: 2, marzo: 3, aprile: 4, maggio: 5, giugno: 6, luglio: 7, agosto: 8, settembre: 9, ottobre: 10, novembre: 11, dicembre: 12 };
+// Solo formati con giorno esatto ("29 giugno 2027", "6 – 13 marzo 2027", "31 agosto – 12 settembre 2027"); il resto resta senza Event.
+function __gpParseWhen(w) {
+  if (!w || /indicativ|annunciare/i.test(w)) return null;
+  const M = "(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)";
+  const iso = (y, m, d) => y + "-" + String(__GP_MESI[m.toLowerCase()]).padStart(2, "0") + "-" + String(d).padStart(2, "0");
+  const t = w.trim();
+  let r = new RegExp("^(\\d{1,2}) " + M + " [–-] (\\d{1,2}) " + M + " (20\\d\\d)$", "i").exec(t);
+  if (r) return [iso(r[5], r[2], r[1]), iso(r[5], r[4], r[3])];
+  r = new RegExp("^(\\d{1,2}) (?:[–-]|e) (\\d{1,2}) " + M + " (20\\d\\d)$", "i").exec(t);
+  if (r) return [iso(r[4], r[3], r[1]), iso(r[4], r[3], r[2])];
+  r = new RegExp("^(\\d{1,2}) " + M + " (20\\d\\d)$", "i").exec(t);
+  if (r) return [iso(r[3], r[2], r[1]), iso(r[3], r[2], r[1])];
+  return null;
+}
 function __gpEventLd(e) {
-  if (!e.start) return null;
+  if (!e.start) { const r = __gpParseWhen(e.when); if (!r) return null; e = { ...e, start: r[0], end: r[1] }; }
   const o = {
     "@context": "https://schema.org", "@type": "Event", name: e.t, startDate: e.start, endDate: e.end || e.start,
     eventStatus: "https://schema.org/EventScheduled", eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
@@ -140908,6 +140926,7 @@ function __gpJsonLd(path) {
 // Ritocchi alle pagine HTML gia' esistenti.
 function __gpHtml(html, pathname, daily, build) {
   const path = pathname.replace(/\/$/, "") || "/";
+  html = html.replace(/<title>([^<]*)<\/title>/, (m, t) => "<title>" + __gpShortTitle(t) + "</title>");
   html = html.replace(/<a (hreflang="(it|en|de|sl)" lang="\2")([^>]*)>/gi, (m, a, l, rest) => {
     if (/aria-label=/.test(rest)) return m;
     return "<a " + a + ' aria-label="' + __GP_LANG[l] + (/aria-current="true"/.test(rest) ? " (" + __GP_CUR[l] + ")" : "") + '"' + rest + ">";

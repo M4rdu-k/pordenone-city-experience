@@ -1,0 +1,25 @@
+name: static-staging
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '40 5 * * *'
+concurrency:
+  group: static-staging
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Copia statica del sito
+        run: node tools/static/mirror.mjs
+      - name: Pubblica sul Worker di prova (pce-static)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          npm install --no-save --ignore-scripts @noble/hashes
+          node tools/static/deploy_static.mjs

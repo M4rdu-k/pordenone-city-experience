@@ -32,3 +32,9 @@ test("le etichette legali esistono davvero nei messaggi it/en (percorso footer.l
   for (const l of ["Rechtliche Informationen", "Pravne informacije"]) assert.ok(w.includes('\\"footer\\": {\\"legal\\": {\\"title\\": \\"' + l), l);
   assert.doesNotMatch(w, /t\("legal\./);
 });
+test("pagina Il progetto: testo it/en, route /about, nessun segnaposto", () => {
+  const i = w.indexOf("const __AB_TXT"), t = w.slice(i, w.indexOf("\n", i));
+  for (const f of ["sviluppatore, appassionato di cultura, musica e fotografia e residente a Pordenone", "luoghi e agli eventi della sua amata citt", "developer who lives in Pordenone"]) assert.ok(t.replace(/\\u00e0/g, "à").includes(f) || t.includes(f), f);
+  assert.ok(w.includes('"/it/about": ["it", "about"]') && w.includes('"/en/about": ["en", "about"]'));
+  assert.ok(w.includes('kind === "about" ? __acPageHtml(loc, css, __AB_TXT, __AB_SLUG)'));
+});

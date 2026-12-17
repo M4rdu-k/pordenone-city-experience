@@ -57,8 +57,9 @@ console.log("asset:", seen.size, "non scaricati:", failed.length);
 if (failed.length) console.log(JSON.stringify(failed.slice(0, 30)));
 
 // intestazioni di sicurezza copiate dalla home pubblicata (stesse del Worker)
-const h = (await get(BASE + "/it")).headers;
+const h = (await get((process.env.HEADERS_FROM || BASE).replace(/\/$/, "") + "/it")).headers;
 const keep = ["strict-transport-security", "x-content-type-options", "referrer-policy", "permissions-policy", "x-frame-options", "content-security-policy", "content-security-policy-report-only"];
+if (keep.filter((k) => h.get(k)).length < 5) { console.error("header di sicurezza mancanti: mirror annullato"); process.exit(1); }
 const lines = ["/*", ...keep.filter((k) => h.get(k)).map((k) => `  ${k}: ${h.get(k)}`), "/_next/static/*", "  cache-control: public, max-age=31536000, immutable", "/images/*", "  cache-control: public, max-age=31536000, immutable"];
 await save("_headers", lines.join("\n") + "\n");
 await save("_mirror.json", JSON.stringify({ at: new Date().toISOString(), pages: ok, assets: seen.size - failed.length }));

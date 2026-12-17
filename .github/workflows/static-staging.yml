@@ -1,6 +1,10 @@
-name: static-staging
+name: static-staging # pubblica il sito statico (pce-static, dominio vero)
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: [deploy]
+    types: [completed]
+    branches: [main]
   schedule:
     - cron: '40 5 * * *'
 concurrency:
@@ -10,12 +14,16 @@ permissions:
   contents: read
 jobs:
   mirror:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Copia statica del sito
+        env:
+          SITE: https://origin.pordenonecityexperience.com
+          HEADERS_FROM: https://pordenonecityexperience.com
         run: node tools/static/mirror.mjs
       - name: Pubblica sul Worker di prova (pce-static)
         env:

@@ -29,7 +29,7 @@ function __sfPages() {
   const map = new Map();
   const items = [...__SM_CORE.map((s) => [s, s]), ...__SM_PAGES];
   for (const [it, en] of items) {
-    const langs = en === "about" ? ["it", "en"] : __SF_LANGS;
+    const langs = __SF_LANGS;
     const path = (l) => { const s = l === "it" ? it : en; return "/" + l + (s ? "/" + s : ""); };
     const alts = langs.map((l) => [l, __SM_BASE + path(l)]).concat([["x-default", __SM_BASE + path("en")]]);
     for (const l of langs) map.set(path(l), { lang: l, key: en, alts });
@@ -80,7 +80,6 @@ function __sfHtml(html, pathname) {
   if (cut < 0) return html;
   const head = page ? __sfHead(html.slice(0, cut), page, __SM_BASE + path) : html.slice(0, cut);
   let body = html.slice(cut)
-    .replace(/href="\/(?:de|sl)\/about"/g, 'href="/en/about"')
     .replace(/href="http:\/\/([^/"]+)/g, (m, host) => (__SF_HTTPS.includes(host) ? 'href="https://' + host : m));
   for (const [it, en] of __SM_PAGES) if (it !== en) body = body.replace(new RegExp('href="/(en|de|sl)/' + it + '(?=["#?])', "g"), 'href="/$1/' + en);
   if (page && page.key === "weather-information") body = body.split('href="#eventi"').join('href="/' + lang + "/" + (lang === "it" ? "scopri-il-friuli-venezia-giulia" : "discover-friuli-venezia-giulia") + '#eventi"');

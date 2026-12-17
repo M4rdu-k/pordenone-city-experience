@@ -15,9 +15,8 @@ const set = new Set(locs);
 for (const block of xml.split("<url>").slice(1)) {
   const loc = block.match(/<loc>([^<]+)/)[1];
   const alts = [...block.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)];
-  // /about esiste solo in it/en (de e sl rimandano a /en/about)
   // le schede evento/luogo esistono solo in italiano
-  const need = CARD.test(loc) ? ["it"] : /\/(it|en)\/about$/.test(loc) ? ["it", "en"] : LANGS;
+  const need = CARD.test(loc) ? ["it"] : LANGS;
   for (const l of need) if (!alts.some((a) => a[1] === l)) bad(`${loc}: manca hreflang ${l}`);
   for (const a of alts) if (!set.has(a[2])) bad(`${loc}: alternativa ${a[1]} non in sitemap (${a[2]})`);
 }

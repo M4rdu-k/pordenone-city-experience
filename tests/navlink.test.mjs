@@ -36,7 +36,7 @@ test("pagina Il progetto: testo it/en, route /about, nessun segnaposto", () => {
   const i = w.indexOf("const __AB_TXT"), t = w.slice(i, w.indexOf("\n", i));
   for (const f of ["sviluppatore, appassionato di cultura, musica e fotografia e residente a Pordenone", "luoghi e agli eventi della sua amata citt", "developer who lives in Pordenone"]) assert.ok(t.replace(/\\u00e0/g, "à").includes(f) || t.includes(f), f);
   assert.ok(w.includes('"/it/about": ["it", "about"]') && w.includes('"/en/about": ["en", "about"]'));
-  assert.ok(w.includes('kind === "about" ? __acPageHtml(loc, css, __AB_TXT, __AB_SLUG)'));
+  assert.ok(w.includes('kind === "about" ? __acPageHtml(loc, css, '));
 });
 test("__atlCss non legge una pagina intercettata dal worker (evita ricorsione infinita)", () => {
   const i = w.indexOf("async function __atlCss"), body = w.slice(i, w.indexOf("\n}\n", i));
@@ -44,4 +44,11 @@ test("__atlCss non legge una pagina intercettata dal worker (evita ricorsione in
   assert.ok(m, "fetch non trovato");
   const routes = w.slice(w.indexOf("const __ATL_ROUTES"), w.indexOf("\n", w.indexOf("const __ATL_ROUTES")));
   assert.ok(!routes.includes('"' + m[1] + '"'), m[1] + " e' una route del worker");
+});
+test("Il progetto: de/sl con testo proprio, nessun redirect /de|sl/about", () => {
+  const i = w.indexOf("const __AB_TXT"), t = JSON.parse(w.slice(i + 17, w.indexOf("\n", i)).replace(/;$/, ""));
+  for (const l of ["it", "en", "de", "sl"]) assert.equal(t[l].sec.length, 5, l);
+  assert.ok(t.de.sec[0].b[0][1].includes("Pordenone lebt") && t.sl.sec[0].b[0][1].includes("živi v Pordenonu"));
+  assert.ok(w.includes('ui === "de" || ui === "sl" ? { en: __AB_TXT[ui] } : __AB_TXT'));
+  assert.ok(!w.includes('u.pathname === "/de/about"'));
 });

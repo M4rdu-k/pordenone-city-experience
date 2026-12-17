@@ -23,7 +23,7 @@ test("titolo e descrizione lunghi accorciati, JSON-LD a prova di </script>", () 
 });
 test("link corretti nel corpo", () => {
   const out = sfHtml(doc("", '<a href="/de/about">a</a><a href="/de/scrittori#x">b</a><a href="http://www.hotelsantin.it">c</a><a href="http://evil.test">d</a><a href="#eventi">e</a>'), "/de/weather-information");
-  assert.ok(out.includes('href="/en/about"') && out.includes('href="/de/writers#x"') && out.includes('href="https://www.hotelsantin.it"'));
+  assert.ok(out.includes('href="/de/about"') && out.includes('href="/de/writers#x"') && out.includes('href="https://www.hotelsantin.it"'));
   assert.ok(out.includes('href="http://evil.test"') && out.includes('href="/de/discover-friuli-venezia-giulia#eventi"'));
 });
 test("percorsi senza lingua restano invariati", () => assert.equal(sfHtml(doc("<title>x</title>"), "/api/x"), doc("<title>x</title>")));

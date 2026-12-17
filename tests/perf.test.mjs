@@ -45,3 +45,11 @@ test("logo e icone alleggeriti (stesso aspetto, meno byte)", () => {
   const size = (p) => statSync(new URL("../assets/site/" + p, import.meta.url)).size;
   assert.ok(size("logo/full.webp") < 80000 && size("logo/icon.png") < 20000 && size("pwa-192.png") < 20000 && size("logo/apple.png") < 30000);
 });
+test("script di testa per lo scheletro Oggi: sintassi valida dopo l'escape della stringa", async () => {
+  const m = w.match(/const __REV_HEAD = ('(?:[^'\\\n]|\\.)*');/);
+  assert.ok(m, "__REV_HEAD");
+  const head = eval(m[1]);
+  const js = head.match(/<script>(if\(\/\^[^]*?)<\/script>/)[1];
+  assert.doesNotThrow(() => new Function(js));
+  assert.match(js, /\^\\\/\(it\|en\|de\|sl\)\\\/\?\$/);
+});

@@ -17,6 +17,6 @@ if "/*pce-oggi*/" not in s:
     s = s[:i] + "const __REV_CSS = " + json.dumps(css) + ";" + s[j:]
     old = "const __REV_HEAD = '<meta name=\"color-scheme\" content=\"light\"/>"
     assert s.count(old) == 1
-    s = s.replace(old, "const __REV_HEAD = '" + HEADJS.replace("'", "\\'") + "<meta name=\"color-scheme\" content=\"light\"/>")
+    s = s.replace(old, "const __REV_HEAD = '" + HEADJS.replace("\\", "\\\\").replace("'", "\\'") + "<meta name=\"color-scheme\" content=\"light\"/>")
 W.write_text(s, encoding="utf-8")
 subprocess.run([sys.executable, str(ROOT / "tools/apply_patch_2026-12-16a_oggi_home.py")], check=True)  # rigenera __OGGI_JS dal client e aggiorna la build

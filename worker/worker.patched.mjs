@@ -138231,7 +138231,7 @@ function __seoTail(st) {
   if (st.url) {
     const site = "https://pordenonecityexperience.com", home = /^https:\/\/pordenonecityexperience\.com\/(it|en|de|sl)\/?$/.test(st.url);
     const org = { "@type": "Organization", "@id": site + "/#org", name: "Pordenone City Experience", url: site, logo: __LOGO_OG, founder: { "@type": "Organization", name: "MNC Software Development" } };
-    const graph = [org, { "@type": "WebSite", "@id": site + "/#site", url: site, name: "Pordenone City Experience", inLanguage: ["it", "en", "de", "sl"], publisher: { "@id": site + "/#org" } },
+    const graph = [org, { "@type": "WebSite", "@id": site + "/#site", url: site, name: "Pordenone City Experience", alternateName: "PCE", inLanguage: ["it", "en", "de", "sl"], publisher: { "@id": site + "/#org" } },
       { "@type": "WebPage", "@id": st.url + "#page", url: st.url, name: st.og || st.title, description: st.desc || st.ogd || "", inLanguage: st.lang, isPartOf: { "@id": site + "/#site" }, publisher: { "@id": site + "/#org" }, primaryImageOfPage: __LOGO_OG }];
     if (home) for (const ev of (__REV_EV[st.lang] || [])) graph.push(ev);
     if (!home) graph.push({ "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Pordenone City Experience", item: site + "/" + st.lang }, { "@type": "ListItem", position: 2, name: st.og || st.title, item: st.url }] });
@@ -140370,7 +140370,7 @@ function __footNav(jsx, jsxs, A, t) {
   ] });
 }
 // ==== fine nav footer ====
-const __BUILD_ID = "1796280970";
+const __BUILD_ID = "1796280971";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();
@@ -140926,7 +140926,8 @@ function __gpJsonLd(path) {
 // Ritocchi alle pagine HTML gia' esistenti.
 function __gpHtml(html, pathname, daily, build) {
   const path = pathname.replace(/\/$/, "") || "/";
-  html = html.replace(/<title>([^<]*)<\/title>/, (m, t) => "<title>" + __gpShortTitle(t) + "</title>");
+  let pceShort = false;
+  html = html.replace(/<title>([^<]*)<\/title>/, (m, t) => { const u = __gpShortTitle(t); pceShort = u !== t; return "<title>" + u + "</title>"; });
   html = html.replace(/<a (hreflang="(it|en|de|sl)" lang="\2")([^>]*)>/gi, (m, a, l, rest) => {
     if (/aria-label=/.test(rest)) return m;
     return "<a " + a + ' aria-label="' + __GP_LANG[l] + (/aria-current="true"/.test(rest) ? " (" + __GP_CUR[l] + ")" : "") + '"' + rest + ">";
@@ -140953,7 +140954,8 @@ function __gpHtml(html, pathname, daily, build) {
   const at = html.lastIndexOf("<footer");
   if (block && at > 0) html = html.slice(0, at) + block + html.slice(at);
   const end = html.lastIndexOf("</body>");
-  if (end > 0) html = html.slice(0, end) + '<script defer src="/pce-gap.js?v=' + build + '"></script>' + html.slice(end);
+  const legenda = pceShort ? '<p class="pce-legenda" style="margin:0;padding:.75rem 1rem;text-align:center;font-size:.8rem;background:#fff;color:#1a2a4a"><abbr title="Pordenone City Experience">PCE</abbr> = Pordenone City Experience</p>' : "";
+  if (end > 0) html = html.slice(0, end) + legenda + '<script defer src="/pce-gap.js?v=' + build + '"></script>' + html.slice(end);
   return html;
 }
 

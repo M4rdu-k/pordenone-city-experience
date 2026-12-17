@@ -35,5 +35,12 @@ test("CSP: policy completa applicata dal Worker, niente piu' report-only; mirror
   assert.ok(/object-src 'none'; form-action 'self'; upgrade-insecure-requests"\);/.test(w));
   const m = readFileSync(new URL("../tools/static/mirror.mjs", import.meta.url), "utf8");
   assert.ok(m.includes('content-security-policy: ${csp}') && m.includes('ro + "; upgrade-insecure-requests"'));
-  assert.ok(w.includes('const __BUILD_ID = "1796280970"'));
+  assert.ok(w.includes('const __BUILD_ID = "1796280971"'));
+});
+
+test("legenda PCE: riga visibile solo se il titolo e' abbreviato; alternateName nel WebSite", () => {
+  assert.ok(w.includes("pceShort = u !== t"));
+  assert.ok(w.includes('<abbr title="Pordenone City Experience">PCE</abbr> = Pordenone City Experience'));
+  assert.ok(w.includes("const legenda = pceShort ?") && w.includes("html.slice(0, end) + legenda +"));
+  assert.ok(w.includes('alternateName: "PCE"'));
 });

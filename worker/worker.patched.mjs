@@ -140369,7 +140369,7 @@ function __ecStorable(res) {
 }
 async function __ecStore(cache, key, res) {
   const h = new Headers(res.headers);
-  h.delete("set-cookie"); h.set("x-pce-cached-at", String(Date.now())); h.set("cache-control", "public, max-age=600, s-maxage=86400");
+  h.delete("set-cookie"); h.set("x-pce-cached-at", String(Date.now())); h.set("cache-control", "public, max-age=600, s-maxage=604800");
   await cache.put(key, new Response(res.body, { status: 200, headers: h }));
 }
 // Una sola rigenerazione per pagina per isolate: con molte visite simultanee su una pagina fredda o scaduta
@@ -140408,6 +140408,8 @@ async function __edgeCached(request, ctx, produce) {
       return out;
     }
   }
+  // prefetch a freddo: niente render (costoso in CPU); la visita reale della pagina la genera e la mette in cache
+  if (request.headers.get("next-router-prefetch") || request.headers.get("next-router-segment-prefetch")) return new Response(null, { status: 204, headers: { "cache-control": "no-store", "x-pce-cache": "SKIP" } });
   const r = await __ecRebuild(cache, key, produce, ctx);
   if (r && r.passthrough) return r.passthrough;
   if (r && r.buf) { const o = new Response(r.buf.slice(0), { status: r.status, headers: r.headers }); o.headers.set("x-pce-cache", "MISS"); return o; }

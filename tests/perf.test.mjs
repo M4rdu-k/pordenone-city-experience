@@ -53,3 +53,11 @@ test("script di testa per lo scheletro Oggi: sintassi valida dopo l'escape della
   assert.doesNotThrow(() => new Function(js));
   assert.match(js, /\^\\\/\(it\|en\|de\|sl\)\\\/\?\$/);
 });
+test("cache di bordo: 7 giorni e nessun render a freddo sui prefetch di Next", () => {
+  assert.ok(w.includes('h.set("cache-control", "public, max-age=600, s-maxage=604800")'));
+  assert.ok(w.includes('request.headers.get("next-router-prefetch")') && w.includes('x-pce-cache": "SKIP"'));
+  const i = w.indexOf("async function __edgeCached("), j = w.indexOf("// ==== fine cache di bordo");
+  const f = w.slice(i, j);
+  assert.ok(f.indexOf("cache.match(key)") < f.indexOf("next-router-prefetch"), "il prefetch deve poter leggere la cache prima di essere saltato");
+  assert.ok(f.indexOf("next-router-prefetch") < f.indexOf("await __ecRebuild(cache, key, produce, ctx)"), "salto prima del render");
+});

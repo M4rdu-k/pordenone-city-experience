@@ -22,3 +22,8 @@ test("home: i quattro numeri sono link alle pagine giuste", () => {
   assert.match(w, /className: "pce-stat p-8"/);
 });
 test("CSS aggiunto senza origini esterne", () => { const i = w.indexOf(".pce-stat{"); assert.doesNotMatch(w.slice(i, w.indexOf("\n", i)), /https?:|@import|url\(/); });
+test("tema chiaro dichiarato in ogni pagina (niente scurimento automatico)", () => {
+  const vp = w.split('<meta name="viewport" content="width=device-width, initial-scale=1"/>').length - 1;
+  assert.equal(w.split('<meta name="color-scheme" content="light"/>').length - 1, vp + 1); // + __REV_HEAD
+  assert.match(w, /\/\*pce-light\*\/:root\{color-scheme:light\}/);
+});

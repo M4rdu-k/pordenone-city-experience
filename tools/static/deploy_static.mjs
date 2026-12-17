@@ -19,10 +19,11 @@ const call = async (path, init = {}, token = TOKEN) => {
 
 const acc = (await call("/accounts"))[0].id;
 const files = [];
+const headersTxt = readFileSync(join(DIR, "_headers"), "utf8"); // va nella config degli asset, non nel manifest
 (function walk(d, rel = "") {
   for (const e of readdirSync(d, { withFileTypes: true })) {
     const p = join(d, e.name), r = rel + "/" + e.name;
-    if (e.isDirectory()) walk(p, r); else if (e.name !== "_mirror.json") files.push({ path: r, abs: p, size: statSync(p).size });
+    if (e.isDirectory()) walk(p, r); else if (e.name !== "_mirror.json" && !(rel === "" && e.name === "_headers")) files.push({ path: r, abs: p, size: statSync(p).size });
   }
 })(DIR);
 for (const f of files) {
@@ -50,7 +51,7 @@ for (const bucket of session.buckets) {
 const code = readFileSync("worker/worker.patched.mjs", "utf8").replace(/const __SM_LASTMOD = "\d{4}-\d{2}-\d{2}"/, `const __SM_LASTMOD = "${new Date().toISOString().slice(0, 10)}"`);
 const meta = {
   main_module: "worker.patched.mjs", compatibility_date: "2026-11-01", compatibility_flags: ["nodejs_compat", "global_fetch_strictly_public"],
-  assets: { jwt, config: { html_handling: "auto-trailing-slash", not_found_handling: "none" } },
+  assets: { jwt, config: { html_handling: "auto-trailing-slash", not_found_handling: "none", _headers: headersTxt } },
   bindings: [{ type: "assets", name: "ASSETS" }, { type: "kv_namespace", name: "EVENTS", namespace_id: KV_EVENTS }, { type: "d1", name: "SNAP", id: D1_SNAP }],
   observability: { enabled: true, head_sampling_rate: 1 },
 };

@@ -185,7 +185,7 @@ test("Mappa 3D CesiumJS: motore fissato con SRI, 34 luoghi, 4 lingue, iniezione 
     assert.ok(p.n && p.c.length, p.id);
   }
   assert.ok(w.includes("const __C3D_JS = "));
-  assert.ok(w.includes('<script>" + __C3D_JS + "</script>'));
+  assert.ok(w.includes("S(__C3D_JS)"));
   assert.ok(w.includes("cdn.jsdelivr.net/npm/cesium@") && w.includes('VER = \\"1.147.0\\"'), "versione Cesium fissata");
   assert.equal((w.match(/sha384-[A-Za-z0-9+/]{64}={0,2}/g) || []).length >= 2, true, "SRI per JS e CSS");
   for (const t of ["Pordenone sul globo 3D", "Pordenone on the 3D globe", "Pordenone auf dem 3D-Globus", "Pordenone na 3D globusu"]) assert.ok(w.includes(t), t);
@@ -271,7 +271,7 @@ test("Artisti: Mirko Basaldella con foto", () => {
 
 test("Mappa: sezione Popolazione di Pordenone con i dati forniti", () => {
   for (const k of ["__POP_JS", "52896", "52744", "25718", "27026", "8270", "1384", "Popolazione di Pordenone", "Bev\\u00f6lkerung von Pordenone", "Prebivalstvo Pordenona"]) assert.ok(w.includes(k), k);
-  assert.ok(w.includes("<script>\" + __POP_JS + \"</script>"));
+  assert.ok(w.includes("S(__POP_JS)"));
 });
 
 test("Artisti: foto anche per Pizzinato, Furlan, Sam, Zuccheri, Zavagno", () => {
@@ -284,7 +284,7 @@ test("Artisti: Davide Toffolo fra i fumettisti", () => {
 
 test("Movimento e accessibilità: livello globale con riduci movimento e riparazioni WCAG 2.2", () => {
   for (const k of ["__MO_JS", "prefers-reduced-motion:no-preference", "mo-rise", "scroll-padding-top:7rem", "forced-colors:active", "span[aria-label]:not([role])", "min-height:24px"]) assert.ok(w.includes(k), k);
-  assert.ok(w.includes("<script>\" + __MO_JS + \"</script>"));
+  assert.ok(w.includes("S(__MO_JS)"));
 });
 
 test("Pagine atlante: includono __MO_JS", () => {
@@ -391,7 +391,7 @@ test("SEO: JSON-LD, x-default, og:locale, twitter per pagina", () => {
 
 test("widget meteo integrato in eventi e mappa", () => {
   const src = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
-  for (const k of ["const __METEO_JS", "pce-meteo-wrap", "events|map", "air-quality-api.open-meteo.com", '"</script><script>" + __METEO_JS']) assert.ok(src.includes(k), k);
+  for (const k of ["const __METEO_JS", "pce-meteo-wrap", "events|map", "air-quality-api.open-meteo.com", 'S(__METEO_JS)']) assert.ok(src.includes(k), k);
 });
 
 test("musica: link YouTube nelle schede", () => {
@@ -427,7 +427,7 @@ test("Famiglia Benedetti: link Storia di Pordenone (PDF) tra le fonti", () => {
 });
 
 test("Mappa: niente scheda UNESCO, solo un link alla pagina del Friuli Venezia Giulia", () => {
-  assert.ok(w.includes("const __UNESCO_JS = ") && w.includes('__WEBCAM_JS + "</script><script>" + __UNESCO_JS'));
+  assert.ok(w.includes("const __UNESCO_JS = ") && w.includes("S(__WEBCAM_JS) + S(__UNESCO_JS)"));
   assert.ok(w.includes('pce-fvg-link') && w.includes('"scopri-il-friuli-venezia-giulia"') && w.includes('"discover-friuli-venezia-giulia"'));
   assert.ok(!w.includes('pce-unesco-wrap') && !w.includes("whc.unesco.org/en/list/1363/"));
 });
@@ -445,7 +445,7 @@ test("Muoversi > Autobus: link agli orari PDF del servizio urbano di Pordenone",
 });
 
 test("Autobus: linee urbane di Pordenone con i colori della mappa ufficiale", () => {
-  assert.ok(w.includes("const __BUSLINES_JS = ") && w.includes('__UNESCO_JS + "</script><script>" + __BUSLINES_JS'));
+  assert.ok(w.includes("const __BUSLINES_JS = ") && w.includes("S(__UNESCO_JS) + S(__BUSLINES_JS)"));
   for (const c of ["#e3051b", "#a21925", "#65b32e", "#e0d400", "#66c1be", "#5bc5f2", "#ed6ea7", "#954b97", "#ebc372", "#2581c4", "#f59c00", "#f4aacc", "#9d9e9f"])
     assert.ok(w.includes(c), c);
 });
@@ -588,7 +588,7 @@ test("censimento: link Booking/Trivago/Airbnb per B&B, affittacamere e case vaca
 
 test("guida Dormire: script link prenotazione (4 lingue) iniettato", () => {
   assert.match(w, /const __ACB_JS = /);
-  assert.match(w, /__OCG_JS \+ "<\/script><script>" \+ __ACB_JS/);
+  assert.match(w, /S\(__OCG_JS\) \+ S\(__ACB_JS\)/);
   for (const k of ["Cerca su", "Search on", "Suchen auf", "Išči na"]) assert.ok(w.includes(`on:'${k}'`), k);
   assert.match(w, /rel='noopener noreferrer'|a\.rel='noopener noreferrer'/);
   assert.match(w, /min-h-11/);
@@ -596,7 +596,7 @@ test("guida Dormire: script link prenotazione (4 lingue) iniettato", () => {
 
 test("home: blocchi infografici collegati e footer bilanciato", () => {
   assert.match(w, /const __HLK_JS = /);
-  assert.match(w, /__ACB_JS \+ "<\/script><script>" \+ __HLK_JS/);
+  assert.match(w, /S\(__ACB_JS\) \+ S\(__HLK_JS\)/);
   assert.match(w, /footer nav\[class\*="col-span-3"\] ul\{columns:2/);
   assert.match(w, /\.pce-ov:focus-visible\{outline:3px solid #8f6612/);
   assert.match(w, /prefers-reduced-motion:reduce\)\{\.pce-has-ov,\.pce-go,\.pce-go:after\{transition:none/);
@@ -615,7 +615,7 @@ test("etichette eventi: angoli arrotondati e lucide con rispetto di reduced-moti
 
 test("etichette: stile iniettato globalmente via __LBL_JS", () => {
   assert.match(w, /const __LBL_JS = /);
-  assert.match(w, /__HLK_JS \+ "<\/script><script>" \+ __LBL_JS/);
+  assert.match(w, /S\(__HLK_JS\) \+ S\(__LBL_JS\)/);
 });
 
 test("accessibilita: tabella tariffe scorrevole focalizzabile, numeri decorativi a contrasto sufficiente", () => {

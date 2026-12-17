@@ -25,7 +25,7 @@
     var t = setTimeout(function () { if (c) c.abort(); }, 6000);
     return fetch(u, c ? { signal: c.signal } : {}).then(function (r) { clearTimeout(t); if (!r.ok) throw new Error(r.status); return r.json(); });
   }
-  var CSS = ".pce-oggi,.pce-oggi *{font-feature-settings:'lnum' !important}.pce-oggi{background:#0c1621;color:#f6f1e7;border-bottom:2px solid #d9a441}.pce-oggi__in{max-width:80rem;margin:0 auto;padding:1rem 1rem;display:grid;gap:.9rem 2rem;grid-template-columns:1fr}" +
+  var CSS = ".pce-oggi,.pce-oggi *{font-feature-settings:'lnum' !important}.pce-oggi{min-height:var(--pce-oggi-h,0);background:#0c1621;color:#f6f1e7;border-bottom:2px solid #d9a441}.pce-oggi__in{max-width:80rem;margin:0 auto;padding:1rem 1rem;display:grid;gap:.9rem 2rem;grid-template-columns:1fr}" +
     "@media(min-width:900px){.pce-oggi__in{grid-template-columns:minmax(15rem,20rem) 1fr;align-items:start;padding:1.1rem 2rem}}" +
     ".pce-oggi h2{margin:0;font:600 .75rem/1.2 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f6d27a}" +
     ".pce-oggi__date{margin:.15rem 0 0;font:500 .95rem/1.3 Inter,system-ui,sans-serif;}.pce-oggi__date::first-letter{text-transform:uppercase}" +
@@ -59,6 +59,7 @@
     var all = el("a", "pce-oggi__all", L.all + " →"); all.href = "#today-title"; b.appendChild(all);
     inn.appendChild(a); inn.appendChild(b);
     m.insertBefore(root, m.firstChild);
+    document.documentElement.classList.remove("pce-oggi-wait"); /* lo spazio riservato (CSS) lascia il posto alla fascia: nessuno scatto di layout */
     // Meteo
     getJSON("https://api.open-meteo.com/v1/forecast?latitude=45.9568&longitude=12.6612&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min&forecast_days=1&timezone=Europe%2FRome").then(function (d) {
       var c = d.current; if (!c || typeof c.temperature_2m !== "number") throw new Error("x");
@@ -88,6 +89,6 @@
   }
   var n = 0, t = setInterval(function () {
     if (window.__pceReady && !window.__pceReady()) return;
-    if (build() || ++n > 60) clearInterval(t);
+    if (build() || ++n > 60) { clearInterval(t); document.documentElement.classList.remove("pce-oggi-wait"); }
   }, 300);
 })();

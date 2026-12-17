@@ -24,11 +24,11 @@ for (const block of xml.split("<url>").slice(1)) {
 let n40 = 0;
 const todo = locs.filter((u) => !CARD.test(u) || n40++ % 40 === 0);
 const pool = 3; let i = 0;
-// i render a freddo (query unica) possono dare 5xx transitori: fino a 4 tentativi con attesa crescente
+// URL pulito: usa la cache scaldata da warm.mjs (un render a freddo con query unica supera il limite CPU del piano gratuito su pagine pesanti); fino a 4 tentativi con attesa crescente
 async function get(u) {
   let r;
   for (let t = 0; t < 4; t++) {
-    r = await fetch(u + "?audit=" + Date.now() + t);
+    r = await fetch(u);
     if (r.status < 500) return r;
     await new Promise((ok) => setTimeout(ok, 1500 * (t + 1)));
   }

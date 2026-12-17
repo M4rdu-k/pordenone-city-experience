@@ -10,8 +10,13 @@ const hrefs = [];
 const walk = (n) => { if (!n || typeof n !== "object") return; if (n.type === "A") hrefs.push(n.props.href); [].concat(n.props?.children ?? []).forEach(walk); };
 walk(tree);
 const SLUGS = ["events","origini-della-citta","discover","map","culture","musei-mostre","itineraries","atlante-poesia","scrittori","artisti","cinema-fotografia","musica","radio","ricerca-scienza","locali-storici","meteo-informazioni","giunta","fiere","gallery","guide","transport","natura-parchi","media-locali","download","scuole-circoli","about"];
-test("footer: nav con aria-label", () => { assert.equal(tree.type, "nav"); assert.equal(tree.props["aria-label"], "footer.explore"); });
-test("footer: ogni pagina compare una sola volta", () => assert.deepEqual([...hrefs].sort(), SLUGS.map((s) => "/" + s).sort()));
+const navs = tree.props.children;
+test("footer: due nav con aria-label (esplora e legale)", () => { assert.deepEqual(navs.map((n) => [n.type, n.props["aria-label"]]), [["nav", "footer.explore"], ["nav", "legal.title"]]); });
+test("footer: privacy, accessibilita', GDPR, termini e note legali sempre presenti", () => {
+  for (const c of ["p", "a", "g", "t", "n"]) assert.ok(hrefs.includes("/legal." + c + ".u"), c);
+});
+test("messaggi legali in tutte e 4 le lingue", () => { assert.equal((w.match(/legal\\?": ?\{/g) || []).length, 4); });
+test("footer: ogni pagina compare una sola volta", () => assert.deepEqual(hrefs.filter((h) => !h.startsWith("/legal.")).sort(), SLUGS.map((s) => "/" + s).sort()));
 test("home: i quattro numeri sono link alle pagine giuste", () => {
   for (const h of ['href: "/events"', 'href: "/map"', 'href: "/discover"', 'href: "/itineraries"']) assert.ok(w.includes(h), h);
   assert.match(w, /className: "pce-stat p-8"/);

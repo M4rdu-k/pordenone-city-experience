@@ -93,3 +93,11 @@ test("D1: senza binding SNAP o con errore, __snapGet/__snapPut non rompono nulla
   assert.equal(await m.get("k2"), null);
   await m.put("k3", new Headers({ "x-pce-cached-at": "1" }), "x");
 });
+
+test("PSI: hero WebP incorporato, titoli fascia Oggi non h2/h3, chunk e gap.js immutabili", () => {
+  assert.ok(w.includes("__HERO_WEBP") && w.includes("/img/hero/corso-960.webp") && w.includes("/img/hero/corso-1280.webp"));
+  assert.ok(!w.includes('srcset: { 960: "/img/wc/thumb/4/46/Corso_Vittorio_Emanuele_II_Pordenone.JPG/960px-'));
+  assert.ok(w.includes('el(\\"p\\", \\"oh2\\", L.h)') && !w.includes('el(\\"h2\\", null, L.h)'));
+  assert.ok(w.includes('"/pce-gap.js") { const r = plain(__GP_JS, "text/javascript"); r.headers.set("cache-control", "public, max-age=31536000, immutable")'));
+  assert.ok(w.includes('const __BUILD_ID = "1796280969"'));
+});

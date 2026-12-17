@@ -27,12 +27,12 @@
   }
   var CSS = ".pce-oggi,.pce-oggi *{font-feature-settings:'lnum' !important}.pce-oggi{min-height:var(--pce-oggi-h,0);background:#0c1621;color:#f6f1e7;border-bottom:2px solid #d9a441}.pce-oggi__in{max-width:80rem;margin:0 auto;padding:1rem 1rem;display:grid;gap:.9rem 2rem;grid-template-columns:1fr}" +
     "@media(min-width:900px){.pce-oggi__in{grid-template-columns:minmax(15rem,20rem) 1fr;align-items:start;padding:1.1rem 2rem}}" +
-    ".pce-oggi h2{margin:0;font:600 .75rem/1.2 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f6d27a}" +
+    ".pce-oggi .oh2{margin:0;font:600 .75rem/1.2 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f6d27a}" +
     ".pce-oggi__date{margin:.15rem 0 0;font:500 .95rem/1.3 Inter,system-ui,sans-serif;}.pce-oggi__date::first-letter{text-transform:uppercase}" +
     ".pce-oggi__wx{display:flex;align-items:baseline;gap:.6rem;margin-top:.7rem;flex-wrap:wrap}.pce-oggi__t{font:600 2.4rem/1.15 Inter,system-ui,sans-serif}.pce-oggi__t sup{font-size:1rem;line-height:0;position:relative;top:-.9rem;margin-left:.1rem}" +
     ".pce-oggi__c{font:500 .95rem/1.3 Inter,system-ui,sans-serif}.pce-oggi__mm{font:400 .8rem/1.3 Inter,system-ui,sans-serif;color:#d9d3c5}" +
     ".pce-oggi__src{display:inline-block;margin-top:.35rem;font:400 .72rem/1.3 Inter,system-ui,sans-serif;color:#d9d3c5;text-decoration:underline}" +
-    ".pce-oggi h3{margin:0 0 .4rem;font:600 .75rem/1.2 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#d9d3c5}" +
+    ".pce-oggi .oh3{margin:0 0 .4rem;font:600 .75rem/1.2 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#d9d3c5}" +
     ".pce-oggi ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;grid-template-columns:1fr}@media(min-width:900px){.pce-oggi ul{grid-template-columns:1fr 1fr}}" +
     ".pce-oggi li{margin:0}.pce-oggi li a,.pce-oggi li span.pce-oggi__ev{display:flex;flex-direction:column;justify-content:center;min-height:44px;padding:.35rem .7rem;border:1px solid rgba(246,241,231,.3);color:#f6f1e7;text-decoration:none;font:500 .92rem/1.25 Inter,system-ui,sans-serif}" +
     ".pce-oggi li a:hover{border-color:#f6d27a}.pce-oggi small{font:400 .75rem/1.3 Inter,system-ui,sans-serif;color:#d9d3c5}" +
@@ -46,14 +46,14 @@
     if (!document.getElementById("pce-oggi-css")) { var st = el("style", null, CSS); st.id = "pce-oggi-css"; document.head.appendChild(st); }
     var root = el("section", "pce-oggi"); root.id = "pce-oggi"; root.setAttribute("aria-labelledby", "pce-oggi-h");
     var inn = el("div", "pce-oggi__in"); root.appendChild(inn);
-    var a = el("div"); var h = el("h2", null, L.h); h.id = "pce-oggi-h"; a.appendChild(h);
+    var a = el("div"); var h = el("p", "oh2", L.h); h.id = "pce-oggi-h"; a.appendChild(h);
     var dd = el("p", "pce-oggi__date");
     try { dd.textContent = new Intl.DateTimeFormat(L.loc, { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Rome" }).format(new Date()); } catch (e) { dd.textContent = rome(); }
     a.appendChild(dd);
     var wx = el("div", "pce-oggi__wx"); wx.setAttribute("role", "group"); wx.setAttribute("aria-label", L.wlab);
     wx.appendChild(el("span", "pce-oggi__c", L.load)); a.appendChild(wx);
     var src = el("a", "pce-oggi__src", L.src); src.href = "https://open-meteo.com/"; src.target = "_blank"; src.rel = "noopener noreferrer"; a.appendChild(src);
-    var b = el("div"); var h3 = el("h3", null, L.now); b.appendChild(h3);
+    var b = el("div"); var h3 = el("p", "oh3", L.now); b.appendChild(h3);
     var ul = el("ul"); ul.setAttribute("aria-label", L.now); b.appendChild(ul);
     var st2 = el("p", "pce-oggi__msg", L.load); b.insertBefore(st2, ul);
     var all = el("a", "pce-oggi__all", L.all + " →"); all.href = "#today-title"; b.appendChild(all);

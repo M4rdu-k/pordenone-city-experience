@@ -38,3 +38,10 @@ test("pagina Il progetto: testo it/en, route /about, nessun segnaposto", () => {
   assert.ok(w.includes('"/it/about": ["it", "about"]') && w.includes('"/en/about": ["en", "about"]'));
   assert.ok(w.includes('kind === "about" ? __acPageHtml(loc, css, __AB_TXT, __AB_SLUG)'));
 });
+test("__atlCss non legge una pagina intercettata dal worker (evita ricorsione infinita)", () => {
+  const i = w.indexOf("async function __atlCss"), body = w.slice(i, w.indexOf("\n}\n", i));
+  const m = /fetch\(origin \+ "([^"]+)"/.exec(body);
+  assert.ok(m, "fetch non trovato");
+  const routes = w.slice(w.indexOf("const __ATL_ROUTES"), w.indexOf("\n", w.indexOf("const __ATL_ROUTES")));
+  assert.ok(!routes.includes('"' + m[1] + '"'), m[1] + " e' una route del worker");
+});

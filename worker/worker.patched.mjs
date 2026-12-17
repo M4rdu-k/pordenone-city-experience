@@ -138677,7 +138677,7 @@ let __atlCssCache = null;
 async function __atlCss(origin) {
   if (__atlCssCache) return __atlCssCache;
   try {
-    const r = await fetch(origin + "/it/about", { headers: { accept: "text/html" } });
+    const r = await fetch(origin + "/it/gallery", { headers: { accept: "text/html" } });
     const m = /href="(\/_next\/static\/chunks\/[^"]+\.css)"/.exec(await r.text());
     if (m) return (__atlCssCache = m[1]);
   } catch (e) {}
@@ -140352,7 +140352,7 @@ function __footNav(jsx, jsxs, A, t) {
   ] });
 }
 // ==== fine nav footer ====
-const __BUILD_ID = "1796280957";
+const __BUILD_ID = "1796280958";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

@@ -1,0 +1,39 @@
+name: Eventi FVG - aggiorna archivio KV
+
+# Si avvia quando l'attivita' giornaliera salva data/fvg-events.json su main, oppure a mano.
+on:
+  push:
+    branches: [main]
+    paths: ["data/fvg-events.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fvg-kv
+  cancel-in-progress: false
+
+jobs:
+  kv:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Controlla il JSON
+        run: |
+          python3 - <<'PY'
+          import json
+          d = json.load(open("data/fvg-events.json", encoding="utf8"))
+          assert isinstance(d.get("ev"), list) and 1 <= len(d["ev"]) <= 600, "formato non valido"
+          for x in d["ev"]:
+              assert x.get("t") and x.get("d") and x.get("u", "").startswith("https://"), "voce non valida: %r" % x.get("t")
+          print(len(d["ev"]), "voci valide")
+          PY
+      - name: Scrivi su KV
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          r=$(curl -sS -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            -F "value=@data/fvg-events.json;type=application/json" \
+            "https://api.cloudflare.com/client/v4/accounts/e9dd4b84a8945fb9b87e55d1c4a7c45b/storage/kv/namespaces/a7f7c426464e4b71a605cd4a19201679/values/fvg-events")
+          echo "$r" | python3 -c "import json,sys; d=json.load(sys.stdin); print('success:', d.get('success')); sys.exit(0 if d.get('success') else 1)"

@@ -137622,7 +137622,23 @@ async function __fvgEvLive() {
   return __fvgEvMerge(all);
 }
 let __fvgEvMem = null, __fvgEvFail = 0;
+let __fvgKvMem = null;
+async function __fvgKv() {
+  const now = Date.now();
+  if (__fvgKvMem && now - __fvgKvMem.at < 3e5) return __fvgKvMem.v;
+  let v = null;
+  try {
+    const d = __snapEnv && __snapEnv.EVENTS ? await __snapEnv.EVENTS.get("fvg-events", "json") : null;
+    const today = new Date().toISOString().slice(0, 10);
+    const ev = d && Array.isArray(d.ev) ? d.ev.filter((e) => e && e.t && e.u && /^https:\/\//.test(e.u) && /^\d{4}-\d{2}-\d{2}$/.test(e.d) && e.d >= today) : [];
+    if (ev.length) v = { t: now, live: true, updated: d.updated || new Date(now).toISOString(), ev };
+  } catch (e) { }
+  __fvgKvMem = { at: now, v };
+  return v;
+}
 async function __fvgEvents() {
+  const kv = await __fvgKv();
+  if (kv) return kv;
   const now = Date.now(), W = 7 * 864e5;
   if (__fvgEvMem && now - __fvgEvMem.t < W) return __fvgEvMem;
   const key = new Request("https://pce.internal/fvg-events-v1");
@@ -140370,7 +140386,7 @@ function __footNav(jsx, jsxs, A, t) {
   ] });
 }
 // ==== fine nav footer ====
-const __BUILD_ID = "1796280972";
+const __BUILD_ID = "1796280973";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();

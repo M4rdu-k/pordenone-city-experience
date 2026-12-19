@@ -140391,7 +140391,7 @@ function __footNav(jsx, jsxs, A, t) {
   ] });
 }
 // ==== fine nav footer ====
-const __BUILD_ID = "1796280978";
+const __BUILD_ID = "1796280979";
 const __EC_PATH = /^\/(it|en|de|sl)(\/[a-z0-9-]+|\/(eventi|mappa)\/[a-z0-9-]+)?\/?$/;
 const __EC_FRESH = 21600000, __EC_STALE = 604800000;
 const __ecInflight = new Map();
@@ -140955,11 +140955,14 @@ const __SOC = { instagram: "https://www.instagram.com/pordenonecityexperience/",
 const __SOC_H = { it: "Seguici", en: "Follow us", de: "Folgen Sie uns", sl: "Sledite nam" };
 function __gpSocial(html) {
   const lang = (/<html[^>]*\blang="(it|en|de|sl)"/.exec(html) || [])[1], tail = '</div></div><div class="border-t border-ivory/10">', at = html.indexOf(tail);
-  if (!lang || at < 0 || html.includes("data-social")) return html;
+  if (!lang) return html;
+  if (!html.includes("pce-social.js")) html = html.replace("</body>", '<script defer src="/pce-social.js"></script></body>');
+  if (at < 0 || html.includes("data-social")) return html;
   const li = (n, u) => `<li><a class="inline-flex min-h-11 items-center hover:text-gold" href="${u}" rel="me noopener noreferrer" aria-label="${n}: Pordenone City Experience">${n}</a></li>`;
   return html.slice(0, at) + `<div data-social style="margin-top:2rem"><h2 class="label mb-3 text-gold">${__SOC_H[lang]}</h2><ul class="flex flex-wrap gap-x-6">${li("Instagram", __SOC.instagram)}${li("YouTube", __SOC.youtube)}</ul></div></div></div><div class="border-t border-ivory/10">` + html.slice(at + tail.length);
 }
 // ==== fine Social ====
+const __SOC_JS = "/* Instagram e YouTube nel piede anche dove il browser lo ridisegna (home). MNC Software Development */\n(function () {\n  if (window.__pceSocial) return; window.__pceSocial = 1;\n  var D = document, H = { it: \"Seguici\", en: \"Follow us\", de: \"Folgen Sie uns\", sl: \"Sledite nam\" },\n    L = [[\"Instagram\", \"https://www.instagram.com/pordenonecityexperience/\"], [\"YouTube\", \"https://www.youtube.com/@pordenonecityexperience\"]];\n  function el(tag, attrs, text) { var e = D.createElement(tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (text) e.textContent = text; return e; }\n  function run() {\n    var f = D.querySelector(\"footer\"), lang = (D.documentElement.lang || \"it\").slice(0, 2);\n    if (!f || !H[lang] || f.querySelector(\"[data-social]\")) return;\n    var ul = el(\"ul\", { class: \"flex flex-wrap gap-x-6\" });\n    L.forEach(function (x) {\n      var li = el(\"li\", {}), a = el(\"a\", { class: \"inline-flex min-h-11 items-center hover:text-gold\", href: x[1], rel: \"me noopener noreferrer\", \"aria-label\": x[0] + \": Pordenone City Experience\" }, x[0]);\n      li.appendChild(a); ul.appendChild(li);\n    });\n    var box = el(\"div\", { \"data-social\": \"\", style: \"margin-top:2rem\" });\n    box.appendChild(el(\"h2\", { class: \"label mb-3 text-gold\" }, H[lang])); box.appendChild(ul);\n    var priv = f.querySelector('nav a[href$=\"/privacy\"]'), legal = priv && priv.closest(\"nav\");\n    if (legal && legal.parentNode) legal.parentNode.insertBefore(box, legal); else (f.firstElementChild || f).appendChild(box);\n  }\n  var queued = false;\n  function later() { if (queued) return; queued = true; setTimeout(function () { queued = false; run(); }, 120); }\n  new MutationObserver(later).observe(D.documentElement, { childList: true, subtree: true });\n  addEventListener(\"load\", later); later(); setTimeout(later, 1500);\n})();\n";
 // Ritocchi alle pagine HTML gia' esistenti.
 function __gpHtml(html, pathname, daily, build) { return __gpSocial(__gpHtml0(html, pathname, daily, build)); }
 function __gpHtml0(html, pathname, daily, build) {
@@ -141056,6 +141059,7 @@ async function __gpFetch(request, env, build, inner) {
   const path = new URL(request.url).pathname;
   const plain = (body, type) => new Response(request.method === "HEAD" ? null : body, { headers: { "content-type": type + "; charset=utf-8", "cache-control": "public, max-age=600", "x-content-type-options": "nosniff" } });
   const read = request.method === "GET" || request.method === "HEAD";
+  if (read && path === "/pce-social.js") return plain(__SOC_JS, "text/javascript");
   if (read && path === "/pce-gap.js") { const r = plain(__GP_JS, "text/javascript"); r.headers.set("cache-control", "public, max-age=31536000, immutable"); return r; }
   { const m = /^\/pce-js\/([a-z0-9]+)\.js$/.exec(path), lz = m && __lz(); if (lz && Object.hasOwn(lz, m[1])) return new Response(request.method === "HEAD" ? null : lz[m[1]], { headers: { "content-type": "text/javascript; charset=utf-8", "cache-control": "public, max-age=31536000, immutable", "x-content-type-options": "nosniff" } }); }
   if (read && path === "/llms-full.txt") return plain(__gpLlmsFull(await __gpDaily(env)), "text/markdown");

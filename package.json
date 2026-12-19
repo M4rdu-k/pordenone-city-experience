@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test tests/worker.test.mjs tests/content.test.mjs tests/widget.test.mjs tests/revisione.test.mjs tests/itinerari.test.mjs tests/almanacco.test.mjs tests/natura.test.mjs tests/media.test.mjs tests/download.test.mjs tests/logo.test.mjs tests/seo.test.mjs tests/gap.test.mjs tests/polish.test.mjs tests/navlink.test.mjs tests/perf.test.mjs tests/oggi.test.mjs tests/seo2.test.mjs tests/fvg-archivio.test.mjs tests/social.test.mjs",
+    "test": "node --test tests/worker.test.mjs tests/content.test.mjs tests/widget.test.mjs tests/revisione.test.mjs tests/itinerari.test.mjs tests/almanacco.test.mjs tests/natura.test.mjs tests/media.test.mjs tests/download.test.mjs tests/logo.test.mjs tests/seo.test.mjs tests/gap.test.mjs tests/polish.test.mjs tests/navlink.test.mjs tests/perf.test.mjs tests/oggi.test.mjs tests/seo2.test.mjs tests/fvg-archivio.test.mjs tests/social.test.mjs tests/pitter.test.mjs",
     "audit": "node tests/site-audit.mjs",
     "a11y": "node tests/a11y.mjs",
     "e2e": "node tests/e2e-home.mjs"

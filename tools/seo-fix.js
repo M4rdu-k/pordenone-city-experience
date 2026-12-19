@@ -2,9 +2,11 @@
 const __SF_LANGS = ["it", "en", "de", "sl"];
 const __SF_HTTPS = ["www.bbcivico22.it", "www.giardinoincitta.it", "www.hotelmontereale.com", "www.hotelresidenceitalia.com", "www.hotelsantin.it", "www.palacehotelmoderno.it", "www.parkhotelpordenone.it", "www.voceneldeserto.org", "www.wcnradio.it"];
 const __SF_DESC = {
+  discover: {"it": "Storia, volti e luoghi di Pordenone: il pittore Il Pordenone, il beato Odorico, i cotonifici, la Zanussi e l'ingegner Pitter, che portò l'elettricità a Venezia.", "en": "History, people and places of Pordenone: the painter Il Pordenone, Blessed Odoric, Zanussi and engineer Antonio Pitter, who sent electricity to Venice.", "de": "Geschichte, Gesichter und Orte Pordenones: Il Pordenone, der selige Odorico, Zanussi und Ingenieur Antonio Pitter, der Venedig mit Strom versorgte.", "sl": "Zgodovina, obrazi in kraji Pordenona: slikar Il Pordenone, blaženi Odorik, Zanussi in inženir Antonio Pitter, ki je v Benetke pripeljal elektriko."},
   guide: { it: "Guida pratica di Pordenone: musei, teatri, palazzi, biblioteche, librerie, ristoranti, pasticcerie, centri culturali e associazioni.", en: "Practical guide to Pordenone: museums, theatres, palaces, libraries, bookshops, restaurants, pastry shops, cultural centres and associations.", de: "Praktischer Führer für Pordenone: Museen, Theater, Paläste, Bibliotheken, Buchhandlungen, Restaurants, Konditoreien und Kulturzentren.", sl: "Praktični vodnik po Pordenonu: muzeji, gledališča, palače, knjižnice, knjigarne, restavracije, slaščičarne in kulturna središča." },
   about: { it: "Il progetto Pordenone City Experience: chi lo realizza, fonti, crediti delle immagini e indipendenza dalle istituzioni.", en: "About Pordenone City Experience: who makes it, sources, image credits and its independence from public institutions." }
 };
+const __SF_PITTER = { it: "Ingegnere elettrotecnico", en: "Electrical engineer", de: "Elektroingenieur", sl: "Elektrotehnični inženir" };
 const __SF_LIST = { it: "Elenco delle strutture", en: "List of places to stay", de: "Verzeichnis der Unterkünfte", sl: "Seznam nastanitev" };
 const __SF_TITLE = {
   "de/": "Pordenone City Experience — Reiseführer: Menschen, Orte, Events",
@@ -68,6 +70,10 @@ function __sfHead(head, page, url) {
   if (!head.includes("application/ld+json")) {
     const ld = { "@context": "https://schema.org", "@type": "WebPage", url, name: __sfPlain(title), description: __sfPlain(desc), inLanguage: page.lang, isPartOf: { "@type": "WebSite", name: "Pordenone City Experience", url: __SM_BASE } };
     head += '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + "</script>";
+  }
+  if (page.key === "discover") {
+    const who = { "@context": "https://schema.org", "@type": "Person", "@id": url + "#antonio-pitter", name: "Antonio Pitter", jobTitle: __SF_PITTER[page.lang], birthDate: "1867-04-14", birthPlace: { "@type": "Place", name: "Rorai Grande, Pordenone" }, deathDate: "1936", deathPlace: { "@type": "Place", name: "Venezia" }, alumniOf: { "@type": "CollegeOrUniversity", name: "Politecnico di Milano" }, image: __SM_BASE + "/letterati/pitter-antonio.webp?v=10", url: url + "#person-pitter", mainEntityOfPage: url };
+    head += '<script type="application/ld+json">' + JSON.stringify(who).replace(/</g, "\\u003c") + "</script>";
   }
   return head;
 }

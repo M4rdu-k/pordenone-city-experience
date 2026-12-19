@@ -10,13 +10,13 @@ const kv = { EVENTS: { get: async (k) => (k === "dl:selciato" ? "jpg" : null) } 
 const { vid, main, image, PHOTOS, TXT, POSTERS, jsonLd } = new Function("__atlEsc", "__DL_SVG",
   src + "\nreturn { vid: __dlVideo, main: __dlMain, image: __dlImage, PHOTOS: __DL_PHOTOS, TXT: __DL_TXT, POSTERS: __DL_POSTERS, jsonLd: __dlJsonLd };")(esc, { p: "<svg/>" });
 
-test("pagina: 4 lingue, un h1, 45 foto con alt e link di download", () => {
-  assert.equal(PHOTOS.length, 45);
+test("pagina: 4 lingue, un h1, 56 foto con alt e link di download", () => {
+  assert.equal(PHOTOS.length, 56);
   for (const l of ["it", "en", "de", "sl"]) {
     const h = main(l);
     assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, l);
-    assert.equal((h.match(/ download="pordenone-/g) || []).length, 82, l); // +2 video
-    assert.equal((h.match(/<img [^>]*alt="[^"]+"/g) || []).length, 63, l);
+    assert.equal((h.match(/ download="pordenone-/g) || []).length, 94, l); // +3 video
+    assert.equal((h.match(/<img [^>]*alt="[^"]+"/g) || []).length, 74, l);
     assert.ok(h.includes(esc(TXT[l].hint)), l);
     assert.doesNotMatch(h, /MNC, (curator|Kurator|skrbnik)/, l);
   }
@@ -56,7 +56,7 @@ test("SEO e GEO: JSON-LD ImageGallery per lingua e riga in llms.txt", () => {
     const d = JSON.parse(jsonLd(l, "https://x.test").replace(/^<script[^>]*>|<\/script>$/g, ""));
     assert.equal(d["@type"], "ImageGallery");
     assert.equal(d.inLanguage, l);
-    assert.equal(d.associatedMedia.length, 63);
+    assert.equal(d.associatedMedia.length, 74);
     assert.ok(d.associatedMedia.every((m) => m.name && m.contentUrl.startsWith("https://x.test/download/")), l);
   }
   assert.match(w, /poster tipografici \(JPG e SVG\)/);
@@ -121,4 +121,22 @@ test("video: sezione in 4 lingue con descrizione, poster e download; MP4 con Ran
 test("video: la regola della griglia video ha priorita' su .dl-grid", () => {
   assert.match(src, /\.dl-vid \.dl-vgrid\{grid-template-columns/);
   assert.match(src, /\.dl-vid h3,\.dl-vid p,\.dl-vid \.dl-get\{overflow-wrap:anywhere\}/);
+});
+
+test("sfondi 19/12: foto Peratoner e altre, video «Una passeggiata a Pordenone» in 4 lingue", async () => {
+  const novita = ["peratoner-interno-rosso", "leone-ghirlande", "cassa-di-risparmio", "portici-panchina", "campanile-mattoni", "san-marco-cielo-uno", "san-marco-cielo-due", "fiume-inverno", "ponte-bagnato", "viole-acqua", "gabbiano-riviera"];
+  const env = { EVENTS: { get: async () => "jpg" } };
+  for (const n of novita) {
+    for (const f of [".jpg", ".thumb.jpg"]) assert.ok(existsSync(new URL("../assets/site/download/" + n + f, import.meta.url)), n + f);
+    assert.ok(await image("/download/" + n + ".jpg", env), n);
+    for (const l of ["it", "en", "de", "sl"]) assert.ok(main(l).includes(`download="pordenone-${n}.jpg"`), l + n);
+  }
+  for (const e of [".mp4", "-poster.jpg"]) assert.ok(existsSync(new URL("../assets/site/download/video-passeggiata" + e, import.meta.url)), e);
+  for (const l of ["it", "en", "de", "sl"]) {
+    const h = main(l);
+    assert.ok(h.includes('<source src="/download/pordenone-passeggiata.mp4" type="video/mp4">') && h.includes('download="pordenone-passeggiata.mp4"') && h.includes('poster="/download/video-passeggiata-poster.jpg"'), l);
+    assert.ok(h.includes('aria-describedby="dl-vid-d2"'), l);
+  }
+  const r = await vid(new Request("https://x.test/download/pordenone-passeggiata.mp4"), { EVENTS: { get: async (k) => (k === "dl:video-passeggiata" ? new Uint8Array(10).buffer : null) } });
+  assert.equal(r.status, 200);
 });

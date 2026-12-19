@@ -35,7 +35,7 @@ test("CSP: policy completa applicata dal Worker, niente piu' report-only; mirror
   assert.ok(/object-src 'none'; form-action 'self'; upgrade-insecure-requests"\);/.test(w));
   const m = readFileSync(new URL("../tools/static/mirror.mjs", import.meta.url), "utf8");
   assert.ok(m.includes('content-security-policy: ${csp}') && m.includes('ro + "; upgrade-insecure-requests"'));
-  assert.ok(w.includes('const __BUILD_ID = "1796280975"'));
+  assert.ok(w.includes('const __BUILD_ID = "1796280976"'));
 });
 
 test("legenda PCE: riga visibile solo se il titolo e' abbreviato; alternateName nel WebSite", () => {

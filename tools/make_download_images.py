@@ -20,12 +20,18 @@ PHOTOS = [
     ("fontana-leoni", "4664a2aa", (.14, 1), (.5, .3)), ("selciato", "ffe97236", (.205, 1), (.5, .5)),
     ("auto-epoca-miro", "4eb05fd2", (0, .855), (.5, .2)), ("concattedrale-san-marco", "eaede425", (.155, 1), (.5, .2)),
     ("campanile-san-marco", "95417617", (.185, 1), (.5, .0)),
+    ("peratoner-interno-rosso", "90ea22f0", (0, 1), (.5, .3)), ("leone-ghirlande", "bbe45dde", (0, .55), (.5, .0)),
+    ("cassa-di-risparmio", "0b60932e", (0, 1), (.5, .35)), ("portici-panchina", "8295dd9f", (0, 1), (.5, .5)),
+    ("campanile-mattoni", "a11173a9", (0, 1), (.5, .5)), ("san-marco-cielo-uno", "2f6359da", (0, 1), (.5, .5)),
+    ("san-marco-cielo-due", "b48eaa93", (0, 1), (.5, .5)), ("fiume-inverno", "ee8aad8c", (0, 1), (.5, .5)),
+    ("ponte-bagnato", "23ae4c09", (0, 1), (.5, .5)), ("viole-acqua", "7d03f74a", (0, 1), (.5, .5)),
+    ("gabbiano-riviera", "8ce4e342", (0, 1), (.5, .5)),
 ]
 
 POSTERS = {"contrada-maggiore", "duomo-campanile"}
 
 def find(stem):
-    return next(SRC.glob(stem + "*"))
+    return next(SRC.glob(stem + "*"), None)
 
 def logo():
     seal = Image.open(ROOT / "assets/site/logo/sigillo.png").convert("RGBA").resize((272, 272), Image.LANCZOS)
@@ -43,6 +49,7 @@ def build():
     mark = logo()
     font = ImageFont.truetype("/usr/share/fonts/truetype/google-fonts/ofl/cardo/Cardo-Regular.ttf", 26)
     for slug, stem, (a, b), centre in PHOTOS:
+        if find(stem) is None: continue  # originale non presente in questa cartella: resta il file già pubblicato
         im = ImageOps.exif_transpose(Image.open(find(stem))).convert("RGB")
         im = im.crop((0, round(im.height * a), im.width, round(im.height * b)))
         canvas = Image.new("RGB", (W, H), BG)
@@ -61,4 +68,4 @@ def build():
         assert Image.open(OUT / f"{slug}.jpg").size == (W, H)
 
 if __name__ == "__main__":
-    build(); print(len(PHOTOS), "immagini in", OUT)
+    build(); print(sum(find(p[1]) is not None for p in PHOTOS), "immagini in", OUT)

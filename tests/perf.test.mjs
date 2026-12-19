@@ -99,5 +99,5 @@ test("PSI: hero WebP incorporato, titoli fascia Oggi non h2/h3, chunk e gap.js i
   assert.ok(!w.includes('srcset: { 960: "/img/wc/thumb/4/46/Corso_Vittorio_Emanuele_II_Pordenone.JPG/960px-'));
   assert.ok(w.includes('el(\\"p\\", \\"oh2\\", L.h)') && !w.includes('el(\\"h2\\", null, L.h)'));
   assert.ok(w.includes('"/pce-gap.js") { const r = plain(__GP_JS, "text/javascript"); r.headers.set("cache-control", "public, max-age=31536000, immutable")'));
-  assert.ok(w.includes('const __BUILD_ID = "1796280977"'));
+  assert.ok(w.includes('const __BUILD_ID = "1796280978"'));
 });

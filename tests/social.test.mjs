@@ -30,3 +30,10 @@ test("social: pagine senza piede standard restano invariate; Worker lo incorpora
   assert.match(w, /return __gpSocial\(__gpHtml0\(html, pathname, daily, build\)\)/);
   assert.match(w, /sameAs: \[__SOC\.instagram, __SOC\.youtube\]/);
 });
+
+test("social: anche nel piede delle pagine principali (nav con note legali)", () => {
+  const home = '<html lang="en"><body><footer><nav><ul><li><a href="/en/legal-notes">Legal notes</a></li></ul></nav></div></div><div class="border-t border-ivory/10"><p>©</p></div></footer></body></html>';
+  const h = social(home);
+  assert.ok(h.includes("</nav><div data-social") && h.includes(`href="${SOC.youtube}"`) && h.includes(">Follow us</h2>"));
+  assert.ok(h.includes('</li></ul></div></div></div><div class="border-t border-ivory/10"><p>©'));
+});

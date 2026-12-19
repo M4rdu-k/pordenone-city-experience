@@ -19,3 +19,9 @@ test("fascia Oggi: inclusa nel Worker", () => {
   assert.equal((w.match(/const __OGGI_JS = /g) || []).length, 1);
   assert.ok(w.includes("__REV_JS2 + __OGGI_JS"));
 });
+test("fascia Oggi: eventi in regione (5, Vedi tutti, API FVG)", () => {
+  assert.ok(js.includes("/api/fvg-eventi") && js.includes("slice(0, 5)") && js.includes("regAll"));
+  assert.ok(js.includes("#eventi"));
+  assert.ok(w.includes("__fvgEventiApi") && w.includes('"/api/fvg-eventi"'));
+  assert.equal((w.match(/\/\*pce-reg\*\//g) || []).length, 1);
+});

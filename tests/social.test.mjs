@@ -13,7 +13,7 @@ test("social: Instagram e YouTube nel piede in 4 lingue, link sicuri e accessibi
     const h = social(page(l));
     assert.ok(h.includes(`<h2 class="label mb-3 text-gold">${H[l]}</h2>`), l);
     for (const [n, u] of [["Instagram", SOC.instagram], ["YouTube", SOC.youtube]])
-      assert.ok(h.includes(`href="${u}" rel="me noopener noreferrer" aria-label="${n}: Pordenone City Experience">${n}</a>`), l + n);
+      assert.ok(h.includes(`href="${u}" rel="me noopener noreferrer" aria-label="${n}: Pordenone City Experience"><svg class="text-gold"`) && h.includes(`</svg>${n}</a>`), l + n);
     assert.equal(social(h), h, "idempotente");
     assert.ok(h.includes('</li></ul></div></div></div><div class="border-t border-ivory/10"><p>©'), "struttura del piede intatta");
   }

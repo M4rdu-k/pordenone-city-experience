@@ -9,7 +9,7 @@
     if (!f || !H[lang] || f.querySelector("[data-social]")) return;
     var ul = el("ul", { class: "flex flex-wrap gap-x-6" });
     L.forEach(function (x) {
-      var li = el("li", {}), a = el("a", { class: "inline-flex min-h-11 items-center hover:text-gold", href: x[1], rel: "me noopener noreferrer", "aria-label": x[0] + ": Pordenone City Experience" });
+      var li = el("li", {}), a = el("a", { class: "inline-flex min-h-11 items-center hover:text-gold", style: "display:inline-flex;align-items:center", href: x[1], rel: "me noopener noreferrer", "aria-label": x[0] + ": Pordenone City Experience" });
       a.insertAdjacentHTML("beforeend", I[x[0]]); a.appendChild(D.createTextNode(x[0]));
       li.appendChild(a); ul.appendChild(li);
     });

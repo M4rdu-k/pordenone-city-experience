@@ -1,76 +1,6 @@
 {
- "updated": "2026-12-20T06:13:54Z",
+ "updated": "2026-12-21T06:19:22Z",
  "ev": [
-  {
-   "t": "La cena dei cretini",
-   "d": "2026-12-20",
-   "p": "Cividale del Friuli",
-   "u": "https://ertfvg.it/spettacoli/la-cena-dei-cretini-2/",
-   "s": "ert",
-   "c": [
-    "cultura"
-   ]
-  },
-  {
-   "t": "Nuova Barberia Carloni",
-   "d": "2026-12-20",
-   "p": "Muggia",
-   "u": "https://ertfvg.it/spettacoli/nuova-barberia-carloni/",
-   "s": "ert",
-   "c": [
-    "evento"
-   ]
-  },
-  {
-   "t": "Tesori del tempo",
-   "d": "2026-12-20",
-   "p": "Gemona del Friuli",
-   "u": "https://siviaggia.it/notizie/sagre-feste-friuli-venezia-giulia-dicembre-2026/609657/",
-   "s": "web",
-   "c": [
-    "evento"
-   ]
-  },
-  {
-   "t": "Mercatino di Gradisca",
-   "d": "2026-12-20",
-   "p": "Gradisca d'Isonzo",
-   "u": "https://siviaggia.it/notizie/sagre-feste-friuli-venezia-giulia-dicembre-2026/609657/",
-   "s": "web",
-   "c": [
-    "sagre"
-   ]
-  },
-  {
-   "t": "Non solo tarli",
-   "d": "2026-12-20",
-   "p": "Mortegliano",
-   "u": "https://siviaggia.it/notizie/sagre-feste-friuli-venezia-giulia-dicembre-2026/609657/",
-   "s": "web",
-   "c": [
-    "evento"
-   ]
-  },
-  {
-   "t": "Mercatino dell'Antiquariato e dell'Usato",
-   "d": "2026-12-20",
-   "p": "Trieste",
-   "u": "https://siviaggia.it/notizie/sagre-feste-friuli-venezia-giulia-dicembre-2026/609657/",
-   "s": "web",
-   "c": [
-    "evento"
-   ]
-  },
-  {
-   "t": "Udine Antiqua",
-   "d": "2026-12-20",
-   "p": "Udine",
-   "u": "https://siviaggia.it/notizie/sagre-feste-friuli-venezia-giulia-dicembre-2026/609657/",
-   "s": "web",
-   "c": [
-    "evento"
-   ]
-  },
   {
    "t": "Sawa Sawa",
    "d": "2026-12-21",
@@ -112,6 +42,356 @@
    ]
   },
   {
+   "t": "Trenino natalizio transfrontaliero",
+   "d": "2026-12-24",
+   "p": "Gorizia",
+   "u": "https://siviaggia.it/notizie/natale-friuli-venezia-giulia-2026/610780/",
+   "s": "web",
+   "c": [
+    "evento"
+   ]
+  },
+  {
+   "t": "Presepe vivente di Sutrio",
+   "d": "2026-12-27",
+   "p": "Sutrio",
+   "u": "https://siviaggia.it/notizie/natale-friuli-venezia-giulia-2026/610780/",
+   "s": "web",
+   "c": [
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "48° Concerto sinfonico di fine anno (FVG Orchestra)",
+   "d": "2026-12-30",
+   "p": "Gorizia",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "concerto",
+    "annuale"
+   ]
+  },
+  {
+   "t": "Il baraccone dei fenomeni",
+   "d": "2026-12-30",
+   "p": "Lignano Sabbiadoro",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Concerto di Fine Anno del Teatro Lirico Giuseppe Verdi",
+   "d": "2026-12-31",
+   "p": "Trieste",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "concerto",
+    "annuale"
+   ]
+  },
+  {
+   "t": "Concerto di San Silvestro, Teatro Nuovo Giovanni da Udine",
+   "d": "2026-12-31",
+   "p": "Udine",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "concerto",
+    "annuale"
+   ]
+  },
+  {
+   "t": "Capodanno: musica in piazza Unità",
+   "d": "2026-12-31",
+   "p": "Trieste",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Capodanno con droni in piazza I Maggio",
+   "d": "2026-12-31",
+   "p": "Udine",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Wonder Company 2K27",
+   "d": "2026-12-31",
+   "p": "Gorizia",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Spettacolo di droni sopra il Castello",
+   "d": "2026-12-31",
+   "p": "Gorizia",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Capodanno: Wonder Company con Radio Company",
+   "d": "2026-12-31",
+   "p": "Monfalcone",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Wonder 2K27",
+   "d": "2026-12-31",
+   "p": "Lignano Sabbiadoro",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "MIAMI Flow Latino",
+   "d": "2026-12-31",
+   "p": "Grado",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Capodanno: DJ set e concerto degli ABSOLUT5",
+   "d": "2026-12-31",
+   "p": "Tarvisio",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Capodanno: Con 2000 in Spinta",
+   "d": "2026-12-31",
+   "p": "Cividale del Friuli",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Capodanno Stellare",
+   "d": "2026-12-31",
+   "p": "Palmanova",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "FATALE Party Capodanno",
+   "d": "2026-12-31",
+   "p": "Maniago",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Febbre a 90 – Happy New Year",
+   "d": "2026-12-31",
+   "p": "Azzano Decimo",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "The End of Beginning",
+   "d": "2026-12-31",
+   "p": "San Vito al Tagliamento",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Capodanno: Cindy & The Rock History",
+   "d": "2026-12-31",
+   "p": "Sacile",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Capodanno 2027 a Cordenons",
+   "d": "2026-12-31",
+   "p": "Cordenons",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Aperitivo di Capodanno",
+   "d": "2026-12-31",
+   "p": "Tolmezzo",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Lanternata di fine anno",
+   "d": "2026-12-31",
+   "p": "Sauris",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Fiaccolata dei maestri di sci",
+   "d": "2026-12-31",
+   "p": "Sappada",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Fiaccolata di fine anno",
+   "d": "2026-12-31",
+   "p": "Ravascletto",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Mauro libera tutti, passeggiata e cena",
+   "d": "2026-12-31",
+   "p": "Polcenigo",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Cenone di Capodanno comunitario",
+   "d": "2026-12-31",
+   "p": "Visco",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Concerto di Capodanno della FVG Orchestra",
+   "d": "2027-01-01",
+   "p": "Cervignano del Friuli",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "concerto",
+    "annuale"
+   ]
+  },
+  {
+   "t": "Concerto di Capodanno al Teatro Comunale",
+   "d": "2027-01-01",
+   "p": "Monfalcone",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "concerto",
+    "annuale"
+   ]
+  },
+  {
+   "t": "Concerto di Capodanno al Palazzo dei Congressi",
+   "d": "2027-01-01",
+   "p": "Grado",
+   "u": "https://www.girofvg.com/capodanno-in-friuli-venezia-giulia-2026-2027",
+   "s": "web",
+   "c": [
+    "musica",
+    "concerto",
+    "annuale"
+   ]
+  },
+  {
    "t": "AnticaMente ad Aviano",
    "d": "2027-01-03",
    "p": "Aviano",
@@ -129,6 +409,17 @@
    "s": "web",
    "c": [
     "cultura"
+   ]
+  },
+  {
+   "t": "Presepe vivente con arrivo dei Re Magi",
+   "d": "2027-01-03",
+   "p": "Sutrio",
+   "u": "https://siviaggia.it/notizie/natale-friuli-venezia-giulia-2026/610780/",
+   "s": "web",
+   "c": [
+    "annuale",
+    "evento"
    ]
   },
   {
@@ -151,6 +442,28 @@
    "c": [
     "evento",
     "annuale"
+   ]
+  },
+  {
+   "t": "Varvuole",
+   "d": "2027-01-05",
+   "p": "Grado",
+   "u": "https://siviaggia.it/notizie/natale-friuli-venezia-giulia-2026/610780/",
+   "s": "web",
+   "c": [
+    "annuale",
+    "evento"
+   ]
+  },
+  {
+   "t": "Befana dal mare e Pignarul",
+   "d": "2027-01-05",
+   "p": "Lignano Sabbiadoro",
+   "u": "https://siviaggia.it/notizie/natale-friuli-venezia-giulia-2026/610780/",
+   "s": "web",
+   "c": [
+    "annuale",
+    "evento"
    ]
   },
   {

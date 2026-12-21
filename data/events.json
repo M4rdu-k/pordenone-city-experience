@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:13:54Z",
+ "updated": "2026-12-21T06:19:22Z",
  "items": [
   {
    "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -869,60 +869,6 @@
    "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/natale-nel-quartiere-sacro-cuore"
   },
   {
-   "id": "n2026-un-tempo-per-noi-mattoncini-2026-12-05",
-   "cat": {
-    "it": "Famiglia",
-    "en": "Family",
-    "de": "Familie",
-    "sl": "Družina"
-   },
-   "title": {
-    "it": "Un tempo per noi: mattoncini di relazione",
-    "en": "Un tempo per noi: mattoncini di relazione",
-    "de": "Un tempo per noi: mattoncini di relazione",
-    "sl": "Un tempo per noi: mattoncini di relazione"
-   },
-   "who": {
-    "it": "Pordenone Città Educante",
-    "en": "Pordenone Città Educante",
-    "de": "Pordenone Città Educante",
-    "sl": "Pordenone Città Educante"
-   },
-   "what": {
-    "it": "Laboratori con i mattoncini per bambini e famiglie.",
-    "en": "Brick workshops for children and families.",
-    "de": "Bausteinworkshops für Kinder und Familien.",
-    "sl": "Delavnice s kockami za otroke in družine."
-   },
-   "where": {
-    "it": "Mattoncinoteca, ex cartiera San Valentino, Pordenone",
-    "en": "Mattoncinoteca, ex cartiera San Valentino, Pordenone",
-    "de": "Mattoncinoteca, ex cartiera San Valentino, Pordenone",
-    "sl": "Mattoncinoteca, ex cartiera San Valentino, Pordenone"
-   },
-   "how": {
-    "it": "Dettagli e turni sulla scheda ufficiale.",
-    "en": "Details and time slots on the official page.",
-    "de": "Details und Zeiten auf der offiziellen Seite.",
-    "sl": "Podrobnosti in termini na uradni strani."
-   },
-   "hours": {
-    "it": "Dal 05/12 (turni vari)",
-    "en": "From 5 Dec (various slots)",
-    "de": "Ab 5.12. (verschiedene Zeiten)",
-    "sl": "Od 5. 12. (različni termini)"
-   },
-   "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "start": "2026-12-05",
-   "end": "2026-12-20",
-   "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/mattoncinoteca/un-tempo-per-noi-laboratori-mattoncini"
-  },
-  {
    "id": "n26-trenino-delle-feste-2026-2026-12-05",
    "cat": {
     "it": "Famiglia",
@@ -1033,104 +979,48 @@
    "free": true
   },
   {
-   "id": "giusto-2026-12-20",
+   "id": "gruppo-di-lettura-ragazzi-11-14-2026-12-19",
    "cat": {
-    "it": "Spettacolo",
-    "en": "Show",
-    "de": "Veranstaltung",
-    "sl": "Prireditev"
+    "it": "Libri e incontri",
+    "en": "Books & talks",
+    "de": "Bücher & Gespräche",
+    "sl": "Knjige in srečanja"
    },
    "title": {
-    "it": "GIUSTO",
-    "en": "GIUSTO",
-    "de": "GIUSTO",
-    "sl": "GIUSTO"
+    "it": "Gruppo di lettura per ragazze e ragazzi 11-14 anni",
+    "en": "Reading group for ages 11-14",
+    "de": "Lesegruppe für 11- bis 14-Jährige",
+    "sl": "Bralna skupina za otroke od 11 do 14 let"
    },
    "who": {
-    "it": "Teatro Verdi Pordenone",
-    "en": "Teatro Verdi Pordenone",
-    "de": "Teatro Verdi Pordenone",
-    "sl": "Teatro Verdi Pordenone"
+    "it": "Sezione Ragazzi della Biblioteca civica",
+    "en": "Children's section of the Civic Library",
+    "de": "Jugendabteilung der Stadtbibliothek",
+    "sl": "Mladinski oddelek Mestne knjižnice"
    },
    "what": {
-    "it": "Appuntamento in programma al Teatro Verdi di Pordenone (stagione 2026/27).",
-    "en": "Event on the programme of Teatro Verdi in Pordenone (2026/27 season).",
-    "de": "Veranstaltung im Programm des Teatro Verdi in Pordenone (Saison 2026/27).",
-    "sl": "Dogodek v programu gledališča Teatro Verdi v Pordenonu (sezona 2026/27)."
+    "it": "Incontri mensili di lettura condivisa guidati dai bibliotecari.",
+    "en": "Monthly shared-reading meetings led by the librarians.",
+    "de": "Monatliche gemeinsame Lesetreffen mit den Bibliothekaren.",
+    "sl": "Mesečna bralna srečanja s knjižničarji."
    },
    "where": {
-    "it": "Teatro Comunale Giuseppe Verdi, Pordenone",
-    "en": "Teatro Comunale Giuseppe Verdi, Pordenone",
-    "de": "Teatro Comunale Giuseppe Verdi, Pordenone",
-    "sl": "Teatro Comunale Giuseppe Verdi, Pordenone"
+    "it": "Biblioteca civica, piazza XX Settembre, Pordenone",
+    "en": "Biblioteca civica, piazza XX Settembre, Pordenone",
+    "de": "Biblioteca civica, piazza XX Settembre, Pordenone",
+    "sl": "Biblioteca civica, piazza XX Settembre, Pordenone"
    },
    "how": {
-    "it": "Biglietti sul sito ufficiale del teatro.",
-    "en": "Tickets on the theatre's official website.",
-    "de": "Tickets auf der offiziellen Website des Theaters.",
-    "sl": "Vstopnice na uradni spletni strani gledališča."
+    "it": "Date dei singoli incontri e iscrizione da verificare in biblioteca. Confermato da: calendario Natale a Pordenone.",
+    "en": "Check meeting dates and sign-up with the library. Confirmed by: Natale a Pordenone calendar.",
+    "de": "Termine und Anmeldung bei der Bibliothek erfragen. Bestätigt durch: Kalender Natale a Pordenone.",
+    "sl": "Datume in prijavo preverite v knjižnici. Potrjuje: koledar Natale a Pordenone."
    },
    "hours": {
-    "it": "16:30",
-    "en": "16:30",
-    "de": "16:30",
-    "sl": "16:30"
-   },
-   "price": {
-    "it": "Ingresso a pagamento (prezzo non indicato dalla fonte); biglietti al link ufficiale",
-    "en": "Paid admission (price not stated by the source); tickets at the official link",
-    "de": "Eintritt kostenpflichtig (Preis in der Quelle nicht angegeben); Tickets über den offiziellen Link",
-    "sl": "Vstop proti plačilu (cena v viru ni navedena); vstopnice na uradni povezavi"
-   },
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "sourceUrl": "https://teatroverdipordenone.ticka.it/",
-   "ticketUrl": "https://teatroverdipordenone.ticka.it/",
-   "free": false
-  },
-  {
-   "id": "n2026-c-era-una-volta-d-inverno-2026-12-20",
-   "cat": {
-    "it": "Famiglia",
-    "en": "Family",
-    "de": "Familie",
-    "sl": "Družina"
-   },
-   "title": {
-    "it": "C'era una volta d'inverno",
-    "en": "Once upon a winter",
-    "de": "Es war einmal im Winter",
-    "sl": "Nekoč pozimi"
-   },
-   "who": {
-    "it": "Palazzo del Fumetto",
-    "en": "Palazzo del Fumetto",
-    "de": "Palazzo del Fumetto",
-    "sl": "Palazzo del Fumetto"
-   },
-   "what": {
-    "it": "Incontro di lettura a tema invernale.",
-    "en": "Winter-themed reading session.",
-    "de": "Lesestunde zum Thema Winter.",
-    "sl": "Bralno srečanje na zimsko temo."
-   },
-   "where": {
-    "it": "Palazzo del Fumetto, Pordenone",
-    "en": "Palazzo del Fumetto, Pordenone",
-    "de": "Palazzo del Fumetto, Pordenone",
-    "sl": "Palazzo del Fumetto, Pordenone"
-   },
-   "how": {
-    "it": "Non indicato dalla fonte: vedi la scheda ufficiale.",
-    "en": "Not stated by the source: see the official page.",
-    "de": "Von der Quelle nicht angegeben: siehe offizielle Seite.",
-    "sl": "V viru ni navedeno: glej uradno stran."
-   },
-   "hours": {
-    "it": "15:30-16:30",
-    "en": "15:30-16:30",
-    "de": "15:30-16:30",
-    "sl": "15:30-16:30"
+    "it": "Mensile, dal 19 dicembre al 13 febbraio",
+    "en": "Monthly, 19 December to 13 February",
+    "de": "Monatlich, 19. Dezember bis 13. Februar",
+    "sl": "Mesečno, od 19. decembra do 13. februarja"
    },
    "price": {
     "it": "",
@@ -1138,496 +1028,9 @@
     "de": "",
     "sl": ""
    },
-   "start": "2026-12-20",
-   "end": "2026-12-20",
+   "start": "2026-12-19",
+   "end": "2027-02-13",
    "sourceUrl": "https://natale.comune.pordenone.it/"
-  },
-  {
-   "id": "n2026-coro-a-n-a-montecavallo-concerto-itinerante-di-nat-2026-12-20",
-   "cat": {
-    "it": "Musica",
-    "en": "Music",
-    "de": "Musik",
-    "sl": "Glasba"
-   },
-   "title": {
-    "it": "Coro A.N.A. Montecavallo: concerto itinerante di Natale",
-    "en": "Coro A.N.A. Montecavallo: walking Christmas concert",
-    "de": "Coro A.N.A. Montecavallo: Weihnachtskonzert im Gehen",
-    "sl": "Coro A.N.A. Montecavallo: potujoči božični koncert"
-   },
-   "who": {
-    "it": "Coro A.N.A. Montecavallo",
-    "en": "Coro A.N.A. Montecavallo",
-    "de": "Coro A.N.A. Montecavallo",
-    "sl": "Coro A.N.A. Montecavallo"
-   },
-   "what": {
-    "it": "Canti natalizi per le vie della città.",
-    "en": "Christmas songs through the city streets.",
-    "de": "Weihnachtslieder in den Straßen der Stadt.",
-    "sl": "Božične pesmi po mestnih ulicah."
-   },
-   "where": {
-    "it": "Itinerante per le vie di Pordenone",
-    "en": "Through the streets of Pordenone",
-    "de": "In den Straßen von Pordenone",
-    "sl": "Po ulicah Pordenona"
-   },
-   "how": {
-    "it": "Non indicato dalla fonte: vedi la scheda ufficiale.",
-    "en": "Not stated by the source: see the official page.",
-    "de": "Von der Quelle nicht angegeben: siehe offizielle Seite.",
-    "sl": "V viru ni navedeno: glej uradno stran."
-   },
-   "hours": {
-    "it": "18:00-19:30",
-    "en": "18:00-19:30",
-    "de": "18:00-19:30",
-    "sl": "18:00-19:30"
-   },
-   "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "sourceUrl": "https://natale.comune.pordenone.it/"
-  },
-  {
-   "id": "n2026-l-incanto-del-natale-visite-guidate-tra-i-tesori-d-2026-12-20",
-   "cat": {
-    "it": "Famiglia",
-    "en": "Family",
-    "de": "Familie",
-    "sl": "Družina"
-   },
-   "title": {
-    "it": "L'incanto del Natale: visite guidate tra i tesori d'arte",
-    "en": "The magic of Christmas: guided art tours",
-    "de": "Weihnachtszauber: Kunstführungen",
-    "sl": "Božični čar: vodeni ogledi umetnin"
-   },
-   "who": {
-    "it": "Comune di Pordenone",
-    "en": "Municipality of Pordenone",
-    "de": "Gemeinde Pordenone",
-    "sl": "Občina Pordenone"
-   },
-   "what": {
-    "it": "Visita guidata tra i tesori d'arte del centro.",
-    "en": "Guided walk among the art treasures of the centre.",
-    "de": "Führung zu den Kunstschätzen der Innenstadt.",
-    "sl": "Vodeni ogled umetnostnih zakladov v središču."
-   },
-   "where": {
-    "it": "Centro storico di Pordenone (ritrovo non indicato)",
-    "en": "Old town of Pordenone (meeting point not stated)",
-    "de": "Altstadt Pordenone (Treffpunkt nicht angegeben)",
-    "sl": "Staro mestno jedro (zbirno mesto ni navedeno)"
-   },
-   "how": {
-    "it": "Non indicato dalla fonte: vedi la scheda ufficiale.",
-    "en": "Not stated by the source: see the official page.",
-    "de": "Von der Quelle nicht angegeben: siehe offizielle Seite.",
-    "sl": "V viru ni navedeno: glej uradno stran."
-   },
-   "hours": {
-    "it": "15:30-17:00",
-    "en": "15:30-17:00",
-    "de": "15:30-17:00",
-    "sl": "15:30-17:00"
-   },
-   "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "sourceUrl": "https://natale.comune.pordenone.it/"
-  },
-  {
-   "id": "n2026-mercatino-dell-antiquariato-edizione-natalizia-2026-12-20",
-   "cat": {
-    "it": "Fiere e mercati",
-    "en": "Fairs and markets",
-    "de": "Messen und Märkte",
-    "sl": "Sejmi in tržnice"
-   },
-   "title": {
-    "it": "Mercatino dell'Antiquariato, edizione natalizia",
-    "en": "Christmas antiques market",
-    "de": "Weihnachts-Antiquitätenmarkt",
-    "sl": "Božični starinski sejem"
-   },
-   "who": {
-    "it": "Pro Pordenone",
-    "en": "Pro Pordenone",
-    "de": "Pro Pordenone",
-    "sl": "Pro Pordenone"
-   },
-   "what": {
-    "it": "Mercatino dell'antiquariato in veste natalizia.",
-    "en": "Antiques market in a Christmas edition.",
-    "de": "Antiquitätenmarkt in Weihnachtsausgabe.",
-    "sl": "Starinski sejem v božični izdaji."
-   },
-   "where": {
-    "it": "Corso Vittorio Emanuele II, Pordenone",
-    "en": "Corso Vittorio Emanuele II, Pordenone",
-    "de": "Corso Vittorio Emanuele II, Pordenone",
-    "sl": "Corso Vittorio Emanuele II, Pordenone"
-   },
-   "how": {
-    "it": "Non indicato dalla fonte: vedi la scheda ufficiale.",
-    "en": "Not stated by the source: see the official page.",
-    "de": "Von der Quelle nicht angegeben: siehe offizielle Seite.",
-    "sl": "V viru ni navedeno: glej uradno stran."
-   },
-   "hours": {
-    "it": "08:00-18:00",
-    "en": "08:00-18:00",
-    "de": "08:00-18:00",
-    "sl": "08:00-18:00"
-   },
-   "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "sourceUrl": "https://natale.comune.pordenone.it/"
-  },
-  {
-   "id": "n2026-plum-il-regalo-di-natale-2026-12-20",
-   "cat": {
-    "it": "Famiglia",
-    "en": "Family",
-    "de": "Familie",
-    "sl": "Družina"
-   },
-   "title": {
-    "it": "Plum. Il regalo di Natale",
-    "en": "Plum. Il regalo di Natale",
-    "de": "Plum. Il regalo di Natale",
-    "sl": "Plum. Il regalo di Natale"
-   },
-   "who": {
-    "it": "CIAO MUSICA!",
-    "en": "CIAO MUSICA!",
-    "de": "CIAO MUSICA!",
-    "sl": "CIAO MUSICA!"
-   },
-   "what": {
-    "it": "Musica e acquerelli dal vivo per bambini 5-10 anni e famiglie.",
-    "en": "Music and live watercolours for ages 5-10 and families.",
-    "de": "Musik und Live-Aquarelle für 5- bis 10-Jährige und Familien.",
-    "sl": "Glasba in akvareli v živo za otroke 5-10 let in družine."
-   },
-   "where": {
-    "it": "Circolo Operaio Acli G. Lozer, Via Vittorio Veneto 3, Torre, Pordenone",
-    "en": "Circolo Operaio Acli G. Lozer, Via Vittorio Veneto 3, Torre, Pordenone",
-    "de": "Circolo Operaio Acli G. Lozer, Via Vittorio Veneto 3, Torre, Pordenone",
-    "sl": "Circolo Operaio Acli G. Lozer, Via Vittorio Veneto 3, Torre, Pordenone"
-   },
-   "how": {
-    "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
-    "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
-    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
-    "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
-   },
-   "hours": {
-    "it": "17:00-18:00",
-    "en": "17:00-18:00",
-    "de": "17:00-18:00",
-    "sl": "17:00-18:00"
-   },
-   "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "sourceUrl": "https://natale.comune.pordenone.it/"
-  },
-  {
-   "id": "n2026-trofeo-memorial-mauro-gobbo-2026-12-20",
-   "cat": {
-    "it": "Sport",
-    "en": "Sport",
-    "de": "Sport",
-    "sl": "Šport"
-   },
-   "title": {
-    "it": "Trofeo Memorial \"Mauro Gobbo\"",
-    "en": "Trofeo Memorial \"Mauro Gobbo\"",
-    "de": "Trofeo Memorial \"Mauro Gobbo\"",
-    "sl": "Trofeo Memorial \"Mauro Gobbo\""
-   },
-   "who": {
-    "it": "Sezione pordenonese dell'Associazione Nazionale Bersaglieri",
-    "en": "Pordenone section of the Associazione Nazionale Bersaglieri",
-    "de": "Sektion Pordenone der Associazione Nazionale Bersaglieri",
-    "sl": "Sekcija Pordenone združenja Associazione Nazionale Bersaglieri"
-   },
-   "what": {
-    "it": "Torneo di dama in memoria di Mauro Gobbo.",
-    "en": "Draughts tournament in memory of Mauro Gobbo.",
-    "de": "Dame-Turnier zum Gedenken an Mauro Gobbo.",
-    "sl": "Turnir v dami v spomin na Maura Gobba."
-   },
-   "where": {
-    "it": "Hotel Santin, via delle Grazie 9, Pordenone",
-    "en": "Hotel Santin, via delle Grazie 9, Pordenone",
-    "de": "Hotel Santin, via delle Grazie 9, Pordenone",
-    "sl": "Hotel Santin, via delle Grazie 9, Pordenone"
-   },
-   "how": {
-    "it": "Confermato dal calendario ufficiale del Comune: Natale a Pordenone (natale.comune.pordenone.it)",
-    "en": "Confirmed by the Comune's official calendar: Natale a Pordenone (natale.comune.pordenone.it)",
-    "de": "Bestätigt im offiziellen Kalender der Stadt: Natale a Pordenone (natale.comune.pordenone.it)",
-    "sl": "Potrjeno v uradnem koledarju občine: Natale a Pordenone (natale.comune.pordenone.it)"
-   },
-   "hours": {
-    "it": "09:00",
-    "en": "09:00",
-    "de": "09:00",
-    "sl": "09:00"
-   },
-   "price": {
-    "it": "Prezzo non indicato dalla fonte",
-    "en": "Price not stated by the source",
-    "de": "Preis in der Quelle nicht angegeben",
-    "sl": "Cena v viru ni navedena"
-   },
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "sourceUrl": "https://natale.comune.pordenone.it/"
-  },
-  {
-   "id": "n2026-visita-guidata-alla-mostra-la-memoria-degli-erbari-2026-12-20",
-   "cat": {
-    "it": "Mostre",
-    "en": "Exhibitions",
-    "de": "Ausstellungen",
-    "sl": "Razstave"
-   },
-   "title": {
-    "it": "Visita guidata alla mostra \"La memoria degli erbari\"",
-    "en": "Guided tour of \"La memoria degli erbari\"",
-    "de": "Führung durch \"La memoria degli erbari\"",
-    "sl": "Vodeni ogled razstave \"La memoria degli erbari\""
-   },
-   "who": {
-    "it": "Museo di Storia Naturale Silvia Zenari",
-    "en": "Museo di Storia Naturale Silvia Zenari",
-    "de": "Museo di Storia Naturale Silvia Zenari",
-    "sl": "Museo di Storia Naturale Silvia Zenari"
-   },
-   "what": {
-    "it": "Visita guidata alla mostra su Silvia Zenari.",
-    "en": "Guided tour of the exhibition on Silvia Zenari.",
-    "de": "Führung durch die Ausstellung über Silvia Zenari.",
-    "sl": "Vodeni ogled razstave o Silvii Zenari."
-   },
-   "where": {
-    "it": "Museo di Storia Naturale Silvia Zenari, Pordenone",
-    "en": "Museo di Storia Naturale Silvia Zenari, Pordenone",
-    "de": "Museo di Storia Naturale Silvia Zenari, Pordenone",
-    "sl": "Museo di Storia Naturale Silvia Zenari, Pordenone"
-   },
-   "how": {
-    "it": "Non indicato dalla fonte: vedi la scheda ufficiale.",
-    "en": "Not stated by the source: see the official page.",
-    "de": "Von der Quelle nicht angegeben: siehe offizielle Seite.",
-    "sl": "V viru ni navedeno: glej uradno stran."
-   },
-   "hours": {
-    "it": "15:30-16:30",
-    "en": "15:30-16:30",
-    "de": "15:30-16:30",
-    "sl": "15:30-16:30"
-   },
-   "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "sourceUrl": "https://natale.comune.pordenone.it/"
-  },
-  {
-   "id": "n26-mercatino-cavour-2026-12-20",
-   "cat": {
-    "it": "Famiglia",
-    "en": "Family",
-    "de": "Familie",
-    "sl": "Družina"
-   },
-   "title": {
-    "it": "Mercatino Solidale di Natale",
-    "en": "Mercatino Solidale di Natale",
-    "de": "Mercatino Solidale di Natale",
-    "sl": "Mercatino Solidale di Natale"
-   },
-   "who": {
-    "it": "VIP Claunando Pordenone",
-    "en": "VIP Claunando Pordenone",
-    "de": "VIP Claunando Pordenone",
-    "sl": "VIP Claunando Pordenone"
-   },
-   "what": {
-    "it": "Appuntamento per bambini e famiglie.",
-    "en": "Event for children and families.",
-    "de": "Veranstaltung für Kinder und Familien.",
-    "sl": "Dogodek za otroke in družine."
-   },
-   "where": {
-    "it": "Piazzetta Cavour, Pordenone",
-    "en": "Piazzetta Cavour, Pordenone",
-    "de": "Piazzetta Cavour, Pordenone",
-    "sl": "Piazzetta Cavour, Pordenone"
-   },
-   "how": {
-    "it": "Dettagli di partecipazione non indicati dalla fonte: vedi la scheda ufficiale del Comune.",
-    "en": "Participation details not stated by the source: see the official municipal page.",
-    "de": "Teilnahmedetails von der Quelle nicht angegeben: siehe offizielle Seite der Gemeinde.",
-    "sl": "Podrobnosti o udeležbi v viru niso navedene: glej uradno stran občine."
-   },
-   "hours": {
-    "it": "09:00-18:00",
-    "en": "09:00-18:00",
-    "de": "09:00-18:00",
-    "sl": "09:00-18:00"
-   },
-   "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/mercatino-di-natale-1"
-  },
-  {
-   "id": "n26-street-band-2026-12-20",
-   "cat": {
-    "it": "Musica",
-    "en": "Music",
-    "de": "Musik",
-    "sl": "Glasba"
-   },
-   "title": {
-    "it": "Unbrassed e Funkasin: il sound delle street band in città",
-    "en": "Unbrassed e Funkasin: il sound delle street band in città",
-    "de": "Unbrassed e Funkasin: il sound delle street band in città",
-    "sl": "Unbrassed e Funkasin: il sound delle street band in città"
-   },
-   "who": {
-    "it": "Unbrassed, Funkasin",
-    "en": "Unbrassed, Funkasin",
-    "de": "Unbrassed, Funkasin",
-    "sl": "Unbrassed, Funkasin"
-   },
-   "what": {
-    "it": "Concerto natalizio.",
-    "en": "Christmas concert.",
-    "de": "Weihnachtskonzert.",
-    "sl": "Božični koncert."
-   },
-   "where": {
-    "it": "Centro città e Piazza XX Settembre",
-    "en": "Centro città e Piazza XX Settembre",
-    "de": "Centro città e Piazza XX Settembre",
-    "sl": "Centro città e Piazza XX Settembre"
-   },
-   "how": {
-    "it": "Dettagli di partecipazione non indicati dalla fonte: vedi la scheda ufficiale del Comune.",
-    "en": "Participation details not stated by the source: see the official municipal page.",
-    "de": "Teilnahmedetails von der Quelle nicht angegeben: siehe offizielle Seite der Gemeinde.",
-    "sl": "Podrobnosti o udeležbi v viru niso navedene: glej uradno stran občine."
-   },
-   "hours": {
-    "it": "10:00",
-    "en": "10:00",
-    "de": "10:00",
-    "sl": "10:00"
-   },
-   "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/christmas-festival-2026/street-band"
-  },
-  {
-   "id": "n26-farandola-concerto-benefico-2026-12-20",
-   "cat": {
-    "it": "Musica",
-    "en": "Music",
-    "de": "Musik",
-    "sl": "Glasba"
-   },
-   "title": {
-    "it": "Farandola – Concerto benefico dell'Orchestra per Tutti",
-    "en": "Farandola – Concerto benefico dell'Orchestra per Tutti",
-    "de": "Farandola – Concerto benefico dell'Orchestra per Tutti",
-    "sl": "Farandola – Concerto benefico dell'Orchestra per Tutti"
-   },
-   "who": {
-    "it": "Scuola di Musica Farandola (Orchestra per Tutti, Orchestrina per Tutti, ensemble di trombe)",
-    "en": "Scuola di Musica Farandola (Orchestra per Tutti, Orchestrina per Tutti, ensemble di trombe)",
-    "de": "Scuola di Musica Farandola (Orchestra per Tutti, Orchestrina per Tutti, ensemble di trombe)",
-    "sl": "Scuola di Musica Farandola (Orchestra per Tutti, Orchestrina per Tutti, ensemble di trombe)"
-   },
-   "what": {
-    "it": "Concerto natalizio benefico a sostegno del pranzo di Natale della Caritas diocesana per persone sole o in difficoltà.",
-    "en": "Charity Christmas concert supporting the Caritas Christmas lunch for people who are alone or in need.",
-    "de": "Weihnachtliches Benefizkonzert zugunsten des Caritas-Weihnachtsessens für einsame oder bedürftige Menschen.",
-    "sl": "Dobrodelni božični koncert v podporo božičnemu kosilu Karitas za osamljene ali potrebne ljudi."
-   },
-   "where": {
-    "it": "Auditorium di Borgomeduna, via Tiepolo 3, Pordenone",
-    "en": "Auditorium di Borgomeduna, via Tiepolo 3, Pordenone",
-    "de": "Auditorium di Borgomeduna, via Tiepolo 3, Pordenone",
-    "sl": "Auditorium di Borgomeduna, via Tiepolo 3, Pordenone"
-   },
-   "how": {
-    "it": "Info: tel. 340 0062930. Confermato da: Pordenone Oggi",
-    "en": "Info: tel. +39 340 0062930. Confirmed by: Pordenone Oggi",
-    "de": "Info: Tel. +39 340 0062930. Bestätigt durch: Pordenone Oggi",
-    "sl": "Info: tel. +39 340 0062930. Potrjuje: Pordenone Oggi"
-   },
-   "hours": {
-    "it": "18:00",
-    "en": "18:00",
-    "de": "18:00",
-    "sl": "18:00"
-   },
-   "price": {
-    "it": "Ingresso libero con offerta consapevole a favore del pranzo di Natale Caritas",
-    "en": "Free entry with a conscious donation for the Caritas Christmas lunch",
-    "de": "Freier Eintritt mit bewusster Spende für das Caritas-Weihnachtsessen",
-    "sl": "Vstop prost s zavestnim prispevkom za božično kosilo Karitas"
-   },
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "sourceUrl": "https://pordenoneoggi.it/pordenone/farandola-concerto-benefico-dellorchestra-per-tutti/",
-   "free": true
   },
   {
    "id": "n26-pagante-2026-12-22",
@@ -1897,6 +1300,60 @@
    },
    "start": "2026-12-23",
    "end": "2027-02-27",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
+   "id": "n2026-winter-camp-palazzo-del-fumetto-2026-12-23",
+   "cat": {
+    "it": "Natale",
+    "en": "Christmas",
+    "de": "Weihnachten",
+    "sl": "Božič"
+   },
+   "title": {
+    "it": "Winter Camp al Palazzo del Fumetto",
+    "en": "Winter Camp at Palazzo del Fumetto",
+    "de": "Winter Camp im Palazzo del Fumetto",
+    "sl": "Zimski tabor v Palazzo del Fumetto"
+   },
+   "who": {
+    "it": "Palazzo del Fumetto",
+    "en": "Palazzo del Fumetto",
+    "de": "Palazzo del Fumetto",
+    "sl": "Palazzo del Fumetto"
+   },
+   "what": {
+    "it": "Centro invernale per bambini con arte, laboratori creativi e gioco.",
+    "en": "Winter camp for children with art, creative workshops and play.",
+    "de": "Winterbetreuung für Kinder mit Kunst, Kreativworkshops und Spiel.",
+    "sl": "Zimsko varstvo za otroke z umetnostjo, ustvarjalnicami in igro."
+   },
+   "where": {
+    "it": "Palazzo del Fumetto, Pordenone",
+    "en": "Palazzo del Fumetto, Pordenone",
+    "de": "Palazzo del Fumetto, Pordenone",
+    "sl": "Palazzo del Fumetto, Pordenone"
+   },
+   "how": {
+    "it": "Iscrizioni e costi non indicati. Confermato da: calendario Natale a Pordenone.",
+    "en": "Registration and fees not stated. Confirmed by: Natale a Pordenone calendar.",
+    "de": "Anmeldung und Kosten nicht angegeben. Bestätigt durch: Kalender Natale a Pordenone.",
+    "sl": "Prijava in cena nista navedeni. Potrjuje: koledar Natale a Pordenone."
+   },
+   "hours": {
+    "it": "23-30 dicembre, 9.00-13.00",
+    "en": "23-30 December, 9 am-1 pm",
+    "de": "23.-30. Dezember, 9-13 Uhr",
+    "sl": "23.-30. decembra, 9.00-13.00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2026-12-23",
+   "end": "2026-12-30",
    "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
@@ -2926,6 +2383,62 @@
    "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
+   "id": "n2026-concerto-di-fine-anno-teatro-verdi-2026-12-31",
+   "cat": {
+    "it": "Natale",
+    "en": "Christmas",
+    "de": "Weihnachten",
+    "sl": "Božič"
+   },
+   "title": {
+    "it": "Concerto di fine anno al Teatro Verdi",
+    "en": "New Year's Eve concert at Teatro Verdi",
+    "de": "Silvesterkonzert im Teatro Verdi",
+    "sl": "Silvestrski koncert v Teatro Verdi"
+   },
+   "who": {
+    "it": "I Virtuosi Italiani, Alberto Martini; Chiara Salerno (soprano), Francesco Congiu (tenore)",
+    "en": "I Virtuosi Italiani, Alberto Martini; Chiara Salerno (soprano), Francesco Congiu (tenor)",
+    "de": "I Virtuosi Italiani, Alberto Martini; Chiara Salerno (Sopran), Francesco Congiu (Tenor)",
+    "sl": "I Virtuosi Italiani, Alberto Martini; Chiara Salerno (sopran), Francesco Congiu (tenor)"
+   },
+   "what": {
+    "it": "46ª edizione del concerto di fine anno, con valzer e danze dal Gattopardo e brindisi della Traviata.",
+    "en": "46th year-end concert, with waltzes and dances from The Leopard and the toast from La Traviata.",
+    "de": "46. Jahresabschlusskonzert mit Walzern und Tänzen aus Der Leopard und dem Trinklied aus La Traviata.",
+    "sl": "46. silvestrski koncert z valčki in plesi iz filma Gepard ter napitnico iz Traviate."
+   },
+   "where": {
+    "it": "Teatro Verdi, Pordenone",
+    "en": "Teatro Verdi, Pordenone",
+    "de": "Teatro Verdi, Pordenone",
+    "sl": "Teatro Verdi, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti online su musicapordenone.ticka.it o in prevendita in viale Martelli 2 (21-23 dicembre, 16-19); tel. 0434 247624. Confermato da: Diario di Pordenone.",
+    "en": "Tickets online at musicapordenone.ticka.it or at viale Martelli 2 (21-23 December, 4-7 pm); tel. +39 0434 247624. Confirmed by: Diario di Pordenone.",
+    "de": "Karten online auf musicapordenone.ticka.it oder im Vorverkauf, viale Martelli 2 (21.-23. Dezember, 16-19 Uhr); Tel. +39 0434 247624. Bestätigt durch: Diario di Pordenone.",
+    "sl": "Vstopnice na musicapordenone.ticka.it ali v predprodaji, viale Martelli 2 (21.-23. decembra, 16.-19.); tel. +39 0434 247624. Potrjuje: Diario di Pordenone."
+   },
+   "hours": {
+    "it": "Ore 16.00",
+    "en": "4 pm",
+    "de": "16 Uhr",
+    "sl": "16.00"
+   },
+   "price": {
+    "it": "Listino: platea 23 € (ridotto 20 €), seconda galleria 18 € (15 €), terza galleria 13 € (10 €); online i prezzi sono più alti (platea 25,30 €, ridotto 22 €).",
+    "en": "List prices: stalls €23 (reduced €20), second gallery €18 (€15), third gallery €13 (€10); online prices are higher (stalls €25.30, reduced €22).",
+    "de": "Listenpreise: Parkett 23 € (ermäßigt 20 €), zweiter Rang 18 € (15 €), dritter Rang 13 € (10 €); online teurer (Parkett 25,30 €, ermäßigt 22 €).",
+    "sl": "Cenik: parter 23 € (znižana 20 €), druga galerija 18 € (15 €), tretja galerija 13 € (10 €); na spletu dražje (parter 25,30 €, znižana 22 €)."
+   },
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "sourceUrl": "https://diariodipordenone.it/pordenone-concerto-fine-anno-verdi-biglietti-2026",
+   "free": false,
+   "ticketUrl": "https://musicapordenone.ticka.it/dettaglio-spettacolo.php?negozio_spettacolo_id=1581"
+  },
+  {
    "id": "n26-benvenuto-2027-2027-01-01",
    "cat": {
     "it": "Musica",
@@ -3086,6 +2599,60 @@
    "start": "2027-01-02",
    "end": "2027-01-02",
    "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/christmas-festival-2026/indie-power"
+  },
+  {
+   "id": "n2026-la-materia-dei-sogni-2027-01-02",
+   "cat": {
+    "it": "Natale",
+    "en": "Christmas",
+    "de": "Weihnachten",
+    "sl": "Božič"
+   },
+   "title": {
+    "it": "La materia dei sogni",
+    "en": "La materia dei sogni",
+    "de": "La materia dei sogni",
+    "sl": "La materia dei sogni"
+   },
+   "who": {
+    "it": "Le Muse Orfane APS, con Arianna Addonizio",
+    "en": "Le Muse Orfane APS, with Arianna Addonizio",
+    "de": "Le Muse Orfane APS, mit Arianna Addonizio",
+    "sl": "Le Muse Orfane APS, z Arianno Addonizio"
+   },
+   "what": {
+    "it": "Spettacolo teatrale per attrice sola ispirato a La Tempesta di Shakespeare.",
+    "en": "Solo theatre piece inspired by Shakespeare's The Tempest.",
+    "de": "Solo-Theaterstück nach Shakespeares Der Sturm.",
+    "sl": "Monodrama po Shakespearovem Viharju."
+   },
+   "where": {
+    "it": "Ex Convento di San Francesco, via della Motta 13, Pordenone",
+    "en": "Ex Convento di San Francesco, via della Motta 13, Pordenone",
+    "de": "Ex Convento di San Francesco, via della Motta 13, Pordenone",
+    "sl": "Ex Convento di San Francesco, via della Motta 13, Pordenone"
+   },
+   "how": {
+    "it": "Modalità di partecipazione non indicate. Confermato da: Oazis e calendario Natale a Pordenone.",
+    "en": "Participation details not stated. Confirmed by: Oazis and the Natale a Pordenone calendar.",
+    "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: Oazis und den Kalender Natale a Pordenone.",
+    "sl": "Podrobnosti o udeležbi niso navedene. Potrjujeta: Oazis in koledar Natale a Pordenone."
+   },
+   "hours": {
+    "it": "Ore 20.45",
+    "en": "8.45 pm",
+    "de": "20.45 Uhr",
+    "sl": "20.45"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "sourceUrl": "https://oazis.app/en/event/la-magia-del-natale-natale-a-pordenone-2026-la-materia-dei"
   },
   {
    "id": "cera-una-volta-disney-il-concerto-2027-01-03",
@@ -7562,6 +7129,62 @@
    "sourceUrl": "https://www.pordenonebluesfestival.it/en/eventi/billy-idol/",
    "free": false,
    "ticketUrl": "https://www.ticketone.it/event/billy-idol-special-guest-parco-san-valentino-22432892/"
+  },
+  {
+   "id": "primus-parco-san-valentino-2027-06-30",
+   "cat": {
+    "it": "Musica",
+    "en": "Music",
+    "de": "Musik",
+    "sl": "Glasba"
+   },
+   "title": {
+    "it": "Primus",
+    "en": "Primus",
+    "de": "Primus",
+    "sl": "Primus"
+   },
+   "who": {
+    "it": "Primus; Pordenone Blues & Co. Festival",
+    "en": "Primus; Pordenone Blues & Co. Festival",
+    "de": "Primus; Pordenone Blues & Co. Festival",
+    "sl": "Primus; Pordenone Blues & Co. Festival"
+   },
+   "what": {
+    "it": "Concerto del gruppo statunitense per il Pordenone Blues & Co. Festival.",
+    "en": "Concert by the US band for the Pordenone Blues & Co. Festival.",
+    "de": "Konzert der US-Band beim Pordenone Blues & Co. Festival.",
+    "sl": "Koncert ameriške skupine na festivalu Pordenone Blues & Co."
+   },
+   "where": {
+    "it": "Parco San Valentino, via San Valentino, Pordenone",
+    "en": "Parco San Valentino, via San Valentino, Pordenone",
+    "de": "Parco San Valentino, via San Valentino, Pordenone",
+    "sl": "Parco San Valentino, via San Valentino, Pordenone"
+   },
+   "how": {
+    "it": "Biglietti su TicketOne. Confermato da: Musica dal Palco e Metalitalia.",
+    "en": "Tickets on TicketOne. Confirmed by: Musica dal Palco and Metalitalia.",
+    "de": "Karten bei TicketOne. Bestätigt durch: Musica dal Palco und Metalitalia.",
+    "sl": "Vstopnice na TicketOne. Potrjujeta: Musica dal Palco in Metalitalia."
+   },
+   "hours": {
+    "it": "Inizio concerti ore 18.30",
+    "en": "Concerts start 6.30 pm",
+    "de": "Konzertbeginn 18.30 Uhr",
+    "sl": "Začetek koncertov ob 18.30"
+   },
+   "price": {
+    "it": "Posto unico in piedi 45 € + prevendita; 60 € in cassa la sera del concerto.",
+    "en": "Standing €45 + booking fee; €60 at the door on the night.",
+    "de": "Stehplatz 45 € + Vorverkaufsgebühr; 60 € an der Abendkasse.",
+    "sl": "Stojišče 45 € + provizija; 60 € na blagajni na večer koncerta."
+   },
+   "start": "2027-06-30",
+   "end": "2027-06-30",
+   "sourceUrl": "https://www.musicadalpalco.com/2026/12/16/primus-giugno-2027-pordenone-blues-festival/",
+   "free": false,
+   "ticketUrl": "https://www.ticketone.it/artist/primus/"
   },
   {
    "id": "mostra-blues-2027-07-01",

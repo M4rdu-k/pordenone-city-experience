@@ -9,7 +9,7 @@ const tree = footNav(jsx, jsx, "A", (k) => k);
 const hrefs = [];
 const walk = (n) => { if (!n || typeof n !== "object") return; if (n.type === "A") hrefs.push(n.props.href); [].concat(n.props?.children ?? []).forEach(walk); };
 walk(tree);
-const SLUGS = ["events","origini-della-citta","discover","map","culture","musei-mostre","itineraries","atlante-poesia","scrittori","artisti","cinema-fotografia","musica","radio","ricerca-scienza","locali-storici","meteo-informazioni","giunta","fiere","gallery","guide","transport","natura-parchi","media-locali","download","scuole-circoli","about"];
+const SLUGS = ["sport-asd","events","origini-della-citta","discover","map","culture","musei-mostre","itineraries","atlante-poesia","scrittori","artisti","cinema-fotografia","musica","radio","ricerca-scienza","locali-storici","meteo-informazioni","giunta","fiere","gallery","guide","transport","natura-parchi","media-locali","download","scuole-circoli","about"];
 const navs = tree.props.children;
 test("footer: due nav con aria-label (esplora e legale)", () => { assert.deepEqual(navs.map((n) => [n.type, n.props["aria-label"]]), [["nav", "footer.explore"], ["nav", "footer.legal.title"]]); });
 test("footer: privacy, accessibilita', GDPR, termini e note legali sempre presenti", () => {

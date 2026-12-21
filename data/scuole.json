@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:21:48Z",
+ "updated": "2026-12-21T07:24:54Z",
  "items": [
   {
    "id": "cinemazero",
@@ -63,10 +63,10 @@
    "municipality": "Pordenone",
    "address": "Via Roma 3",
    "what": {
-    "it": "Il teatro organizza laboratori estivi curati da Campo Teatrale, basati su gioco, improvvisazione e scrittura scenica, e un programma educational per le scuole.",
-    "en": "The theatre runs summer workshops led by Campo Teatrale, based on play, improvisation and stage writing, plus an educational programme for schools.",
-    "de": "Das Theater veranstaltet Sommerworkshops von Campo Teatrale zu Spiel, Improvisation und Bühnenschreiben sowie ein Bildungsprogramm für Schulen.",
-    "sl": "Gledališče prireja poletne delavnice Campo Teatrale (igra, improvizacija, odrsko pisanje) in izobraževalni program za šole."
+    "it": "Il teatro ha proposto a luglio 2026 un laboratorio estivo curato da Campo Teatrale per studenti delle scuole superiori.",
+    "en": "In July 2026 the theatre ran a summer workshop led by Campo Teatrale for upper secondary school students.",
+    "de": "Im Juli 2026 veranstaltete das Theater einen Sommerworkshop von Campo Teatrale für Oberschülerinnen und Oberschüler.",
+    "sl": "Julija 2026 je gledališče priredilo poletno delavnico Campo Teatrale za dijake srednjih šol."
    },
    "website": "https://teatroverdipordenone.it",
    "phone": "0434 247610",
@@ -131,18 +131,18 @@
     "sl": "Glasba"
    },
    "catKey": "musica",
-   "name": "Accordo SoundCem - Scuola di Musica Città di Pordenone",
+   "name": "Accordo SoundCem (SiNota) - Scuola di Musica Città di Pordenone",
    "municipality": "Pordenone",
    "address": "Viale Grigoletti 72/e (sede legale)",
    "what": {
-    "it": "Corsi individuali e collettivi di strumento, canto, DJ, sound design e propedeutica, con laboratori e masterclass; sedi anche in altri comuni.",
-    "en": "Individual and group courses in instrument, singing, DJ, sound design and early music, with workshops and masterclasses; other venues in nearby towns.",
-    "de": "Einzel- und Gruppenkurse in Instrument, Gesang, DJ, Sounddesign und Früherziehung, mit Workshops und Meisterkursen; weitere Standorte in der Umgebung.",
-    "sl": "Individualni in skupinski tečaji inštrumenta, petja, DJ-ja, zvočnega oblikovanja ter delavnice; lokacije tudi v drugih občinah."
+    "it": "Corsi di strumento, canto moderno e lirico, DJ e sound design; il sito si presenta ora come SiNota e indica sedi dei corsi fuori Pordenone città.",
+    "en": "Courses in instrument, modern and operatic singing, DJ and sound design; the website now presents itself as SiNota and lists course venues outside Pordenone city.",
+    "de": "Kurse in Instrument, modernem und klassischem Gesang, DJ und Sounddesign; die Website tritt nun als SiNota auf und nennt Kursorte außerhalb der Stadt Pordenone.",
+    "sl": "Tečaji inštrumenta, sodobnega in opernega petja, DJ-ja in zvočnega oblikovanja; spletno mesto se zdaj predstavlja kot SiNota in navaja lokacije tečajev zunaj mesta Pordenone."
    },
    "website": "https://www.soundcem.it/",
    "phone": "0434 966812",
-   "email": null,
+   "email": "accordonlus@gmail.com",
    "sourceUrl": "https://www.soundcem.it/"
   },
   {
@@ -229,7 +229,7 @@
    "catKey": "musica",
    "name": "Associazione Musicale Vincenzo Ruffo (Scuola di Musica Ruffo)",
    "municipality": "Sacile",
-   "address": "Via Mercato 2/A (sede legale)",
+   "address": "Via dello Stadio 9, Istituto Marchesini (sede legale: Via Mercato 2/A)",
    "what": {
     "it": "Corsi di strumento (anche moderno), canto moderno, teoria e armonia, propedeutica ed ensemble, dai 3 anni.",
     "en": "Instrument courses (also modern), modern singing, theory and harmony, introductory classes and ensembles, from age 3.",
@@ -502,7 +502,7 @@
    },
    "website": "https://www.lumpylab.com/laboratori",
    "phone": null,
-   "email": null,
+   "email": "infolumpylab@gmail.com",
    "sourceUrl": "https://www.lumpylab.com/laboratori"
   },
   {
@@ -541,7 +541,7 @@
    "catKey": "club-del-libro",
    "name": "Gruppo di lettura #BiblioPN",
    "municipality": "Pordenone",
-   "address": "Biblioteca Civica, Piazza XX Settembre 11",
+   "address": "Biblioteca Civica, Piazza XX Settembre",
    "what": {
     "it": "Classici, premi letterari e novità con percorsi tematici; ogni secondo lunedì del mese, 17:30-18:30. Partecipazione gratuita e libera.",
     "en": "Classics, literary prizes and new releases in themed paths; every second Monday of the month, 17:30-18:30. Free and open participation.",
@@ -565,7 +565,7 @@
    "catKey": "club-del-libro",
    "name": "Library English Book Club",
    "municipality": "Pordenone",
-   "address": "Biblioteca Civica, Piazza XX Settembre 11",
+   "address": "Biblioteca Civica, Piazza XX Settembre",
    "what": {
     "it": "Romanzi letti e commentati in inglese con moderatore madrelingua; ogni ultimo giovedì del mese, 17:45-18:45.",
     "en": "Novels read and discussed in English with a native-speaker moderator; every last Thursday of the month, 17:45-18:45.",
@@ -685,17 +685,17 @@
    "catKey": "club-del-libro",
    "name": "pnleggebooklovers (pordenonelegge)",
    "municipality": "Pordenone",
-   "address": "Palazzo Badini",
+   "address": "Palazzo Badini, Via Mazzini 2",
    "what": {
-    "it": "Club del libro della Fondazione pordenonelegge: ultimo mercoledì del mese, un libro diverso a incontro, a volte con autori e librai; partecipazione a pagamento, posti limitati.",
-    "en": "Book club of the pordenonelegge Foundation: last Wednesday of the month, a different book each meeting, sometimes with authors and booksellers; paid participation, limited places.",
-    "de": "Buchclub der Stiftung pordenonelegge: letzter Mittwoch im Monat, jedes Mal ein anderes Buch, manchmal mit Autoren und Buchhändlern; kostenpflichtig, begrenzte Plätze.",
-    "sl": "Bralni klub fundacije pordenonelegge: zadnjo sredo v mesecu, vsakič druga knjiga, včasih z avtorji in knjigotržci; plačljivo, omejeno število mest."
+    "it": "Club del libro della Fondazione pordenonelegge: dal 27 gennaio 2027 alle 20:30, ultimo mercoledì del mese fino a novembre (agosto escluso), massimo 55 partecipanti; iscrizione entro il 5 gennaio 2027.",
+    "en": "Book club of the pordenonelegge Foundation: from 27 January 2027 at 20:30, last Wednesday of the month until November (not August), up to 55 participants; enrol by 5 January 2027.",
+    "de": "Buchclub der Stiftung pordenonelegge: ab 27. Januar 2027 um 20:30 Uhr, am letzten Mittwoch im Monat bis November (außer August), höchstens 55 Teilnehmende; Anmeldung bis 5. Januar 2027.",
+    "sl": "Bralni klub fundacije pordenonelegge: od 27. januarja 2027 ob 20.30, zadnjo sredo v mesecu do novembra (razen avgusta), največ 55 udeležencev; prijava do 5. januarja 2027."
    },
    "website": "https://www.pordenonelegge.it/tuttolanno/agenzia-culturale/pnleggebooklovers",
    "phone": null,
    "email": null,
-   "sourceUrl": "https://www.pordenonelegge.it/notizie/pnleggebooklovers-2026"
+   "sourceUrl": "https://www.pordenonelegge.it/notizie/pnleggebooklovers-2027"
   },
   {
    "id": "leggere-in-circolo-spilimbergo",
@@ -831,10 +831,10 @@
    "municipality": "Pordenone",
    "address": "Corso Vittorio Emanuele II 13",
    "what": {
-    "it": "Bar storico nato come torrefazione di caffè, attento ai prodotti locali e regionali; chiuso il lunedì.",
-    "en": "Historic café that began as a coffee roastery, focused on local and regional products; closed on Mondays.",
-    "de": "Historisches Café, aus einer Kaffeerösterei hervorgegangen, mit lokalen und regionalen Produkten; montags geschlossen.",
-    "sl": "Zgodovinska kavarna, nastala kot pražarna kave, s poudarkom na lokalnih in deželnih izdelkih; ob ponedeljkih zaprto."
+    "it": "Bar storico del Corso, attento ai prodotti locali e regionali; chiuso il lunedì.",
+    "en": "Historic café on the Corso, focused on local and regional products; closed on Mondays.",
+    "de": "Historisches Café am Corso mit lokalen und regionalen Produkten; montags geschlossen.",
+    "sl": "Zgodovinska kavarna na Corsu s poudarkom na lokalnih in deželnih izdelkih; ob ponedeljkih zaprto."
    },
    "website": null,
    "phone": "0434 522206",
@@ -1077,7 +1077,7 @@
     "sl": "Zgodovinski lokal na Corsu: trgovina z žganimi pijačami in degustacijska soba z več kot tisoč etiketami ter vini na kozarec."
    },
    "website": "http://www.ferronato1929.it",
-   "phone": null,
+   "phone": "0434 208927",
    "email": null,
    "sourceUrl": "https://www.pordenonewithlove.it/sites/default/files/CONCENTRO_Brochure%20Locali%20Storici_165x230mm_013_10082017_H1620_%28mail%29.pdf"
   },
@@ -1152,6 +1152,102 @@
    "phone": "0434 360509",
    "email": null,
    "sourceUrl": "https://www.pordenonewithlove.it/en/dove-mangiare/kings-arm-pub-0"
+  },
+  {
+   "id": "piccolo-teatro-sacile",
+   "group": "formazione",
+   "cat": {
+    "it": "Teatro",
+    "en": "Theatre",
+    "de": "Theater",
+    "sl": "Gledališče"
+   },
+   "catKey": "teatro",
+   "name": "Piccolo Teatro Città di Sacile APS",
+   "municipality": "Sacile",
+   "address": "Viale Zancanaro 10",
+   "what": {
+    "it": "Associazione teatrale con stagione di spettacoli, rassegne, progetti ed eventi.",
+    "en": "Theatre association with a season of shows, festivals, projects and events.",
+    "de": "Theaterverein mit Spielzeit, Reihen, Projekten und Veranstaltungen.",
+    "sl": "Gledališko društvo s sezono predstav, nizi, projekti in dogodki."
+   },
+   "website": "https://www.piccoloteatro-sacile.org/",
+   "phone": "366 3214668",
+   "email": "piccoloteatrosacile@gmail.com",
+   "sourceUrl": "https://www.piccoloteatro-sacile.org/contatti"
+  },
+  {
+   "id": "utea-cordenons",
+   "group": "club",
+   "cat": {
+    "it": "Circolo culturale",
+    "en": "Cultural club",
+    "de": "Kulturverein",
+    "sl": "Kulturno društvo"
+   },
+   "catKey": "circolo-culturale",
+   "name": "UTEA - Università della terza età e degli adulti di Cordenons",
+   "municipality": "Cordenons",
+   "address": "Via Traversagna 4",
+   "what": {
+    "it": "Corsi e conferenze per adulti, con laboratori di acquerello, disegno, mosaico e letteratura.",
+    "en": "Courses and talks for adults, including watercolour, drawing, mosaic and literature workshops.",
+    "de": "Kurse und Vorträge für Erwachsene, mit Werkstätten für Aquarell, Zeichnen, Mosaik und Literatur.",
+    "sl": "Tečaji in predavanja za odrasle, z delavnicami akvarela, risanja, mozaika in književnosti."
+   },
+   "website": "https://www.uteacordenons.it/",
+   "phone": "0434 930707",
+   "email": "uteacordenons@gmail.com",
+   "sourceUrl": "https://www.uteacordenons.it/files/Interno-Prog.-accademico_501-09-26.pdf"
+  },
+  {
+   "id": "utea-gruppo-lettura-cordenons",
+   "group": "club",
+   "cat": {
+    "it": "Club del libro",
+    "en": "Book club",
+    "de": "Buchclub",
+    "sl": "Bralni klub"
+   },
+   "catKey": "club-del-libro",
+   "name": "Gruppo di lettura UTEA (Biblioteca Civica R. Appi)",
+   "municipality": "Cordenons",
+   "address": null,
+   "what": {
+    "it": "Gruppo di lettura dell'UTEA in biblioteca: il lunedì 10:00-11:30, sei incontri da novembre ad aprile.",
+    "en": "UTEA reading group at the library: Mondays 10:00-11:30, six meetings from November to April.",
+    "de": "Lesegruppe der UTEA in der Bibliothek: montags 10:00-11:30, sechs Treffen von November bis April.",
+    "sl": "Bralna skupina UTEA v knjižnici: ob ponedeljkih 10.00-11.30, šest srečanj od novembra do aprila."
+   },
+   "website": "https://www.uteacordenons.it/",
+   "phone": "0434 930707",
+   "email": "uteacordenons@gmail.com",
+   "sourceUrl": "https://www.uteacordenons.it/files/Interno-Prog.-accademico_501-09-26.pdf"
+  },
+  {
+   "id": "white-harp-pub",
+   "group": "locali",
+   "cat": {
+    "it": "Pub",
+    "en": "Pub",
+    "de": "Pub",
+    "sl": "Pub"
+   },
+   "catKey": "pub",
+   "name": "The White Harp Pub",
+   "municipality": "Pordenone",
+   "address": "Via Colonna 34/b",
+   "what": {
+    "it": "Pub in stile irlandese con birre tipiche e snack; chiuso la domenica.",
+    "en": "Irish-style pub with typical beers and snacks; closed on Sundays.",
+    "de": "Pub im irischen Stil mit typischen Bieren und Snacks; sonntags geschlossen.",
+    "sl": "Pub v irskem slogu z značilnimi pivi in prigrizki; ob nedeljah zaprto."
+   },
+   "website": null,
+   "phone": "+39 0434 1704392",
+   "email": null,
+   "sourceUrl": "https://www.pordenonewithlove.it/it/dove-mangiare/white-harp-pub"
   }
  ]
 }

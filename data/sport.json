@@ -1,0 +1,706 @@
+{
+ "updated": "2026-12-21",
+ "items": [
+  {
+   "id": "shinbudokai",
+   "group": "asd",
+   "name": "ASD Centro Studi Arti Marziali (Shinbudokai)",
+   "address": "Via Agostino Gemelli 9",
+   "disciplines": {
+    "it": "Karate Kyokushin Kenbukai, Jiu-Jitsu brasiliano, Tai Ki Ken",
+    "en": "Kyokushin Kenbukai karate, Brazilian Jiu-Jitsu, Tai Ki Ken",
+    "de": "Kyokushin-Kenbukai-Karate, Brazilian Jiu-Jitsu, Tai Ki Ken",
+    "sl": "Karate Kyokushin Kenbukai, brazilski jiu-jitsu, Tai Ki Ken"
+   },
+   "what": {
+    "it": "Scuola di karate a contatto pieno e Jiu-Jitsu brasiliano; insegnante responsabile il maestro Andrea Stoppa.",
+    "en": "Full-contact karate and Brazilian Jiu-Jitsu school led by sensei Andrea Stoppa.",
+    "de": "Schule für Vollkontakt-Karate und Brazilian Jiu-Jitsu unter der Leitung von Sensei Andrea Stoppa.",
+    "sl": "Šola karateja s polnim kontaktom in brazilskega jiu-jitsuja pod vodstvom mojstra Andree Stoppe."
+   },
+   "hours": {
+    "it": "Karate dai 14 anni: lun e ven 19:30-21:00. Jiu-Jitsu: mar e gio 19:00-21:00.",
+    "en": "Karate 14+: Mon and Fri 19:30-21:00. Jiu-Jitsu: Tue and Thu 19:00-21:00.",
+    "de": "Karate ab 14: Mo und Fr 19:30-21:00. Jiu-Jitsu: Di und Do 19:00-21:00.",
+    "sl": "Karate od 14 let: pon in pet 19.30-21.00. Jiu-jitsu: tor in čet 19.00-21.00."
+   },
+   "website": "https://www.shinbudokai.it/",
+   "phone": "+39 347 874 5605",
+   "email": "segreteria@shinbudokai.it",
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/shinbudokai1998"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/andrea.stoppa/"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@andreastoppa72"
+    }
+   ],
+   "sourceUrl": "https://www.shinbudokai.it/contattaci/"
+  },
+  {
+   "id": "rugby-pordenone",
+   "group": "asd",
+   "name": "Pordenone Rugby ASD",
+   "address": "Via Mantegna 15",
+   "disciplines": {
+    "it": "Rugby: minirugby, giovanile, seniores, femminile, old, inclusivo",
+    "en": "Rugby: mini, youth, senior, women's, veterans, inclusive",
+    "de": "Rugby: Mini, Jugend, Senioren, Frauen, Oldies, Inklusion",
+    "sl": "Ragbi: mini, mladinski, članski, ženski, veteranski, inkluzivni"
+   },
+   "what": {
+    "it": "Club di rugby con campi, club house e palestra.",
+    "en": "Rugby club with pitches, clubhouse and gym.",
+    "de": "Rugbyklub mit Plätzen, Clubhaus und Kraftraum.",
+    "sl": "Ragbi klub z igrišči, klubsko hišo in telovadnico."
+   },
+   "hours": null,
+   "website": "https://rugbypordenone.it/",
+   "phone": "0434 247044",
+   "email": "info@rugbypordenone.it",
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/rugbypordenone/"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/pordenonerugby/"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@pordenonerugby8045"
+    }
+   ],
+   "sourceUrl": "https://rugbypordenone.it/contatti/"
+  },
+  {
+   "id": "scherma-vittoria",
+   "group": "asd",
+   "name": "ASD Scherma Vittoria Pordenone",
+   "address": "Viale Trieste 2",
+   "disciplines": {
+    "it": "Fioretto, spada, sciabola, ginnastica posturale",
+    "en": "Foil, épée, sabre, posture training",
+    "de": "Florett, Degen, Säbel, Haltungsgymnastik",
+    "sl": "Floret, meč, sablja, posturalna vadba"
+   },
+   "what": {
+    "it": "Sala d'armi per le tre armi della scherma.",
+    "en": "Fencing hall for all three weapons.",
+    "de": "Fechtsaal für alle drei Waffen.",
+    "sl": "Sabljaška dvorana za vse tri zvrsti."
+   },
+   "hours": {
+    "it": "Lun, mer, ven 17:00-20:00; sab 15:00-18:00.",
+    "en": "Mon, Wed, Fri 17:00-20:00; Sat 15:00-18:00.",
+    "de": "Mo, Mi, Fr 17:00-20:00; Sa 15:00-18:00.",
+    "sl": "Pon, sre, pet 17.00-20.00; sob 15.00-18.00."
+   },
+   "website": "https://www.schermavittoria.it/",
+   "phone": "+39 366 2584519",
+   "email": null,
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/schermavittoria"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/scherma.vittoria.pordenone/"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@asdschermapordenonevittori2787"
+    }
+   ],
+   "sourceUrl": "https://schermavittoria.it/contatti/"
+  },
+  {
+   "id": "club-scherma",
+   "group": "asd",
+   "name": "ASD Club Scherma Pordenone",
+   "address": "Via Villanova di Sotto 9/A (Centro De Marchi, sede temporanea)",
+   "disciplines": {
+    "it": "Fioretto e spada",
+    "en": "Foil and épée",
+    "de": "Florett und Degen",
+    "sl": "Floret in meč"
+   },
+   "what": {
+    "it": "Club di scherma, temporaneamente ospitato durante i lavori in ex Fiera.",
+    "en": "Fencing club, temporarily relocated during works at the former fairground.",
+    "de": "Fechtklub, während der Arbeiten am ehemaligen Messegelände vorübergehend verlegt.",
+    "sl": "Sabljaški klub, med deli na nekdanjem sejmišču začasno preseljen."
+   },
+   "hours": null,
+   "website": "https://www.schermapn.it/",
+   "phone": null,
+   "email": "schermapordenone@gmail.com",
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/ClubSchermaPordenone/"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/clubschermapordenone/"
+    }
+   ],
+   "sourceUrl": "https://www.schermapn.it/"
+  },
+  {
+   "id": "asd-torre",
+   "group": "asd",
+   "name": "ASD Torre",
+   "address": "Via Peruzza 8",
+   "disciplines": {
+    "it": "Calcio, ginnastica, danza",
+    "en": "Football, gymnastics, dance",
+    "de": "Fußball, Gymnastik, Tanz",
+    "sl": "Nogomet, gimnastika, ples"
+   },
+   "what": {
+    "it": "Polisportiva con scuola calcio, settore giovanile e prime squadre.",
+    "en": "Multi-sport club with football school, youth sector and senior teams.",
+    "de": "Sportverein mit Fußballschule, Jugendabteilung und Herrenteams.",
+    "sl": "Športno društvo z nogometno šolo, mladinskim pogonom in članskimi ekipami."
+   },
+   "hours": {
+    "it": "Segreteria: mar e gio 18:00-19:00.",
+    "en": "Office: Tue and Thu 18:00-19:00.",
+    "de": "Büro: Di und Do 18:00-19:00.",
+    "sl": "Tajništvo: tor in čet 18.00-19.00."
+   },
+   "website": "https://www.asdtorre.it/",
+   "phone": "0434 45275",
+   "email": "info@asdtorre.it",
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/asdtorre"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/asdtorre/"
+    }
+   ],
+   "sourceUrl": "https://www.asdtorre.it/"
+  },
+  {
+   "id": "palazen",
+   "group": "asd",
+   "name": "ASD Polisportiva Villanova - PalaZen",
+   "address": "Via Pirandello 35",
+   "disciplines": {
+    "it": "Judo, karate, aikido, difesa personale, ginnastica dolce, yoga",
+    "en": "Judo, karate, aikido, self-defence, gentle gymnastics, yoga",
+    "de": "Judo, Karate, Aikido, Selbstverteidigung, sanfte Gymnastik, Yoga",
+    "sl": "Judo, karate, aikido, samoobramba, nežna gimnastika, joga"
+   },
+   "what": {
+    "it": "Polisportiva di arti marziali e benessere.",
+    "en": "Martial arts and wellbeing sports club.",
+    "de": "Verein für Kampfsport und Wohlbefinden.",
+    "sl": "Društvo za borilne veščine in dobro počutje."
+   },
+   "hours": {
+    "it": "Lun-gio 9:00-10:00; mar e ven 17:30-18:30.",
+    "en": "Mon-Thu 9:00-10:00; Tue and Fri 17:30-18:30.",
+    "de": "Mo-Do 9:00-10:00; Di und Fr 17:30-18:30.",
+    "sl": "Pon-čet 9.00-10.00; tor in pet 17.30-18.30."
+   },
+   "website": "http://www.palazen.org/",
+   "phone": "0434 570869",
+   "email": "polisportiva.villanova@palazen.org",
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/PolVillanova"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/polvillanova/"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@PalazenPN"
+    }
+   ],
+   "sourceUrl": "http://www.palazen.org/"
+  },
+  {
+   "id": "skorpion",
+   "group": "asd",
+   "name": "ASD Skorpion Club Libertas",
+   "address": "Via Interna (Palazzetto dello Sport)",
+   "disciplines": {
+    "it": "Judo, yoga, arti marziali, fitness",
+    "en": "Judo, yoga, martial arts, fitness",
+    "de": "Judo, Yoga, Kampfsport, Fitness",
+    "sl": "Judo, joga, borilne veščine, fitnes"
+   },
+   "what": {
+    "it": "Associazione sportiva elencata da Libertas Pordenone.",
+    "en": "Sports club listed by Libertas Pordenone.",
+    "de": "Sportverein, gelistet bei Libertas Pordenone.",
+    "sl": "Športno društvo s seznama Libertas Pordenone."
+   },
+   "hours": null,
+   "website": "http://www.skorpionpn.org/",
+   "phone": "0434 360056",
+   "email": "info@skorpionpn.org",
+   "social": [],
+   "sourceUrl": "https://www.libertasfvg.it/pn-pordenone?page=2"
+  },
+  {
+   "id": "weisong",
+   "group": "asd",
+   "name": "ASD Weisong",
+   "address": "Via Prasecco 11/A",
+   "disciplines": {
+    "it": "Sanda, tai chi chuan, kung fu, qi gong",
+    "en": "Sanda, tai chi chuan, kung fu, qi gong",
+    "de": "Sanda, Tai Chi Chuan, Kung Fu, Qi Gong",
+    "sl": "Sanda, tai chi chuan, kung fu, qi gong"
+   },
+   "what": {
+    "it": "Associazione sportiva elencata da Libertas Pordenone.",
+    "en": "Sports club listed by Libertas Pordenone.",
+    "de": "Sportverein, gelistet bei Libertas Pordenone.",
+    "sl": "Športno društvo s seznama Libertas Pordenone."
+   },
+   "hours": null,
+   "website": null,
+   "phone": "0434 28492",
+   "email": "info@weisongschool.com",
+   "social": [],
+   "sourceUrl": "https://www.libertasfvg.it/pn-pordenone?page=3"
+  },
+  {
+   "id": "portus-naonis",
+   "group": "asd",
+   "name": "ASD Portus Naonis",
+   "address": "Via Villanova di Sotto 9/A",
+   "disciplines": {
+    "it": "Calcio, danza classica, fitness, basket",
+    "en": "Football, ballet, fitness, basketball",
+    "de": "Fußball, Ballett, Fitness, Basketball",
+    "sl": "Nogomet, balet, fitnes, košarka"
+   },
+   "what": {
+    "it": "Associazione sportiva elencata da Libertas Pordenone.",
+    "en": "Sports club listed by Libertas Pordenone.",
+    "de": "Sportverein, gelistet bei Libertas Pordenone.",
+    "sl": "Športno društvo s seznama Libertas Pordenone."
+   },
+   "hours": null,
+   "website": null,
+   "phone": "0434 573829",
+   "email": "asdportusnaonis@gmail.com",
+   "social": [],
+   "sourceUrl": "https://www.libertasfvg.it/pn-pordenone?page=1"
+  },
+  {
+   "id": "nuoto-blu",
+   "group": "asd",
+   "name": "Nuoto Blu Libertas ASD",
+   "address": "Via Levade 28/A",
+   "disciplines": {
+    "it": "Nuoto, tuffi, nuoto sincronizzato, triathlon",
+    "en": "Swimming, diving, artistic swimming, triathlon",
+    "de": "Schwimmen, Wasserspringen, Synchronschwimmen, Triathlon",
+    "sl": "Plavanje, skoki v vodo, sinhrono plavanje, triatlon"
+   },
+   "what": {
+    "it": "Associazione sportiva elencata da Libertas Pordenone.",
+    "en": "Sports club listed by Libertas Pordenone.",
+    "de": "Sportverein, gelistet bei Libertas Pordenone.",
+    "sl": "Športno društvo s seznama Libertas Pordenone."
+   },
+   "hours": null,
+   "website": null,
+   "phone": null,
+   "email": null,
+   "social": [],
+   "sourceUrl": "https://www.libertasfvg.it/pn-pordenone?page=2"
+  },
+  {
+   "id": "codancing",
+   "group": "asd",
+   "name": "CO.DANCING Studios SSD",
+   "address": "Via Castelfranco Veneto 77/6",
+   "disciplines": {
+    "it": "Danza accademica, moderna, contemporanea, urban",
+    "en": "Ballet, modern, contemporary, urban dance",
+    "de": "Ballett, Modern, Contemporary, Urban Dance",
+    "sl": "Balet, moderni, sodobni in urbani ples"
+   },
+   "what": {
+    "it": "Associazione sportiva elencata da Libertas Pordenone.",
+    "en": "Sports club listed by Libertas Pordenone.",
+    "de": "Sportverein, gelistet bei Libertas Pordenone.",
+    "sl": "Športno društvo s seznama Libertas Pordenone."
+   },
+   "hours": null,
+   "website": null,
+   "phone": "0434 080225",
+   "email": "info@codancingstudios.it",
+   "social": [],
+   "sourceUrl": "https://www.libertasfvg.it/pn-pordenone?page=1"
+  },
+  {
+   "id": "im-danza",
+   "group": "asd",
+   "name": "I & M ASD",
+   "address": "Via Udine 110/A1",
+   "disciplines": {
+    "it": "Danza moderna e contemporanea, pilates, hip hop",
+    "en": "Modern and contemporary dance, pilates, hip hop",
+    "de": "Moderner und zeitgenössischer Tanz, Pilates, Hip-Hop",
+    "sl": "Moderni in sodobni ples, pilates, hip hop"
+   },
+   "what": {
+    "it": "Associazione sportiva elencata da Libertas Pordenone.",
+    "en": "Sports club listed by Libertas Pordenone.",
+    "de": "Sportverein, gelistet bei Libertas Pordenone.",
+    "sl": "Športno društvo s seznama Libertas Pordenone."
+   },
+   "hours": null,
+   "website": null,
+   "phone": "0434 21386",
+   "email": null,
+   "social": [],
+   "sourceUrl": "https://www.libertasfvg.it/pn-pordenone?page=1"
+  },
+  {
+   "id": "pesistica",
+   "group": "palestre",
+   "name": "SSD Pesistica Pordenone",
+   "address": "Via Fratelli Rosselli (Palazzetto dello Sport)",
+   "disciplines": {
+    "it": "Pesistica olimpica, sala attrezzi, ginnastica posturale",
+    "en": "Olympic weightlifting, weights room, posture training",
+    "de": "Olympisches Gewichtheben, Kraftraum, Haltungsgymnastik",
+    "sl": "Olimpijsko dvigovanje uteži, fitnes, posturalna vadba"
+   },
+   "what": {
+    "it": "Società di pesistica con area fitness aperta anche ai non agonisti.",
+    "en": "Weightlifting club with a fitness area also open to non-competitors.",
+    "de": "Gewichtheberverein mit Fitnessbereich auch für Nicht-Wettkämpfer.",
+    "sl": "Dvigalski klub s fitnesom tudi za netekmovalce."
+   },
+   "hours": {
+    "it": "Lun-ven 6:00-22:00; sab 6:00-20:00.",
+    "en": "Mon-Fri 6:00-22:00; Sat 6:00-20:00.",
+    "de": "Mo-Fr 6:00-22:00; Sa 6:00-20:00.",
+    "sl": "Pon-pet 6.00-22.00; sob 6.00-20.00."
+   },
+   "website": "https://pesisticapordenone.it/",
+   "phone": "0434 363182",
+   "email": "info@asd-pesipn.it",
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/pesisticapn/"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/pesistica_pordenone/"
+    }
+   ],
+   "sourceUrl": "https://pesisticapordenone.it/area-fitness/"
+  },
+  {
+   "id": "naonisgym",
+   "group": "palestre",
+   "name": "NaonisGym",
+   "address": "Via A. Canaletto 4/B",
+   "disciplines": {
+    "it": "Sala attrezzi, cardio, personal training",
+    "en": "Weights, cardio, personal training",
+    "de": "Krafttraining, Cardio, Personal Training",
+    "sl": "Fitnes, kardio, osebni trener"
+   },
+   "what": {
+    "it": "Palestra con programmi personalizzati e convenzioni per studenti.",
+    "en": "Gym with tailored programmes and student discounts.",
+    "de": "Studio mit individuellen Programmen und Studentenkonditionen.",
+    "sl": "Telovadnica z osebnimi programi in ugodnostmi za študente."
+   },
+   "hours": {
+    "it": "Inverno: lun-ven 9:00-13:00 e 16:00-21:00; sab 9:00-13:00.",
+    "en": "Winter: Mon-Fri 9:00-13:00 and 16:00-21:00; Sat 9:00-13:00.",
+    "de": "Winter: Mo-Fr 9:00-13:00 und 16:00-21:00; Sa 9:00-13:00.",
+    "sl": "Pozimi: pon-pet 9.00-13.00 in 16.00-21.00; sob 9.00-13.00."
+   },
+   "website": "https://www.naonisgym.it/",
+   "phone": null,
+   "email": "palestra.naonisgym@gmail.com",
+   "social": [],
+   "sourceUrl": "https://www.naonisgym.it/"
+  },
+  {
+   "id": "mareuno",
+   "group": "palestre",
+   "name": "Mareuno",
+   "address": "Viale Aquileia 40",
+   "disciplines": {
+    "it": "Sala attrezzi, pilates, ginnastica posturale, corsi di gruppo",
+    "en": "Weights room, pilates, posture training, group classes",
+    "de": "Kraftraum, Pilates, Haltungsgymnastik, Gruppenkurse",
+    "sl": "Fitnes, pilates, posturalna vadba, skupinske vadbe"
+   },
+   "what": {
+    "it": "Fitness center attivo dal 1983, con centro estetico.",
+    "en": "Fitness centre open since 1983, with a beauty salon.",
+    "de": "Fitnesscenter seit 1983, mit Kosmetikstudio.",
+    "sl": "Fitnes center od leta 1983 s kozmetičnim salonom."
+   },
+   "hours": {
+    "it": "Lun, mer, ven 8:30-22:00; mar e gio 6:30-22:00; sabato da verificare.",
+    "en": "Mon, Wed, Fri 8:30-22:00; Tue and Thu 6:30-22:00; check Saturday.",
+    "de": "Mo, Mi, Fr 8:30-22:00; Di und Do 6:30-22:00; Samstag bitte erfragen.",
+    "sl": "Pon, sre, pet 8.30-22.00; tor in čet 6.30-22.00; soboto preverite."
+   },
+   "website": "https://www.mareuno.com/",
+   "phone": "0434 520318",
+   "email": "info@mareuno.com",
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/mareuno/"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/mareunostiledivita/"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@Mareuno1983"
+    }
+   ],
+   "sourceUrl": "https://www.mareuno.com/contatti/"
+  },
+  {
+   "id": "urban-fitness",
+   "group": "palestre",
+   "name": "Urban Fitness Pordenone",
+   "address": "Piazzale XX Settembre 4/A",
+   "disciplines": {
+    "it": "Allenamento EMS",
+    "en": "EMS training",
+    "de": "EMS-Training",
+    "sl": "EMS vadba"
+   },
+   "what": {
+    "it": "Centro di allenamento con elettrostimolazione.",
+    "en": "Electrical muscle stimulation training centre.",
+    "de": "Studio für Elektromuskelstimulation.",
+    "sl": "Center za vadbo z elektrostimulacijo."
+   },
+   "hours": null,
+   "website": "https://www.urbanfitness.it/centri/urban-fitness-pordenone/",
+   "phone": "0434 046262",
+   "email": "pordenone@urbanfitness.it",
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/urbanfitness.it/"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/urbanfitness_italia/"
+    }
+   ],
+   "sourceUrl": "https://www.urbanfitness.it/centri/urban-fitness-pordenone/"
+  },
+  {
+   "id": "tc-pordenone",
+   "group": "impianti",
+   "name": "Tennis Club Pordenone",
+   "address": "Via dello Stadio 28",
+   "disciplines": {
+    "it": "Tennis, padel",
+    "en": "Tennis, padel",
+    "de": "Tennis, Padel",
+    "sl": "Tenis, padel"
+   },
+   "what": {
+    "it": "Circolo con scuola tennis, corsi per adulti e campi da padel.",
+    "en": "Club with tennis school, adult courses and padel courts.",
+    "de": "Klub mit Tennisschule, Erwachsenenkursen und Padelplätzen.",
+    "sl": "Klub s teniško šolo, tečaji za odrasle in padel igrišči."
+   },
+   "hours": {
+    "it": "Campi: lun-ven 8:00-22:00; sab 8:00-20:00; dom 8:00-19:00.",
+    "en": "Courts: Mon-Fri 8:00-22:00; Sat 8:00-20:00; Sun 8:00-19:00.",
+    "de": "Plätze: Mo-Fr 8:00-22:00; Sa 8:00-20:00; So 8:00-19:00.",
+    "sl": "Igrišča: pon-pet 8.00-22.00; sob 8.00-20.00; ned 8.00-19.00."
+   },
+   "website": "https://www.tennisclubpordenone.it/",
+   "phone": "0434 522400",
+   "email": "tennispn@libero.it",
+   "social": [],
+   "sourceUrl": "https://www.tennisclubpordenone.it/contatti"
+  },
+  {
+   "id": "padel-plus",
+   "group": "impianti",
+   "name": "Pordenone Padel Plus Center",
+   "address": "Via de la Comina 31/a",
+   "disciplines": {
+    "it": "Padel",
+    "en": "Padel",
+    "de": "Padel",
+    "sl": "Padel"
+   },
+   "what": {
+    "it": "Centro padel con campi, lezioni e tornei; prenotazione tramite app.",
+    "en": "Padel centre with courts, lessons and tournaments; booking by app.",
+    "de": "Padelzentrum mit Plätzen, Unterricht und Turnieren; Buchung per App.",
+    "sl": "Padel center z igrišči, urami in turnirji; rezervacija prek aplikacije."
+   },
+   "hours": null,
+   "website": "https://www.pordenonepadel.it/",
+   "phone": "+39 0434 1790780",
+   "email": "info@pordenonepadel.it",
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/pordenonepadel"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/pordenonepadelplus/"
+    }
+   ],
+   "sourceUrl": "https://www.pordenonepadel.it/prenota-ora/"
+  },
+  {
+   "id": "boulder-cai",
+   "group": "impianti",
+   "name": "Arrampicata indoor CAI Pordenone",
+   "address": "Via Molinari 37 (ex Fiera)",
+   "disciplines": {
+    "it": "Arrampicata, boulder",
+    "en": "Climbing, bouldering",
+    "de": "Klettern, Bouldern",
+    "sl": "Plezanje, balvani"
+   },
+   "what": {
+    "it": "Sala boulder e parete con corda gestite dalla sezione CAI.",
+    "en": "Bouldering room and rope wall run by the Italian Alpine Club section.",
+    "de": "Boulderraum und Seilwand der CAI-Sektion.",
+    "sl": "Balvanska dvorana in stena z vrvjo pod okriljem sekcije CAI."
+   },
+   "hours": {
+    "it": "Orari serali: verificare i giorni con il CAI.",
+    "en": "Evening hours: check the days with the club.",
+    "de": "Abends: Öffnungstage beim CAI erfragen.",
+    "sl": "Večerni termini: dneve preverite pri CAI."
+   },
+   "website": "https://caipordenone.it/",
+   "phone": "0434 522823",
+   "email": "info@cai.pordenone.it",
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/CAI-Pordenone-224152154585121/"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/cai_pordenone/"
+    }
+   ],
+   "sourceUrl": "https://caipordenone.it/strutture/boulder-2/"
+  },
+  {
+   "id": "stadio-agosti",
+   "group": "impianti",
+   "name": "Stadio Mario Agosti e pista indoor",
+   "address": "Via San Vito (pista indoor)",
+   "disciplines": {
+    "it": "Atletica leggera",
+    "en": "Athletics",
+    "de": "Leichtathletik",
+    "sl": "Atletika"
+   },
+   "what": {
+    "it": "Impianto comunale gestito da FIDAL (convenzione confermata fino al 2031).",
+    "en": "Municipal facility run by FIDAL (agreement confirmed until 2031).",
+    "de": "Städtische Anlage, betrieben von FIDAL (Vereinbarung bis 2031 bestätigt).",
+    "sl": "Občinski objekt, ki ga upravlja FIDAL (dogovor potrjen do 2031)."
+   },
+   "hours": null,
+   "website": null,
+   "phone": null,
+   "email": null,
+   "social": [],
+   "sourceUrl": "https://www.diariofvg.it/2026/10/01/pordenone-otto-impianti-sportivi-restano-agli-attuali-gestori-accordi-fino-al-2031/"
+  },
+  {
+   "id": "polisportivo-vallenoncello",
+   "group": "impianti",
+   "name": "Polisportivo di via Valle",
+   "address": "Via Valle, Vallenoncello",
+   "disciplines": null,
+   "what": {
+    "it": "Impianto comunale gestito da ASD G.S. Vallenoncello (convenzione confermata fino al 2031).",
+    "en": "Municipal facility run by ASD G.S. Vallenoncello (agreement confirmed until 2031).",
+    "de": "Städtische Anlage, betrieben von ASD G.S. Vallenoncello (Vereinbarung bis 2031 bestätigt).",
+    "sl": "Občinski objekt, ki ga upravlja ASD G.S. Vallenoncello (dogovor potrjen do 2031)."
+   },
+   "hours": null,
+   "website": null,
+   "phone": null,
+   "email": null,
+   "social": [],
+   "sourceUrl": "https://www.diariofvg.it/2026/10/01/pordenone-otto-impianti-sportivi-restano-agli-attuali-gestori-accordi-fino-al-2031/"
+  },
+  {
+   "id": "polisportivo-rorai",
+   "group": "impianti",
+   "name": "Polisportivo di Rorai Grande",
+   "address": "Via del Pedron",
+   "disciplines": null,
+   "what": {
+    "it": "Impianto comunale gestito da ASD San Lorenzo (convenzione confermata fino al 2031).",
+    "en": "Municipal facility run by ASD San Lorenzo (agreement confirmed until 2031).",
+    "de": "Städtische Anlage, betrieben von ASD San Lorenzo (Vereinbarung bis 2031 bestätigt).",
+    "sl": "Občinski objekt, ki ga upravlja ASD San Lorenzo (dogovor potrjen do 2031)."
+   },
+   "hours": null,
+   "website": null,
+   "phone": null,
+   "email": null,
+   "social": [],
+   "sourceUrl": "https://www.diariofvg.it/2026/10/01/pordenone-otto-impianti-sportivi-restano-agli-attuali-gestori-accordi-fino-al-2031/"
+  },
+  {
+   "id": "palestra-borgomeduna",
+   "group": "impianti",
+   "name": "Palestra di Borgomeduna",
+   "address": "Via Prasecco",
+   "disciplines": null,
+   "what": {
+    "it": "Impianto comunale gestito da ASD Insieme per Pordenone (convenzione confermata fino al 2031).",
+    "en": "Municipal facility run by ASD Insieme per Pordenone (agreement confirmed until 2031).",
+    "de": "Städtische Anlage, betrieben von ASD Insieme per Pordenone (Vereinbarung bis 2031 bestätigt).",
+    "sl": "Občinski objekt, ki ga upravlja ASD Insieme per Pordenone (dogovor potrjen do 2031)."
+   },
+   "hours": null,
+   "website": null,
+   "phone": null,
+   "email": null,
+   "social": [],
+   "sourceUrl": "https://www.diariofvg.it/2026/10/01/pordenone-otto-impianti-sportivi-restano-agli-attuali-gestori-accordi-fino-al-2031/"
+  }
+ ]
+}

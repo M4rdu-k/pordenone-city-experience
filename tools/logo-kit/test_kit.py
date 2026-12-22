@@ -24,6 +24,12 @@ class Kit(unittest.TestCase):
                 _,lw,lh=b.LOGHI[logo](); h=lh*w/lw
                 if "profilo" in n: self.assertLess(w,1080,n)
                 if "youtube/banner" in n: self.assertTrue(w*1.2<=1235 and h*1.32<=338 and (cx,cy)==(1280,720),n)
+    def test_circolare_instagram(self):
+        im=Image.open(D/"instagram/pce-circolare.png").convert("RGB"); blu=tuple(int(b.BLU[i:i+2],16) for i in (1,3,5))
+        self.assertEqual(im.size,(1080,1080)); self.assertEqual(im.getpixel((3,3)),blu)
+        # niente di importante fuori dal cerchio che Instagram ritaglia
+        out=[im.getpixel((x,y)) for x in range(0,1080,9) for y in range(0,1080,9) if math.hypot(x-540,y-540)>540]; self.assertEqual(set(out),{blu})
+        self.assertEqual(Image.open(D/"instagram/pce-circolare-trasparente.png").getpixel((2,2))[3],0)
     def test_manifest(self):
         for i in json.loads((D/"sito-web/site.webmanifest").read_text())["icons"]: self.assertTrue((D/"sito-web"/i["src"][1:]).exists())
 if __name__=="__main__": unittest.main()

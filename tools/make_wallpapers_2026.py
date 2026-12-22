@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFont, ImageOps
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT, SRC = ROOT / "assets/site/download", pathlib.Path(sys.argv[1])
 SITE = "www.pordenonecityexperience.com"
-NAVY, GOLD, RED, CREAM, BLUE, INK = (7, 27, 81), (217, 178, 95), (203, 49, 38), (246, 241, 230), (0, 58, 158), (20, 17, 13)
+NAVY, GOLD, RED, CREAM, BLUE, INK = (15, 33, 61), (217, 178, 95), (203, 49, 38), (246, 241, 230), (0, 58, 158), (20, 17, 13)
 GF = "/usr/share/fonts/truetype/google-fonts/ofl/"
 SEAL = Image.open(ROOT / "assets/site/logo/bollo.png").convert("RGBA")
 

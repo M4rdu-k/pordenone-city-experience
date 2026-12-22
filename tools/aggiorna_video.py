@@ -16,7 +16,7 @@ SHOTS = {
 
 def still(name, grey):
     if name == "TONDO":
-        im = Image.new("RGB", (W, H), "#071b51"); t = raster(kit.svg(1000, 1000, kit.tondo()[0]), 900); im.paste(t, (90, 510), t)
+        im = Image.new("RGB", (W, H), kit.BLU); t = raster(kit.svg(1000, 1000, kit.tondo()[0]), 900); im.paste(t, (90, 510), t)
     else: im = Image.open(OUT / f"{name}.jpg").convert("RGB")
     assert im.size == (W, H), name
     return (im.convert("L").convert("RGB") if grey else im).tobytes()

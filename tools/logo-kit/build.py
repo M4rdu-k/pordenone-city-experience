@@ -10,7 +10,7 @@ from PIL import Image
 from mark import tower, fan, ce, c_ring, e_shape, e_green, rect
 
 HERE=Path(__file__).parent; OUT=HERE/"dist"
-BLU,AVORIO,ORO,ROSSO,VERDE,NERO,OLIVO="#071b51","#f9e9d6","#d9b25f","#cb3126","#357a3c","#000000","#55602e"
+BLU,AVORIO,ORO,ROSSO,VERDE,NERO,OLIVO="#0f213d","#f9e9d6","#d9b25f","#cb3126","#357a3c","#000000","#55602e"
 NAME,URL="Pordenone City Experience","pordenonecityexperience.com"
 
 class Font:
@@ -83,7 +83,7 @@ def paving(W,H,R,tone):
         j+=1
     return "".join(o)
 # fuga, cubetto
-TONI={"blu":("#0d1a45","#1f3b70"),"avorio":("#f7eddc","#ead9bd"),"olivo":("#454f24","#5d6935")}
+TONI={"blu":("#0a1729","#1d3659"),"avorio":("#f7eddc","#ead9bd"),"olivo":("#454f24","#5d6935")}
 LOGHI={"tondo":tondo,"orizzontale":orizzontale,"monogramma":monogramma}
 def card(W,H,items,tone="blu",R=110):
     """items: [(logo, larghezza, cx, cy)] in pixel, sul porfido."""
@@ -98,6 +98,10 @@ def icon(k,rx=0):
     """Icona 512: solo la P, che resta leggibile a 16 px. k = quota d'altezza."""
     s=k*512/540; x,y=256-149*s,256-310*s
     return svg(512,512,f'<rect width="512" height="512" rx="{rx}" fill="{BLU}"/>'+G(P(tower(True),AVORIO)+P(fan(True),ORO),x,y,s))
+
+def circolare(testo=True):
+    """Foto profilo per i ritagli in cerchio (Instagram): fondo pieno, il bordo oro resta appena dentro il ritaglio."""
+    b,w,h=tondo(testo); return svg(1080,1080,f'<rect width="1080" height="1080" fill="{BLU}"/>'+G(b,30,30,1.02))
 
 SOCIAL={}
 for t in TONI:
@@ -116,6 +120,8 @@ def main():
         b,w,h=orizzontale(i,o); save(L/f"pce-orizzontale-{n}",svg(round(w),h,b),2400)
     for n,c in {"blu":BLU,"nero":"#000000","bianco":"#ffffff"}.items(): save(L/f"pce-monogramma-{n}",svg(SW,SH,mono(c)),2000)
     for n,a in SOCIAL.items(): f=OUT/n; save(f.with_name("pce-"+f.name),card(*a),a[0])
+    save(OUT/"instagram/pce-circolare",circolare(),1080); save(OUT/"instagram/pce-circolare-solo-sigla",circolare(False),1080)
+    save(OUT/"instagram/pce-circolare-trasparente",svg(1000,1000,tondo()[0]),1080)
     save(OUT/"youtube/pce-filigrana-video",svg(1000,1000,tondo(False)[0]),150)
     b,w,h=orizzontale(); k=1100/w; H=round(h*k+80)
     save(OUT/"gmail/pce-firma",svg(1200,H,f'<rect width="1200" height="{H}" fill="{BLU}"/>'+G(b,50,40,k)),1200)

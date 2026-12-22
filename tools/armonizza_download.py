@@ -5,10 +5,10 @@ import numpy as np
 from PIL import Image
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from ritocca_logo import OUT, raster, save
-BASE = {"#0c1f3d": "#071b51", "#c8101c": "#cb3126", "#e0ac33": "#d9b25f"}
-SVG = {**BASE, "#2f7d5b": "#357a3c", "#003a9e": "#1d4288", "#b85c38": "#cb3126", "#14110d": "#05143d",
+BASE = {"#0c1f3d": "#0f213d", "#071b51": "#0f213d", "#c8101c": "#cb3126", "#e0ac33": "#d9b25f"}
+SVG = {**BASE, "#2f7d5b": "#357a3c", "#003a9e": "#23467a", "#b85c38": "#cb3126", "#14110d": "#0a1729", "#05143d": "#0a1729", "#1d4288": "#23467a",
        "#b3162a": "#cb3126", "#8f1020": "#a5251c", "#7a1020": "#8f2019", "#4a0f17": "#6e1712",
-       "#8d3a22": "#071b51", "#f0c56a": "#d9b25f", "#e79a6b": "#cb3126",
+       "#8d3a22": "#0f213d", "#f0c56a": "#d9b25f", "#e79a6b": "#cb3126",
        "#cfe0ff": "#e3e8f3", "#9fc0ff": "#bcc7e1", "#6d9cf2": "#95a6cf", "#4a7fe0": "#7085ba", "#3468c9": "#5069a6", "#2754ab": "#3a5595", "#1e438c": "#2b4684"}
 ART = ["art-ascii-palazzo", "art-ascii-san-marco", "art-quadrante", "art-sillabario"]
 rgb = lambda h: np.array([int(h[i:i + 2], 16) for i in (1, 3, 5)], np.float32)

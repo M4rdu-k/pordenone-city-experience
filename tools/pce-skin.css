@@ -63,7 +63,7 @@ html footer.on-dark{position:relative;isolation:isolate;overflow:hidden;backgrou
 html footer.on-dark::before{content:"";position:absolute;z-index:-1;inset:0;background:var(--pce-fan) center bottom/192px 96px;-webkit-mask:linear-gradient(to top,#000 0,#000 9rem,rgba(0,0,0,.42) 24rem);mask:linear-gradient(to top,#000 0,#000 9rem,rgba(0,0,0,.42) 24rem);pointer-events:none}
 html footer.on-dark::after{content:"";position:absolute;inset:0 0 auto;height:12px;background:var(--color-gold);-webkit-mask:var(--pce-wave) repeat-x top/24px 12px;mask:var(--pce-wave) repeat-x top/24px 12px;transform:scaleY(-1);pointer-events:none}
 /* marchio completo nel pie' di pagina: nome e sito sono gia' nel disegno, il link ha il suo aria-label */
-html footer.on-dark a.group>img[src^="/letterati/logo-stemma"]{content:url("/letterati/logo-full.webp?v=13");width:min(17rem,72vw);height:auto;aspect-ratio:1}
+html footer.on-dark a.group>img[src^="/letterati/logo-stemma"]{content:url("/letterati/logo-full.webp?v=14");width:min(17rem,72vw);height:auto;aspect-ratio:1}
 html footer.on-dark a.group>img+span{display:none}
 
 /* home: sotto il marchio resta aria anche dove sale il riquadro di ricerca */

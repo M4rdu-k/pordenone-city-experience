@@ -43,6 +43,6 @@ test("vecchio sigillo tolto dai poster: bollo PCE negli SVG pubblicati e nel wor
   assert.equal(Object.keys(m).length, 10);
   for (const [k, v] of Object.entries(m)) {
     assert.equal(v, readFileSync(new URL(`../assets/site/download/${k}.svg`, import.meta.url), "utf8"), k);
-    assert.ok(v.includes('fill="#071b51"') && !v.includes('id="sc"'), k);
+    assert.ok(v.includes('fill="#0f213d"') && !v.includes('id="sc"'), k);
   }
 });

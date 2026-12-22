@@ -25,6 +25,8 @@ async function run(j) {
       // scorre la pagina per completare le animazioni di comparsa (evita falsi contrasti a opacita parziale)
       await pg.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); } scrollTo(0, 0); });
       await new Promise((r) => setTimeout(r, 1200));
+      // le comparse GSAP lente finiscono qui, senza misurare testi a meta' dissolvenza
+      await pg.waitForFunction(() => [...document.querySelectorAll("[data-gsap], [data-gsap] *")].every((e) => +getComputedStyle(e).opacity > 0.99 || e.closest("[aria-hidden=true]")), { timeout: 5000 }).catch(() => {});
       await pg.evaluate(axeSrc);
       const res = await pg.evaluate(() => axe.run(document, { runOnly: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"] }));
       v = res.violations.filter((x) => x.impact === "serious" || x.impact === "critical");

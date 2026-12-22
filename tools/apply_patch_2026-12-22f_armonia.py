@@ -108,7 +108,7 @@ s = s.replace(at, decl + at)
 s = full_footer(s)
 
 # poster ricolorati (tools/armonizza_download.py)
-# un'ora di cache nel KV faceva copiare sul dominio pubblico le miniature vecchie
+# con un'ora di cache nel KV, dopo un rilascio restavano online le immagini vecchie
 s = s.replace('env.EVENTS.get("dl:" + m[1], { type: "stream", cacheTtl: 3600 })', 'env.EVENTS.get("dl:" + m[1], { type: "stream", cacheTtl: 60 })')
 svgs = {p.stem: p.read_text(encoding="utf8") for p in sorted((ROOT / "assets/site/download").glob("*.svg"))}
 s, n = re.subn(r"^const __DL_SVG = .*;$", lambda m: "const __DL_SVG = " + json.dumps(svgs, ensure_ascii=False) + ";", s, flags=re.M); assert n == 1

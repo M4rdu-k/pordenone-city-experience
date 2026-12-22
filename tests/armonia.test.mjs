@@ -28,4 +28,4 @@ test("poster: solo i colori del tondo, niente tinte della vecchia palette", () =
   assert.equal(svgs.length, 10);
   for (const f of svgs) assert.doesNotMatch(readFileSync(new URL(f, dir), "utf8"), old, f);
 });
-test("immagini di /download: cache KV breve, la copia pubblica prende sempre quelle nuove", () => assert.match(w, /EVENTS\.get\("dl:" \+ m\[1\], \{ type: "stream", cacheTtl: 60 \}\)/));
+test("immagini di /download: cache KV breve, dopo un rilascio si vedono subito quelle nuove", () => assert.match(w, /EVENTS\.get\("dl:" \+ m\[1\], \{ type: "stream", cacheTtl: 60 \}\)/));

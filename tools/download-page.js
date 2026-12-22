@@ -207,7 +207,7 @@ async function __dlImage(pathname, env) {
   if (v) return Object.hasOwn(__DL_SVG, v[1]) ? new Response(__DL_SVG[v[1]], { headers: { "content-type": "image/svg+xml; charset=utf-8", "content-disposition": "attachment", "content-security-policy": "default-src 'none'; sandbox", "cache-control": "public, max-age=86400", "x-content-type-options": "nosniff" } }) : null;
   const m = /^\/download\/([a-z0-9-]+(?:\.thumb)?)\.jpg$/.exec(pathname);
   if (!m || !__DL_NAMES.has(m[1])) return null;
-  const body = await env.EVENTS.get("dl:" + m[1], { type: "stream", cacheTtl: 3600 });
+  const body = await env.EVENTS.get("dl:" + m[1], { type: "stream", cacheTtl: 60 });
   return body && new Response(body, { headers: { "content-type": "image/jpeg", "cache-control": "public, max-age=86400", "x-content-type-options": "nosniff" } });
 }
 function __dlJsonLd(lang, origin) {

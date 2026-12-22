@@ -25,3 +25,9 @@ test("fascia Oggi: eventi in regione (5, Vedi tutti, API FVG)", () => {
   assert.ok(w.includes("__fvgEventiApi") && w.includes('"/api/fvg-eventi"'));
   assert.equal((w.match(/\/\*pce-reg\*\//g) || []).length, 1);
 });
+
+test("riquadro Oggi: «Programmati oggi» in 4 lingue, mai «In corso adesso»", () => {
+  const w = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8");
+  for (const t of ["Programmati oggi", "Scheduled today", "Heute im Programm", "Danes na sporedu"]) assert.ok(js.includes(t) && w.includes(t), t);
+  for (const t of ["In corso adesso", "Happening now", "Jetzt aktuell", "Trenutno poteka"]) assert.ok(!js.includes(t) && !w.includes(t), t);
+});

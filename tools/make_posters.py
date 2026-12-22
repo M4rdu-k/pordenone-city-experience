@@ -48,16 +48,9 @@ def text(s, f, size, x, y, fill, anchor="middle", track=0, fit=None, cap=None):
     return f'<g fill="{fill}">{"".join(d)}</g>'
 
 def mark(x=920, y=64, s=96):
-    """Logo minimale: scudo della città in un anello d'oro (coordinate 0..100)."""
-    shield = "M24 22H76V58C76 74 64 84 50 84S24 74 24 58Z"
-    return (f'<g transform="translate({x} {y}) scale({s / 100})">'
-            f'<circle cx="50" cy="50" r="48" fill="{NAVY}" stroke="{GOLD}" stroke-width="3"/>'
-            f'<clipPath id="sc"><path d="{shield}"/></clipPath><g clip-path="url(#sc)"><path fill="#e30613" d="M20 20h60v70H20z"/>'
-            f'<path fill="#fff" d="M20 44h60v14H20z"/><path fill="{GOLD}" d="M32 45l6-4v27l-6-4zM68 45l-6-4v27l6 4z"/>'
-            f'<path fill="#fff" stroke="#000" stroke-width="1.2" d="M38 68V36l4-3v3l5-3v-4l3-2 3 2v4l5 3v-3l4 3v32h-4V47c0-11-16-11-16 0v21z"/>'
-            f'<path fill="{BLUE}" d="M20 71q5 5 10 0t10 0 10 0 10 0 10 0 10 0V90H20z"/>'
-            f'<path fill="none" stroke="#fff" stroke-width="2" d="M20 76q5 5 10 0t10 0 10 0 10 0 10 0 10 0"/></g>'
-            f'<path fill="none" stroke="#000" stroke-width="1.6" d="{shield}"/></g>')
+    """Bollo tondo PCE (coordinate 0..100), dal kit in tools/logo-kit."""
+    from ritocca_logo import bollo_svg
+    return f'<g transform="translate({x} {y}) scale({s / 100})">{bollo_svg()}</g>'
 
 def svg(title, bg, body, ink):
     foot = text("MNC", "cardo", 26, W / 2, 1874, ink, track=9)

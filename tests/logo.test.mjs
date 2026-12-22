@@ -37,3 +37,12 @@ test("blu del logo ovunque e testi leggibili sul cubetto di porfido piu' chiaro 
   const ivory = rgb("#f4f1ea");
   for (const bg of ["#13294b", "#223e6a"].map(rgb)) { assert.ok(cr(over(ivory, bg, 0.78), bg) >= 4.5); assert.ok(cr(rgb("#e3b45f"), bg) >= 4.5); }
 });
+
+test("vecchio sigillo tolto dai poster: bollo PCE negli SVG pubblicati e nel worker", () => {
+  const m = JSON.parse(/^const __DL_SVG = (.*);$/m.exec(w)[1]);
+  assert.equal(Object.keys(m).length, 10);
+  for (const [k, v] of Object.entries(m)) {
+    assert.equal(v, readFileSync(new URL(`../assets/site/download/${k}.svg`, import.meta.url), "utf8"), k);
+    assert.ok(v.includes('fill="#13294B"') && !v.includes('id="sc"'), k);
+  }
+});

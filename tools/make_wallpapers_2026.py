@@ -9,7 +9,7 @@ OUT, SRC = ROOT / "assets/site/download", pathlib.Path(sys.argv[1])
 SITE = "www.pordenonecityexperience.com"
 NAVY, GOLD, RED, CREAM, BLUE, INK = (12, 31, 61), (224, 172, 51), (200, 16, 28), (246, 241, 230), (0, 58, 158), (20, 17, 13)
 GF = "/usr/share/fonts/truetype/google-fonts/ofl/"
-SEAL = Image.open(ROOT / "assets/site/logo/sigillo.png").convert("RGBA")
+SEAL = Image.open(ROOT / "assets/site/logo/bollo.png").convert("RGBA")
 
 def F(name, size):
     path = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf" if name == "mono" else GF + name

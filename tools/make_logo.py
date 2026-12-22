@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Icone del sito, logo e sfondi di /download dal kit PCE (tools/logo-kit, vettoriale). Il vecchio sigillo resta solo per la locandina del brano.
+"""Icone del sito, logo e sfondi di /download dal kit PCE (tools/logo-kit, vettoriale).
 Uso: python3 tools/make_logo.py [poster.jpg della canzone, solo se da rigenerare]   (serve rsvg-convert, fonttools, uharfbuzz)"""
 import io, pathlib, subprocess, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -7,7 +7,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "logo-kit"))
 import build as kit
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LOGO, SITE = ROOT / "assets/site/logo", ROOT / "assets/site"
-seal = Image.open(LOGO / "sigillo.png").convert("RGBA")
+seal = Image.open(LOGO / "bollo.png").convert("RGBA")
 
 def mark(size):
     return seal.resize((size, size), Image.LANCZOS)
@@ -37,7 +37,7 @@ def build():
             im.resize((360, im.height // 3), Image.LANCZOS).save(f"{out}.thumb.jpg", quality=84, optimize=True, progressive=True)
 
 def poster(src):
-    """Locandina del brano (756x1344): sostituisce il vecchio stemma in testa con il sigillo."""
+    """Locandina del brano (756x1344): sostituisce il vecchio stemma in testa con il bollo PCE."""
     im = Image.open(src).convert("RGB")
     assert im.size == (756, 1344)
     box = (244, 150, 512, 196)  # scritta PORDENONE; il vecchio stemma resta coperto dal sigillo

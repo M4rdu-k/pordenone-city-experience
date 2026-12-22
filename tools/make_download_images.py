@@ -34,7 +34,7 @@ def find(stem):
     return next(SRC.glob(stem + "*"), None)
 
 def logo():
-    seal = Image.open(ROOT / "assets/site/logo/sigillo.png").convert("RGBA").resize((272, 272), Image.LANCZOS)
+    seal = Image.open(ROOT / "assets/site/logo/testata.png").convert("RGBA")
     return seal
 
 def credit(d, font, cx, y, fill, track):

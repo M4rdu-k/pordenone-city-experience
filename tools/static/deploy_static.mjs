@@ -32,7 +32,7 @@ for (const f of files) {
   f.hash = Buffer.from(blake3(new TextEncoder().encode(b64 + extname(f.path).slice(1)))).toString("hex").slice(0, 32);
 }
 if (files.length > 20000) throw new Error("oltre 20.000 file: limite piano gratuito");
-const mime = { ".html": "text/html", ".js": "application/javascript", ".css": "text/css", ".json": "application/json", ".woff2": "font/woff2", ".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg", ".svg": "image/svg+xml", ".ico": "image/x-icon", ".txt": "text/plain", ".xml": "application/xml" };
+const mime = { ".html": "text/html", ".js": "application/javascript", ".mjs": "application/javascript", ".css": "text/css", ".json": "application/json", ".woff2": "font/woff2", ".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg", ".svg": "image/svg+xml", ".ico": "image/x-icon", ".txt": "text/plain", ".xml": "application/xml" };
 const manifest = Object.fromEntries(files.map((f) => [f.path, { hash: f.hash, size: f.size }]));
 const session = await call(`/accounts/${acc}/workers/scripts/${NAME}/assets-upload-session`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ manifest }) });
 let jwt = session.jwt;

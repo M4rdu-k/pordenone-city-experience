@@ -37,3 +37,8 @@ test("scheda di una scuola: contatti, social e descrizione", () => {
   const h = gp("/it/mappa/isis-zanussi", []).main;
   for (const k of ["Via Molinari 46/A", 'href="tel:0434365447"', "mailto:pnis00900p@istruzione.it", "instagram.com/itimodazanussi", "sistema moda"]) assert.ok(h.includes(k), k);
 });
+
+test("copia statica: include il motore della mappa in /vendor", () => {
+  const re = new RegExp(read("../tools/static/mirror.mjs").match(/const ASSET_RE = \/(.*)\/gi;/)[1], "gi");
+  assert.deepEqual('setWorkerUrl("/vendor/maplibre-gl-worker.mjs")'.match(re), ["/vendor/maplibre-gl-worker.mjs"]);
+});

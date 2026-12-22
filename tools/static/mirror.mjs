@@ -6,10 +6,11 @@ const CANON = "https://pordenonecityexperience.com";
 const BASE = (process.env.SITE || "https://pordenonecityexperience.com").replace(/\/$/, "");
 const OUT = process.env.OUT || "dist-static";
 const POOL = Number(process.env.POOL || 4);
+// il corpo si legge qui dentro: una connessione caduta a meta' scaricamento fa ripartire il tentativo
 const get = async (u, n = 8) => {
   let r;
   for (let t = 0; t < n; t++) {
-    try { r = await fetch(u, { redirect: "manual", headers: { "user-agent": "pce-static-mirror/1" } }); if (r.status < 500) return r; } catch (e) { r = null; }
+    try { r = await fetch(u, { redirect: "manual", headers: { "user-agent": "pce-static-mirror/1" } }); if (r.status < 500) return new Response(await r.arrayBuffer(), r); } catch (e) { r = null; }
     await new Promise((ok) => setTimeout(ok, 1500 * (t + 1)));
   }
   return r;
@@ -22,7 +23,7 @@ const pages = [...new Set([...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => n
 console.log("pagine in sitemap:", pages.length);
 
 const assets = new Set(), seen = new Set(), skipped = [], failed = [];
-const ASSET_RE = /(?<![\w.\-/])(?:\/_next\/static\/[\w@.\-/%]+\.[a-z0-9]+|\/(?:images|letterati|media|fonts|icons|favicon)[\w@.\-/%]*\.(?:webp|png|jpe?g|svg|gif|avif|ico|woff2?|ttf|mp4|webm|json|css|js))/gi;
+const ASSET_RE = /(?<![\w.\-/])(?:\/_next\/static\/[\w@.\-/%]+\.[a-z0-9]+|\/(?:images|letterati|media|fonts|icons|favicon|vendor)[\w@.\-/%]*\.(?:webp|png|jpe?g|svg|gif|avif|ico|woff2?|ttf|mp4|webm|json|css|m?js))/gi;
 const chunkRe = /static\/(?:chunks|media)\/[\w@.\-/%]+\.(?:js|css|woff2?|png|webp|svg|json)/g;
 const collect = (text, from) => {
   if (from && from.endsWith(".css")) for (const m of text.matchAll(/url\(\s*["']?([^"')\s]+)["']?\s*\)/g)) { if (!/^(data:|https?:)/.test(m[1])) { try { const u = new URL(m[1], BASE + from); assets.add(u.pathname); } catch {} } }

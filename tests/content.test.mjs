@@ -607,10 +607,9 @@ test("home: 'Oggi a Pordenone' (eventi di oggi/in corso) prima degli eventi in e
   assert.ok(w.includes("(0, b.jsx)(o, {}), (0, b.jsx)(ar, {}), (0, b.jsx)(am, {}), __homeOrigini(d2)"));
 });
 
-test("etichette eventi: angoli arrotondati e lucide con rispetto di reduced-motion", () => {
-  assert.match(w, /\.cat-chip,span\.label\.inline-flex\.items-center\.border\.px-2,\.badge,\.pce-ev \.st\{border-radius:999px!important/);
-  assert.match(w, /@keyframes pceShine/);
-  assert.match(w, /prefers-reduced-motion:no-preference\)\{\.cat-chip::after/);
+test("etichette eventi: piatte, squadrate, senza riflessi", () => {
+  assert.equal(w.split(".badge,.pce-ev .st{border-radius:2px!important}").length, 3);
+  assert.ok(!w.includes("pceShine"));
 });
 
 test("etichette: stile iniettato globalmente via __LBL_JS", () => {

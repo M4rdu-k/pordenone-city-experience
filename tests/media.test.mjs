@@ -18,7 +18,7 @@ test("pagina: 4 lingue, un h1, tre sezioni, audio, link alle 4 testate, radio ve
     for (const p of PAPERS) assert.ok(h.includes(`href="${p[2]}"`), p[1]);
     assert.equal(TXT[l].pd.length, PAPERS.length, l);
     assert.ok(h.includes(`href="/${l}/discover#person-di-meo"`), l);
-    assert.ok(h.includes("Realised by MNC Software Development"));
+    assert.ok(!h.includes("Realised by"), "la firma sta solo nel pie' di pagina");
     for (const m of h.matchAll(/target="_blank"([^>]*)>/g)) assert.match(m[1], /noopener/);
   }
 });

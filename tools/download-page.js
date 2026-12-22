@@ -190,7 +190,7 @@ const __DL_STYLE = `
 .dl-grid li{display:flex;flex-direction:column;gap:.6rem}
 .dl-grid img{display:block;width:100%;height:auto;aspect-ratio:9/16;border:1px solid rgba(227,180,95,.4)}
 .dl-grid img.dl-45{aspect-ratio:4/5}
-.dl-get{display:flex;align-items:center;justify-content:center;min-height:2.75rem;border:1px solid #e3b45f;border-radius:99px;color:#f4f1ea;text-decoration:none}.dl-get:hover{background:#e3b45f;color:#071b51}
+.dl-get{display:flex;align-items:center;justify-content:center;min-height:2.75rem;border:1px solid #e3b45f;border-radius:2px;color:#f4f1ea;text-decoration:none}.dl-get:hover{background:#e3b45f;color:#071b51}
 `;
 function __dlMain(lang) {
   const T = __DL_TXT[lang] || __DL_TXT.en, i = Math.max(1, ["it", "en", "de", "sl"].indexOf(lang) + 1), x = __atlEsc;

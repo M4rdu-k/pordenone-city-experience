@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFont, ImageOps
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT, SRC = ROOT / "assets/site/download", pathlib.Path(sys.argv[1])
 SITE = "www.pordenonecityexperience.com"
-NAVY, GOLD, RED, CREAM, BLUE, INK = (12, 31, 61), (224, 172, 51), (200, 16, 28), (246, 241, 230), (0, 58, 158), (20, 17, 13)
+NAVY, GOLD, RED, CREAM, BLUE, INK = (7, 27, 81), (217, 178, 95), (203, 49, 38), (246, 241, 230), (0, 58, 158), (20, 17, 13)
 GF = "/usr/share/fonts/truetype/google-fonts/ofl/"
 SEAL = Image.open(ROOT / "assets/site/logo/bollo.png").convert("RGBA")
 
@@ -80,7 +80,7 @@ def sillabario(W, H):
 def quadrante(W, H):
     """Le parole della città disposte come l'orologio del Palazzo Comunale."""
     im, k = canvas(W, H, NAVY)
-    cx, cy = W / 2, (H - 230 * k) / 2 + 40 * k
+    cx, cy = W / 2, max((H - 230 * k) / 2 + 40 * k, 765 * k)  # in A4 il cerchio non deve finire sotto il titolo
     d = ImageDraw.Draw(im)
     def ring(text, r, size, fill):
         f = serif(round(size * k))

@@ -43,24 +43,23 @@ const __NP_STYLE = `
 .np{background:#071b51;color:#f4f1ea}.np a{color:#e3b45f;text-decoration:underline;text-underline-offset:3px}.np a:focus-visible,.np button:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
 .np h1,.np h2,.np h3{font-family:var(--font-display,Georgia,serif);font-weight:400;line-height:1.08;margin:0}.np p{line-height:1.65;margin:0}
 .np-w{width:min(100% - 2.5rem,76rem);margin-inline:auto}
-.np-hero{padding:clamp(3rem,9vw,7rem) 0 clamp(2.5rem,6vw,4.5rem);background:radial-gradient(120% 90% at 85% 0,#1d3a34 0,transparent 60%),repeating-radial-gradient(circle at 90% 110%,transparent 0 38px,rgba(227,180,95,.13) 38px 39px)}
+.np-hero{padding:clamp(3rem,9vw,7rem) 0 clamp(2.5rem,6vw,4.5rem)}
 .np-hero h1{font-size:clamp(2.6rem,8vw,6rem);max-width:12ch}.np-hero p{max-width:38rem;margin-top:1.2rem;font-size:1.15rem}
 .np-sec{padding:clamp(2.75rem,6vw,5rem) 0;border-top:1px solid rgba(227,180,95,.25)}.np-sec h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:1.5rem}
 .np-sp{list-style:none;margin:0;padding:0;display:grid;gap:clamp(2.5rem,6vw,4.5rem)}
 .np-sp article{display:grid;gap:1.25rem;align-items:center}
 @media(min-width:52rem){.np-sp article{grid-template-columns:7fr 5fr;gap:3rem}.np-sp li:nth-child(even) figure{order:2}.np-sp li:nth-child(even) article{grid-template-columns:5fr 7fr}}
-.np figure{margin:0}.np figure img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:2px 3.5rem 2px 2px}.np figcaption{font-size:.78rem;color:#b9c1cc;margin-top:.45rem}
+.np figure{margin:0}.np figure img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:2px}.np figcaption{font-size:.78rem;color:#b9c1cc;margin-top:.45rem}
 .np-sp h3{font-size:clamp(1.8rem,3.5vw,2.5rem)}.np-sci{font-style:italic;color:#e3b45f;margin:.3rem 0 .9rem!important}.np-tag{display:inline-block;border:1px solid #e3b45f;padding:.15rem .6rem;font-size:.75rem;margin-bottom:.7rem}
-.np-tts{margin-top:1rem;min-height:2.75rem;padding:0 1.1rem;border:1px solid #e3b45f;border-radius:99px;background:transparent;color:#f4f1ea;cursor:pointer;font:inherit}.np-tts[aria-pressed=true]{background:#e3b45f;color:#071b51}
+.np-tts{margin-top:1rem;min-height:2.75rem;padding:0 1.1rem;border:1px solid #e3b45f;border-radius:2px;background:transparent;color:#f4f1ea;cursor:pointer;font:inherit}.np-tts[aria-pressed=true]{background:#e3b45f;color:#071b51}
 .np-more{margin-top:.6rem!important;font-size:.85rem}
-.np-park{background:#10261f}.np-cols{display:grid;gap:2rem;margin-top:2rem}@media(min-width:52rem){.np-cols{grid-template-columns:1fr 2fr}}.np-cols h3{font-size:1.5rem;margin-bottom:.8rem}
+.np-park{background:#0e275f}.np-cols{display:grid;gap:2rem;margin-top:2rem}@media(min-width:52rem){.np-cols{grid-template-columns:1fr 2fr}}.np-cols h3{font-size:1.5rem;margin-bottom:.8rem}
 .np-list{list-style:none;margin:0;padding:0;columns:15rem}.np-list li{break-inside:avoid;padding:.55rem 0;border-bottom:1px solid rgba(227,180,95,.25)}
 .np-mus{display:grid;gap:2.5rem}@media(min-width:52rem){.np-mus{grid-template-columns:2fr 1fr}}
 .np dl{margin:1.4rem 0 .8rem;display:grid;grid-template-columns:auto auto;justify-content:start;gap:.35rem 1.6rem}.np dt{color:#b9c1cc}.np dd{margin:0;font-weight:600}
 .np-mus h3{font-size:1.5rem;margin-top:1.5rem}
 .np-zen img{width:100%;max-width:19rem;border:1px solid #e3b45f;padding:.5rem;display:block}.np-zen h3{font-size:1.6rem;margin:1rem 0 .4rem}
 .np-ev{list-style:none;margin:1.2rem 0 0;padding:0}.np-ev li{display:grid;gap:.3rem;padding:1.3rem 0;border-top:1px solid rgba(227,180,95,.3)}@media(min-width:52rem){.np-ev li{grid-template-columns:14rem 1fr;gap:2rem}}.np-ev h3{font-size:1.35rem;margin-bottom:.35rem}.np time{color:#e3b45f}
-.np-sign{display:flex;align-items:center;gap:1rem;padding:2rem 0;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:#e3b45f}.np-sign::before,.np-sign::after{content:"";flex:1;height:1px;background:currentColor;opacity:.5}
 `;
 // Eventi del museo: archivio quotidiano (KV) + Pordenone Musei. Solo futuri o in corso, senza doppioni, link https.
 function __npEvents(kv, mm, lang, today) {
@@ -95,7 +94,7 @@ function __npMain(lang, events) {
     + `<section class="np-sec np-park" aria-labelledby="np-parks"><div class="np-w"><div id="np-parks-t"><h2 id="np-parks">${x(T.parks)}</h2><p>${x(T.parksLead)}</p></div>${tts("np-parks-t", T.parks)}<div class="np-cols"><div><h3>${x(T.np)}</h3><ul class="np-list">${__NP_PARKS.map(([n, u]) => `<li lang="it">${link(u, n)}</li>`).join("")}</ul></div><div><h3>${x(T.rr)}</h3><ul class="np-list">${__NP_RES.map((n) => `<li lang="it">${x(n)}</li>`).join("")}</ul></div></div><p class="np-more">${link(__NP_SRC_PARKS, T.src + ": Regione Friuli Venezia Giulia")}</p></div></section>`
     + `<section class="np-sec" aria-labelledby="np-mus-h"><div class="np-w np-mus"><div><div id="np-mus-t"><h2 id="np-mus-h">${x(T.museum)}</h2><p>${x(T.mus)}</p><h3>${x(T.hours)}</h3><dl>${T.h.map(([d, h]) => `<dt>${x(d)}</dt><dd>${h}</dd>`).join("")}</dl><p>${x(T.hol)} ${x(T.tick)}</p></div>${tts("np-mus-t", T.museum)}<address class="np-more">${x(T.addr)} · <a href="tel:+390434392950">0434 392950</a> · <a href="mailto:museo.storianaturale@comune.pordenone.it">museo.storianaturale@comune.pordenone.it</a></address><p class="np-more">${x(T.checked)} ${link(__NP_MUSEUM, T.site)}</p></div>`
     + `<aside class="np-zen" aria-labelledby="np-zen-h"><img src="/letterati/zenari-microscopio.webp?v=9" alt="${x(T.alt)}" loading="lazy" decoding="async"><div id="np-zen-t"><h3 id="np-zen-h">Silvia Zenari</h3><p>${x(T.bio)}</p></div>${tts("np-zen-t", "Silvia Zenari")}</aside></div>`
-    + `<div class="np-w" style="margin-top:3.5rem"><h2 id="np-ev-h">${x(T.events)}</h2><p class="np-more">${x(T.upd)}</p>${ev}</div></section><div class="np-w np-sign">Realised by MNC Software Development</div></main>`;
+    + `<div class="np-w" style="margin-top:3.5rem"><h2 id="np-ev-h">${x(T.events)}</h2><p class="np-more">${x(T.upd)}</p>${ev}</div></section></main>`;
 }
 async function __naturaPage(request, ui, env) {
   const u = new URL(request.url);

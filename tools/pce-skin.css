@@ -76,3 +76,18 @@ html .on-dark .text-gold\/70{color:var(--color-gold)}
 html.a11y-hc footer.on-dark::before{display:none}
 @media (forced-colors:active){html footer.on-dark::before,html footer.on-dark::after{display:none}}
 @media print{html footer.on-dark::before{display:none}}
+
+/* un solo pulsante secondario in tutto il sito: squadrato, filo sottile, maiuscoletto */
+html :is(.sc-nav a,.ml-nav a,.ml-tts,.np-tts,.fl-rf,.fl-rt,.dl-get,.pop button){border-radius:2px;font:600 .75rem/1.2 var(--font-sans,system-ui);letter-spacing:.11em;text-transform:uppercase;box-shadow:none}
+html :is(.sc-nav a,.ml-nav a,.ml-tts,.np-tts){display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:.5rem 1.1rem;color:var(--pce-ivory);transition:background-color .2s,color .2s}
+html :is(.sc-nav a,.ml-nav a,.ml-tts,.np-tts):hover,html :is(.ml-tts,.np-tts)[aria-pressed=true]{background:var(--pce-gold);color:var(--pce-navy)}
+html #ck-b button{font:600 .75rem/1.2 var(--font-sans,system-ui);letter-spacing:.11em;text-transform:uppercase}
+/* pagine blu: anche l'ultima riga (torna alla home) resta sul blu */
+html main>:is(.mm-sec,.fl-dk)~.atl-sec:last-child{background:var(--pce-navy);color:var(--pce-ivory);border-top:1px solid rgba(227,180,95,.18);padding-block:2.5rem}
+html main>:is(.mm-sec,.fl-dk)~.atl-sec:last-child a{color:var(--pce-gold)}
+/* mostre, musei, meteo: riquadri senza ombra pesante sul blu */
+html .fl-map img{box-shadow:none;border:1px solid rgba(227,180,95,.35)}
+/* pie' di pagina completo anche sulle pagine statiche */
+.pce-fnav{grid-column:1/-1}.pce-fgrid{display:grid;gap:2rem 1.5rem;grid-template-columns:repeat(auto-fit,minmax(11.5rem,1fr))}.pce-fh{font-size:1.25rem;line-height:1.2;margin:0 0 .5rem}.pce-fl{list-style:none;margin:0;padding:0}
+@media(min-width:768px){.pce-fsrc{grid-column:span 7/span 7}}
+.pce-flegal{margin-top:2rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.1)}.pce-flegal-l{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 1.5rem;font-size:.875rem}

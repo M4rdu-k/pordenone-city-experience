@@ -1,6 +1,6 @@
 .gp-block{padding:3.5rem 0;border-top:1px solid rgba(12,22,33,.14);background:#f4f1ea;color:#0c1621}
 .gp-block h2,.gp-main h1{font-family:var(--font-display,Georgia,serif);font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 1.5rem}
-.gp-faq h3{font-size:1.15rem;font-weight:600;margin:1.5rem 0 .4rem}.gp-faq p{max-width:70ch;line-height:1.6;border-left:3px solid #e3b45f;padding-left:1rem}
+.gp-faq h3{font-size:1.15rem;font-weight:600;margin:1.5rem 0 .4rem}.gp-faq p{max-width:70ch;line-height:1.6;border-left:1px solid #e3b45f;padding-left:1rem}
 .gp-block summary{cursor:pointer;min-height:2.75rem;font-weight:600}
 .gp-list{list-style:none;padding:0;display:grid;gap:.25rem 2rem;grid-template-columns:repeat(auto-fill,minmax(min(18rem,100%),1fr))}
 .gp-list li{padding:.4rem 0;border-bottom:1px solid rgba(12,22,33,.14);overflow-wrap:anywhere}.gp-list a{display:inline-block;min-height:1.75rem;font-weight:600;text-decoration:underline;text-underline-offset:3px}.gp-list span{display:block;font-size:.85rem}

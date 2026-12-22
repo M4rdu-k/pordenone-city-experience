@@ -44,7 +44,7 @@ function __sptMain(lang, db) {
   const upd = db && db.updated ? String(db.updated).slice(0, 10) : "";
   return `<main id="main" class="flex-1 sc"><style>${__SCL_STYLE}.sc-card h3{font-size:1.25rem;margin:0 0 .35rem}.sc-card{scroll-margin-top:6rem}</style><header class="sc-hero"><div class="sc-w"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p><nav class="sc-nav" aria-label="${x(T.nav)}"><ul>${groups.map((g) => `<li><a href="#spg-${g}">${x(T.g[g])}</a></li>`).join("")}</ul></nav></div></header>`
     + groups.map(section).join("")
-    + `<div class="sc-w"><p class="sc-note">${x(T.note)}${upd ? ` ${x(T.upd)}: <time datetime="${x(upd)}">${x(upd)}</time>.` : ""}</p></div><div class="sc-w sc-sign">Realised by MNC Software Development</div></main>`;
+    + `<div class="sc-w"><p class="sc-note">${x(T.note)}${upd ? ` ${x(T.upd)}: <time datetime="${x(upd)}">${x(upd)}</time>.` : ""}</p></div></main>`;
 }
 async function __sptPage(request, ui) {
   const u = new URL(request.url);

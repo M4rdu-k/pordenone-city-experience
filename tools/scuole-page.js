@@ -24,14 +24,14 @@ const __SCL_STYLE = `
 .sc h1,.sc h2,.sc h3,.sc h4{font-family:var(--font-display,Georgia,serif);font-weight:400;line-height:1.1;margin:0}.sc p{line-height:1.6;margin:0}
 .sc-w{width:min(100% - 2.5rem,76rem);margin-inline:auto}
 .sc-hero{padding:clamp(3rem,8vw,6rem) 0 2rem}.sc-hero h1{font-size:clamp(2.4rem,7vw,5rem);max-width:16ch}.sc-hero p{max-width:44rem;margin-top:1.1rem;font-size:1.1rem}
-.sc-nav ul{list-style:none;margin:1.5rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.75rem}.sc-nav a{display:inline-block;min-height:2.75rem;padding:.6rem 1.1rem;border:1px solid #e3b45f;border-radius:99px;text-decoration:none;color:#f4f1ea}
+.sc-nav ul{list-style:none;margin:1.5rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.75rem}.sc-nav a{display:inline-block;min-height:2.75rem;padding:.6rem 1.1rem;border:1px solid #e3b45f;border-radius:2px;text-decoration:none;color:#f4f1ea}
 .sc-sec{padding:clamp(2.2rem,5vw,4rem) 0;border-top:1px solid rgba(227,180,95,.25)}.sc-sec>.sc-w>h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:.4rem}.sc-cnt{color:#b9c1cc;font-size:.9rem;margin-bottom:1.5rem!important}
 .sc-sec h3.sc-cat{font-size:1.3rem;color:#e3b45f;margin:2rem 0 1rem}
 .sc-grid{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr))}
-.sc-card{height:100%;box-sizing:border-box;padding:1.2rem;border:1px solid rgba(227,180,95,.35);border-radius:2px 1.6rem 2px 2px;background:#10202e}
+.sc-card{height:100%;box-sizing:border-box;padding:1.2rem;border:1px solid rgba(227,180,95,.35);border-radius:2px;background:#0e275f}
 .sc-card h4{font-size:1.25rem;margin:0 0 .35rem}.sc-where{color:#b9c1cc;font-size:.9rem;margin-bottom:.6rem!important}
 .sc-card dl{margin:.8rem 0 0;display:grid;grid-template-columns:auto 1fr;gap:.25rem .9rem;font-size:.92rem}.sc-card dt{color:#b9c1cc}.sc-card dd{margin:0;overflow-wrap:anywhere}
-.sc-note{padding:1.5rem 0 2.5rem;color:#b9c1cc;font-size:.95rem}.sc-sign{display:flex;align-items:center;gap:1rem;padding:2rem 0;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:#e3b45f}.sc-sign::before,.sc-sign::after{content:"";flex:1;height:1px;background:currentColor;opacity:.5}
+.sc-note{padding:1.5rem 0 2.5rem;color:#b9c1cc;font-size:.95rem}
 `;
 function __sclMain(lang, db) {
   const T = __SCL_TXT[lang] || __SCL_TXT.en, x = __atlEsc, items = (db && db.items) || [];
@@ -55,7 +55,7 @@ function __sclMain(lang, db) {
   const upd = db && db.updated ? String(db.updated).slice(0, 10) : "";
   return `<main id="main" class="flex-1 sc"><style>${__SCL_STYLE}</style><header class="sc-hero"><div class="sc-w"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p><nav class="sc-nav" aria-label="${x(T.nav)}"><ul>${groups.map((g) => `<li><a href="#sc-${g}">${x(T.g[g])}</a></li>`).join("")}</ul></nav></div></header>`
     + groups.map(section).join("")
-    + `<div class="sc-w"><p class="sc-note">${x(T.note)}${upd ? ` ${x(T.upd)}: <time datetime="${x(upd)}">${x(upd)}</time>.` : ""}</p></div><div class="sc-w sc-sign">Realised by MNC Software Development</div></main>`;
+    + `<div class="sc-w"><p class="sc-note">${x(T.note)}${upd ? ` ${x(T.upd)}: <time datetime="${x(upd)}">${x(upd)}</time>.` : ""}</p></div></main>`;
 }
 async function __sclPage(request, ui) {
   const u = new URL(request.url);

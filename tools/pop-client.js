@@ -27,7 +27,7 @@
       listen: "Poslušaj", stop: "Ustavi", say: function (n) { return "Prebivalstvo Pordenona. Zadnja mesečna ugotovitev, 31. maj 2026: " + n(N.latest) + " prebivalcev, gostota približno " + n(N.dens) + " prebivalcev na kvadratni kilometer. Uradna bilanca 1. januarja 2026: " + n(N.jan) + " prebivalcev, " + n(N.men) + " moških in " + n(N.women) + " žensk. Državljanov tujega porekla je približno " + n(N.foreign) + "."; } }
   };
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  var CSS = ".pop{background:#101C2D;color:#F4F1EA}.pop *{box-sizing:border-box}.pop-in{max-width:80rem;margin:0 auto;padding:4rem 1.25rem}" +
+  var CSS = ".pop{background:#071b51;color:#F4F1EA}.pop *{box-sizing:border-box}.pop-in{max-width:80rem;margin:0 auto;padding:4rem 1.25rem}" +
     ".pop-eb{display:flex;align-items:center;gap:1rem;font:600 .75rem/1 var(--font-sans,system-ui);letter-spacing:.18em;text-transform:uppercase;color:#D8BB83}.pop-eb:before{content:'';width:2.5rem;height:1px;background:#D8BB83}" +
     ".pop h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1.05;margin:1rem 0 0;color:#F4F1EA}.pop-lead{max-width:42rem;margin:.9rem 0 0;font-size:1.02rem;line-height:1.6;color:#cfd6e0}" +
     ".pop-grid{display:grid;gap:1.25rem;margin-top:2rem}@media(min-width:900px){.pop-grid{grid-template-columns:1fr 1fr}}" +
@@ -38,7 +38,7 @@
     ".pop-bar{display:flex;height:1.1rem;margin:1.1rem 0 .5rem;border:1px solid rgba(244,241,234,.5);overflow:hidden}.pop-bar i{display:block;height:100%}.pop-m{background:#D8BB83}.pop-w{background:#F4F1EA}" +
     ".pop-leg{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0;padding:0;list-style:none;font-size:.95rem}.pop-leg li{display:flex;align-items:center;gap:.5rem}.pop-leg span{width:.8rem;height:.8rem;border:1px solid #F4F1EA;display:inline-block}" +
     ".pop-fo{margin:1.1rem 0 0;padding-top:1rem;border-top:1px solid rgba(244,241,234,.2);font-size:1rem}.pop-fo b{font-size:1.4rem;color:#D8BB83;font-weight:600}" +
-    ".pop-note{margin:1.5rem 0 0;font-size:.8rem;color:#aab4c2}.pop-btn{min-height:2.75rem;margin-top:1.25rem;padding:0 1rem;border:1px solid #D8BB83;background:transparent;color:#F4F1EA;font:600 .75rem/1 var(--font-sans,system-ui);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}.pop-btn:hover,.pop-btn[aria-pressed=true]{background:#D8BB83;color:#101C2D}.pop-btn:focus-visible{outline:3px solid #F4F1EA;outline-offset:2px}";
+    ".pop-note{margin:1.5rem 0 0;font-size:.8rem;color:#aab4c2}.pop-btn{min-height:2.75rem;margin-top:1.25rem;padding:0 1rem;border:1px solid #D8BB83;background:transparent;color:#F4F1EA;font:600 .75rem/1 var(--font-sans,system-ui);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}.pop-btn:hover,.pop-btn[aria-pressed=true]{background:#D8BB83;color:#071b51}.pop-btn:focus-visible{outline:3px solid #F4F1EA;outline-offset:2px}";
   function build(loc) {
     var t = TX[loc], nf = function (v) { return String(v).replace(/\B(?=(\d{3})+(?!\d))/g, loc === "en" ? "," : "."); };
     var pc = function (v) { try { return (v / N.jan * 100).toLocaleString(t.l, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + "%"; } catch (e) { return ""; } };

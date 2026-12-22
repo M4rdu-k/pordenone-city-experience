@@ -37,16 +37,16 @@
   ];
   function esc(x) { return String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
   var T = UI[lg] || UI.it;
-  var lnk = 'style="color:#f6d27a;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:.55rem 0"';
+  var lnk = 'style="color:#e3b45f;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:.55rem 0"';
   function ext(u, label) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer" ' + lnk + '>' + label + '<span class="sr-only"> (' + T.newtab + ')</span></a>'; }
   function card(s, i) {
     var cat = s.c ? T.nat : T.cult;
     var ll = s.lat.toFixed(6) + ", " + s.lon.toFixed(6);
     var om = "https://www.openstreetmap.org/?mlat=" + s.lat + "&mlon=" + s.lon + "#map=" + (s.rep ? 10 : 14) + "/" + s.lat + "/" + s.lon;
-    return '<article aria-labelledby="pce-un-n' + i + '" style="background:#0f1a29;border:1px solid rgba(227,180,95,.35);border-radius:16px;padding:14px 16px">' +
-      '<h4 id="pce-un-n' + i + '" style="margin:0;font:600 17px/1.3 Georgia,serif;color:#f6d27a">' + esc(s.n[lg] || s.n.it) + '</h4>' +
+    return '<article aria-labelledby="pce-un-n' + i + '" style="background:#0f1a29;border:1px solid rgba(227,180,95,.35);border-radius:2px;padding:14px 16px">' +
+      '<h4 id="pce-un-n' + i + '" style="margin:0;font:600 17px/1.3 Georgia,serif;color:#e3b45f">' + esc(s.n[lg] || s.n.it) + '</h4>' +
       '<p style="margin:2px 0 8px;font-size:13px;color:#c9d0db">' + esc(s.o[lg] || s.o.it) + '</p>' +
-      '<p style="margin:0 0 8px"><span style="display:inline-block;border:1px solid #8a93a3;border-radius:999px;padding:1px 10px;font-size:12.5px;margin-right:6px">' + cat + '</span><span style="font-size:13px">' + T.year + " " + s.y + '</span></p>' +
+      '<p style="margin:0 0 8px"><span style="display:inline-block;border:1px solid #8a93a3;border-radius:2px;padding:1px 10px;font-size:12.5px;margin-right:6px">' + cat + '</span><span style="font-size:13px">' + T.year + " " + s.y + '</span></p>' +
       '<p style="margin:0 0 8px;line-height:1.5">' + esc(s.t[lg] || s.t.it) + '</p>' +
       '<dl style="margin:0;font-size:13.5px;line-height:1.5"><div><dt style="display:inline;color:#c9d0db">' + T.where + ': </dt><dd style="display:inline;margin:0">' + esc(s.w[lg] || s.w.it) + '</dd></div>' +
       '<div><dt style="display:inline;color:#c9d0db">' + T.coords + ': </dt><dd style="display:inline;margin:0">' + ll + '</dd></div>' +
@@ -60,8 +60,8 @@
     var near = [], reg = [];
     S.forEach(function (s, i) { (s.near ? near : reg).push([s, i]); });
     var w = document.createElement("section"); w.id = "pce-unesco-wrap"; w.className = "container-page"; w.style.cssText = "padding-top:2rem;padding-bottom:2.5rem"; w.setAttribute("aria-labelledby", "pce-un-h");
-    w.innerHTML = '<div style="background:linear-gradient(155deg,#123070,#071b51 70%);border:1px solid rgba(227,180,95,.45);border-radius:20px;padding:18px 18px 20px;color:#f4f1ea;font:400 14.5px/1.45 system-ui,sans-serif">' +
-      '<h2 id="pce-un-h" style="margin:0 0 6px;font:600 22px/1.25 Georgia,serif;color:#f6d27a">' + T.h + '</h2>' +
+    w.innerHTML = '<div style="background:linear-gradient(155deg,#123070,#071b51 70%);border:1px solid rgba(227,180,95,.45);border-radius:2px;padding:18px 18px 20px;color:#f4f1ea;font:400 14.5px/1.45 system-ui,sans-serif">' +
+      '<h2 id="pce-un-h" style="margin:0 0 6px;font:400 22px/1.25 var(--font-display,Georgia,serif);color:#e3b45f">' + T.h + '</h2>' +
       '<p style="margin:0 0 14px;color:#c9d0db">' + T.intro + '</p>' +
       '<h3 style="margin:0 0 8px;font:600 15px system-ui,sans-serif">' + T.near + '</h3>' + grid(near) +
       '<h3 style="margin:18px 0 8px;font:600 15px system-ui,sans-serif">' + T.reg + '</h3>' + grid(reg) +

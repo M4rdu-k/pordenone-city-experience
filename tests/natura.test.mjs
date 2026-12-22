@@ -28,7 +28,7 @@ test("pagina: 4 lingue, un h1, audio, foto con credito e licenza, testo esterno 
     assert.ok(h.includes("data-tts="), l);
     for (const a of ANIMALS) { assert.ok(TXT[l].animals[a[0]], l + a[0]); assert.ok(h.includes(esc(a[4])), a[0]); }
     assert.equal((h.match(/creativecommons\.org/g) || []).length, ANIMALS.length);
-    assert.ok(h.includes("Realised by MNC Software Development"));
+    assert.ok(!h.includes("Realised by"), "la firma sta solo nel pie' di pagina");
   }
 });
 

@@ -90,6 +90,7 @@ function __sfHtml(html, pathname) {
   for (const [it, en] of __SM_PAGES) if (it !== en) body = body.replace(new RegExp('href="/(en|de|sl)/' + it + '(?=["#?])', "g"), 'href="/$1/' + en);
   if (page && page.key === "weather-information") body = body.split('href="#eventi"').join('href="/' + lang + "/" + (lang === "it" ? "scopri-il-friuli-venezia-giulia" : "discover-friuli-venezia-giulia") + '#eventi"');
   if (page && page.key === "hospitality") body = body.replace('<ul class="os-grid oc-list">', () => '<h3 class="sr-only">' + __SF_LIST[lang] + '</h3><ul class="os-grid oc-list">');
+  if (typeof __FOOT === "object" && body.includes("<footer") && !body.includes("pce-fnav")) body = body.replace(/<footer[\s\S]*?<\/footer>/, () => __FOOT[lang]);
   const skin = typeof __PCE_SKIN === "string" ? '<style id="pce-skin">' + __PCE_SKIN + "</style>" : "";
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Rome" }).format(new Date());
   return __sfLd(head + skin + body, today);

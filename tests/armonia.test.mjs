@@ -29,3 +29,7 @@ test("poster: solo i colori del tondo, niente tinte della vecchia palette", () =
   for (const f of svgs) assert.doesNotMatch(readFileSync(new URL(f, dir), "utf8"), old, f);
 });
 test("immagini di /download: cache KV breve, dopo un rilascio si vedono subito quelle nuove", () => assert.match(w, /EVENTS\.get\("dl:" \+ m\[1\], \{ type: "stream", cacheTtl: 60 \}\)/));
+test("sfondi: blu spento e scuro; il blu acceso resta solo in logo e poster", () => {
+  assert.doesNotMatch(w.replace(/^const __DL_SVG = .*$/m, ""), /(?:#|%23)(?:071b51|05143d|0e275f|122d6b|1d4288)\b|rgba\(07, ?27, ?81/i);
+  assert.ok(w.includes("--color-navy:#0f213d"));
+});

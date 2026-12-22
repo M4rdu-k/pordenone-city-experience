@@ -47,24 +47,24 @@ const __ML_TXT = {
     checked: "Podatki prebrani 9. decembra 2026: pred uporabo številke kanala ali stika jih preverite." }
 };
 const __ML_STYLE = `
-.ml{background:#071b51;color:#f4f1ea}.ml a{color:#e3b45f;text-decoration:underline;text-underline-offset:3px}.ml a:focus-visible,.ml button:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
+.ml{background:#0f213d;color:#f4f1ea}.ml a{color:#e3b45f;text-decoration:underline;text-underline-offset:3px}.ml a:focus-visible,.ml button:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
 .ml h1,.ml h2,.ml h3{font-family:var(--font-display,Georgia,serif);font-weight:400;line-height:1.08;margin:0}.ml p{line-height:1.65;margin:0}
 .ml-w{width:min(100% - 2.5rem,76rem);margin-inline:auto}
 .ml-hero{padding:clamp(3rem,9vw,7rem) 0 clamp(2.25rem,5vw,4rem)}
 .ml-hero h1{font-size:clamp(2.6rem,8vw,6rem);max-width:11ch}.ml-hero p{max-width:38rem;margin-top:1.2rem;font-size:1.15rem}
-.ml-nav{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;margin:2rem 0 0;padding:0}.ml-nav a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1.1rem;border:1px solid #e3b45f;border-radius:2px;text-decoration:none;color:#f4f1ea}.ml-nav a:hover{background:#e3b45f;color:#071b51}
+.ml-nav{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;margin:2rem 0 0;padding:0}.ml-nav a{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1.1rem;border:1px solid #e3b45f;border-radius:2px;text-decoration:none;color:#f4f1ea}.ml-nav a:hover{background:#e3b45f;color:#0f213d}
 .ml-sec{padding:clamp(2.75rem,6vw,5rem) 0;border-top:1px solid rgba(227,180,95,.25);scroll-margin-top:5rem}.ml-sec h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:1rem}.ml-sub{max-width:44rem;color:#d7dbe2}
 .ml-grid{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,16.5rem),1fr))}
-.ml-card{display:flex;flex-direction:column;height:100%;background:#0e275f;border:1px solid rgba(227,180,95,.3);border-radius:2px;overflow:hidden}
+.ml-card{display:flex;flex-direction:column;height:100%;background:#13294b;border:1px solid rgba(227,180,95,.3);border-radius:2px;overflow:hidden}
 .ml-logo{background:#fff;aspect-ratio:2/1}.ml-logo img{display:block;width:100%;height:100%;object-fit:contain}
 .ml-body{display:flex;flex-direction:column;gap:.6rem;padding:1.25rem;flex:1}.ml-body h3{font-size:1.5rem}.ml-body .ml-go{margin-top:auto;padding-top:.5rem}
 .ml-radio{padding:1.5rem;border:1px solid rgba(227,180,95,.3);display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
-.ml-tv{background:#0e275f}.ml-tvgrid{display:grid;gap:2.5rem;align-items:start}@media(min-width:52rem){.ml-tvgrid{grid-template-columns:5fr 7fr}}
+.ml-tv{background:#13294b}.ml-tvgrid{display:grid;gap:2.5rem;align-items:start}@media(min-width:52rem){.ml-tvgrid{grid-template-columns:5fr 7fr}}
 .ml-ch{display:flex;align-items:baseline;gap:1rem;margin-bottom:1.25rem}.ml-ch b{font-family:var(--font-display,Georgia,serif);font-weight:400;font-size:clamp(5rem,16vw,9rem);line-height:.9;color:#e3b45f}.ml-ch span{max-width:11rem}
 .ml dl{margin:1.4rem 0 1rem;display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.4rem}.ml dt{color:#b9c1cc}.ml dd{margin:0;font-weight:600;overflow-wrap:anywhere}
 .ml-fig{margin:0}.ml-fig img{display:block;width:100%;max-width:26rem;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border:1px solid #e3b45f;padding:.5rem}
 .ml-soc{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;margin:1rem 0 0;padding:0}
-.ml-tts{margin-top:1rem;min-height:2.75rem;padding:0 1.1rem;border:1px solid #e3b45f;border-radius:2px;background:transparent;color:#f4f1ea;cursor:pointer;font:inherit}.ml-tts[aria-pressed=true]{background:#e3b45f;color:#071b51}
+.ml-tts{margin-top:1rem;min-height:2.75rem;padding:0 1.1rem;border:1px solid #e3b45f;border-radius:2px;background:transparent;color:#f4f1ea;cursor:pointer;font:inherit}.ml-tts[aria-pressed=true]{background:#e3b45f;color:#0f213d}
 .ml-more{margin-top:.8rem!important;font-size:.85rem;color:#b9c1cc}.ml-src{margin:.6rem 0 0;padding-left:1.1rem;font-size:.85rem}
 @media(prefers-reduced-motion:reduce){.ml *{transition:none!important}}
 `;

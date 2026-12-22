@@ -18,9 +18,12 @@ def raster(svg, w):
 def png(im, path):
     im.quantize(colors=256, method=Image.Quantize.FASTOCTREE).save(path, optimize=True)
 
+def web(svg):
+    return svg.replace("#071b51", "#0f213d")  # sul sito il disco ha lo stesso blu scuro delle pagine
+
 def build():
-    raster(kit.svg(1000, 1000, kit.tondo(False)[0]), 264).save(LOGO / "stemma.webp", quality=92, method=6)
-    raster(kit.svg(1000, 1000, kit.tondo()[0]), 800).save(LOGO / "full.webp", quality=88, method=6)
+    raster(web(kit.svg(1000, 1000, kit.tondo(False)[0])), 264).save(LOGO / "stemma.webp", quality=92, method=6)
+    raster(web(kit.svg(1000, 1000, kit.tondo()[0])), 800).save(LOGO / "full.webp", quality=88, method=6)
     png(raster(kit.icon(.86, 96), 192), LOGO / "icon.png")
     png(raster(kit.icon(.74), 180), LOGO / "apple.png")
     png(raster(kit.icon(.86, 96), 192), SITE / "pwa-192.png")

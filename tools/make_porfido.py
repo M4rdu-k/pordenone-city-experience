@@ -4,7 +4,7 @@ import pathlib, re
 from math import pi
 from urllib.parse import quote
 CSS = pathlib.Path(__file__).resolve().parent / "pce-skin.css"
-R, FUGA, TONI = 96, "#071b51", ("#1b3669", "#213e73", "#183060", "#27457c")
+R, FUGA, TONI = 96, "#0f213d", ("#182e50", "#1d3659", "#152a49", "#233f66")
 def tile():
     o = []
     for j in range(0, 4):

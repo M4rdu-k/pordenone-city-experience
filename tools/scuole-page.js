@@ -20,7 +20,7 @@ const __SCL_TXT = {
     note: "Seznam ni popoln in se dopolnjuje. Manjka še veliko ustanov iz pokrajine: če kakšno poznate, nam jo sporočite.", upd: "Zadnja posodobitev", site: "Spletna stran", tel: "Telefon", mail: "E-pošta", src: "Vir", cnt: "vnosov" }
 };
 const __SCL_STYLE = `
-.sc{background:#071b51;color:#f4f1ea}.sc a{color:#e3b45f;text-decoration:underline;text-underline-offset:3px}.sc a:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
+.sc{background:#0f213d;color:#f4f1ea}.sc a{color:#e3b45f;text-decoration:underline;text-underline-offset:3px}.sc a:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
 .sc h1,.sc h2,.sc h3,.sc h4{font-family:var(--font-display,Georgia,serif);font-weight:400;line-height:1.1;margin:0}.sc p{line-height:1.6;margin:0}
 .sc-w{width:min(100% - 2.5rem,76rem);margin-inline:auto}
 .sc-hero{padding:clamp(3rem,8vw,6rem) 0 2rem}.sc-hero h1{font-size:clamp(2.4rem,7vw,5rem);max-width:16ch}.sc-hero p{max-width:44rem;margin-top:1.1rem;font-size:1.1rem}
@@ -28,7 +28,7 @@ const __SCL_STYLE = `
 .sc-sec{padding:clamp(2.2rem,5vw,4rem) 0;border-top:1px solid rgba(227,180,95,.25)}.sc-sec>.sc-w>h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:.4rem}.sc-cnt{color:#b9c1cc;font-size:.9rem;margin-bottom:1.5rem!important}
 .sc-sec h3.sc-cat{font-size:1.3rem;color:#e3b45f;margin:2rem 0 1rem}
 .sc-grid{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr))}
-.sc-card{height:100%;box-sizing:border-box;padding:1.2rem;border:1px solid rgba(227,180,95,.35);border-radius:2px;background:#0e275f}
+.sc-card{height:100%;box-sizing:border-box;padding:1.2rem;border:1px solid rgba(227,180,95,.35);border-radius:2px;background:#13294b}
 .sc-card h4{font-size:1.25rem;margin:0 0 .35rem}.sc-where{color:#b9c1cc;font-size:.9rem;margin-bottom:.6rem!important}
 .sc-card dl{margin:.8rem 0 0;display:grid;grid-template-columns:auto 1fr;gap:.25rem .9rem;font-size:.92rem}.sc-card dt{color:#b9c1cc}.sc-card dd{margin:0;overflow-wrap:anywhere}
 .sc-note{padding:1.5rem 0 2.5rem;color:#b9c1cc;font-size:.95rem}

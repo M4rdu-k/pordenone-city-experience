@@ -15,8 +15,8 @@ test("pagina: 4 lingue, un h1, 56 foto con alt e link di download", () => {
   for (const l of ["it", "en", "de", "sl"]) {
     const h = main(l);
     assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, l);
-    assert.equal((h.match(/ download="pordenone-/g) || []).length, 94, l); // +3 video
-    assert.equal((h.match(/<img [^>]*alt="[^"]+"/g) || []).length, 74, l);
+    assert.equal((h.match(/ download="pordenone-/g) || []).length, 100, l); // +3 video, +6 logo
+    assert.equal((h.match(/<img [^>]*alt="[^"]+"/g) || []).length, 80, l);
     assert.ok(h.includes(esc(TXT[l].hint)), l);
     assert.doesNotMatch(h, /MNC, (curator|Kurator|skrbnik)/, l);
   }
@@ -56,7 +56,7 @@ test("SEO e GEO: JSON-LD ImageGallery per lingua e riga in llms.txt", () => {
     const d = JSON.parse(jsonLd(l, "https://x.test").replace(/^<script[^>]*>|<\/script>$/g, ""));
     assert.equal(d["@type"], "ImageGallery");
     assert.equal(d.inLanguage, l);
-    assert.equal(d.associatedMedia.length, 74);
+    assert.equal(d.associatedMedia.length, 80);
     assert.ok(d.associatedMedia.every((m) => m.name && m.contentUrl.startsWith("https://x.test/download/")), l);
   }
   assert.match(w, /poster tipografici \(JPG e SVG\)/);
@@ -139,4 +139,16 @@ test("sfondi 19/12: foto Peratoner e altre, video Â«Una passeggiata a PordenoneÂ
   }
   const r = await vid(new Request("https://x.test/download/pordenone-passeggiata.mp4"), { EVENTS: { get: async (k) => (k === "dl:video-passeggiata" ? new Uint8Array(10).buffer : null) } });
   assert.equal(r.status, 200);
+});
+
+test("logo PCE in verticale: 3 storie 9:16 e 3 post 4:5, file presenti, misure dichiarate esatte, 4 lingue", async () => {
+  const env = { EVENTS: { get: async () => "jpg" } };
+  const size = (b) => { for (let i = 2; i < b.length;) { const m = b[i + 1]; if (m >= 0xc0 && m <= 0xc2) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)]; i += 2 + b.readUInt16BE(i + 2); } };
+  for (const [k, h] of [["storia", 1920], ["post", 1350]]) for (const t of ["blu", "avorio", "olivo"]) {
+    const n = `logo-${k}-${t}`, file = (f) => readFileSync(new URL(`../assets/site/download/${n}${f}`, import.meta.url));
+    assert.deepEqual(size(file(".jpg")), [1080, h], n); assert.deepEqual(size(file(".thumb.jpg")), [360, h / 3], n);
+    assert.ok(await image(`/download/${n}.jpg`, env), n);
+    for (const l of ["it", "en", "de", "sl"]) assert.ok(main(l).includes(`download="pordenone-${n}.jpg"`), l + n);
+    assert.ok(jsonLd("it", "https://x.test").includes(`/download/${n}.jpg","thumbnailUrl":"https://x.test/download/${n}.thumb.jpg","width":1080,"height":${h}`), n);
+  }
 });

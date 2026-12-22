@@ -36,14 +36,14 @@
     var r = parseInt(hex.substr(1, 2), 16) / 255, g = parseInt(hex.substr(3, 2), 16) / 255, b = parseInt(hex.substr(5, 2), 16) / 255;
     function f(c) { return c <= .03928 ? c / 12.92 : Math.pow((c + .055) / 1.055, 2.4); }
     var lum = .2126 * f(r) + .7152 * f(g) + .0722 * f(b);
-    return (1.05 / (lum + .05)) > ((lum + .05) / .058) ? "#ffffff" : "#0c1621";
+    return (1.05 / (lum + .05)) > ((lum + .05) / .058) ? "#ffffff" : "#13294b";
   }
   function stops(a) { return a.map(function (s) { return s === "@st" ? T.st : s === "@ho" ? T.ho : s; }).join(" – "); }
 
   var MAP = "/letterati/atvo-mappa-rete.webp?v=1";
   function mapFigure() {
     var bt = 'style="min-height:44px;padding:0 16px;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;font:600 14px system-ui,sans-serif;cursor:pointer"';
-    return '<figure id="pce-atvomap" style="margin:20px 0 0"><button type="button" id="pce-atvomap-open" aria-haspopup="dialog" aria-label="' + esc(T.zin) + '" style="display:block;width:100%;padding:0;border:1px solid rgba(12,22,33,.2);border-radius:14px;background:#fff;cursor:zoom-in;overflow:hidden"><img src="' + MAP + '" alt="' + esc(T.mapa) + '" width="2262" height="1580" loading="lazy" decoding="async" style="display:block;width:100%;height:auto"></button>' +
+    return '<figure id="pce-atvomap" style="margin:20px 0 0"><button type="button" id="pce-atvomap-open" aria-haspopup="dialog" aria-label="' + esc(T.zin) + '" style="display:block;width:100%;padding:0;border:1px solid rgba(19,41,75,.2);border-radius:14px;background:#fff;cursor:zoom-in;overflow:hidden"><img src="' + MAP + '" alt="' + esc(T.mapa) + '" width="2262" height="1580" loading="lazy" decoding="async" style="display:block;width:100%;height:auto"></button>' +
       '<figcaption style="margin-top:8px;font-size:13px">' + esc(T.mapc) + '</figcaption>' +
       '<p style="margin:6px 0 0;display:flex;flex-wrap:wrap;gap:8px"><button type="button" id="pce-atvomap-open2" ' + bt + '>' + esc(T.zin) + '</button><a href="' + MAP + '" target="_blank" rel="noopener" ' + lk0 + '>' + esc(T.zop) + '<span class="sr-only"> (' + ({ it: "si apre in una nuova scheda", en: "opens in a new tab", de: "öffnet in neuem Tab", sl: "odpre se v novem zavihku" }[lg] || "") + ')</span></a></p></figure>';
   }
@@ -58,7 +58,7 @@
       last = opener;
       if (!dlg) {
         dlg = document.createElement("dialog"); dlg.setAttribute("aria-label", T.mapa);
-        dlg.style.cssText = "width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;padding:0;border:0;background:#0c1621;color:#f4f1ea";
+        dlg.style.cssText = "width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;padding:0;border:0;background:#13294b;color:#f4f1ea";
         var bar = document.createElement("div"); bar.style.cssText = "display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 10px;border-bottom:1px solid rgba(255,255,255,.25)";
         var bs = 'min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:1px solid #f4f1ea;background:transparent;color:#f4f1ea;font:600 15px system-ui,sans-serif;cursor:pointer';
         function mk(t, label, fn) { var b = document.createElement("button"); b.type = "button"; b.textContent = t; if (label) b.setAttribute("aria-label", label); b.style.cssText = bs; b.addEventListener("click", fn); return b; }
@@ -97,7 +97,7 @@
     var w = document.createElement("div"); w.id = "pce-buslines"; w.className = "mb-10";
     var items = L.map(function (x) {
       var bg = x[1], fg = ink(bg);
-      return '<li style="display:flex;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid rgba(12,22,33,.1)">' +
+      return '<li style="display:flex;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid rgba(19,41,75,.1)">' +
         '<span style="flex:none;min-width:48px;height:36px;padding:0 10px;border-radius:10px;background:' + bg + ';color:' + fg + ';font:700 19px/36px system-ui,sans-serif;text-align:center;box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)"><span class="sr-only">' + T.line + ' </span>' + esc(x[0]) + '</span>' +
         '<span style="font-size:15px;line-height:1.35">' + esc(stops(x[2])) + '</span></li>';
     }).join("");
@@ -108,7 +108,7 @@
     function ex(u, lab) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer" ' + lk + '>' + lab + '<span class="sr-only"> (' + ({ it: "si apre in una nuova scheda", en: "opens in a new tab", de: "öffnet in neuem Tab", sl: "odpre se v novem zavihku" }[lg] || "") + ')</span></a>'; }
     var at = A.map(function (x) {
       var st = x[4].map(function (n) { return n.charAt(0) === "*" ? '<li style="font-style:italic">' + esc(n.slice(1)) + ' <span class="sr-only">(' + T.some + ')</span></li>' : '<li>' + esc(n) + '</li>'; }).join("");
-      return '<li style="padding:10px 0;border-bottom:1px solid rgba(12,22,33,.1)"><div style="display:flex;align-items:center;gap:12px"><span style="flex:none;min-width:48px;height:36px;padding:0 10px;border-radius:10px;background:' + x[1] + ';color:' + ink(x[1]) + ';font:700 19px/36px system-ui,sans-serif;text-align:center"><span class="sr-only">' + T.line + ' </span>' + x[0] + '</span><span style="font-size:15px;line-height:1.35">' + esc(x[2]) + '</span></div>' +
+      return '<li style="padding:10px 0;border-bottom:1px solid rgba(19,41,75,.1)"><div style="display:flex;align-items:center;gap:12px"><span style="flex:none;min-width:48px;height:36px;padding:0 10px;border-radius:10px;background:' + x[1] + ';color:' + ink(x[1]) + ';font:700 19px/36px system-ui,sans-serif;text-align:center"><span class="sr-only">' + T.line + ' </span>' + x[0] + '</span><span style="font-size:15px;line-height:1.35">' + esc(x[2]) + '</span></div>' +
         '<details style="margin-top:6px"><summary style="cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600">' + T.stopsl + '</summary><ol style="margin:4px 0 0 1.2rem;padding:0;columns:2 180px;column-gap:24px;font-size:14px;line-height:1.6">' + st + '</ol><p style="margin:6px 0 0;font-size:12.5px">' + T.pdfn + '</p></details>' +
         '<div style="margin-top:2px;font-size:14px">' + ex(x[3], T.pdf + " " + x[0]) + '</div></li>';
     }).join("");

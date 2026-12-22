@@ -118,6 +118,29 @@ function __dlArt(lang) {
   }).join("");
   return `<h2 class="dl-photos">${x(A[0])}</h2><p>${x(A[1])}</p><ul class="dl-grid">${items}</ul>`;
 }
+// Logo PCE in verticale (tools/make_logo.py): [file, altezza, formato, colore it/en/de/sl]
+const __DL_LOGOS = [
+  ["storia-blu", 1920, "9:16", "blu notte", "midnight blue", "Nachtblau", "nočno modra"],
+  ["storia-avorio", 1920, "9:16", "avorio", "ivory", "Elfenbein", "slonokoščena"],
+  ["storia-olivo", 1920, "9:16", "olivo", "olive", "Oliv", "olivna"],
+  ["post-blu", 1350, "4:5", "blu notte", "midnight blue", "Nachtblau", "nočno modra"],
+  ["post-avorio", 1350, "4:5", "avorio", "ivory", "Elfenbein", "slonokoščena"],
+  ["post-olivo", 1350, "4:5", "olivo", "olive", "Oliv", "olivna"]
+];
+const __DL_LTXT = {
+  it: ["Il logo PCE in verticale", "Il campanile di San Marco e il porfido della piazza diventano la P di PCE: sfondi 9:16 per telefono e storie, 4:5 per i post.", "Logo PCE", "Logo PCE con il campanile di San Marco, Pordenone City Experience e indirizzo del sito, fondo"],
+  en: ["The PCE logo, vertical", "St Mark’s bell tower and the porphyry paving of the square form the P of PCE: 9:16 for phone wallpapers and stories, 4:5 for posts.", "PCE logo", "PCE logo with St Mark’s bell tower, Pordenone City Experience and the web address, background"],
+  de: ["Das PCE-Logo im Hochformat", "Der Campanile von San Marco und das Porphyrpflaster des Platzes bilden das P von PCE: 9:16 für Handy und Storys, 4:5 für Beiträge.", "PCE-Logo", "PCE-Logo mit dem Campanile von San Marco, Pordenone City Experience und Webadresse, Hintergrund"],
+  sl: ["Logotip PCE v pokončni obliki", "Zvonik sv. Marka in porfirni tlak trga tvorita črko P v PCE: 9:16 za telefon in zgodbe, 4:5 za objave.", "Logotip PCE", "Logotip PCE z zvonikom sv. Marka, napisom Pordenone City Experience in spletnim naslovom, ozadje"]
+};
+function __dlLogos(lang) {
+  const L = __DL_LTXT[lang] || __DL_LTXT.en, T = __DL_TXT[lang] || __DL_TXT.en, i = Math.max(1, ["it", "en", "de", "sl"].indexOf(lang) + 1) + 2, x = __atlEsc;
+  const items = __DL_LOGOS.map((p) => {
+    const base = "/download/logo-" + p[0], n = x(`${L[2]} ${p[2]}, ${p[i]}`);
+    return `<li><a href="${base}.jpg" aria-label="${x(T.open)}: ${n}"><img${p[1] === 1350 ? ' class="dl-45"' : ""} src="${base}.thumb.jpg" alt="${x(L[3] + ": " + p[i])}" width="360" height="${p[1] / 3}" loading="lazy" decoding="async"></a><h3>${n}</h3><a class="dl-get" href="${base}.jpg" download="pordenone-logo-${p[0]}.jpg" aria-label="${x(T.get)} ${p[2]}: ${n}">${x(T.get)} ${p[2]}</a></li>`;
+  }).join("");
+  return `<section aria-labelledby="dl-logo"><h2 id="dl-logo" class="dl-photos">${x(L[0])}</h2><p>${x(L[1])}</p><ul class="dl-grid">${items}</ul></section>`;
+}
 const __DL_VIDEO = "_OgSNy7hdZs";
 const __DL_LYRICS = [["Sotto l’arco il Noncello scorre lento", "Col Meduna che abbraccia la città", "La corona pedemontana veglia", "Su una terra che non si fermerà", "Rosso, giallo dorato, bianco e azzurro", "Nei colori che brillano quassù", "La corona turrita d’oro splende", "Tra la quercia e l’alloro di virtù"], ["I suoi palazzi iconici e gli scorci storici", "E la porta è sempre aperta a chi verrà", "Un approdo sicuro e accogliente", "Per chi cerca futuro e dignità"], ["Canta forte la nostra Pordenone", "Nel retaggio friulano che ci dà", "Tra altruismo, coraggio e passione", "E una grande generosità", "Vivi a pieno la nostra Pordenone", "Tra territorio, lavoro e cultura", "Sulla strada dell’innovazione", "Per costruire una casa sicura"], ["Dalla terra con l’anima contadina", "Alle mani operaie del mattin", "Spinge forte lo slancio industriale", "Con lo studio accademico vicin", "Imprenditori e commercianti uniti", "Fanno vivo il respiro della via", "Tutti insieme a costruire il domani", "Nella forza di questa armonia"], ["Voci unite tra il fiume e la montagna", "Da ogni piazza risuona un solo sì", "Una mano che accoglie e accompagna", "Dal passato al più luminoso dì"], ["Canta forte la nostra Pordenone", "Nel retaggio friulano che ci dà", "Tra altruismo, coraggio e passione", "E una grande generosità", "Vivi a pieno la nostra Pordenone", "Tra territorio, lavoro e cultura", "Sulla strada dell’innovazione", "Per costruire una casa sicura"]];
 const __DL_SONG = {"it": {"sh": "La canzone", "sp": "Il testo in formato 9:16, da leggere e scaricare; sotto, il video da ascoltare.", "sa": "Pergamena con il testo della canzone Pordenone Nostra; il testo completo è qui sotto", "sg": "Scarica il testo", "play": "Riproduci il video", "yt": "Guarda su YouTube", "ly": "Testo della canzone", "ph": "Le foto"}, "en": {"sh": "The song", "sp": "The lyrics in 9:16 format, to read and download; below, the video to listen to. Lyrics in Italian.", "sa": "Parchment with the lyrics of the song Pordenone Nostra; full text below", "sg": "Download the lyrics", "play": "Play the video", "yt": "Watch on YouTube", "ly": "Song lyrics (Italian)", "ph": "The photos"}, "de": {"sh": "Das Lied", "sp": "Der Text im Format 9:16 zum Lesen und Herunterladen; darunter das Video zum Anhören. Liedtext auf Italienisch.", "sa": "Pergament mit dem Text des Liedes Pordenone Nostra; vollständiger Text darunter", "sg": "Liedtext herunterladen", "play": "Video abspielen", "yt": "Auf YouTube ansehen", "ly": "Liedtext (Italienisch)", "ph": "Die Fotos"}, "sl": {"sh": "Pesem", "sp": "Besedilo v formatu 9:16 za branje in prenos; spodaj videoposnetek za poslušanje. Besedilo je v italijanščini.", "sa": "Pergament z besedilom pesmi Pordenone Nostra; celotno besedilo je spodaj", "sg": "Prenesi besedilo", "play": "Predvajaj video", "yt": "Poglej na YouTubu", "ly": "Besedilo pesmi (italijanščina)", "ph": "Fotografije"}};
@@ -156,17 +179,18 @@ async function __dlVideo(request, env) {
 const __DL_STYLE = `
 .dl-song{max-width:26rem;margin-top:2.5rem}.dl-poster img{display:block;width:100%;height:auto;margin:1.25rem 0 .75rem;border:1px solid rgba(227,180,95,.4)}
 .dl-player{margin-top:1.25rem;aspect-ratio:16/9;background:#000}.dl-player iframe,.dl-play{width:100%;height:100%;border:0;padding:0}.dl-play{position:relative;cursor:pointer;background:#000}.dl-play img{width:100%;height:100%;object-fit:cover}
-.dl-play span{position:absolute;inset:0;margin:auto;width:3.5rem;height:3.5rem;display:grid;place-items:center;border-radius:99px;background:#0c1621;color:#f4f1ea;border:2px solid #e3b45f;font-size:1.25rem}
+.dl-play span{position:absolute;inset:0;margin:auto;width:3.5rem;height:3.5rem;display:grid;place-items:center;border-radius:99px;background:#13294b;color:#f4f1ea;border:2px solid #e3b45f;font-size:1.25rem}
 .dl-vid{margin-top:2.5rem}.dl-vid .dl-vgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr))}.dl-vid li{min-width:0}.dl-vid h3,.dl-vid p,.dl-vid .dl-get{overflow-wrap:anywhere}.dl-vid video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border:1px solid rgba(227,180,95,.4);margin:1.25rem 0 .75rem}.dl-link{color:#e3b45f}.dl details{margin-top:1.25rem}.dl summary{cursor:pointer;min-height:2.75rem}.dl .dl-photos{margin-top:3.5rem}
 .dl h3{font-family:var(--font-display,Georgia,serif);font-weight:400;font-size:1.05rem;line-height:1.1;margin:0;flex:1}
-.dl{background:#0c1621;color:#f4f1ea}.dl a:focus-visible,.dl button:focus-visible,.dl summary:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
+.dl{background:#13294b;color:#f4f1ea}.dl a:focus-visible,.dl button:focus-visible,.dl summary:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
 .dl-w{width:min(100% - 2rem,76rem);margin-inline:auto;padding:clamp(2.5rem,7vw,5rem) 0}
 .dl h1,.dl h2{font-family:var(--font-display,Georgia,serif);font-weight:400;line-height:1.1;margin:0}.dl h1{font-size:clamp(2.4rem,7vw,4.5rem)}.dl h2{font-size:clamp(1.6rem,4vw,2.25rem)}
 .dl p{line-height:1.6;margin:1rem 0 0;max-width:40rem}.dl-hint{color:#d7dbe2;font-size:.95rem}
 .dl-grid{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,10rem),1fr))}
 .dl-grid li{display:flex;flex-direction:column;gap:.6rem}
 .dl-grid img{display:block;width:100%;height:auto;aspect-ratio:9/16;border:1px solid rgba(227,180,95,.4)}
-.dl-get{display:flex;align-items:center;justify-content:center;min-height:2.75rem;border:1px solid #e3b45f;border-radius:99px;color:#f4f1ea;text-decoration:none}.dl-get:hover{background:#e3b45f;color:#0c1621}
+.dl-grid img.dl-45{aspect-ratio:4/5}
+.dl-get{display:flex;align-items:center;justify-content:center;min-height:2.75rem;border:1px solid #e3b45f;border-radius:99px;color:#f4f1ea;text-decoration:none}.dl-get:hover{background:#e3b45f;color:#13294b}
 `;
 function __dlMain(lang) {
   const T = __DL_TXT[lang] || __DL_TXT.en, i = Math.max(1, ["it", "en", "de", "sl"].indexOf(lang) + 1), x = __atlEsc;
@@ -174,10 +198,10 @@ function __dlMain(lang) {
     const src = "/download/" + p[0] + ".jpg", name = x(p[i]);
     return `<li><a href="${src}" aria-label="${x(T.open)}: ${name}"><img src="/download/${p[0]}.thumb.jpg" alt="${name}" width="360" height="640" loading="lazy" decoding="async"></a><h3>${name}</h3><a class="dl-get" href="${src}" download="pordenone-${p[0]}.jpg" aria-label="${x(T.get)}: ${name}">${x(T.get)}</a></li>`;
   }).join("");
-  return `<main id="main" class="flex-1 dl"><style>${__DL_STYLE}</style><div class="dl-w"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p><p class="dl-hint">${x(T.hint)} ${x(T.lic)}</p>${__dlSong(lang)}${__dlVid(lang)}${__dlPosters(lang)}${__dlArt(lang)}<h2 class="dl-photos">${x((__DL_SONG[lang] || __DL_SONG.en).ph)}</h2><ul class="dl-grid">${items}</ul></div>${__DL_PLAY}</main>`;
+  return `<main id="main" class="flex-1 dl"><style>${__DL_STYLE}</style><div class="dl-w"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p><p class="dl-hint">${x(T.hint)} ${x(T.lic)}</p>${__dlSong(lang)}${__dlLogos(lang)}${__dlVid(lang)}${__dlPosters(lang)}${__dlArt(lang)}<h2 class="dl-photos">${x((__DL_SONG[lang] || __DL_SONG.en).ph)}</h2><ul class="dl-grid">${items}</ul></div>${__DL_PLAY}</main>`;
 }
 // Le immagini stanno nel KV (chiavi dl:<nome>, tools/upload_download_kv.py); si leggono solo nomi noti.
-const __DL_NAMES = new Set(["pordenone-nostra", ...__DL_VIDS.map((v) => v[0] + "-poster"), ...__DL_PHOTOS.map((p) => p[0]), ...__DL_POSTERS.map((p) => "poster-" + p[0]), ...__DL_ART.flatMap((p) => ["art-" + p[0], "art-" + p[0] + "-a4"])].flatMap((n) => [n, n + ".thumb"]));
+const __DL_NAMES = new Set(["pordenone-nostra", ...__DL_VIDS.map((v) => v[0] + "-poster"), ...__DL_PHOTOS.map((p) => p[0]), ...__DL_LOGOS.map((p) => "logo-" + p[0]), ...__DL_POSTERS.map((p) => "poster-" + p[0]), ...__DL_ART.flatMap((p) => ["art-" + p[0], "art-" + p[0] + "-a4"])].flatMap((n) => [n, n + ".thumb"]));
 async function __dlImage(pathname, env) {
   const v = /^\/download\/([a-z0-9-]+)\.svg$/.exec(pathname);
   if (v) return Object.hasOwn(__DL_SVG, v[1]) ? new Response(__DL_SVG[v[1]], { headers: { "content-type": "image/svg+xml; charset=utf-8", "content-disposition": "attachment", "content-security-policy": "default-src 'none'; sandbox", "cache-control": "public, max-age=86400", "x-content-type-options": "nosniff" } }) : null;
@@ -188,8 +212,9 @@ async function __dlImage(pathname, env) {
 }
 function __dlJsonLd(lang, origin) {
   const T = __DL_TXT[lang] || __DL_TXT.en;
-  const img = (file, name) => ({ "@type": "ImageObject", name, contentUrl: origin + "/download/" + file + ".jpg", thumbnailUrl: origin + "/download/" + file + ".thumb.jpg", width: file === "pordenone-nostra" ? 756 : 1080, height: file === "pordenone-nostra" ? 1344 : 1920, creditText: "MNC" });
-  const list = [img("pordenone-nostra", "Pordenone Nostra"), ...__DL_POSTERS.map((p) => img("poster-" + p[0], p[2])), ...__DL_ART.map((p) => img("art-" + p[0], p[2])), ...__DL_PHOTOS.map((p) => img(p[0], p[Math.max(1, ["it", "en", "de", "sl"].indexOf(lang) + 1)]))];
+  const li = Math.max(1, ["it", "en", "de", "sl"].indexOf(lang) + 1) + 2, L = __DL_LTXT[lang] || __DL_LTXT.en;
+  const img = (file, name, h) => ({ "@type": "ImageObject", name, contentUrl: origin + "/download/" + file + ".jpg", thumbnailUrl: origin + "/download/" + file + ".thumb.jpg", width: file === "pordenone-nostra" ? 756 : 1080, height: h || (file === "pordenone-nostra" ? 1344 : 1920), creditText: "MNC" });
+  const list = [img("pordenone-nostra", "Pordenone Nostra"), ...__DL_LOGOS.map((p) => img("logo-" + p[0], L[3] + ": " + p[li], p[1])), ...__DL_POSTERS.map((p) => img("poster-" + p[0], p[2])), ...__DL_ART.map((p) => img("art-" + p[0], p[2])), ...__DL_PHOTOS.map((p) => img(p[0], p[Math.max(1, ["it", "en", "de", "sl"].indexOf(lang) + 1)]))];
   return '<script data-dl type="application/ld+json">' + JSON.stringify({ "@context": "https://schema.org", "@type": "ImageGallery", name: T.title, description: T.desc, inLanguage: lang, url: origin + "/" + lang + "/" + __DL_SLUG, associatedMedia: list }).replace(/</g, "\\u003c") + "</script>";
 }
 async function __downloadPage(request, ui) {

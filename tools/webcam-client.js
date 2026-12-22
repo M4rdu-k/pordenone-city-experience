@@ -15,12 +15,12 @@
     var anchor = document.getElementById("pce-meteo-wrap") || (n++ > 12 ? document.querySelector("main > header") : null);
     if (!anchor) return;
     var w = document.createElement("section"); w.id = "pce-webcam-wrap"; w.className = "container-page"; w.style.cssText = "padding-top:1.5rem"; w.setAttribute("aria-labelledby", "pce-wc-h");
-    w.innerHTML = '<div style="max-width:640px;background:linear-gradient(155deg,#0f2237,#0c1621 70%);border:1px solid rgba(227,180,95,.45);border-radius:18px;padding:14px 16px;color:#f4f1ea;font:400 14px/1.4 system-ui,sans-serif">' +
+    w.innerHTML = '<div style="max-width:640px;background:linear-gradient(155deg,#1a3762,#13294b 70%);border:1px solid rgba(227,180,95,.45);border-radius:18px;padding:14px 16px;color:#f4f1ea;font:400 14px/1.4 system-ui,sans-serif">' +
       '<h2 id="pce-wc-h" style="margin:0 0 8px;font:600 15px/1.3 system-ui,sans-serif;color:#f6d27a">' + T.h + '</h2>' +
       '<div id="pce-wc-box" style="background:#0a121b;border-radius:12px;min-height:120px;overflow:hidden"><img id="pce-wc-img" alt="' + T.alt + '" style="display:block;width:100%;height:auto" decoding="async"></div>' +
       '<p id="pce-wc-err" hidden style="margin:8px 0 0">' + T.err + '</p>' +
       '<p style="margin:8px 0 0;font-size:12.5px;color:#c9d0db"><span id="pce-wc-t"></span> · ' + T.every + '</p>' +
-      '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px"><button type="button" id="pce-wc-now" style="min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid #e3b45f;background:#e3b45f;color:#0c1621;font:600 14px system-ui,sans-serif;cursor:pointer">' + T.now + '</button>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px"><button type="button" id="pce-wc-now" style="min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid #e3b45f;background:#e3b45f;color:#13294b;font:600 14px system-ui,sans-serif;cursor:pointer">' + T.now + '</button>' +
       '<button type="button" id="pce-wc-pause" aria-pressed="false" style="min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid #8a93a3;background:#16253a;color:#f4f1ea;font:600 14px system-ui,sans-serif;cursor:pointer"></button></div>' +
       '<p style="margin:8px 0 0;font-size:12.5px"><span style="color:#c9d0db">' + T.src + '</span> · <a href="https://www.webcamfvg.it/_it/vedi-webcam/pordeone-centro/144" target="_blank" rel="noopener noreferrer" style="color:#f6d27a;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:.5rem 0">' + T.more + '<span class="sr-only"> (' + ({ it: "si apre in una nuova scheda", en: "opens in a new tab", de: "öffnet in neuem Tab", sl: "odpre se v novem zavihku" }[lg] || "") + ')</span></a></p></div>';
     anchor.insertAdjacentElement("afterend", w);

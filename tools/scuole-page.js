@@ -20,7 +20,7 @@ const __SCL_TXT = {
     note: "Seznam ni popoln in se dopolnjuje. Manjka še veliko ustanov iz pokrajine: če kakšno poznate, nam jo sporočite.", upd: "Zadnja posodobitev", site: "Spletna stran", tel: "Telefon", mail: "E-pošta", src: "Vir", cnt: "vnosov" }
 };
 const __SCL_STYLE = `
-.sc{background:#0c1621;color:#f4f1ea}.sc a{color:#e3b45f;text-decoration:underline;text-underline-offset:3px}.sc a:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
+.sc{background:#13294b;color:#f4f1ea}.sc a{color:#e3b45f;text-decoration:underline;text-underline-offset:3px}.sc a:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
 .sc h1,.sc h2,.sc h3,.sc h4{font-family:var(--font-display,Georgia,serif);font-weight:400;line-height:1.1;margin:0}.sc p{line-height:1.6;margin:0}
 .sc-w{width:min(100% - 2.5rem,76rem);margin-inline:auto}
 .sc-hero{padding:clamp(3rem,8vw,6rem) 0 2rem}.sc-hero h1{font-size:clamp(2.4rem,7vw,5rem);max-width:16ch}.sc-hero p{max-width:44rem;margin-top:1.1rem;font-size:1.1rem}

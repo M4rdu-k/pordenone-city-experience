@@ -23,8 +23,8 @@
     if (!main) return false;
     var s = document.createElement("section");
     s.id = "fvg-card"; s.setAttribute("aria-labelledby", "fvg-card-h");
-    s.style.cssText = "background:#10202f;color:#f4f1ea;padding:clamp(2.5rem,6vw,4rem) 0;border-top:1px solid rgba(227,180,95,.25)";
-    s.innerHTML = '<div class="container-page"><a href="' + T[4] + '" style="display:block;max-width:56rem;padding:clamp(1.4rem,4vw,2.2rem);border:1px solid rgba(227,180,95,.5);background:linear-gradient(135deg,rgba(47,111,181,.28),rgba(12,22,33,.6));color:#f4f1ea;text-decoration:none"><span style="display:block;font:600 .72rem/1.2 system-ui;letter-spacing:.16em;text-transform:uppercase;color:#e3b45f">' + T[0] + '</span><span id="fvg-card-h" role="heading" aria-level="2" style="display:block;margin:.5rem 0 .6rem;font-family:var(--font-display,Georgia,serif);font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.1">' + T[1] + '</span><span style="display:block;line-height:1.65;max-width:42rem;color:rgba(244,241,234,.9)">' + T[2] + '</span><span style="display:inline-block;margin-top:1rem;padding:.8rem 1.2rem;background:#e3b45f;color:#0c1621;font:600 .72rem/1 system-ui;letter-spacing:.14em;text-transform:uppercase">' + T[3] + ' &rarr;</span></a></div>';
+    s.style.cssText = "background:#183257;color:#f4f1ea;padding:clamp(2.5rem,6vw,4rem) 0;border-top:1px solid rgba(227,180,95,.25)";
+    s.innerHTML = '<div class="container-page"><a href="' + T[4] + '" style="display:block;max-width:56rem;padding:clamp(1.4rem,4vw,2.2rem);border:1px solid rgba(227,180,95,.5);background:linear-gradient(135deg,rgba(47,111,181,.28),rgba(19,41,75,.6));color:#f4f1ea;text-decoration:none"><span style="display:block;font:600 .72rem/1.2 system-ui;letter-spacing:.16em;text-transform:uppercase;color:#e3b45f">' + T[0] + '</span><span id="fvg-card-h" role="heading" aria-level="2" style="display:block;margin:.5rem 0 .6rem;font-family:var(--font-display,Georgia,serif);font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.1">' + T[1] + '</span><span style="display:block;line-height:1.65;max-width:42rem;color:rgba(244,241,234,.9)">' + T[2] + '</span><span style="display:inline-block;margin-top:1rem;padding:.8rem 1.2rem;background:#e3b45f;color:#13294b;font:600 .72rem/1 system-ui;letter-spacing:.14em;text-transform:uppercase">' + T[3] + ' &rarr;</span></a></div>';
     main.appendChild(s); return true;
   }
   if (!isEv) {
@@ -50,7 +50,7 @@
       if (!d) {
         d = document.createElement("div");
         d.id = "fvg-ev-link"; d.className = "container-page"; d.style.cssText = "padding-top:1rem;padding-bottom:1.5rem";
-        d.innerHTML = '<a href="' + E[2] + '" style="display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;padding:1rem 1.3rem;border:1px solid rgba(227,180,95,.6);background:#0c1621;text-decoration:none;color:#f4f1ea"><span style="display:inline-block;padding:.75rem 1.1rem;background:#e3b45f;color:#0c1621;font:600 .72rem/1 system-ui;letter-spacing:.14em;text-transform:uppercase">' + E[0] + ' &rarr;</span><span style="flex:1 1 16rem;line-height:1.5">' + E[1] + '</span></a>';
+        d.innerHTML = '<a href="' + E[2] + '" style="display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;padding:1rem 1.3rem;border:1px solid rgba(227,180,95,.6);background:#13294b;text-decoration:none;color:#f4f1ea"><span style="display:inline-block;padding:.75rem 1.1rem;background:#e3b45f;color:#13294b;font:600 .72rem/1 system-ui;letter-spacing:.14em;text-transform:uppercase">' + E[0] + ' &rarr;</span><span style="flex:1 1 16rem;line-height:1.5">' + E[1] + '</span></a>';
       }
       if (anchor !== d && d.previousElementSibling !== anchor) anchor.insertAdjacentElement("afterend", d);
     }, 500);

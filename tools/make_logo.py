@@ -1,31 +1,40 @@
 #!/usr/bin/env python3
-"""Deriva dal sigillo (assets/site/logo/sigillo.png) le icone del sito e le immagini del brano.
-Uso: python3 tools/make_logo.py [poster.jpg della canzone, solo se da rigenerare]"""
-import pathlib, sys
+"""Icone del sito, logo e sfondi di /download dal kit PCE (tools/logo-kit, vettoriale). Il vecchio sigillo resta solo per la locandina del brano.
+Uso: python3 tools/make_logo.py [poster.jpg della canzone, solo se da rigenerare]   (serve rsvg-convert, fonttools, uharfbuzz)"""
+import io, pathlib, subprocess, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "logo-kit"))
+import build as kit
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LOGO, SITE = ROOT / "assets/site/logo", ROOT / "assets/site"
-NAVY = (12, 22, 33)
 seal = Image.open(LOGO / "sigillo.png").convert("RGBA")
 
 def mark(size):
     return seal.resize((size, size), Image.LANCZOS)
 
-def on_navy(w, h, size):
-    c = Image.new("RGB", (w, h), NAVY)
-    m = mark(size)
-    c.paste(m, ((w - size) // 2, (h - size) // 2), m)
-    return c
+def raster(svg, w):
+    return Image.open(io.BytesIO(subprocess.run(["rsvg-convert", "-w", str(w)], input=svg.encode(), stdout=subprocess.PIPE, check=True).stdout))
+
+def png(im, path):
+    im.quantize(colors=256, method=Image.Quantize.FASTOCTREE).save(path, optimize=True)
 
 def build():
-    mark(192).save(LOGO / "icon.png", optimize=True)
-    on_navy(180, 180, 172).save(LOGO / "apple.png", optimize=True)
-    mark(132).save(LOGO / "stemma.webp", quality=90, method=6)
-    mark(800).save(LOGO / "full.webp", quality=88, method=6)
-    on_navy(1200, 630, 590).save(LOGO / "og.jpg", quality=86, optimize=True)
-    mark(192).save(SITE / "pwa-192.png", optimize=True)
-    mark(512).save(SITE / "pwa-512.png", optimize=True)
-    on_navy(512, 512, 410).save(SITE / "pwa-maskable-512.png", optimize=True)
+    body, w, h = kit.monogramma(kit.AVORIO, kit.ORO)
+    # riquadro quadrato: la testata riserva 40x40 al logo, le misure della pagina non cambiano
+    raster(kit.svg(w, w, f'<g transform="translate(0 {(w - h) / 2:g})">{body}</g>'), 264).save(LOGO / "stemma.webp", quality=92, method=6)
+    raster(kit.svg(*(lambda b, w, h: (w, h, b))(*kit.primario(kit.AVORIO, kit.ORO))), 800).save(LOGO / "full.webp", quality=86, method=6)
+    png(raster(kit.icon(512, .86, 96), 192), LOGO / "icon.png")
+    png(raster(kit.icon(512, .74), 180), LOGO / "apple.png")
+    png(raster(kit.icon(512, .86, 96), 192), SITE / "pwa-192.png")
+    png(raster(kit.icon(512, .86, 96), 512), SITE / "pwa-512.png")
+    png(raster(kit.icon(512, .56), 512), SITE / "pwa-maskable-512.png")
+    raster(kit.card(1200, 630, [("intestazione", 1040, 600, 315)], "blu", 110), 1200).convert("RGB").save(LOGO / "og.jpg", quality=88, optimize=True)
+    for t in kit.TONI:
+        for kind, src in (("storia", "storia-9x16"), ("post", "post-4x5")):
+            im = raster(kit.card(*kit.SOCIAL[f"instagram/{src}-{t}"]), 1080).convert("RGB")
+            out = SITE / "download" / f"logo-{kind}-{t}"
+            im.save(f"{out}.jpg", quality=88, optimize=True, progressive=True)
+            im.resize((360, im.height // 3), Image.LANCZOS).save(f"{out}.thumb.jpg", quality=84, optimize=True, progressive=True)
 
 def poster(src):
     """Locandina del brano (756x1344): sostituisce il vecchio stemma in testa con il sigillo."""

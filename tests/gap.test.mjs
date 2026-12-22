@@ -6,9 +6,9 @@ const data = JSON.parse(read("data/pages.json"));
 const worker = read("worker/worker.patched.mjs");
 const gp = new Function("__GP_DATA", "__GP_CSS", read("tools/gap-layer.js") + "; return { __gpDec, __gpShort, __gpContent, __gpEvents, __gpHtml, __gpSitemap, __gpLlmsFull };")(data, "");
 
-test("dati: 17 itinerari, 220 luoghi, indirizzi univoci", () => {
+test("dati: 17 itinerari, 230 luoghi, indirizzi univoci", () => {
   assert.equal(data.itineraries.length, 17);
-  assert.equal(data.places.length, 220);
+  assert.equal(data.places.length, 230);
   for (const list of [data.places, data.events]) {
     assert.equal(new Set(list.map((x) => x.id)).size, list.length);
     assert.ok(list.every((x) => /^[a-z0-9-]+$/.test(x.id)));

@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-21T06:19:22Z",
+ "updated": "2026-12-22T06:10:17Z",
  "ev": [
-  {
-   "t": "Sawa Sawa",
-   "d": "2026-12-21",
-   "p": "Tavagnacco",
-   "u": "https://ertfvg.it/spettacoli/sawa-sawa/",
-   "s": "ert",
-   "c": [
-    "evento"
-   ]
-  },
-  {
-   "t": "Toren",
-   "d": "2026-12-21",
-   "p": "Monfalcone",
-   "u": "https://ertfvg.it/spettacoli/toren/",
-   "s": "ert",
-   "c": [
-    "cultura"
-   ]
-  },
   {
    "t": "Sawa Sawa",
    "d": "2026-12-22",
@@ -353,6 +333,39 @@
    "c": [
     "annuale",
     "evento"
+   ]
+  },
+  {
+   "t": "Capodanno in Piazza Unità d'Italia",
+   "d": "2026-12-31",
+   "p": "Trieste",
+   "u": "https://www.ilnordest.it/vivere-il-nord-est/tempo-libero/capodanno-2027-piazza-nordest-eventi-padova-venezia-trieste-pordenone-verona-om808p6k",
+   "s": "web",
+   "c": [
+    "evento",
+    "musica"
+   ]
+  },
+  {
+   "t": "Capodanno in Piazza Primo Maggio con drone show",
+   "d": "2026-12-31",
+   "p": "Udine",
+   "u": "https://www.ilnordest.it/vivere-il-nord-est/tempo-libero/capodanno-2027-piazza-nordest-eventi-padova-venezia-trieste-pordenone-verona-om808p6k",
+   "s": "web",
+   "c": [
+    "evento",
+    "musica"
+   ]
+  },
+  {
+   "t": "Capodanno in Piazza Vittoria con drone show",
+   "d": "2026-12-31",
+   "p": "Gorizia",
+   "u": "https://www.ilnordest.it/vivere-il-nord-est/tempo-libero/capodanno-2027-piazza-nordest-eventi-padova-venezia-trieste-pordenone-verona-om808p6k",
+   "s": "web",
+   "c": [
+    "evento",
+    "musica"
    ]
   },
   {

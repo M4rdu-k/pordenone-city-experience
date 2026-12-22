@@ -60,7 +60,7 @@
     var near = [], reg = [];
     S.forEach(function (s, i) { (s.near ? near : reg).push([s, i]); });
     var w = document.createElement("section"); w.id = "pce-unesco-wrap"; w.className = "container-page"; w.style.cssText = "padding-top:2rem;padding-bottom:2.5rem"; w.setAttribute("aria-labelledby", "pce-un-h");
-    w.innerHTML = '<div style="background:linear-gradient(155deg,#1a3762,#13294b 70%);border:1px solid rgba(227,180,95,.45);border-radius:20px;padding:18px 18px 20px;color:#f4f1ea;font:400 14.5px/1.45 system-ui,sans-serif">' +
+    w.innerHTML = '<div style="background:linear-gradient(155deg,#123070,#071b51 70%);border:1px solid rgba(227,180,95,.45);border-radius:20px;padding:18px 18px 20px;color:#f4f1ea;font:400 14.5px/1.45 system-ui,sans-serif">' +
       '<h2 id="pce-un-h" style="margin:0 0 6px;font:600 22px/1.25 Georgia,serif;color:#f6d27a">' + T.h + '</h2>' +
       '<p style="margin:0 0 14px;color:#c9d0db">' + T.intro + '</p>' +
       '<h3 style="margin:0 0 8px;font:600 15px system-ui,sans-serif">' + T.near + '</h3>' + grid(near) +

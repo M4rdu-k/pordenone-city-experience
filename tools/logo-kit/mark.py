@@ -1,4 +1,4 @@
-"""Geometria: P = campanile di San Marco + ventaglio di porfido; C ed E = archi della piazza e arcate del Duomo."""
+"""Geometria: P = campanile di San Marco + ventaglio di porfido; C = archi bianco-rossi; E = strisce neroverdi."""
 from math import cos, sin, pi
 def poly(p): return "M"+"L".join(f"{x:.2f} {y:.2f}" for x,y in p)+"Z"
 def rect(x,y,w,h): return poly([(x,y),(x+w,y),(x+w,y+h),(x,y+h)])
@@ -36,3 +36,15 @@ def ce():
     d+=f"M{x} 190H{x+w}"+notch(268,111)+f"H{x+w-34}"+notch(451,111)+f"H{x+w}V640H{x}Z"
     for g in (27,61): d+=rect(x+g,190,7,450)
     return d
+
+def c_ring(r0,r1,o=.80): return sett(530,415,r0,r1,o,2*pi-o)
+EX,EW=744,220
+def e_shape():
+    r=55.5; n=lambda y: f"V{y}H{EX+92+r}A{r} {r} 0 0 0 {EX+92+r} {y+111}"
+    return f"M{EX} 190H{EX+EW}"+n(268)+f"H{EX+EW-34}"+n(451)+f"H{EX+EW}V640H{EX}Z"
+def e_green():
+    """Seconda e quarta striscia di cinque; la quarta segue la curva dei vuoti."""
+    w=EW/5; a,b=EX+3*w,EX+4*w; cx,r=EX+147.5,55.5; dy=(r*r-(cx-a)**2)**.5; d=rect(EX+w,190,w,450)
+    d+=f"M{a} 190H{b}V268H{cx}A{r} {r} 0 0 0 {a} {323.5-dy:.2f}Z"
+    d+=f"M{a} {323.5+dy:.2f}A{r} {r} 0 0 0 {cx} 379H{b}V451H{cx}A{r} {r} 0 0 0 {a} {506.5-dy:.2f}Z"
+    return d+f"M{a} {506.5+dy:.2f}A{r} {r} 0 0 0 {cx} 562H{b}V640H{a}Z"

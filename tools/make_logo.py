@@ -19,16 +19,14 @@ def png(im, path):
     im.quantize(colors=256, method=Image.Quantize.FASTOCTREE).save(path, optimize=True)
 
 def build():
-    body, w, h = kit.monogramma(kit.AVORIO, kit.ORO)
-    # riquadro quadrato: la testata riserva 40x40 al logo, le misure della pagina non cambiano
-    raster(kit.svg(w, w, f'<g transform="translate(0 {(w - h) / 2:g})">{body}</g>'), 264).save(LOGO / "stemma.webp", quality=92, method=6)
-    raster(kit.svg(*(lambda b, w, h: (w, h, b))(*kit.primario(kit.AVORIO, kit.ORO))), 800).save(LOGO / "full.webp", quality=86, method=6)
-    png(raster(kit.icon(512, .86, 96), 192), LOGO / "icon.png")
-    png(raster(kit.icon(512, .74), 180), LOGO / "apple.png")
-    png(raster(kit.icon(512, .86, 96), 192), SITE / "pwa-192.png")
-    png(raster(kit.icon(512, .86, 96), 512), SITE / "pwa-512.png")
-    png(raster(kit.icon(512, .56), 512), SITE / "pwa-maskable-512.png")
-    raster(kit.card(1200, 630, [("intestazione", 1040, 600, 315)], "blu", 110), 1200).convert("RGB").save(LOGO / "og.jpg", quality=88, optimize=True)
+    raster(kit.svg(1000, 1000, kit.tondo(False)[0]), 264).save(LOGO / "stemma.webp", quality=92, method=6)
+    raster(kit.svg(1000, 1000, kit.tondo()[0]), 800).save(LOGO / "full.webp", quality=88, method=6)
+    png(raster(kit.icon(.86, 96), 192), LOGO / "icon.png")
+    png(raster(kit.icon(.74), 180), LOGO / "apple.png")
+    png(raster(kit.icon(.86, 96), 192), SITE / "pwa-192.png")
+    png(raster(kit.icon(.86, 96), 512), SITE / "pwa-512.png")
+    png(raster(kit.icon(.56), 512), SITE / "pwa-maskable-512.png")
+    raster(kit.og(), 1200).convert("RGB").save(LOGO / "og.jpg", quality=88, optimize=True)
     for t in kit.TONI:
         for kind, src in (("storia", "storia-9x16"), ("post", "post-4x5")):
             im = raster(kit.card(*kit.SOCIAL[f"instagram/{src}-{t}"]), 1080).convert("RGB")

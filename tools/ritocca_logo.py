@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Immagini di /download: il vecchio sigillo diventa il logo PCE. Una tantum sui JPG pubblicati (gli originali non sono nel repository).
-Testata crema: logo completo. Sigillo in basso: bollo blu con PCE, stesso centro. Poster: ridisegnati dall'SVG, senza perdita."""
+"""Immagini di /download: il vecchio sigillo diventa il logo PCE. Una tantum sui JPG con il sigillo: per rifarlo, ripartire dai file del commit edf8e0a.
+Testata crema: tondo completo. Sigillo in basso: bollo blu con PCE, stesso centro. Poster: ridisegnati dall'SVG, senza perdita."""
 import io, pathlib, re, subprocess, sys
 from PIL import Image, JpegImagePlugin
 HERE = pathlib.Path(__file__).resolve().parent
@@ -14,9 +14,7 @@ def raster(svg, w):
 
 def bollo_svg():
     """Bollo tondo in coordinate 0..100."""
-    body, w, h = kit.monogramma(kit.AVORIO, kit.ORO); k = 70 / w
-    return (f'<circle cx="50" cy="50" r="50" fill="{kit.ORO}"/><circle cx="50" cy="50" r="48" fill="{kit.BLU}"/>'
-            f'<g transform="translate(15 {47.5 - h * k / 2:.2f}) scale({k:.5f})">{body}</g>')
+    return f'<g transform="scale(.1)">{kit.tondo(False)[0]}</g>'
 
 def save(im, path, src):
     # stesse tabelle di compressione dell'originale: i blocchi non toccati restano praticamente identici
@@ -25,7 +23,7 @@ def save(im, path, src):
 def main():
     bollo = kit.svg(100, 100, bollo_svg())
     raster(bollo, 512).save(SITE / "logo/bollo.png", optimize=True)
-    body, w, h = kit.primario(kit.BLU, kit.OCRA); logo = raster(kit.svg(w, h, body), 280)
+    logo = raster(kit.svg(1000, 1000, kit.tondo()[0]), 270)
     logo.save(SITE / "logo/testata.png", optimize=True)
     n = {}
     for p in sorted(OUT.glob("*.jpg")):
@@ -34,7 +32,7 @@ def main():
         if p.stem == "pordenone-nostra": spot = (378, 112, 184)
         elif p.name.startswith("art-") or p.stem in WALLS: k = W / 1080; spot = (W / 2, H - 170 * k, 110 * k)
         elif max(abs(a - b) for a, b in zip(im.getpixel((200, 150)), (250, 247, 240))) < 12:
-            im.paste(CREMA, (300, 0, 780, 289)); im.paste(logo, ((W - logo.width) // 2, 22), logo); spot = None
+            im.paste(CREMA, (300, 0, 780, 289)); im.paste(logo, ((W - logo.width) // 2, 10), logo); spot = None
         else: spot = (540, 1707, 158)
         if spot:
             x, y, d = spot; b = raster(bollo, round(d)); im.paste(b, (round(x - d / 2), round(y - d / 2)), b)

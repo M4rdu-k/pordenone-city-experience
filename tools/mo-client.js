@@ -5,7 +5,7 @@
   var L = (location.pathname.split("/")[1] || "it"); if (!/^(it|en|de|sl)$/.test(L)) L = "it";
   var CSS =
     /* focus visibile con doppio anello (contrasto ≥3:1 su sfondi chiari e scuri) — WCAG 2.4.7 / 2.4.11 / 2.4.13 */
-    "a:focus-visible,button:focus-visible,[role=button]:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #E3B45F;outline-offset:3px;box-shadow:0 0 0 6px #13294b;border-radius:2px}" +
+    "a:focus-visible,button:focus-visible,[role=button]:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #E3B45F;outline-offset:3px;box-shadow:0 0 0 6px #071b51;border-radius:2px}" +
     "html{scroll-padding-top:7rem}" +
     /* dimensione minima dei bersagli — WCAG 2.5.8 */
     "button,[role=button],select,input:not([type=checkbox]):not([type=radio]),summary{min-height:24px}" +

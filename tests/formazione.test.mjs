@@ -41,4 +41,5 @@ test("scheda di una scuola: contatti, social e descrizione", () => {
 test("copia statica: include il motore della mappa in /vendor", () => {
   const re = new RegExp(read("../tools/static/mirror.mjs").match(/const ASSET_RE = \/(.*)\/gi;/)[1], "gi");
   assert.deepEqual('setWorkerUrl("/vendor/maplibre-gl-worker.mjs")'.match(re), ["/vendor/maplibre-gl-worker.mjs"]);
+  assert.ok(read("../tools/static/mirror.mjs").includes('"/vendor/*.mjs", "  content-type: text/javascript"'));
 });

@@ -65,7 +65,7 @@ if (keep.filter((k) => h.get(k)).length < 5) { console.error("header di sicurezz
 // CSP applicata: la policy completa (ex report-only) diventa quella vera; dopo il primo giro l'apex la serve gia' cosi'
 const ro = h.get("content-security-policy-report-only");
 const csp = ro ? ro + "; upgrade-insecure-requests" : h.get("content-security-policy");
-const lines = ["/*", ...keep.filter((k) => h.get(k) && k !== "content-security-policy-report-only" && k !== "content-security-policy").map((k) => `  ${k}: ${h.get(k)}`), ...(csp ? [`  content-security-policy: ${csp}`] : []), "/_next/static/*", "  cache-control: public, max-age=31536000, immutable", "/images/*", "  cache-control: public, max-age=31536000, immutable"];
+const lines = ["/*", ...keep.filter((k) => h.get(k) && k !== "content-security-policy-report-only" && k !== "content-security-policy").map((k) => `  ${k}: ${h.get(k)}`), ...(csp ? [`  content-security-policy: ${csp}`] : []), "/_next/static/*", "  cache-control: public, max-age=31536000, immutable", "/images/*", "  cache-control: public, max-age=31536000, immutable", "/vendor/*.mjs", "  content-type: text/javascript"];
 await save("_headers", lines.join("\n") + "\n");
 await save("_mirror.json", JSON.stringify({ at: new Date().toISOString(), pages: ok, assets: seen.size - failed.length }));
 if (ok < pages.length * 0.95 || failed.length > seen.size * 0.02) { console.error("mirror incompleto"); process.exit(1); }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:24:54Z",
+ "updated": "2026-12-22T08:09:54Z",
  "items": [
   {
    "id": "cinemazero",
@@ -469,7 +469,7 @@
    "catKey": "mosaico",
    "name": "Scuola Mosaicisti del Friuli",
    "municipality": "Spilimbergo",
-   "address": "Avenue Corridoni 6",
+   "address": "Via Corridoni 6",
    "what": {
     "it": "Scuola di mosaico e terrazzo con corso professionale triennale e seminari con esperti, designer e artisti; età 18-40 anni, massimo 40 posti l'anno.",
     "en": "Mosaic and terrazzo school with a three-year professional course and seminars with experts, designers and artists; ages 18-40, maximum 40 places a year.",
@@ -765,7 +765,7 @@
     "sl": "Ustanovljen leta 1995, prireja razprave, konference, predstavitve knjig in delavnice; od leta 2008 vodi festival PordenonePensa."
    },
    "website": "https://www.circoloeureka.it/",
-   "phone": null,
+   "phone": "+39 339 4299788",
    "email": "info@circoloeureka.it",
    "sourceUrl": "https://www.circoloeureka.it/chi-siamo/"
   },

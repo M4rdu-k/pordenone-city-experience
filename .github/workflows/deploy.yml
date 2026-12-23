@@ -45,4 +45,5 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           npm install --no-save --ignore-scripts puppeteer-core
-          CHROME=$(which google-chrome) node tests/e2e-home.mjs
+          # origin = versione appena rilasciata; il dominio serve ancora la copia statica precedente
+          SITE=https://origin.pordenonecityexperience.com CHROME=$(which google-chrome) node tests/e2e-home.mjs

@@ -8,13 +8,12 @@ const src = read("../tools/social-footer.js");
 const { social, SOC, H } = new Function(src + "\nreturn { social: __gpSocial, SOC: __SOC, H: __SOC_H };")();
 const page = (l) => `<html lang="${l}"><body><footer><ul class="flex flex-wrap gap-x-6"><li><a href="/${l}/about">x</a></li></ul></div></div><div class="border-t border-ivory/10"><p>©</p></div></footer></body></html>`;
 
-test("social: solo YouTube nel piede in 4 lingue, link sicuri e accessibili", () => {
+test("social: Instagram e YouTube nel piede in 4 lingue, link sicuri e accessibili", () => {
   for (const l of ["it", "en", "de", "sl"]) {
     const h = social(page(l));
     assert.ok(h.includes(`<h2 class="label mb-3 text-gold">${H[l]}</h2>`), l);
-    for (const [n, u] of [["YouTube", SOC.youtube]])
+    for (const [n, u] of [["Instagram", SOC.instagram], ["YouTube", SOC.youtube]])
       assert.ok(h.includes(`href="${u}" rel="me noopener noreferrer" aria-label="${n}: Pordenone City Experience"><svg class="text-gold"`) && h.includes(`</svg>${n}</a>`), l + n);
-    assert.ok(!h.includes("instagram.com"), l);
     assert.equal(social(h), h, "idempotente");
     assert.ok(h.includes('</li></ul></div></div></div><div class="border-t border-ivory/10"><p>©'), "struttura del piede intatta");
   }
@@ -47,7 +46,14 @@ test("social: script di ripristino dopo l'idratazione, servito dal Worker e agga
   assert.match(w, /path === "\/pce-social\.js"\) return plain\(__SOC_JS/);
   const js = read("../tools/social-client.js");
   assert.ok(w.includes(JSON.stringify(js)), "rigenerare la patch");
-  assert.ok(!js.includes("instagram.com"));
   assert.ok(js.includes("data-social") && js.includes("MutationObserver"));
   assert.doesNotThrow(() => new Function(js));
+});
+
+test("social: Instagram e YouTube anche nei piedi pronti (__FOOT)", () => {
+  const foot = JSON.parse(w.match(/^const __FOOT = (.*);$/m)[1]);
+  assert.deepEqual(foot, JSON.parse(read("../tools/data/footer.json")));
+  for (const l of ["it", "en", "de", "sl"])
+    for (const [n, u] of [["Instagram", SOC.instagram], ["YouTube", SOC.youtube]])
+      assert.ok(foot[l].includes(`href="${u}" rel="me noopener noreferrer" aria-label="${n}: Pordenone City Experience"><svg`) && foot[l].includes(`</svg>${n}</a>`), l + n);
 });

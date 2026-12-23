@@ -23,6 +23,16 @@ test("pagina: 4 lingue, un h1, tre sezioni, audio, link alle 4 testate, radio ve
   }
 });
 
+test("Telefriuli: canale, sito, diretta, contatti e social nelle 4 lingue", () => {
+  for (const l of ["it", "en", "de", "sl"]) {
+    const h = main(l);
+    assert.doesNotMatch(h, /\bundefined\b/, l);
+    for (const s of ['id="telefriuli"', 'href="#telefriuli"', "<dd>11</dd>", "https://www.telefriuli.it/streaming/", "mailto:redazione@telefriuli.it", "tel:+3904341881790", "https://www.facebook.com/Telefriuli", "https://www.instagram.com/telefriuli", "https://www.youtube.com/@telefriuli11", "https://x.com/Telefriuli1", "https://t.me/telefriuli_it"])
+      assert.ok(h.includes(s), l + " " + s);
+  }
+  assert.ok(w.includes("televisioni locali Il13 e Telefriuli"), "llms.txt");
+});
+
 test("testate: solo le quattro richieste, link https", () => {
   assert.deepEqual(PAPERS.map((p) => p[1]), ["PordenoneToday", "PordenoneOggi", "Il Gazzettino", "Messaggero Veneto"]);
   for (const p of PAPERS) assert.match(p[2], /^https:\/\//);

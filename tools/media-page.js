@@ -1,5 +1,5 @@
 // ==== Pagina "Media locali" (MNC Software Development) ====
-// Sorgente: tools/media-page.js (incorporato nel Worker da tools/apply_patch_2026-12-09c_media.py).
+// Sorgente: tools/media-page.js (incorporato nel Worker da tools/apply_patch_2026-12-09c_media.py; aggiornamenti: tools/apply_patch_2026-12-23a_telefriuli.py).
 const __ML_SLUG = "media-locali";
 // [chiave logo in /letterati/, nome, url sezione Pordenone]
 const __ML_PAPERS = [
@@ -46,6 +46,14 @@ const __ML_TXT = {
     dm: "Direktor in obraz dnevnika: Gigi Di Meo", dml: "Predstavitev Gigija Di Mea v »Obrazi in zgodbe Pordenona«", soc: "Uradni profili Il13", src: "Viri", srcLcn: "Ministrstvo za podjetja: številčenje LCN v Furlaniji - Julijski krajini", srcTg: "Il13, pordenonski dnevnik (arhiv, 2018)",
     checked: "Podatki prebrani 9. decembra 2026: pred uporabo številke kanala ali stika jih preverite." }
 };
+// Telefriuli: contatti e profili letti il 23 dicembre 2026 da telefriuli.it (contatti e home) e dal canale YouTube ufficiale.
+const __ML_TF = {
+  social: [["Facebook", "https://www.facebook.com/Telefriuli"], ["Instagram", "https://www.instagram.com/telefriuli"], ["YouTube", "https://www.youtube.com/@telefriuli11"], ["X", "https://x.com/Telefriuli1"], ["Telegram", "https://t.me/telefriuli_it"]],
+  it: { t: "Telefriuli è una televisione privata del Friuli Venezia Giulia, in onda dal 1978, con una sede a Pordenone. Trasmette il Telegiornale FVG, notizie in friulano, sport e approfondimenti sul territorio.", chd: "sul telecomando in Friuli Venezia Giulia", sky: "Sky Q", site: "Sito", live: "Diretta", liveT: "Guarda Telefriuli in streaming", pn: "Sede di Pordenone", hq: "Sede legale", mail: "Email", wa: "WhatsApp", soc: "Profili ufficiali di Telefriuli", src: "Telefriuli: contatti", yt: "Telefriuli: canale YouTube ufficiale", checked: "Dati letti il 23 dicembre 2026: verificali prima di contare su un canale o un recapito." },
+  en: { t: "Telefriuli is a private television channel of Friuli Venezia Giulia, on air since 1978, with an office in Pordenone. It broadcasts the Telegiornale FVG news, bulletins in Friulian, sport and in-depth reports on the area.", chd: "on the remote in Friuli Venezia Giulia", sky: "Sky Q", site: "Website", live: "Live", liveT: "Watch Telefriuli online", pn: "Pordenone office", hq: "Registered office", mail: "Email", wa: "WhatsApp", soc: "Telefriuli official profiles", src: "Telefriuli: contacts", yt: "Telefriuli: official YouTube channel", checked: "Data read on 23 December 2026: please check before relying on a channel number or a contact." },
+  de: { t: "Telefriuli ist ein privater Fernsehsender aus Friaul-Julisch Venetien, seit 1978 auf Sendung und mit einem Büro in Pordenone. Er zeigt die Nachrichten Telegiornale FVG, Meldungen auf Furlanisch, Sport und Hintergrundberichte aus der Region.", chd: "auf der Fernbedienung in Friaul-Julisch Venetien", sky: "Sky Q", site: "Website", live: "Livestream", liveT: "Telefriuli online ansehen", pn: "Büro Pordenone", hq: "Firmensitz", mail: "E-Mail", wa: "WhatsApp", soc: "Offizielle Profile von Telefriuli", src: "Telefriuli: Kontakt", yt: "Telefriuli: offizieller YouTube-Kanal", checked: "Daten am 23. Dezember 2026 gelesen: bitte vor Verwendung von Kanalnummer oder Kontakt prüfen." },
+  sl: { t: "Telefriuli je zasebna televizija Furlanije - Julijske krajine, v etru od leta 1978, s pisarno v Pordenonu. Predvaja dnevnik Telegiornale FVG, novice v furlanščini, šport in poglobljene prispevke o območju.", chd: "na daljincu v Furlaniji - Julijski krajini", sky: "Sky Q", site: "Spletna stran", live: "V živo", liveT: "Glejte Telefriuli na spletu", pn: "Pisarna v Pordenonu", hq: "Sedež podjetja", mail: "E-pošta", wa: "WhatsApp", soc: "Uradni profili Telefriuli", src: "Telefriuli: stiki", yt: "Telefriuli: uradni kanal YouTube", checked: "Podatki prebrani 23. decembra 2026: pred uporabo številke kanala ali stika jih preverite." }
+};
 const __ML_STYLE = `
 .ml{background:#0f213d;color:#f4f1ea}.ml a{color:#e3b45f;text-decoration:underline;text-underline-offset:3px}.ml a:focus-visible,.ml button:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
 .ml h1,.ml h2,.ml h3{font-family:var(--font-display,Georgia,serif);font-weight:400;line-height:1.08;margin:0}.ml p{line-height:1.65;margin:0}
@@ -69,19 +77,25 @@ const __ML_STYLE = `
 @media(prefers-reduced-motion:reduce){.ml *{transition:none!important}}
 `;
 function __mlMain(lang) {
-  const T = __ML_TXT[lang] || __ML_TXT.en, x = __atlEsc;
+  const T = __ML_TXT[lang] || __ML_TXT.en, F = __ML_TF[lang] || __ML_TF.en, x = __atlEsc;
   const ext = (u, t) => `<a href="${x(u)}" target="_blank" rel="noopener noreferrer">${x(t)}<span class="sr-only"> (${x(T.ext)})</span></a>`;
   const tts = (id, what) => `<button type="button" class="ml-tts" data-tts="${id}" data-lang="${T.l}" data-l-start="${x(T.listen)}" data-l-stop="${x(T.stop)}" aria-pressed="false" aria-label="${x(T.listen + ": " + what)}"><span aria-hidden="true">▶ </span><span data-tts-label>${x(T.listen)}</span></button>`;
   const papers = __ML_PAPERS.map(([k, n, u], i) => `<li><article class="ml-card" aria-labelledby="ml-p${i}"><div class="ml-logo"><img src="/letterati/${k}.webp?v=${__LIT_VER}" alt="" width="480" height="240" loading="lazy" decoding="async"></div><div class="ml-body"><h3 id="ml-p${i}">${x(n)}</h3><p>${x(T.pd[i])}</p><p class="ml-go">${ext(u, T.go + ": " + n)}</p></div></article></li>`).join("");
   const social = __ML_SOCIAL.length ? `<h3 style="margin-top:1.5rem;font-size:1.4rem">${x(T.soc)}</h3><ul class="ml-soc">${__ML_SOCIAL.map(([, n, u]) => `<li>${ext(u, n)}</li>`).join("")}</ul>` : "";
   return `<main id="main" class="flex-1 ml"><style>${__ML_STYLE}</style>`
-    + `<header class="ml-hero"><div class="ml-w"><div id="ml-intro"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p></div>${tts("ml-intro", T.title)}<nav aria-label="${x(T.nav)}"><ul class="ml-nav"><li><a href="#testate">${x(T.pt)}</a></li><li><a href="/${lang}/radio">${x(T.rt)}</a></li><li><a href="#tv">${x(T.tt)}</a></li></ul></nav></div></header>`
+    + `<header class="ml-hero"><div class="ml-w"><div id="ml-intro"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p></div>${tts("ml-intro", T.title)}<nav aria-label="${x(T.nav)}"><ul class="ml-nav"><li><a href="#testate">${x(T.pt)}</a></li><li><a href="/${lang}/radio">${x(T.rt)}</a></li><li><a href="#tv">${x(T.tt)}: ${x(T.tn)}</a></li><li><a href="#telefriuli">${x(T.tt)}: Telefriuli</a></li></ul></nav></div></header>`
     + `<section id="testate" class="ml-sec" aria-labelledby="testate-h"><div class="ml-w"><div id="testate-t"><h2 id="testate-h">${x(T.pt)}</h2><p class="ml-sub">${x(T.pl)}</p></div>${tts("testate-t", T.pt)}<ul class="ml-grid">${papers}</ul></div></section>`
     + `<section id="radio" class="ml-sec" aria-labelledby="radio-h"><div class="ml-w"><h2 id="radio-h">${x(T.rt)}</h2><div class="ml-radio"><p>${x(T.rd)}</p><a href="/${lang}/radio">${x(T.rg)}</a></div></div></section>`
     + `<section id="tv" class="ml-sec ml-tv" aria-labelledby="tv-h"><div class="ml-w ml-tvgrid"><div><div class="ml-ch"><b aria-hidden="true">14</b><span>${x(T.ch)} 14 ${x(T.chd)}</span></div><figure class="ml-fig"><img src="/letterati/media-di-meo.webp?v=${__LIT_VER}" alt="${x(T.dm)}" width="399" height="399" loading="lazy" decoding="async"></figure></div>`
     + `<div><div id="tv-t"><h2 id="tv-h">${x(T.tt)}: ${x(T.tn)}</h2><p>${x(T.tl)}</p></div>${tts("tv-t", T.tt)}<dl><dt>${x(T.ch)}</dt><dd>14</dd><dt>${x(T.ed)}</dt><dd>${x(T.edd)}</dd><dt>${x(T.ad)}</dt><dd><address style="font-style:normal">${x(T.add)}</address></dd><dt>${x(T.tel)}</dt><dd><a href="tel:+390434185533">+39 0434 185 5533</a></dd></dl>`
     + `<p>${x(T.dm)}. <a href="/${lang}/discover#person-di-meo">${x(T.dml)}</a></p>${social}`
     + `<h3 style="margin-top:1.75rem;font-size:1.2rem">${x(T.src)}</h3><ul class="ml-src"><li>${ext(__ML_SRC_LCN, T.srcLcn)}</li><li>${ext(__ML_SRC_TG, T.srcTg)}</li></ul><p class="ml-more">${x(T.checked)}</p></div></div></section>`
+    + `<section id="telefriuli" class="ml-sec ml-tv" aria-labelledby="tf-h"><div class="ml-w ml-tvgrid"><div class="ml-ch"><b aria-hidden="true">11</b><span>${x(T.ch)} 11 ${x(F.chd)}</span></div>`
+    + `<div><div id="tf-t"><h2 id="tf-h">${x(T.tt)}: Telefriuli</h2><p>${x(F.t)}</p></div>${tts("tf-t", "Telefriuli")}<dl><dt>${x(T.ch)}</dt><dd>11</dd><dt>${x(F.sky)}</dt><dd>5011</dd><dt>${x(F.site)}</dt><dd>${ext("https://www.telefriuli.it/", "telefriuli.it")}</dd><dt>${x(F.live)}</dt><dd>${ext("https://www.telefriuli.it/streaming/", F.liveT)}</dd>`
+    + `<dt>${x(F.pn)}</dt><dd><address style="font-style:normal">Via Cavalleria 8/A, 33170 Pordenone<br><a href="tel:+3904341881790">+39 0434 188 1790</a></address></dd><dt>${x(F.hq)}</dt><dd><address style="font-style:normal">Via IV Novembre 72, 33010 Feletto Umberto (UD)<br><a href="tel:+390432573539">+39 0432 573539</a></address></dd>`
+    + `<dt>${x(F.mail)}</dt><dd><a href="mailto:redazione@telefriuli.it">redazione@telefriuli.it</a></dd><dt>${x(F.wa)}</dt><dd>${ext("https://wa.me/393388655950", "+39 338 865 5950")}</dd></dl>`
+    + `<h3 style="margin-top:1.5rem;font-size:1.4rem">${x(F.soc)}</h3><ul class="ml-soc">${__ML_TF.social.map(([n, u]) => `<li>${ext(u, n)}</li>`).join("")}</ul>`
+    + `<h3 style="margin-top:1.75rem;font-size:1.2rem">${x(T.src)}</h3><ul class="ml-src"><li>${ext("https://www.telefriuli.it/contatti/", F.src)}</li><li>${ext("https://www.youtube.com/@telefriuli11", F.yt)}</li></ul><p class="ml-more">${x(F.checked)}</p></div></div></section>`
     + `</main>`;
 }
 async function __mediaPage(request, ui) {

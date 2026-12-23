@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:10:17Z",
+ "updated": "2026-12-23T06:14:54Z",
  "items": [
   {
    "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -1031,60 +1031,6 @@
    "start": "2026-12-19",
    "end": "2027-02-13",
    "sourceUrl": "https://natale.comune.pordenone.it/"
-  },
-  {
-   "id": "n26-pagante-2026-12-22",
-   "cat": {
-    "it": "Musica",
-    "en": "Music",
-    "de": "Musik",
-    "sl": "Glasba"
-   },
-   "title": {
-    "it": "Martedì Italiano e Il Pagante",
-    "en": "Martedì Italiano e Il Pagante",
-    "de": "Martedì Italiano e Il Pagante",
-    "sl": "Martedì Italiano e Il Pagante"
-   },
-   "who": {
-    "it": "Tommy De Sica, Il Pagante",
-    "en": "Tommy De Sica, Il Pagante",
-    "de": "Tommy De Sica, Il Pagante",
-    "sl": "Tommy De Sica, Il Pagante"
-   },
-   "what": {
-    "it": "DJ set e musica dal vivo alle Casette di Natale in piazza.",
-    "en": "DJ set and live music at the Christmas huts in the square.",
-    "de": "DJ-Set und Livemusik bei den Weihnachtshäuschen auf dem Platz.",
-    "sl": "DJ set in glasba v živo pri božičnih hišicah na trgu."
-   },
-   "where": {
-    "it": "Piazza XX Settembre, Pordenone",
-    "en": "Piazza XX Settembre, Pordenone",
-    "de": "Piazza XX Settembre, Pordenone",
-    "sl": "Piazza XX Settembre, Pordenone"
-   },
-   "how": {
-    "it": "Dettagli di partecipazione non indicati dalla fonte: vedi la scheda ufficiale del Comune.",
-    "en": "Participation details not stated by the source: see the official municipal page.",
-    "de": "Teilnahmedetails von der Quelle nicht angegeben: siehe offizielle Seite der Gemeinde.",
-    "sl": "Podrobnosti o udeležbi v viru niso navedene: glej uradno stran občine."
-   },
-   "hours": {
-    "it": "19:00",
-    "en": "19:00",
-    "de": "19:00",
-    "sl": "19:00"
-   },
-   "price": {
-    "it": "",
-    "en": "",
-    "de": "",
-    "sl": ""
-   },
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/christmas-festival-2026/marteditaliano-e-il-pagante"
   },
   {
    "id": "n2026-save-the-christmas-2026-2026-12-23",

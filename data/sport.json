@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "items": [
   {
    "id": "shinbudokai",
@@ -380,6 +380,40 @@
    "sourceUrl": "https://www.libertasfvg.it/pn-pordenone?page=1"
   },
   {
+   "id": "canoa-naonis",
+   "group": "asd",
+   "name": "Canoa Club Naonis ASD",
+   "address": "Via della Colonna 28 (c/o Battirame); uffici: Viale Marconi 15",
+   "disciplines": {
+    "it": "Canoa, kayak, SUP, sicurezza fluviale",
+    "en": "Canoeing, kayaking, SUP, river safety",
+    "de": "Kanu, Kajak, SUP, Flusssicherheit",
+    "sl": "Kanu, kajak, SUP, varnost na rekah"
+   },
+   "what": {
+    "it": "Club di canoa presieduto dal campione olimpico Daniele Molmenti: corsi e uscite guidate in laguna, fiume, torrente e lago. Gestisce l'Officina dello Sport.",
+    "en": "Canoe club chaired by Olympic champion Daniele Molmenti: courses and guided outings on lagoon, river, stream and lake. It runs the Officina dello Sport.",
+    "de": "Kanuklub unter dem Vorsitz von Olympiasieger Daniele Molmenti: Kurse und geführte Touren auf Lagune, Fluss, Wildbach und See. Er betreibt die Officina dello Sport.",
+    "sl": "Kanu klub, ki mu predseduje olimpijski prvak Daniele Molmenti: tečaji in vodeni izleti po laguni, rekah, potokih in jezerih. Upravlja Officina dello Sport."
+   },
+   "hours": null,
+   "website": "https://www.canoaclubnaonis.com/",
+   "phone": "+39 338 9108620",
+   "email": "canoanaonis@gmail.com",
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/canoaclubnaonis/"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/canoaclubnaonis/"
+    }
+   ],
+   "sourceUrl": "https://www.canoaclubnaonis.com/",
+   "related": "battirame"
+  },
+  {
    "id": "pesistica",
    "group": "palestre",
    "name": "SSD Pesistica Pordenone",
@@ -520,6 +554,45 @@
     }
    ],
    "sourceUrl": "https://www.urbanfitness.it/centri/urban-fitness-pordenone/"
+  },
+  {
+   "id": "battirame",
+   "group": "impianti",
+   "name": "Officina dello Sport - Ex Battirame",
+   "address": "Via della Colonna 28 (parco San Carlo)",
+   "disciplines": {
+    "it": "Canoa, SUP, yoga, pilates, fitness, break dance, corsa",
+    "en": "Canoeing, SUP, yoga, pilates, fitness, break dance, running",
+    "de": "Kanu, SUP, Yoga, Pilates, Fitness, Breakdance, Laufen",
+    "sl": "Kanu, SUP, joga, pilates, fitnes, breakdance, tek"
+   },
+   "what": {
+    "it": "Polo sportivo sul laghetto di San Carlo, aperto nel 2026 in un edificio storico recuperato, con foresteria, docce e spogliatoi per runner e ciclisti.",
+    "en": "Sports hub on the San Carlo lake, opened in 2026 in a restored historic building, with guest rooms, showers and changing rooms for runners and cyclists.",
+    "de": "Sportzentrum am See von San Carlo, 2026 in einem restaurierten historischen Gebäude eröffnet, mit Gästezimmern, Duschen und Umkleiden für Läufer und Radfahrer.",
+    "sl": "Športno središče ob jezercu San Carlo, odprto leta 2026 v obnovljeni zgodovinski stavbi, s prenočišči, tuši in garderobami za tekače in kolesarje."
+   },
+   "hours": {
+    "it": "Variano per corso: vedi il calendario sul sito.",
+    "en": "Vary by course: see the calendar on the website.",
+    "de": "Je nach Kurs: siehe Kalender auf der Website.",
+    "sl": "Odvisno od tečaja: glejte koledar na spletni strani."
+   },
+   "website": "https://www.battirame.it/",
+   "phone": null,
+   "email": "canoanaonis@gmail.com",
+   "social": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/battirame"
+    },
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/battirame/"
+    }
+   ],
+   "sourceUrl": "https://www.ilfriuli.it/cronaca/a-pordenone-rinasce-lex-battirame-come-officina-dello-sport/",
+   "related": "canoa-naonis"
   },
   {
    "id": "tc-pordenone",

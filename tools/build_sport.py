@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera data/sport.json (sezione Sport e ASD). Solo dati scritti nelle pagine lette il 2026-12-21; campo non scritto = None."""
+"""Genera data/sport.json (sezione Sport e ASD). Solo dati scritti nelle pagine lette il 2026-12-21 (Battirame e Canoa Club Naonis: 2026-12-23); campo non scritto = None."""
 import json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 L = ("it", "en", "de", "sl")
@@ -10,9 +10,9 @@ FB, IG, YT = "https://www.facebook.com/", "https://www.instagram.com/", "https:/
 def so(fb=None, ig=None, yt=None):
     return [{"name": n, "url": u} for n, u in (("Facebook", fb and FB + fb), ("Instagram", ig and IG + ig), ("YouTube", yt and YT + yt)) if u]
 R = []
-def e(i, group, name, address, disc, what, src, web=None, tel=None, mail=None, hours=None, social=None):
+def e(i, group, name, address, disc, what, src, web=None, tel=None, mail=None, hours=None, social=None, related=None):
     R.append({"id": i, "group": group, "name": name, "address": address, "disciplines": disc, "what": what, "hours": hours,
-              "website": web, "phone": tel, "email": mail, "social": social or [], "sourceUrl": src})
+              "website": web, "phone": tel, "email": mail, "social": social or [], "sourceUrl": src, **({"related": related} if related else {})})
 def days(it, en, de, sl): return t(it, en, de, sl)
 def lib(i, name, address, disc, page, **k):
     e(i, "asd", name, address, disc, t("Associazione sportiva elencata da Libertas Pordenone.", "Sports club listed by Libertas Pordenone.",
@@ -51,6 +51,13 @@ lib("portus-naonis", "ASD Portus Naonis", "Via Villanova di Sotto 9/A", t("Calci
 lib("nuoto-blu", "Nuoto Blu Libertas ASD", "Via Levade 28/A", t("Nuoto, tuffi, nuoto sincronizzato, triathlon", "Swimming, diving, artistic swimming, triathlon", "Schwimmen, Wasserspringen, Synchronschwimmen, Triathlon", "Plavanje, skoki v vodo, sinhrono plavanje, triatlon"), 2)
 lib("codancing", "CO.DANCING Studios SSD", "Via Castelfranco Veneto 77/6", t("Danza accademica, moderna, contemporanea, urban", "Ballet, modern, contemporary, urban dance", "Ballett, Modern, Contemporary, Urban Dance", "Balet, moderni, sodobni in urbani ples"), 1, tel="0434 080225", mail="info@codancingstudios.it")
 lib("im-danza", "I & M ASD", "Via Udine 110/A1", t("Danza moderna e contemporanea, pilates, hip hop", "Modern and contemporary dance, pilates, hip hop", "Moderner und zeitgenössischer Tanz, Pilates, Hip-Hop", "Moderni in sodobni ples, pilates, hip hop"), 1, tel="0434 21386")
+e("canoa-naonis", "asd", "Canoa Club Naonis ASD", "Via della Colonna 28 (c/o Battirame); uffici: Viale Marconi 15",
+  t("Canoa, kayak, SUP, sicurezza fluviale", "Canoeing, kayaking, SUP, river safety", "Kanu, Kajak, SUP, Flusssicherheit", "Kanu, kajak, SUP, varnost na rekah"),
+  t("Club di canoa presieduto dal campione olimpico Daniele Molmenti: corsi e uscite guidate in laguna, fiume, torrente e lago. Gestisce l'Officina dello Sport.",
+    "Canoe club chaired by Olympic champion Daniele Molmenti: courses and guided outings on lagoon, river, stream and lake. It runs the Officina dello Sport.",
+    "Kanuklub unter dem Vorsitz von Olympiasieger Daniele Molmenti: Kurse und geführte Touren auf Lagune, Fluss, Wildbach und See. Er betreibt die Officina dello Sport.",
+    "Kanu klub, ki mu predseduje olimpijski prvak Daniele Molmenti: tečaji in vodeni izleti po laguni, rekah, potokih in jezerih. Upravlja Officina dello Sport."),
+  "https://www.canoaclubnaonis.com/", "https://www.canoaclubnaonis.com/", "+39 338 9108620", "canoanaonis@gmail.com", social=so("canoaclubnaonis/", "canoaclubnaonis/"), related="battirame")
 
 e("pesistica", "palestre", "SSD Pesistica Pordenone", "Via Fratelli Rosselli (Palazzetto dello Sport)", t("Pesistica olimpica, sala attrezzi, ginnastica posturale", "Olympic weightlifting, weights room, posture training", "Olympisches Gewichtheben, Kraftraum, Haltungsgymnastik", "Olimpijsko dvigovanje uteži, fitnes, posturalna vadba"),
   t("Società di pesistica con area fitness aperta anche ai non agonisti.", "Weightlifting club with a fitness area also open to non-competitors.", "Gewichtheberverein mit Fitnessbereich auch für Nicht-Wettkämpfer.", "Dvigalski klub s fitnesom tudi za netekmovalce."),
@@ -68,6 +75,15 @@ e("urban-fitness", "palestre", "Urban Fitness Pordenone", "Piazzale XX Settembre
   t("Centro di allenamento con elettrostimolazione.", "Electrical muscle stimulation training centre.", "Studio für Elektromuskelstimulation.", "Center za vadbo z elektrostimulacijo."),
   "https://www.urbanfitness.it/centri/urban-fitness-pordenone/", "https://www.urbanfitness.it/centri/urban-fitness-pordenone/", "0434 046262", "pordenone@urbanfitness.it", social=so("urbanfitness.it/", "urbanfitness_italia/"))
 
+e("battirame", "impianti", "Officina dello Sport - Ex Battirame", "Via della Colonna 28 (parco San Carlo)",
+  t("Canoa, SUP, yoga, pilates, fitness, break dance, corsa", "Canoeing, SUP, yoga, pilates, fitness, break dance, running", "Kanu, SUP, Yoga, Pilates, Fitness, Breakdance, Laufen", "Kanu, SUP, joga, pilates, fitnes, breakdance, tek"),
+  t("Polo sportivo sul laghetto di San Carlo, aperto nel 2026 in un edificio storico recuperato, con foresteria, docce e spogliatoi per runner e ciclisti.",
+    "Sports hub on the San Carlo lake, opened in 2026 in a restored historic building, with guest rooms, showers and changing rooms for runners and cyclists.",
+    "Sportzentrum am See von San Carlo, 2026 in einem restaurierten historischen Gebäude eröffnet, mit Gästezimmern, Duschen und Umkleiden für Läufer und Radfahrer.",
+    "Športno središče ob jezercu San Carlo, odprto leta 2026 v obnovljeni zgodovinski stavbi, s prenočišči, tuši in garderobami za tekače in kolesarje."),
+  "https://www.ilfriuli.it/cronaca/a-pordenone-rinasce-lex-battirame-come-officina-dello-sport/", "https://www.battirame.it/", None, "canoanaonis@gmail.com",
+  t("Variano per corso: vedi il calendario sul sito.", "Vary by course: see the calendar on the website.", "Je nach Kurs: siehe Kalender auf der Website.", "Odvisno od tečaja: glejte koledar na spletni strani."),
+  so("battirame", "battirame/"), related="canoa-naonis")
 e("tc-pordenone", "impianti", "Tennis Club Pordenone", "Via dello Stadio 28", t("Tennis, padel", "Tennis, padel", "Tennis, Padel", "Tenis, padel"),
   t("Circolo con scuola tennis, corsi per adulti e campi da padel.", "Club with tennis school, adult courses and padel courts.", "Klub mit Tennisschule, Erwachsenenkursen und Padelplätzen.", "Klub s teniško šolo, tečaji za odrasle in padel igrišči."),
   "https://www.tennisclubpordenone.it/contatti", "https://www.tennisclubpordenone.it/", "0434 522400", "tennispn@libero.it",
@@ -88,5 +104,5 @@ imp("polisportivo-rorai", "Polisportivo di Rorai Grande", "Via del Pedron", None
 imp("palestra-borgomeduna", "Palestra di Borgomeduna", "Via Prasecco", None, "ASD Insieme per Pordenone")
 
 assert len({x["id"] for x in R}) == len(R)
-(ROOT / "data" / "sport.json").write_text(json.dumps({"updated": "2026-12-21", "items": R}, ensure_ascii=False, indent=1), encoding="utf8")
+(ROOT / "data" / "sport.json").write_text(json.dumps({"updated": "2026-12-23", "items": R}, ensure_ascii=False, indent=1), encoding="utf8")
 print(len(R), "schede")

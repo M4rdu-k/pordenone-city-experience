@@ -5,19 +5,19 @@ const __SPT_TXT = {
   it: { title: "Sport e ASD", desc: "Associazioni sportive, palestre e impianti a Pordenone: discipline, indirizzi, contatti, orari, siti e social.",
     lead: "Associazioni sportive, palestre e centri sportivi della città. Le schede riassumono pagine pubbliche: verifica sempre orari e iscrizioni con la struttura.",
     nav: "Sezioni", g: { asd: "Associazioni sportive", palestre: "Palestre", impianti: "Centri e impianti sportivi" }, note: "Elenco non esaustivo, in aggiornamento.", upd: "Ultimo aggiornamento",
-    disc: "Discipline", hours: "Orari", site: "Sito", tel: "Telefono", mail: "Email", social: "Social", src: "Fonte", cnt: "schede" },
+    disc: "Discipline", hours: "Orari", site: "Sito", tel: "Telefono", mail: "Email", social: "Social", src: "Fonte", see: "Vedi anche", cnt: "schede" },
   en: { title: "Sport and clubs", desc: "Sports clubs, gyms and facilities in Pordenone: disciplines, addresses, contacts, hours, websites and social channels.",
     lead: "Sports clubs, gyms and sports centres in the city. Entries summarise public pages: always check hours and enrolment with the venue.",
     nav: "Sections", g: { asd: "Sports clubs", palestre: "Gyms", impianti: "Sports centres and facilities" }, note: "Not an exhaustive list, and still growing.", upd: "Last updated",
-    disc: "Disciplines", hours: "Hours", site: "Website", tel: "Phone", mail: "Email", social: "Social", src: "Source", cnt: "entries" },
+    disc: "Disciplines", hours: "Hours", site: "Website", tel: "Phone", mail: "Email", social: "Social", src: "Source", see: "See also", cnt: "entries" },
   de: { title: "Sport und Vereine", desc: "Sportvereine, Fitnessstudios und Anlagen in Pordenone: Disziplinen, Adressen, Kontakte, Zeiten, Websites und soziale Medien.",
     lead: "Sportvereine, Studios und Sportzentren der Stadt. Die Einträge fassen öffentliche Seiten zusammen: Zeiten und Anmeldung bitte direkt erfragen.",
     nav: "Bereiche", g: { asd: "Sportvereine", palestre: "Fitnessstudios", impianti: "Sportzentren und Anlagen" }, note: "Keine vollständige Liste, wird laufend erweitert.", upd: "Zuletzt aktualisiert",
-    disc: "Disziplinen", hours: "Zeiten", site: "Website", tel: "Telefon", mail: "E-Mail", social: "Soziale Medien", src: "Quelle", cnt: "Einträge" },
+    disc: "Disziplinen", hours: "Zeiten", site: "Website", tel: "Telefon", mail: "E-Mail", social: "Soziale Medien", src: "Quelle", see: "Siehe auch", cnt: "Einträge" },
   sl: { title: "Šport in društva", desc: "Športna društva, telovadnice in objekti v Pordenonu: panoge, naslovi, kontakti, urniki, spletne strani in družbena omrežja.",
     lead: "Športna društva, telovadnice in športni centri v mestu. Vnosi povzemajo javne strani: urnik in vpis vedno preverite pri ustanovi.",
     nav: "Razdelki", g: { asd: "Športna društva", palestre: "Telovadnice", impianti: "Športni centri in objekti" }, note: "Seznam ni popoln in se dopolnjuje.", upd: "Zadnja posodobitev",
-    disc: "Panoge", hours: "Urnik", site: "Spletna stran", tel: "Telefon", mail: "E-pošta", social: "Omrežja", src: "Vir", cnt: "vnosov" }
+    disc: "Panoge", hours: "Urnik", site: "Spletna stran", tel: "Telefon", mail: "E-pošta", social: "Omrežja", src: "Vir", see: "Glejte tudi", cnt: "vnosov" }
 };
 function __sptMain(lang, db) {
   const T = __SPT_TXT[lang] || __SPT_TXT.en, x = __atlEsc, items = (db && db.items) || [];
@@ -33,6 +33,8 @@ function __sptMain(lang, db) {
     if (e.email && /^[^\s@<>"]+@[^\s@<>"]+$/.test(e.email)) add(T.mail, `<a href="mailto:${x(e.email)}">${x(e.email)}</a>`);
     const so = (e.social || []).filter((s) => web(s.url));
     if (so.length) add(T.social, so.map((s) => `<a href="${x(s.url)}" rel="noopener noreferrer" target="_blank" aria-label="${x(s.name + " " + e.name)}">${x(s.name)}</a>`).join(" · "));
+    const rel = items.find((i) => e.related && i.id === e.related);
+    if (rel) add(T.see, `<a href="#sp-${x(rel.id)}">${x(rel.name)}</a>`);
     if (web(e.sourceUrl)) add(T.src, lk(e.sourceUrl, new URL(e.sourceUrl).hostname.replace(/^www\./, "")));
     return `<li><article class="sc-card" id="sp-${x(e.id)}" aria-labelledby="sp-${x(e.id)}-h"><h3 id="sp-${x(e.id)}-h">${x(e.name)}</h3><p class="sc-where">${x(e.address || "Pordenone")}</p><p>${x(tr(e.what))}</p><dl>${dl.join("")}</dl></article></li>`;
   };

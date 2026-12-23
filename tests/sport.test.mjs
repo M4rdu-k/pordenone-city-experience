@@ -28,6 +28,14 @@ test("pagina: 4 lingue, un h1, una scheda per voce", () => {
   }
 });
 
+test("Battirame e Canoa Club Naonis: contatti, social e rimando reciproco", () => {
+  for (const l of L) {
+    const h = main(l, data);
+    for (const s of ["https://www.battirame.it/", "https://www.instagram.com/battirame/", "https://www.facebook.com/battirame", "https://www.canoaclubnaonis.com/", "https://www.instagram.com/canoaclubnaonis/", "mailto:canoanaonis@gmail.com", 'href="#sp-battirame"', 'href="#sp-canoa-naonis"'])
+      assert.ok(h.includes(s), l + " " + s);
+  }
+});
+
 test("sicurezza: testo ostile escapato, niente href javascript:", () => {
   const h = main("it", { items: [{ id: 'x"><script>', group: "asd", name: "<img onerror=1>", what: { it: "<script>" }, website: "javascript:alert(1)", social: [{ name: "x", url: "javascript:1" }], sourceUrl: "https://example.org" }] });
   assert.doesNotMatch(h, /<script>|<img onerror|href="javascript:/);

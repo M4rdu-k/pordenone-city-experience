@@ -24,7 +24,7 @@ test("social: Instagram e YouTube nel piede in 4 lingue, link sicuri e accessibi
 
 test("social: pagine senza piede standard restano invariate; Worker lo incorpora e dichiara sameAs", () => {
   const nofoot = '<html lang="it"><body>ciao</body></html>';
-  assert.equal(social(nofoot), nofoot.replace("</body>", '<script defer src="/pce-social.js"></script></body>'));
+  assert.equal(social(nofoot), nofoot);
   assert.ok(!social(nofoot).includes("data-social"));
   assert.equal(social("<html><body></body></html>"), "<html><body></body></html>");
   assert.ok(w.includes(src.trim()), "rigenerare la patch");
@@ -39,15 +39,16 @@ test("social: anche nel piede delle pagine principali (nav con note legali)", ()
   assert.ok(h.includes('</li></ul></div></div></div><div class="border-t border-ivory/10"><p>©'));
 });
 
-test("social: script di ripristino dopo l'idratazione, servito dal Worker e agganciato alla pagina", () => {
-  const h = social(page("it"));
-  assert.equal((h.match(/pce-social\.js/g) || []).length, 1);
-  assert.ok(h.includes('<script defer src="/pce-social.js"></script></body>'));
-  assert.match(w, /path === "\/pce-social\.js"\) return plain\(__SOC_JS/);
-  const js = read("../tools/social-client.js");
-  assert.ok(w.includes(JSON.stringify(js)), "rigenerare la patch");
-  assert.ok(js.includes("data-social") && js.includes("MutationObserver"));
-  assert.doesNotThrow(() => new Function(js));
+test("social: nessuno script client, che si infilava anche nel piede dell'app Almanacco", () => {
+  assert.ok(!w.includes("pce-social.js") && !w.includes("__SOC_JS"));
+});
+
+test("social: il piede di React contiene lo stesso blocco (niente errore di idratazione #418)", () => {
+  assert.match(w, /jsx\("div", \{ "data-social": "", style: \{ marginTop: "2rem" \}, dangerouslySetInnerHTML: \{ __html: __socInner\(t\("footer\.legal\.follow"\)\) \} \}\)/);
+  for (const l of ["it", "en"]) assert.ok(w.includes(`","follow":"${H[l]}","p":{"l":`), l);
+  for (const l of ["de", "sl"]) assert.ok(w.includes(`\\", \\"follow\\": \\"${H[l]}\\", \\"p\\": {`), l);
+  const h = '<html lang="it"><body><footer><div data-social=""></div></div></div><div class="border-t border-ivory/10"></div></footer></body></html>';
+  assert.equal(social(h).split("data-social").length, 2, "nessun doppione");
 });
 
 test("social: Instagram e YouTube anche nei piedi pronti (__FOOT)", () => {

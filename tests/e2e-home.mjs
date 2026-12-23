@@ -12,6 +12,8 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function open(lang, w = 1280, h = 900) {
   const pg = await b.newPage();
+  pg.errors = [];
+  pg.on("pageerror", (e) => pg.errors.push(String(e.message).slice(0, 80)));
   await pg.setViewport({ width: w, height: h });
   await pg.goto(`${BASE}/${lang}`, { waitUntil: "networkidle2", timeout: 90000 });
   await wait(2500);
@@ -21,6 +23,7 @@ async function open(lang, w = 1280, h = 900) {
 for (const lang of LANGS) {
   const pg = await open(lang);
   const tag = `/${lang}`;
+  check(!pg.errors.length, `${tag} nessun errore JavaScript o di idratazione ${pg.errors.join(" | ")}`);
 
   // skip link: primo Tab, poi Invio porta a #main
   await pg.keyboard.press("Tab");

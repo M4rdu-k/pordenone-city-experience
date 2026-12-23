@@ -28,10 +28,21 @@ test("canzone: poster 9:16 scaricabile, player al clic, testo accessibile", () =
     const h = main(l);
     assert.ok(h.includes('download="pordenone-nostra-testo.jpg"'), l);
     assert.ok(h.includes('data-video="_OgSNy7hdZs"') && h.includes("https://youtu.be/_OgSNy7hdZs"), l);
-    assert.ok(!/<iframe/.test(h), "nessun iframe prima del clic");
+    assert.ok(!/<iframe/.test(h.replace(/<details><summary>[^<]*<\/summary><iframe [^>]*loading="lazy"[^>]*><\/iframe><\/details>/, "")), "nessun iframe prima del clic");
     assert.match(h, /<div lang="it"><p>Sotto/);
   }
   assert.ok(existsSync(new URL("../assets/site/download/pordenone-nostra.jpg", import.meta.url)));
+});
+
+test("libro Storia di Pordenone: chiuso e lazy, in Download e nella scheda Benedetti, dichiarato nella privacy", () => {
+  for (const l of ["it", "en", "de", "sl"]) {
+    const h = main(l);
+    assert.equal(h.split('<iframe src="https://archive.org/embed/261455"').length, 2, l);
+    assert.ok(h.includes('href="https://archive.org/details/261455"'), l);
+  }
+  assert.equal(w.split("a2.book ? (0, b.jsxs)").length, 3, "entrambe le schede");
+  assert.match(w, /id: "benedetti", name: "Famiglia Benedetti", group: "families", book: \{/);
+  assert.ok(w.split("(archive.org)").length >= 7, "privacy");
 });
 
 test("poster: 10 grafiche vettoriali 9:16 con logo, JPG e SVG scaricabili e sicuri", async () => {

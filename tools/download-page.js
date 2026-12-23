@@ -176,7 +176,19 @@ async function __dlVideo(request, env) {
   }
   return new Response(head ? null : buf, { headers: { ...h, "content-length": String(n) } });
 }
+// Libro consultabile da Internet Archive: iframe lazy dentro <details> chiuso, nessuna connessione ad archive.org finché non si apre.
+const __DL_BOOK = {
+  it: ["Il libro", "La storia della città scritta da Andrea Benedetti, digitalizzata dalla Biblioteca del Seminario di Pordenone e consultabile su Internet Archive.", "Sfoglia il libro", "Apri su Internet Archive"],
+  en: ["The book", "The history of the city by Andrea Benedetti, digitised by the Pordenone Seminary Library and available on Internet Archive. Text in Italian.", "Browse the book", "Open on Internet Archive"],
+  de: ["Das Buch", "Die Stadtgeschichte von Andrea Benedetti, digitalisiert von der Seminarbibliothek Pordenone und im Internet Archive einsehbar. Text auf Italienisch.", "Im Buch blättern", "Im Internet Archive öffnen"],
+  sl: ["Knjiga", "Zgodovina mesta avtorja Andree Benedettija, ki jo je digitalizirala semeniška knjižnica v Pordenonu in je na voljo v Internet Archive. Besedilo je v italijanščini.", "Prelistajte knjigo", "Odpri v Internet Archive"]
+};
+function __dlBook(lang) {
+  const B = __DL_BOOK[lang] || __DL_BOOK.en, x = __atlEsc;
+  return `<section class="dl-book" aria-labelledby="dl-book"><h2 id="dl-book">${x(B[0])}: <span lang="it">Storia di Pordenone</span></h2><p>${x(B[1])}</p><details><summary>${x(B[2])}</summary><iframe src="https://archive.org/embed/261455" title="Andrea Benedetti, Storia di Pordenone (Internet Archive)" loading="lazy" allowfullscreen></iframe></details><p><a class="dl-link" href="https://archive.org/details/261455" target="_blank" rel="noopener noreferrer">${x(B[3])}: <span lang="it">Storia di Pordenone</span></a></p></section>`;
+}
 const __DL_STYLE = `
+.dl-book{margin-top:3.5rem}.dl-book iframe{display:block;width:100%;height:min(80vh,40rem);border:1px solid rgba(227,180,95,.4);margin-top:.75rem;background:#fff}
 .dl-song{max-width:26rem;margin-top:2.5rem}.dl-poster img{display:block;width:100%;height:auto;margin:1.25rem 0 .75rem;border:1px solid rgba(227,180,95,.4)}
 .dl-player{margin-top:1.25rem;aspect-ratio:16/9;background:#000}.dl-player iframe,.dl-play{width:100%;height:100%;border:0;padding:0}.dl-play{position:relative;cursor:pointer;background:#000}.dl-play img{width:100%;height:100%;object-fit:cover}
 .dl-play span{position:absolute;inset:0;margin:auto;width:3.5rem;height:3.5rem;display:grid;place-items:center;border-radius:99px;background:#0f213d;color:#f4f1ea;border:2px solid #e3b45f;font-size:1.25rem}
@@ -198,7 +210,7 @@ function __dlMain(lang) {
     const src = "/download/" + p[0] + ".jpg", name = x(p[i]);
     return `<li><a href="${src}" aria-label="${x(T.open)}: ${name}"><img src="/download/${p[0]}.thumb.jpg" alt="${name}" width="360" height="640" loading="lazy" decoding="async"></a><h3>${name}</h3><a class="dl-get" href="${src}" download="pordenone-${p[0]}.jpg" aria-label="${x(T.get)}: ${name}">${x(T.get)}</a></li>`;
   }).join("");
-  return `<main id="main" class="flex-1 dl"><style>${__DL_STYLE}</style><div class="dl-w"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p><p class="dl-hint">${x(T.hint)} ${x(T.lic)}</p>${__dlSong(lang)}${__dlLogos(lang)}${__dlVid(lang)}${__dlPosters(lang)}${__dlArt(lang)}<h2 class="dl-photos">${x((__DL_SONG[lang] || __DL_SONG.en).ph)}</h2><ul class="dl-grid">${items}</ul></div>${__DL_PLAY}</main>`;
+  return `<main id="main" class="flex-1 dl"><style>${__DL_STYLE}</style><div class="dl-w"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p><p class="dl-hint">${x(T.hint)} ${x(T.lic)}</p>${__dlSong(lang)}${__dlBook(lang)}${__dlLogos(lang)}${__dlVid(lang)}${__dlPosters(lang)}${__dlArt(lang)}<h2 class="dl-photos">${x((__DL_SONG[lang] || __DL_SONG.en).ph)}</h2><ul class="dl-grid">${items}</ul></div>${__DL_PLAY}</main>`;
 }
 // Le immagini stanno nel KV (chiavi dl:<nome>, tools/upload_download_kv.py); si leggono solo nomi noti.
 const __DL_NAMES = new Set(["pordenone-nostra", ...__DL_VIDS.map((v) => v[0] + "-poster"), ...__DL_PHOTOS.map((p) => p[0]), ...__DL_LOGOS.map((p) => "logo-" + p[0]), ...__DL_POSTERS.map((p) => "poster-" + p[0]), ...__DL_ART.flatMap((p) => ["art-" + p[0], "art-" + p[0] + "-a4"])].flatMap((n) => [n, n + ".thumb"]));

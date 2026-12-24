@@ -52,3 +52,8 @@ test("Il progetto: de/sl con testo proprio, nessun redirect /de|sl/about", () =>
   assert.ok(w.includes('ui === "de" || ui === "sl" ? { en: __AB_TXT[ui] } : __AB_TXT'));
   assert.ok(!w.includes('u.pathname === "/de/about"'));
 });
+test("meteo: la scheda Mangiare e dormire parla di locali, non di pasticcerie, in 4 lingue", () => {
+  const i = w.indexOf("const __MT_TXT"), t = w.slice(i, w.indexOf("\n", i));
+  for (const x of ["Ristoranti, locali e alloggi in città.", "Restaurants, bars and places to stay in the city.", "Restaurants, Lokale und Unterkünfte in der Stadt.", "Restavracije, lokali in nastanitve v mestu."]) assert.ok(t.includes(x), x);
+  assert.ok(!/pasticcer|pastry|Konditorei|slaščičarn/i.test(t));
+});

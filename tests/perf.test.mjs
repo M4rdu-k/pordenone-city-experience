@@ -101,3 +101,15 @@ test("PSI: hero WebP incorporato, titoli fascia Oggi non h2/h3, chunk e gap.js i
   assert.ok(w.includes('"/pce-gap.js") { const r = plain(__GP_JS, "text/javascript"); r.headers.set("cache-control", "public, max-age=31536000, immutable")'));
   assert.match(w, /const __BUILD_ID = "\d{10}"/);
 });
+test("meteo e webcam: niente new Function/eval (la CSP li blocca) e il riquadro si avvia", () => {
+  const l = w.split("\n").find((x) => x.startsWith("const __METEO_JS = "));
+  const js = JSON.parse(l.slice("const __METEO_JS = ".length, -1));
+  assert.ok(!/new Function|\beval\(/.test(js));
+  assert.doesNotThrow(() => new Function(js));
+  let shadow = 0, tick;
+  const host = { shadowRoot: null, attachShadow() { shadow++; throw new Error("stop"); } };
+  const document = { getElementById: (id) => (id === "pce-meteo" ? host : null), querySelector: () => ({ insertAdjacentElement() {} }), createElement: () => ({ style: {} }) };
+  new Function("location", "document", "window", "setInterval", "clearInterval", "console", js)({ pathname: "/it/map" }, document, {}, (f) => { tick ??= f; }, () => {}, { error() {} });
+  tick();
+  assert.equal(shadow, 1);
+});

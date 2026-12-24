@@ -34,7 +34,9 @@ test("CSP: policy completa applicata dal Worker, niente piu' report-only; mirror
   assert.ok(!w.includes('set("content-security-policy-report-only"'));
   assert.ok(/object-src 'none'; form-action 'self'; upgrade-insecure-requests"\);/.test(w));
   const m = readFileSync(new URL("../tools/static/mirror.mjs", import.meta.url), "utf8");
-  assert.ok(m.includes('content-security-policy: ${csp}') && m.includes('ro + "; upgrade-insecure-requests"'));
+  assert.ok(m.includes('content-security-policy: ${csp}') && m.includes("worker/worker.patched.mjs"));
+  assert.ok(w.includes("worker-src 'self' blob: https://cdn.jsdelivr.net/npm/cesium@1.147.0/Build/Cesium/Workers/;"), "worker di Cesium ammessi, stessa versione del client");
+  assert.ok(!/set\("content-security-policy", "default-src[^"]*'unsafe-eval'/.test(w), "niente unsafe-eval");
   assert.match(w, /const __BUILD_ID = "\d{10}"/);
 });
 

@@ -1,6 +1,6 @@
 // Genera una copia statica del sito pubblicato: pagine HTML della sitemap + tutti gli asset che le pagine richiamano.
 // Uso: SITE=https://... OUT=dist-static node tools/static/mirror.mjs
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 const CANON = "https://pordenonecityexperience.com";
 const BASE = (process.env.SITE || "https://pordenonecityexperience.com").replace(/\/$/, "");
@@ -62,10 +62,10 @@ if (failed.length) console.log(JSON.stringify(failed.slice(0, 30)));
 const h = (await get((process.env.HEADERS_FROM || BASE).replace(/\/$/, "") + "/it")).headers;
 const keep = ["strict-transport-security", "x-content-type-options", "referrer-policy", "permissions-policy", "x-frame-options", "content-security-policy", "content-security-policy-report-only"];
 if (keep.filter((k) => h.get(k)).length < 5) { console.error("header di sicurezza mancanti: mirror annullato"); process.exit(1); }
-// CSP applicata: la policy completa (ex report-only) diventa quella vera; dopo il primo giro l'apex la serve gia' cosi'
-const ro = h.get("content-security-policy-report-only");
-const csp = ro ? ro + "; upgrade-insecure-requests" : h.get("content-security-policy");
-const lines = ["/*", ...keep.filter((k) => h.get(k) && k !== "content-security-policy-report-only" && k !== "content-security-policy").map((k) => `  ${k}: ${h.get(k)}`), ...(csp ? [`  content-security-policy: ${csp}`] : []), "/_next/static/*", "  cache-control: public, max-age=31536000, immutable", "/images/*", "  cache-control: public, max-age=31536000, immutable", "/vendor/*.mjs", "  content-type: text/javascript"];
+// La CSP si legge dal Worker nel repo: l'apex serve questa stessa copia, quindi prenderla da li' la congelerebbe per sempre
+const csp = (await readFile(new URL("../../worker/worker.patched.mjs", import.meta.url), "utf8")).match(/set\("content-security-policy", "(default-src [^"]+)"\)/)?.[1];
+if (!csp) { console.error("CSP non trovata nel Worker: mirror annullato"); process.exit(1); }
+const lines = ["/*", ...keep.filter((k) => h.get(k) && k !== "content-security-policy-report-only" && k !== "content-security-policy").map((k) => `  ${k}: ${h.get(k)}`), `  content-security-policy: ${csp}`, "/_next/static/*", "  cache-control: public, max-age=31536000, immutable", "/images/*", "  cache-control: public, max-age=31536000, immutable", "/vendor/*.mjs", "  content-type: text/javascript"];
 await save("_headers", lines.join("\n") + "\n");
 await save("_mirror.json", JSON.stringify({ at: new Date().toISOString(), pages: ok, assets: seen.size - failed.length }));
 if (ok < pages.length * 0.95 || failed.length > seen.size * 0.02) { console.error("mirror incompleto"); process.exit(1); }

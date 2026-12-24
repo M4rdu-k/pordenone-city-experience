@@ -192,6 +192,9 @@ test("Mappa 3D CesiumJS: motore fissato con SRI, 34 luoghi, 4 lingue, iniezione 
   assert.ok(!/\beval\(|document\.write|new Function/.test(client), "nessun eval nel client");
   assert.ok(!client.includes("Ion.defaultAccessToken"), "nessun token Ion nel client");
   assert.ok(client.includes("baseLayer: false"), "nessuna chiamata a Cesium ion");
+  assert.ok(client.includes("fullscreenButton: false"), "il pulsante di Cesium usa new Function, vietato dalla CSP");
+  assert.equal(client.match(/window\.eval = ev;/g).length, 2, "eval ripristinato sia al caricamento sia in errore");
+  assert.ok(w.includes('return x === \\"this\\" ? window : ev(x)'), "correzione CSP incorporata nel Worker");
   assert.ok(!w.includes("__CESIUM_") && !w.includes("__C3D_DATA__"), "segnaposto sostituiti");
 });
 

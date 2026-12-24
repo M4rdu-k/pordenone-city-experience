@@ -1,11 +1,12 @@
 // E2E della home (4 lingue): skip link, menu accessibile, cifre lining, manifest, JSON-LD Event, hero, contatori, mobile.
 // Richiede: npm i --no-save puppeteer-core
 // Uso: CHROME=/usr/bin/google-chrome node tests/e2e-home.mjs   (SITE=https://... per un altro host)
+import { readFileSync } from "node:fs";
 import puppeteer from "puppeteer-core";
 
 const BASE = process.env.SITE || "https://pordenonecityexperience.com";
 const LANGS = ["it", "en", "de", "sl"];
-const b = await puppeteer.launch({ executablePath: process.env.CHROME || "/usr/bin/google-chrome", args: ["--no-sandbox"] });
+const b = await puppeteer.launch({ executablePath: process.env.CHROME || "/usr/bin/google-chrome", args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
 let fail = 0;
 const check = (ok, msg) => { if (!ok) fail++; console.log(`${ok ? "OK  " : "FAIL"} ${msg}`); };
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -103,6 +104,30 @@ for (const lang of ["it", "en", "de", "sl"]) {
   await pg.keyboard.press("Enter");
   const src = await pg.evaluate(() => document.querySelector(".dl-player iframe")?.src || "");
   check(src.startsWith("https://www.youtube-nocookie.com/embed/"), `/${lang}/download: player avviato da tastiera`);
+  await pg.close();
+}
+
+// mappa 3D: il motore Cesium parte davvero con la CSP del Worker (origin non la invia, quindi si aggiunge qui)
+{
+  const pg = await b.newPage();
+  const csp = readFileSync(new URL("../worker/worker.patched.mjs", import.meta.url), "utf8").match(/set\("content-security-policy", "(default-src [^"]+)"\)/)[1];
+  await pg.setRequestInterception(true);
+  pg.on("request", async (q) => {
+    if (!(q.isNavigationRequest() && q.frame() === pg.mainFrame())) return q.continue();
+    const r = await fetch(q.url());
+    q.respond({ status: r.status, contentType: "text/html; charset=utf-8", headers: { "content-security-policy": csp }, body: await r.text() });
+  });
+  await pg.goto(`${BASE}/it/map`, { waitUntil: "networkidle2", timeout: 90000 });
+  await pg.waitForSelector("#c3d-go", { timeout: 30000 });
+  await pg.evaluate(() => document.getElementById("c3d-go").click());
+  await pg.waitForSelector(".c3d-tools, .c3d-err", { timeout: 90000 }).catch(() => {});
+  const m = await pg.evaluate(() => ({ err: document.querySelector(".c3d-err")?.textContent || "", cv: !!document.querySelector("#c3d-cv canvas"), tools: !!document.querySelector(".c3d-tools") }));
+  check(m.cv && m.tools && !m.err, `/it/map: mappa 3D Cesium avviata ${m.err}`);
+  const wk = await pg.evaluate(() => new Promise((ok) => {
+    const x = new Worker(URL.createObjectURL(new Blob([`import "${window.CESIUM_BASE_URL}Workers/createGeometry.js"; postMessage(1)`], { type: "text/javascript" })), { type: "module" });
+    x.onmessage = () => ok(true); x.onerror = () => ok(false); setTimeout(() => ok(false), 20000);
+  }));
+  check(wk, "/it/map: worker di Cesium (terreno ed edifici) ammessi dalla CSP");
   await pg.close();
 }
 

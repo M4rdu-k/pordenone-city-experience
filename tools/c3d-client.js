@@ -11,6 +11,7 @@
   var BBOX = "45.9475,12.6420,45.9650,12.6760";
   var OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter"];
   var PILLAR = 70;
+  var FS = { it: "Schermo intero", en: "Full screen", de: "Vollbild", sl: "Celoten zaslon" };
   var st = { loc: null, viewer: null, C: null, sel: null, ents: {}, filter: null, orbit: false, top: false, bld: true, bldPrims: [], bldState: "idle", started: false, speak: false };
 
   function T() { return D.t[st.loc]; }
@@ -126,8 +127,10 @@
       if (window.Cesium) return res(window.Cesium);
       window.CESIUM_BASE_URL = BASE;
       var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE + "Widgets/widgets.css"; l.integrity = SRI_CSS; l.crossOrigin = "anonymous"; document.head.appendChild(l);
+      // La CSP vieta eval; al caricamento Knockout (dentro Cesium) lo usa una volta sola, (0,eval)("this"), per avere window.
+      var ev = window.eval; window.eval = function (x) { return x === "this" ? window : ev(x); };
       var s = document.createElement("script"); s.src = BASE + "Cesium.js"; s.integrity = SRI_JS; s.crossOrigin = "anonymous"; s.async = true;
-      s.onload = function () { window.Cesium ? res(window.Cesium) : rej(new Error("no Cesium")); }; s.onerror = function () { rej(new Error("load")); };
+      s.onload = function () { window.eval = ev; window.Cesium ? res(window.Cesium) : rej(new Error("no Cesium")); }; s.onerror = function () { window.eval = ev; rej(new Error("load")); };
       document.head.appendChild(s);
     });
   }
@@ -148,12 +151,12 @@
 
   function init(C) {
     st.C = C; var t = T();
-    var cv = $("c3d-cv"), stg = $("c3d-stage"); if (!cv) return;
+    var cv = $("c3d-cv"); if (!cv) return;
     var v;
     try {
       v = new C.Viewer(cv, {
         baseLayer: false, baseLayerPicker: false, geocoder: false, homeButton: false, sceneModePicker: false, navigationHelpButton: false,
-        animation: false, timeline: false, fullscreenButton: true, fullscreenElement: stg, infoBox: false, selectionIndicator: false,
+        animation: false, timeline: false, fullscreenButton: false, infoBox: false, selectionIndicator: false,
         scene3DOnly: true, shouldAnimate: true, msaaSamples: 4
       });
     } catch (e) { fail(t.nogl); return; }
@@ -204,6 +207,12 @@
     mk("c3d-tilt", t.top, false).onclick = function () { toggleTop(); };
     mk("c3d-bld", t.bld, st.bld).onclick = function () { toggleBuildings(); };
     var r = mk("c3d-reset", t.reset); r.className = "c3d-btn alt"; r.onclick = function () { resetView(false); };
+    // il pulsante di Cesium compila codice da stringhe, vietato dalla CSP
+    if (document.fullscreenEnabled) {
+      var fs = mk("c3d-fs", FS[st.loc], false);
+      fs.onclick = function () { (document.fullscreenElement ? document.exitFullscreen() : stg.requestFullscreen()).catch(function () {}); };
+      stg.addEventListener("fullscreenchange", function () { fs.setAttribute("aria-pressed", String(document.fullscreenElement === stg)); });
+    }
     stg.appendChild(bar);
     var hint = document.createElement("p"); hint.className = "c3d-hint"; hint.textContent = t.hint; stg.appendChild(hint);
   }

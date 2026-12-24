@@ -1,0 +1,731 @@
+{
+ "updated": "2026-12-24",
+ "cats": {
+  "panetteria": {
+   "l": {
+    "it": "Panetterie",
+    "en": "Bakeries",
+    "de": "Bäckereien",
+    "sl": "Pekarne"
+   },
+   "c": "#7A4A12",
+   "ico": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='1em' height='1em' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' focusable='false' aria-hidden='true'><path d='M5 11a4 4 0 0 1 1-7h12a4 4 0 0 1 1 7v8a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1zM10 8v3M14 8v3'/></svg>",
+   "note": {
+    "it": "Dati raccolti da elenchi pubblici a dicembre 2026: l'elenco può non essere completo. Telefona prima di andare.",
+    "en": "Details collected from public listings in December 2026: the list may be incomplete. Call before you go.",
+    "de": "Angaben aus öffentlichen Verzeichnissen, Dezember 2026: Die Liste ist möglicherweise unvollständig. Bitte vorher anrufen.",
+    "sl": "Podatki iz javnih imenikov, december 2026: seznam morda ni popoln. Pred obiskom pokličite."
+   },
+   "src": [
+    [
+     "PagineGialle",
+     "https://www.paginegialle.it/friuli_venezia_giulia/pordenone/panetterie.html"
+    ]
+   ]
+  },
+  "tabaccheria": {
+   "l": {
+    "it": "Tabaccherie",
+    "en": "Tobacconists",
+    "de": "Tabakläden",
+    "sl": "Trafike"
+   },
+   "c": "#4B556C",
+   "ico": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='1em' height='1em' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' focusable='false' aria-hidden='true'><path d='M3 14h18v4H3zM16 14v4M18 10c0-2-3-2-3-4V4M21 10c0-3-2-3-2-5'/></svg>",
+   "note": {
+    "it": "Dati raccolti da elenchi pubblici a dicembre 2026: l'elenco può non essere completo. Telefona prima di andare.",
+    "en": "Details collected from public listings in December 2026: the list may be incomplete. Call before you go.",
+    "de": "Angaben aus öffentlichen Verzeichnissen, Dezember 2026: Die Liste ist möglicherweise unvollständig. Bitte vorher anrufen.",
+    "sl": "Podatki iz javnih imenikov, december 2026: seznam morda ni popoln. Pred obiskom pokličite."
+   },
+   "src": [
+    [
+     "PagineGialle",
+     "https://www.paginegialle.it/friuli_venezia_giulia/pordenone/tabaccherie.html"
+    ],
+    [
+     "Pordenone with Love",
+     "https://www.pordenonewithlove.it/it/locali-storici"
+    ]
+   ]
+  },
+  "farmacia": {
+   "l": {
+    "it": "Farmacie",
+    "en": "Pharmacies",
+    "de": "Apotheken",
+    "sl": "Lekarne"
+   },
+   "c": "#1F6B3A",
+   "ico": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='1em' height='1em' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' focusable='false' aria-hidden='true'><path d='M9 3h6v6h6v6h-6v6H9v-6H3V9h6z'/></svg>",
+   "note": {
+    "it": "Di notte e nei festivi apre la farmacia di turno: consulta il calendario ufficiale del Comune. Orari di dicembre 2026, da verificare per telefono.",
+    "en": "At night and on public holidays the duty pharmacy is open: see the city's official rota. Hours as of December 2026; please confirm by phone.",
+    "de": "Nachts und an Feiertagen ist die Notdienstapotheke geöffnet: siehe den offiziellen Kalender der Stadt. Zeiten Stand Dezember 2026, bitte telefonisch bestätigen.",
+    "sl": "Ponoči in ob praznikih je odprta dežurna lekarna: glejte uradni razpored občine. Urniki iz decembra 2026, preverite po telefonu."
+   },
+   "src": [
+    [
+     "Farmacie di turno",
+     "https://farmacie.comune.pordenone.it/farmacie-di-turno"
+    ]
+   ]
+  },
+  "negozio-storico": {
+   "l": {
+    "it": "Negozi storici",
+    "en": "Historic shops",
+    "de": "Historische Geschäfte",
+    "sl": "Zgodovinske trgovine"
+   },
+   "c": "#8A3B12",
+   "ico": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='1em' height='1em' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' focusable='false' aria-hidden='true'><path d='M3 9l2-5h14l2 5M4 9v11h16V9M3 9h18M9 20v-6h6v6'/></svg>",
+   "note": {
+    "it": "Botteghe dell'elenco comunale dei locali storici (2015) che non risultano chiuse a dicembre 2026. Telefona prima di andare.",
+    "en": "Shops on the city's list of historic venues (2015) with no reported closure as of December 2026. Call before you go.",
+    "de": "Geschäfte aus der städtischen Liste historischer Lokale (2015), für die bis Dezember 2026 keine Schließung bekannt ist. Bitte vorher anrufen.",
+    "sl": "Trgovine z občinskega seznama zgodovinskih lokalov (2015), za katere do decembra 2026 ni znano, da bi se zaprle. Pred obiskom pokličite."
+   },
+   "src": [
+    [
+     "Elenco 2015",
+     "https://concentro.pnud.camcom.it/uploaded/amministrazione_trasparente/altro/elenco_dei_locali_storici.pdf"
+    ],
+    [
+     "Pordenone with Love",
+     "https://www.pordenonewithlove.it/it/locali-storici"
+    ]
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "btg-ellero",
+   "name": "Cartoleria Ellero",
+   "category": "negozio-storico",
+   "address": "Corso Vittorio Emanuele II 29, Pordenone",
+   "phone": "0434 520610",
+   "website": "",
+   "description": {
+    "it": "Locale storico dal 1927. Cartoleria, nata anche come libreria.",
+    "en": "Historic venue, established 1927. Stationery shop that began as a bookshop too.",
+    "de": "Historisches Geschäft seit 1927. Schreibwarenladen, anfangs auch Buchhandlung.",
+    "sl": "Zgodovinska trgovina od leta 1927. Papirnica, sprva tudi knjigarna."
+   },
+   "email": "cartellero@libero.it"
+  },
+  {
+   "id": "btg-gaspardo",
+   "name": "Abbigliamento Gaspardo",
+   "category": "negozio-storico",
+   "address": "Corso Vittorio Emanuele II 26/A, Pordenone",
+   "phone": "0434 520894",
+   "website": "",
+   "description": {
+    "it": "Locale storico dal 1946. Abbigliamento maschile.",
+    "en": "Historic venue, established 1946. Menswear.",
+    "de": "Historisches Geschäft seit 1946. Herrenmode.",
+    "sl": "Zgodovinska trgovina od leta 1946. Moška oblačila."
+   }
+  },
+  {
+   "id": "btg-macelleria-corso",
+   "name": "Macelleria al Corso",
+   "category": "negozio-storico",
+   "address": "Corso Vittorio Emanuele II 24, Pordenone",
+   "phone": "0434 520780",
+   "website": "",
+   "description": {
+    "it": "Locale storico dal 1938. Macelleria di famiglia da tre generazioni, in un palazzo del Quattrocento.",
+    "en": "Historic venue, established 1938. Family butcher for three generations, in a fifteenth-century building.",
+    "de": "Historisches Geschäft seit 1938. Familienmetzgerei in dritter Generation, in einem Palazzo aus dem 15. Jahrhundert.",
+    "sl": "Zgodovinska trgovina od leta 1938. Družinska mesnica že tri generacije, v palači iz 15. stoletja."
+   }
+  },
+  {
+   "id": "btg-balbinot",
+   "name": "Balbinot",
+   "category": "negozio-storico",
+   "address": "Corso Vittorio Emanuele II 42, Pordenone",
+   "phone": "0434 520143",
+   "website": "",
+   "description": {
+    "it": "Locale storico dal 1927. Pantofoleria.",
+    "en": "Historic venue, established 1927. Slipper shop.",
+    "de": "Historisches Geschäft seit 1927. Hausschuhgeschäft.",
+    "sl": "Zgodovinska trgovina od leta 1927. Trgovina s copati."
+   }
+  },
+  {
+   "id": "btg-senigaglia",
+   "name": "Oreficeria Senigaglia",
+   "category": "negozio-storico",
+   "address": "Corso Vittorio Emanuele II 8, Pordenone",
+   "phone": "0434 520729",
+   "website": "",
+   "description": {
+    "it": "Attività orafa iniziata nel 1897.",
+    "en": "Goldsmith business begun in 1897.",
+    "de": "Goldschmiedebetrieb seit 1897.",
+    "sl": "Zlatarska dejavnost od leta 1897."
+   }
+  },
+  {
+   "id": "btg-marini",
+   "name": "Marini Gioielli",
+   "category": "negozio-storico",
+   "address": "Corso Vittorio Emanuele II 3, Pordenone",
+   "phone": "0434 524280",
+   "website": "https://www.marinigioielli.it/",
+   "description": {
+    "it": "Locale storico: gioielli e orologi, marchio di famiglia dal 1899.",
+    "en": "Historic venue: jewellery and watches, a family name since 1899.",
+    "de": "Historisches Geschäft: Schmuck und Uhren, Familienmarke seit 1899.",
+    "sl": "Zgodovinska trgovina: nakit in ure, družinska znamka od leta 1899."
+   },
+   "email": "oromarini@libero.it"
+  },
+  {
+   "id": "btg-caccia",
+   "name": "Gioielleria Caccia",
+   "category": "negozio-storico",
+   "address": "Corso Vittorio Emanuele II 1, Pordenone",
+   "phone": "0434 522681",
+   "website": "",
+   "description": {
+    "it": "Locale storico fondato nel 1936: gioielleria e orologeria.",
+    "en": "Historic venue founded in 1936: jewellery and watches.",
+    "de": "Historisches Geschäft, 1936 gegründet: Schmuck und Uhren.",
+    "sl": "Zgodovinska trgovina, ustanovljena leta 1936: nakit in ure."
+   }
+  },
+  {
+   "id": "btg-delle-vedove",
+   "name": "Gioielleria Delle Vedove",
+   "category": "negozio-storico",
+   "address": "Corso Vittorio Emanuele II 28, Pordenone",
+   "phone": "0434 521565",
+   "website": "",
+   "description": {
+    "it": "Locale storico: attività iniziata a Cordenons nel 1890, poi a Pordenone.",
+    "en": "Historic venue: the business began in Cordenons in 1890, then moved to Pordenone.",
+    "de": "Historisches Geschäft: 1890 in Cordenons begonnen, später in Pordenone.",
+    "sl": "Zgodovinska trgovina: začetki v Cordenonsu leta 1890, nato v Pordenonu."
+   }
+  },
+  {
+   "id": "btg-grosmi",
+   "name": "Torrefazione Grosmi",
+   "category": "negozio-storico",
+   "address": "Corso Vittorio Emanuele II 6, Pordenone",
+   "phone": "0434 522285",
+   "website": "",
+   "description": {
+    "it": "Locale storico dal 1927. Torrefazione e vendita di caffè.",
+    "en": "Historic venue, established 1927. Coffee roasting and sales.",
+    "de": "Historisches Geschäft seit 1927. Kaffeerösterei mit Verkauf.",
+    "sl": "Zgodovinska trgovina od leta 1927. Pražarna in prodaja kave."
+   }
+  },
+  {
+   "id": "btg-ferronato",
+   "name": "Liquori Ferronato",
+   "category": "negozio-storico",
+   "address": "Corso Vittorio Emanuele II 55, Pordenone",
+   "phone": "0434 208927",
+   "website": "",
+   "description": {
+    "it": "Locale storico dal 1931. Liquori e degustazione.",
+    "en": "Historic venue, established 1931. Liqueurs and tasting.",
+    "de": "Historisches Geschäft seit 1931. Liköre und Verkostung.",
+    "sl": "Zgodovinska trgovina od leta 1931. Likerji in degustacija."
+   }
+  },
+  {
+   "id": "btg-trentin",
+   "name": "Garden G. Trentin & figli",
+   "category": "negozio-storico",
+   "address": "Via Cappuccini 56/H, Pordenone",
+   "phone": "0434 21310",
+   "website": "https://www.fioripordenone.it/",
+   "description": {
+    "it": "Locale storico: fioristi e vivaisti da oltre 110 anni. Lunedì-sabato 9-13 e 15-19.30.",
+    "en": "Historic venue: florists and growers for over 110 years. Monday-Saturday 9-13 and 15-19:30.",
+    "de": "Historisches Geschäft: Floristen und Gärtner seit über 110 Jahren. Montag-Samstag 9-13 und 15-19:30 Uhr.",
+    "sl": "Zgodovinska trgovina: cvetličarji in vrtnarji že več kot 110 let. Ponedeljek-sobota 9-13 in 15-19.30."
+   }
+  },
+  {
+   "id": "btg-cevolin",
+   "name": "Cicli Cevolin",
+   "category": "negozio-storico",
+   "address": "Corso Vittorio Emanuele II 58/D, Pordenone",
+   "phone": "0434 520110",
+   "website": "",
+   "description": {
+    "it": "Locale storico: biciclette, gomme e accessori.",
+    "en": "Historic venue: bicycles, tyres and accessories.",
+    "de": "Historisches Geschäft: Fahrräder, Reifen und Zubehör.",
+    "sl": "Zgodovinska trgovina: kolesa, pnevmatike in dodatki."
+   }
+  },
+  {
+   "id": "btg-sapori-valentino",
+   "name": "I Sapori del Grano",
+   "category": "panetteria",
+   "address": "Via San Valentino 23, Pordenone",
+   "phone": "0434 40640",
+   "website": "https://www.panificiosaporidelgrano.it/",
+   "description": {
+    "it": "Lunedì-sabato 6.30-13.30 e 16.30-19.30.",
+    "en": "Monday-Saturday 6:30-13:30 and 16:30-19:30.",
+    "de": "Montag-Samstag 6:30-13:30 und 16:30-19:30 Uhr.",
+    "sl": "Ponedeljek-sobota 6.30-13.30 in 16.30-19.30."
+   }
+  },
+  {
+   "id": "btg-sapori-cappuccini",
+   "name": "I Sapori del Grano",
+   "category": "panetteria",
+   "address": "Via Cappuccini 39/A, Pordenone",
+   "phone": "0434 241305",
+   "website": "https://www.panificiosaporidelgrano.it/"
+  },
+  {
+   "id": "btg-sapori-mazzini",
+   "name": "I Sapori del Grano",
+   "category": "panetteria",
+   "address": "Via Mazzini 15, Pordenone",
+   "phone": "",
+   "website": "https://www.panificiosaporidelgrano.it/"
+  },
+  {
+   "id": "btg-follador-posto",
+   "name": "Il Posto di Follador",
+   "category": "panetteria",
+   "address": "Via dei Molini 1, Pordenone",
+   "phone": "0434 208896",
+   "website": "https://www.panificiofollador.it/",
+   "description": {
+    "it": "Panificio e bistrot della famiglia Follador, fornai dal 1968.",
+    "en": "Bakery and bistro of the Follador family, bakers since 1968.",
+    "de": "Bäckerei und Bistro der Familie Follador, Bäcker seit 1968.",
+    "sl": "Pekarna in bistro družine Follador, peki od leta 1968."
+   }
+  },
+  {
+   "id": "btg-follador-crede",
+   "name": "Panificio Follador",
+   "category": "panetteria",
+   "address": "Via delle Crede 9, Pordenone",
+   "phone": "0434 570178",
+   "website": "https://www.panificiofollador.it/"
+  },
+  {
+   "id": "btg-martin",
+   "name": "Panificio Fratelli Martin",
+   "category": "panetteria",
+   "address": "Via Gemelli 31, Pordenone",
+   "phone": "0434 571424",
+   "website": ""
+  },
+  {
+   "id": "btg-rosset-grigoletti",
+   "name": "Panificio Pasticceria Rosset",
+   "category": "panetteria",
+   "address": "Viale Grigoletti 86, Pordenone",
+   "phone": "0434 360414",
+   "website": ""
+  },
+  {
+   "id": "btg-rosset-montereale",
+   "name": "Panificio Rosset",
+   "category": "panetteria",
+   "address": "Via Montereale 61/B, Pordenone",
+   "phone": "0434 550797",
+   "website": ""
+  },
+  {
+   "id": "btg-reginato",
+   "name": "Panificio Pasticceria Reginato",
+   "category": "panetteria",
+   "address": "Via Montereale 61, Pordenone",
+   "phone": "0434 361430",
+   "website": ""
+  },
+  {
+   "id": "btg-pignat",
+   "name": "Panificio Pignat",
+   "category": "panetteria",
+   "address": "Via Tagliamento 2, Pordenone",
+   "phone": "0434 520798",
+   "website": ""
+  },
+  {
+   "id": "btg-gasparini",
+   "name": "Panificio Al Forno di Gasparini",
+   "category": "panetteria",
+   "address": "Via Carducci 37, Pordenone",
+   "phone": "0434 598340",
+   "website": ""
+  },
+  {
+   "id": "btg-piccinin",
+   "name": "Panificio Piccinin",
+   "category": "panetteria",
+   "address": "Via Ferriera 26, Pordenone",
+   "phone": "0434 363022",
+   "website": ""
+  },
+  {
+   "id": "btg-golosa",
+   "name": "La Golosa",
+   "category": "panetteria",
+   "address": "Via Tessitura 2, Pordenone",
+   "phone": "0434 365351",
+   "website": ""
+  },
+  {
+   "id": "btg-biz",
+   "name": "Biz Panificio Pasticceria",
+   "category": "panetteria",
+   "address": "Via del Bersagliere 4, Pordenone",
+   "phone": "0434 314583",
+   "website": ""
+  },
+  {
+   "id": "btg-vecchio-forno",
+   "name": "Il Vecchio Forno",
+   "category": "panetteria",
+   "address": "Via Piave 62/B, Pordenone",
+   "phone": "0434 544615",
+   "website": ""
+  },
+  {
+   "id": "btg-vazzoler",
+   "name": "Panificio Pasticceria Vazzoler",
+   "category": "panetteria",
+   "address": "Via Generale Cantore, Pordenone",
+   "phone": "",
+   "website": ""
+  },
+  {
+   "id": "btg-mazzucco",
+   "name": "Tabacchi Mazzucco (ex Brusadin)",
+   "category": "tabaccheria",
+   "address": "Corso Garibaldi 11, Pordenone",
+   "phone": "0434 26557",
+   "website": "",
+   "description": {
+    "it": "Locale storico dal 1867. Nata con la licenza per sale, tabacchi e polvere da sparo.",
+    "en": "Historic venue, established 1867. It opened with a licence for salt, tobacco and gunpowder.",
+    "de": "Historisches Geschäft seit 1867. Eröffnet mit Lizenz für Salz, Tabak und Schießpulver.",
+    "sl": "Zgodovinska trgovina od leta 1867. Odprta z dovoljenjem za sol, tobak in smodnik."
+   }
+  },
+  {
+   "id": "btg-naclerio",
+   "name": "Tabacchi Naclerio",
+   "category": "tabaccheria",
+   "address": "Corso Garibaldi 2, Pordenone",
+   "phone": "0434 520352",
+   "website": "",
+   "description": {
+    "it": "Locale storico: rivendita avviata a fine Ottocento.",
+    "en": "Historic venue: opened in the late nineteenth century.",
+    "de": "Historisches Geschäft: Ende des 19. Jahrhunderts eröffnet.",
+    "sl": "Zgodovinska trgovina, odprta konec 19. stoletja."
+   }
+  },
+  {
+   "id": "btg-municipio",
+   "name": "Tabaccheria al Municipio",
+   "category": "tabaccheria",
+   "address": "Corso Vittorio Emanuele II 49, Pordenone",
+   "phone": "0434 520983",
+   "website": "",
+   "description": {
+    "it": "Locale storico dal 1944.",
+    "en": "Historic venue, established 1944.",
+    "de": "Historisches Geschäft seit 1944.",
+    "sl": "Zgodovinska trgovina od leta 1944."
+   }
+  },
+  {
+   "id": "btg-gf",
+   "name": "G.F. Tabacchi Edicola (ex Migotto)",
+   "category": "tabaccheria",
+   "address": "Corso Vittorio Emanuele II 31/A, Pordenone",
+   "phone": "0434 036774",
+   "website": "",
+   "description": {
+    "it": "Locale storico: tabaccheria avviata nella seconda metà dell'Ottocento.",
+    "en": "Historic venue: a tobacconist's since the second half of the nineteenth century.",
+    "de": "Historisches Geschäft: Tabakladen seit der zweiten Hälfte des 19. Jahrhunderts.",
+    "sl": "Zgodovinska trgovina: trafika iz druge polovice 19. stoletja."
+   }
+  },
+  {
+   "id": "btg-edicola-corso",
+   "name": "L'Edicola del Corso",
+   "category": "tabaccheria",
+   "address": "Corso Vittorio Emanuele II 9/B, Pordenone",
+   "phone": "0434 523069",
+   "website": ""
+  },
+  {
+   "id": "btg-lento-fumo",
+   "name": "Tabaccheria Lento Fumo",
+   "category": "tabaccheria",
+   "address": "Via Montereale 21, Pordenone",
+   "phone": "0434 311848",
+   "website": ""
+  },
+  {
+   "id": "btg-gai",
+   "name": "Ricevitoria Gai",
+   "category": "tabaccheria",
+   "address": "Via Piave 58/B, Pordenone",
+   "phone": "0434 41095",
+   "website": ""
+  },
+  {
+   "id": "btg-viavay",
+   "name": "Tabaccheria ViaVay",
+   "category": "tabaccheria",
+   "address": "Via Ungaresca 1, Pordenone",
+   "phone": "0434 551845",
+   "website": ""
+  },
+  {
+   "id": "btg-gregoris",
+   "name": "Tabaccheria Gregoris",
+   "category": "tabaccheria",
+   "address": "Via Damiano Chiesa 5, Pordenone",
+   "phone": "0434 43663",
+   "website": ""
+  },
+  {
+   "id": "btg-piva",
+   "name": "Tabaccheria Edicola Piva",
+   "category": "tabaccheria",
+   "address": "Via San Quirino 43, Pordenone",
+   "phone": "0434 365114",
+   "website": ""
+  },
+  {
+   "id": "btg-cattaruzza",
+   "name": "Tabaccheria Cattaruzza",
+   "category": "tabaccheria",
+   "address": "Viale della Libertà 30, Pordenone",
+   "phone": "0434 43405",
+   "website": ""
+  },
+  {
+   "id": "btg-cardullo",
+   "name": "Tabaccheria Cardullo",
+   "category": "tabaccheria",
+   "address": "Via Battisti 11, Pordenone",
+   "phone": "0434 521981",
+   "website": ""
+  },
+  {
+   "id": "btg-marini-tab",
+   "name": "Tabaccheria Marini",
+   "category": "tabaccheria",
+   "address": "Largo San Giovanni Bosco 15, Pordenone",
+   "phone": "0434 362525",
+   "website": ""
+  },
+  {
+   "id": "btg-rebello",
+   "name": "Edicola Tabacchi Rebello",
+   "category": "tabaccheria",
+   "address": "Piazza Risorgimento 2/3, Pordenone",
+   "phone": "",
+   "website": ""
+  },
+  {
+   "id": "btg-pontesecco",
+   "name": "Tabaccheria Pontesecco",
+   "category": "tabaccheria",
+   "address": "Viale Grigoletti 21/A, Pordenone",
+   "phone": "351 4092417",
+   "website": ""
+  },
+  {
+   "id": "btg-lisetta",
+   "name": "Cartoleria Lisetta",
+   "category": "tabaccheria",
+   "address": "Via Carducci 21, Pordenone",
+   "phone": "0434 572860",
+   "website": ""
+  },
+  {
+   "id": "btg-primavera",
+   "name": "Bar Primavera (tabacchi)",
+   "category": "tabaccheria",
+   "address": "Via Revedole 78, Pordenone",
+   "phone": "0434 542476",
+   "website": ""
+  },
+  {
+   "id": "btg-com-montereale",
+   "name": "Farmacia Comunale Montereale",
+   "category": "farmacia",
+   "address": "Via Montereale 32/B, Pordenone",
+   "phone": "0434 364440",
+   "website": "https://farmacie.comune.pordenone.it/",
+   "description": {
+    "it": "Lunedì-venerdì 8.30-19.30. Alla Cittadella della Salute; aperta dal 1972.",
+    "en": "Monday-Friday 8:30-19:30. At the Cittadella della Salute; open since 1972.",
+    "de": "Montag-Freitag 8:30-19:30 Uhr. In der Cittadella della Salute; seit 1972.",
+    "sl": "Ponedeljek-petek 8.30-19.30. V Cittadelli della Salute; od leta 1972."
+   },
+   "email": "farmacia.montereale@comune.pordenone.it"
+  },
+  {
+   "id": "btg-com-grigoletti",
+   "name": "Farmacia Comunale Grigoletti",
+   "category": "farmacia",
+   "address": "Viale Grigoletti 1, Pordenone",
+   "phone": "0434 551618",
+   "website": "https://farmacie.comune.pordenone.it/",
+   "description": {
+    "it": "Lunedì-venerdì 8.30-12.30 e 15.30-19.30.",
+    "en": "Monday-Friday 8:30-12:30 and 15:30-19:30.",
+    "de": "Montag-Freitag 8:30-12:30 und 15:30-19:30 Uhr.",
+    "sl": "Ponedeljek-petek 8.30-12.30 in 15.30-19.30."
+   },
+   "email": "farmacia.grigoletti@comune.pordenone.it"
+  },
+  {
+   "id": "btg-com-cappuccini",
+   "name": "Farmacia Comunale Cappuccini",
+   "category": "farmacia",
+   "address": "Via Cappuccini 11, Pordenone",
+   "phone": "0434 29924",
+   "website": "https://farmacie.comune.pordenone.it/"
+  },
+  {
+   "id": "btg-alla-fede",
+   "name": "Farmacia Alla Fede (De Toni)",
+   "category": "farmacia",
+   "address": "Corso Vittorio Emanuele II 21/E, Pordenone",
+   "phone": "0434 520126",
+   "website": "",
+   "description": {
+    "it": "Locale storico dal 1907.",
+    "en": "Historic venue, established 1907.",
+    "de": "Historisches Geschäft seit 1907.",
+    "sl": "Zgodovinska trgovina od leta 1907."
+   }
+  },
+  {
+   "id": "btg-rimondi",
+   "name": "Farmacia Rimondi",
+   "category": "farmacia",
+   "address": "Corso Vittorio Emanuele II 35, Pordenone",
+   "phone": "0434 520382",
+   "website": "",
+   "description": {
+    "it": "Locale storico dal 1880.",
+    "en": "Historic venue, established 1880.",
+    "de": "Historisches Geschäft seit 1880.",
+    "sl": "Zgodovinska trgovina od leta 1880."
+   }
+  },
+  {
+   "id": "btg-kossler",
+   "name": "Farmacia Kössler",
+   "category": "farmacia",
+   "address": "Via De Paoli 2, Pordenone",
+   "phone": "0434 520090",
+   "website": "https://www.farmaciakossler.it/",
+   "description": {
+    "it": "Martedì-sabato 8.30-13 e 15-19.30. Farmacia storica, fino al 2021 in corso Garibaldi.",
+    "en": "Tuesday-Saturday 8:30-13 and 15-19:30. Historic pharmacy, on Corso Garibaldi until 2021.",
+    "de": "Dienstag-Samstag 8:30-13 und 15-19:30 Uhr. Historische Apotheke, bis 2021 am Corso Garibaldi.",
+    "sl": "Torek-sobota 8.30-13 in 15-19.30. Zgodovinska lekarna, do leta 2021 na Corso Garibaldi."
+   }
+  },
+  {
+   "id": "btg-paludo",
+   "name": "Farmacia Paludo",
+   "category": "farmacia",
+   "address": "Via San Valentino 23, Pordenone",
+   "phone": "0434 43555",
+   "website": "",
+   "description": {
+    "it": "Lunedì-venerdì 8.30-12.30 e 15.30-19.30; sabato 8.30-12.30.",
+    "en": "Monday-Friday 8:30-12:30 and 15:30-19:30; Saturday 8:30-12:30.",
+    "de": "Montag-Freitag 8:30-12:30 und 15:30-19:30 Uhr; Samstag 8:30-12:30 Uhr.",
+    "sl": "Ponedeljek-petek 8.30-12.30 in 15.30-19.30; sobota 8.30-12.30."
+   }
+  },
+  {
+   "id": "btg-internazionale",
+   "name": "Farmacia Internazionale (Badanai)",
+   "category": "farmacia",
+   "address": "Piazza Risorgimento 27, Pordenone",
+   "phone": "0434 520219",
+   "website": ""
+  },
+  {
+   "id": "btg-bellavitis",
+   "name": "Farmacia Bellavitis",
+   "category": "farmacia",
+   "address": "Via Piave 93/A, Pordenone",
+   "phone": "0434 532039",
+   "website": ""
+  },
+  {
+   "id": "btg-borsatti",
+   "name": "Farmacia Borsatti",
+   "category": "farmacia",
+   "address": "Via Carducci 17, Pordenone",
+   "phone": "0434 572458",
+   "website": ""
+  },
+  {
+   "id": "btg-liberta",
+   "name": "Farmacia Libertà",
+   "category": "farmacia",
+   "address": "Viale della Libertà 41, Pordenone",
+   "phone": "0434 40493",
+   "website": ""
+  },
+  {
+   "id": "btg-grazie",
+   "name": "Farmacia Madonna delle Grazie",
+   "category": "farmacia",
+   "address": "Viale Treviso 3, Pordenone",
+   "phone": "0434 572100",
+   "website": ""
+  },
+  {
+   "id": "btg-naonis",
+   "name": "Farmacia Naonis",
+   "category": "farmacia",
+   "address": "Viale Treviso 34, Pordenone",
+   "phone": "0434 573190",
+   "website": ""
+  },
+  {
+   "id": "btg-san-lorenzo",
+   "name": "Farmacia San Lorenzo",
+   "category": "farmacia",
+   "address": "Viale Grigoletti 71/A, Pordenone",
+   "phone": "0434 363240",
+   "website": ""
+  },
+  {
+   "id": "btg-zardo",
+   "name": "Farmacia Zardo",
+   "category": "farmacia",
+   "address": "Viale Martelli 40, Pordenone",
+   "phone": "0434 521207",
+   "website": ""
+  }
+ ]
+}

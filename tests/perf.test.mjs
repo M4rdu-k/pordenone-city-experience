@@ -113,3 +113,10 @@ test("meteo e webcam: niente new Function/eval (la CSP li blocca) e il riquadro 
   tick();
   assert.equal(shadow, 1);
 });
+test("mappa: da 1024px sta nella stessa riga di webcam e qualita' dell'aria", () => {
+  const css = JSON.parse(w.match(/^const __REV_CSS = (.*);$/m)[1]).split("/*pce-mappa-affiancata*/");
+  assert.equal(css.length, 2);
+  assert.ok(css[1].startsWith("@media(min-width:1024px){"));
+  assert.equal(css[1].match(/grid-area:2\/1/g).length, 2);
+  assert.equal(css[1].split("{").length, css[1].split("}").length);
+});

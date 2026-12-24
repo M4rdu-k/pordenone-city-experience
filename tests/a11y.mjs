@@ -19,6 +19,8 @@ async function run(j) {
   let v = [], extra = [];
   for (let tent = 0; tent < 3; tent++) {
     const pg = await b.newPage(); await pg.setViewport({ width: j.vw, height: j.vh });
+    // senza animazioni axe misura sempre i colori finali, non i testi a meta' dissolvenza
+    await pg.emulateMediaFeatures([{ name: "prefers-reduced-motion", value: "reduce" }]);
     try {
       await pg.goto(`${BASE}/${j.lang}${j.path}`, { waitUntil: "networkidle2", timeout: 60000 });
       await new Promise((r) => setTimeout(r, 1500));

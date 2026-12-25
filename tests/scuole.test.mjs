@@ -65,3 +65,12 @@ test("icone categorie: SVG inline decorative per alloggio, ristorante, bar, past
   }
   assert.ok(w.includes("__catIco(a3.c)") && w.includes(".cat-ico{"));
 });
+
+test("BEFeD: ristorante in mappa, elenco e scheda, non piu' tra i bar", () => {
+  for (const k of ["__POI", "__BPE"]) {
+    const x = JSON.parse(w.match(new RegExp("^const " + k + " = (.*);$", "m"))[1]).filter((p) => p.name === "BEFeD");
+    assert.deepEqual(x.map((p) => p.category), ["ristorante"], k);
+  }
+  assert.equal(JSON.parse(readFileSync(new URL("../data/pages.json", import.meta.url), "utf8")).places.find((p) => p.id === "befed").c, "Ristorante");
+  assert.ok(w.includes("h.f.filter(ok).concat(__BPE.filter((x) => x.category === a3))"));
+});

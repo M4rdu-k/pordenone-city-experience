@@ -303,7 +303,7 @@ test("Atlante poesia: ritratti Pasolini/Naldini e immagine dei due insieme", () 
 });
 
 test("Categorie unificate: tassonomia, colori, chunk client e Locali storici", () => {
-  for (const k of ["__CAT", "__UC_MAP", "__EV_NT", "__catChunk", "-c6.js", "cat-chip", "data-cat", '"annuale"', '"locale-storico"', "__VN_ORDER", "__catChip", "catLabels"]) assert.ok(w.includes(k), k);
+  for (const k of ["__CAT", "__UC_MAP", "__EV_NT", "__catChunk", "-c7.js", "cat-chip", "data-cat", '"annuale"', '"locale-storico"', "__VN_ORDER", "__catChip", "catLabels"]) assert.ok(w.includes(k), k);
   for (const old of ['"topics":{"exhibitions"', 'topic: "exhibitions"', 'topic: "theatre"']) assert.ok(!w.includes(old), "vecchia categoria: " + old);
   assert.ok(w.includes('"topics":{"arte":"Arte","musica":"Musica"'));
   assert.ok(w.includes('"topics":{"arte":"Art","musica":"Music"'));

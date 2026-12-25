@@ -72,5 +72,14 @@ test("BEFeD: ristorante in mappa, elenco e scheda, non piu' tra i bar", () => {
     assert.deepEqual(x.map((p) => p.category), ["ristorante"], k);
   }
   assert.equal(JSON.parse(readFileSync(new URL("../data/pages.json", import.meta.url), "utf8")).places.find((p) => p.id === "befed").c, "Ristorante");
-  assert.ok(w.includes("h.f.filter(ok).concat(__BPE.filter((x) => x.category === a3))"));
+});
+
+test("elenco Ristorante: comprende i ristoranti della mappa, senza doppioni col catalogo", () => {
+  assert.ok(w.includes('concat(a3 === "ristorante" ? __POI.filter((x) => x.category === a3) : [])'));
+  const names = JSON.parse(w.match(/^const __POI = (.*);$/m)[1]).filter((p) => p.category === "ristorante").map((p) => p.name);
+  for (const n of ["BEFeD", "Barrique", "Peperino", "Gambrinus"]) assert.ok(names.includes(n), n);
+  const cat = w.slice(w.indexOf("b.exports = { restaurants: [{"));
+  const old = [...cat.slice(0, cat.indexOf("],")).matchAll(/name: "((?:[^"\\]|\\.)*)"/g)].map((m) => m[1]);
+  assert.ok(old.length > 15);
+  assert.equal(new Set([...old, ...names]).size, old.length + names.length);
 });

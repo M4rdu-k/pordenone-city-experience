@@ -83,3 +83,21 @@ test("elenco Ristorante: comprende i ristoranti della mappa, senza doppioni col 
   assert.ok(old.length > 15);
   assert.equal(new Set([...old, ...names]).size, old.length + names.length);
 });
+
+test("indirizzi: ogni bar e ristorante della mappa ha un indirizzo, contatti validi", () => {
+  for (const k of ["__POI", "__BPE"]) for (const p of JSON.parse(w.match(new RegExp("^const " + k + " = (.*);$", "m"))[1])) {
+    assert.match(p.address, /[A-Za-z]{3}/, k + " " + p.name);
+    assert.match(p.phone || "", /^$|^(\+39 ?)?[\d ]{8,13}$/, p.name);
+    assert.match(p.website || "", /^$|^https?:\/\//, p.name);
+  }
+  assert.match(w, /"W538714447":\{"address":"Via Musile 29"/); // nido trasferito a novembre 2025: non tornare a via Cantore
+});
+
+test("indirizzi dei luoghi: applicati anche al chunk della mappa nel browser", () => {
+  const adr = JSON.parse(w.match(/^const __ADR = (.*);$/m)[1]);
+  const line = w.split("\n").find((l) => l.includes("for (const o in __ADR)"));
+  const run = new Function("t", "__ADR", line + "\nreturn t;");
+  const src = 'cinemazero:{lat:45.96337,lon:12.657116,osm:"W538462047",osmName:"CinemaZero",street:"Via Giacomo Matteotti",housenumber:null},"parco-galvani":{osm:"W37943167",osmName:"Parco Galvani",street:null,housenumber:null}},[{osm:"N1675124020",name:"Libreria al Segno",lat:45.956426,lon:12.66047,street:"Vicolo del Forno",housenumber:null}]';
+  const out = run(src, adr);
+  for (const a of ["Piazza Maestri del Lavoro 3", "Viale Dante 33", "Vicolo del Forno 2"]) assert.ok(out.includes('street:"' + a + '",housenumber:null'), a);
+});

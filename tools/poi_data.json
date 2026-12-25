@@ -14,7 +14,7 @@
   "category": "alloggio",
   "lat": 45.969415,
   "lon": 12.646552,
-  "address": "",
+  "address": "Via della Resistenza 10",
   "osm": "poi-N2412154733"
  },
  {
@@ -86,8 +86,10 @@
   "category": "alloggio",
   "lat": 45.968041,
   "lon": 12.652025,
-  "address": "",
-  "osm": "poi-N2412154751"
+  "address": "Via Montereale 27/A",
+  "osm": "poi-N2412154751",
+  "phone": "+39 0434 081255",
+  "website": "https://www.hotelresidencegarni.com"
  },
  {
   "id": "poi-W372046782",
@@ -149,7 +151,7 @@
   "category": "bar",
   "lat": 45.961317,
   "lon": 12.65589,
-  "address": "",
+  "address": "Corso Giuseppe Garibaldi",
   "osm": "poi-N592607235"
  },
  {
@@ -158,8 +160,9 @@
   "category": "bar",
   "lat": 45.958108,
   "lon": 12.66062,
-  "address": "",
-  "osm": "poi-N410104306"
+  "address": "Piazzale XX Settembre 12",
+  "osm": "poi-N410104306",
+  "phone": "+39 380 892 9146"
  },
  {
   "id": "poi-N7085889135",
@@ -167,8 +170,9 @@
   "category": "bar",
   "lat": 45.956269,
   "lon": 12.664777,
-  "address": "",
-  "osm": "poi-N7085889135"
+  "address": "Piazza Giustiniano 1",
+  "osm": "poi-N7085889135",
+  "phone": "+39 353 207 2890"
  },
  {
   "id": "poi-N848178827",
@@ -176,7 +180,7 @@
   "category": "bar",
   "lat": 45.961133,
   "lon": 12.656845,
-  "address": "",
+  "address": "Piazzetta Nino Bixio",
   "osm": "poi-N848178827"
  },
  {
@@ -185,7 +189,7 @@
   "category": "bar",
   "lat": 45.954588,
   "lon": 12.653,
-  "address": "",
+  "address": "Via Cappuccini 50",
   "osm": "poi-N504016110"
  },
  {
@@ -203,7 +207,7 @@
   "category": "bar",
   "lat": 45.964311,
   "lon": 12.646436,
-  "address": "",
+  "address": "Viale Michelangelo Grigoletti",
   "osm": "poi-N13810175440"
  },
  {
@@ -212,8 +216,10 @@
   "category": "bar",
   "lat": 45.954741,
   "lon": 12.659865,
-  "address": "",
-  "osm": "poi-N445010671"
+  "address": "Corso Vittorio Emanuele II 58",
+  "osm": "poi-N445010671",
+  "phone": "0434 522786",
+  "website": "https://www.caffemunicipiopn.it"
  },
  {
   "id": "poi-N3095341233",
@@ -230,7 +236,7 @@
   "category": "bar",
   "lat": 45.966806,
   "lon": 12.666726,
-  "address": "",
+  "address": "Via Fonda",
   "osm": "poi-W36241861"
  },
  {
@@ -257,7 +263,7 @@
   "category": "bar",
   "lat": 45.957839,
   "lon": 12.657831,
-  "address": "",
+  "address": "Via Borgo Sant'Antonio 13",
   "osm": "poi-N12672588297"
  },
  {
@@ -266,7 +272,7 @@
   "category": "bar",
   "lat": 45.963131,
   "lon": 12.653297,
-  "address": "",
+  "address": "Viale Michelangelo Grigoletti",
   "osm": "poi-N848178829"
  },
  {
@@ -275,8 +281,9 @@
   "category": "bar",
   "lat": 45.956544,
   "lon": 12.660337,
-  "address": "",
-  "osm": "poi-N1676289485"
+  "address": "Piazza del Cristo 5",
+  "osm": "poi-N1676289485",
+  "phone": "+39 346 735 8897"
  },
  {
   "id": "poi-N13786280154",
@@ -284,7 +291,7 @@
   "category": "bar",
   "lat": 45.956432,
   "lon": 12.654313,
-  "address": "",
+  "address": "Stazione ferroviaria, sottopasso",
   "osm": "poi-N13786280154"
  },
  {
@@ -302,8 +309,10 @@
   "category": "bar",
   "lat": 45.958076,
   "lon": 12.658745,
-  "address": "",
-  "osm": "poi-N848178823"
+  "address": "Corso Vittorio Emanuele II 6",
+  "osm": "poi-N848178823",
+  "phone": "0434 522285",
+  "website": "https://www.grosmicaffe.it"
  },
  {
   "id": "poi-N3765071069",
@@ -320,7 +329,7 @@
   "category": "bar",
   "lat": 45.957046,
   "lon": 12.66269,
-  "address": "",
+  "address": "Viale Franco Martelli",
   "osm": "poi-N14316004533"
  },
  {
@@ -329,7 +338,7 @@
   "category": "bar",
   "lat": 45.958447,
   "lon": 12.658355,
-  "address": "",
+  "address": "Via Giuseppe Mazzini 1",
   "osm": "poi-N422712257"
  },
  {
@@ -338,8 +347,9 @@
   "category": "bar",
   "lat": 45.968139,
   "lon": 12.652023,
-  "address": "",
-  "osm": "poi-N2412154750"
+  "address": "Via Montereale 29",
+  "osm": "poi-N2412154750",
+  "phone": "+39 347 471 6526"
  },
  {
   "id": "poi-N12424801186",
@@ -356,8 +366,9 @@
   "category": "bar",
   "lat": 45.96186,
   "lon": 12.655547,
-  "address": "",
-  "osm": "poi-N848178824"
+  "address": "Corso Giuseppe Garibaldi 63",
+  "osm": "poi-N848178824",
+  "phone": "+39 340 503 8755"
  },
  {
   "id": "poi-N848216412",
@@ -365,8 +376,9 @@
   "category": "bar",
   "lat": 45.946858,
   "lon": 12.665742,
-  "address": "",
-  "osm": "poi-N848216412"
+  "address": "Via Nuova di Corva 30",
+  "osm": "poi-N848216412",
+  "phone": "0434 317942"
  },
  {
   "id": "poi-N13760730295",
@@ -374,7 +386,7 @@
   "category": "bar",
   "lat": 45.959656,
   "lon": 12.657265,
-  "address": "",
+  "address": "Corso Giuseppe Garibaldi 15",
   "osm": "poi-N13760730295"
  },
  {
@@ -383,7 +395,7 @@
   "category": "bar",
   "lat": 45.936706,
   "lon": 12.648519,
-  "address": "",
+  "address": "Viale Treviso 40",
   "osm": "poi-W36229123"
  },
  {
@@ -401,7 +413,7 @@
   "category": "bar",
   "lat": 45.968618,
   "lon": 12.668707,
-  "address": "",
+  "address": "Via San Valentino 35",
   "osm": "poi-W286059645"
  },
  {
@@ -410,7 +422,7 @@
   "category": "bar",
   "lat": 45.963072,
   "lon": 12.657296,
-  "address": "",
+  "address": "Piazza del Popolo",
   "osm": "poi-N3243238730"
  },
  {
@@ -419,7 +431,7 @@
   "category": "bar",
   "lat": 45.971075,
   "lon": 12.650489,
-  "address": "",
+  "address": "Via Montereale",
   "osm": "poi-N2412154746"
  },
  {
@@ -437,7 +449,7 @@
   "category": "bar",
   "lat": 45.963635,
   "lon": 12.63894,
-  "address": "",
+  "address": "Via Maggiore",
   "osm": "poi-N3095341377"
  },
  {
@@ -446,7 +458,7 @@
   "category": "bar",
   "lat": 45.968365,
   "lon": 12.679151,
-  "address": "",
+  "address": "Piazza Don Giuseppe Lozer 2",
   "osm": "poi-N2411891942"
  },
  {
@@ -455,7 +467,7 @@
   "category": "bar",
   "lat": 45.956328,
   "lon": 12.666201,
-  "address": "",
+  "address": "Via del Maglio 2",
   "osm": "poi-N828438070"
  },
  {
@@ -464,7 +476,7 @@
   "category": "bar",
   "lat": 45.957321,
   "lon": 12.660161,
-  "address": "",
+  "address": "Via Cesare Battisti 12",
   "osm": "poi-N855342187"
  },
  {
@@ -473,7 +485,7 @@
   "category": "bar",
   "lat": 45.97213,
   "lon": 12.649935,
-  "address": "",
+  "address": "Via Montereale",
   "osm": "poi-N2412154743"
  },
  {
@@ -500,7 +512,7 @@
   "category": "bar",
   "lat": 45.955306,
   "lon": 12.65977,
-  "address": "",
+  "address": "Corso Vittorio Emanuele II 52",
   "osm": "poi-N14177911876"
  },
  {
@@ -509,7 +521,7 @@
   "category": "bar",
   "lat": 45.95579,
   "lon": 12.659636,
-  "address": "",
+  "address": "Corso Vittorio Emanuele II 44",
   "osm": "poi-N14177911877"
  },
  {
@@ -518,7 +530,7 @@
   "category": "bar",
   "lat": 45.946068,
   "lon": 12.698268,
-  "address": "",
+  "address": "Via Meduna",
   "osm": "poi-W36270644"
  },
  {
@@ -527,7 +539,7 @@
   "category": "bar",
   "lat": 45.962648,
   "lon": 12.655467,
-  "address": "",
+  "address": "Viale Guglielmo Marconi",
   "osm": "poi-N848178825"
  },
  {
@@ -536,7 +548,7 @@
   "category": "bar",
   "lat": 45.954696,
   "lon": 12.646644,
-  "address": "",
+  "address": "Via Cappuccini 58",
   "osm": "poi-N2322531313"
  },
  {
@@ -554,7 +566,7 @@
   "category": "bar",
   "lat": 45.961249,
   "lon": 12.676499,
-  "address": "",
+  "address": "Via Revedole",
   "osm": "poi-N848178819"
  },
  {
@@ -563,7 +575,7 @@
   "category": "bar",
   "lat": 45.962466,
   "lon": 12.654241,
-  "address": "",
+  "address": "Viale Michelangelo Grigoletti 1",
   "osm": "poi-N13342289749"
  },
  {
@@ -572,7 +584,7 @@
   "category": "bar",
   "lat": 45.959055,
   "lon": 12.658312,
-  "address": "",
+  "address": "Corso Giuseppe Garibaldi 4",
   "osm": "poi-N11921608829"
  },
  {
@@ -590,7 +602,7 @@
   "category": "bar",
   "lat": 45.958469,
   "lon": 12.660223,
-  "address": "",
+  "address": "Piazzale XX Settembre 11",
   "osm": "poi-N13760899549"
  },
  {
@@ -599,8 +611,9 @@
   "category": "bar",
   "lat": 45.955647,
   "lon": 12.659894,
-  "address": "",
-  "osm": "poi-N14177911875"
+  "address": "Corso Vittorio Emanuele II 37",
+  "osm": "poi-N14177911875",
+  "phone": "0434 312783"
  },
  {
   "id": "poi-N2897254719",
@@ -617,8 +630,10 @@
   "category": "pasticceria",
   "lat": 45.968608,
   "lon": 12.679367,
-  "address": "",
-  "osm": "poi-N13763246994"
+  "address": "Via Generale Antonio Cantore 84",
+  "osm": "poi-N13763246994",
+  "phone": "+39 380 743 7732",
+  "website": "https://amorebiopn.it/"
  },
  {
   "id": "poi-N14316053733",
@@ -626,7 +641,7 @@
   "category": "pasticceria",
   "lat": 45.957707,
   "lon": 12.660212,
-  "address": "",
+  "address": "Via Cesare Battisti 11",
   "osm": "poi-N14316053733"
  },
  {
@@ -662,7 +677,7 @@
   "category": "pasticceria",
   "lat": 45.965395,
   "lon": 12.641794,
-  "address": "",
+  "address": "Viale Michelangelo Grigoletti 69",
   "osm": "poi-N2412154720"
  },
  {
@@ -671,7 +686,7 @@
   "category": "pasticceria",
   "lat": 45.961031,
   "lon": 12.656202,
-  "address": "",
+  "address": "Corso Giuseppe Garibaldi 54",
   "osm": "poi-N820811803"
  },
  {
@@ -680,7 +695,7 @@
   "category": "pasticceria",
   "lat": 45.964673,
   "lon": 12.645148,
-  "address": "",
+  "address": "Viale Michelangelo Grigoletti",
   "osm": "poi-N807102760"
  },
  {
@@ -689,7 +704,7 @@
   "category": "pasticceria",
   "lat": 45.941873,
   "lon": 12.67008,
-  "address": "",
+  "address": "Via Giosuè Carducci 35",
   "osm": "poi-N13280081062"
  },
  {
@@ -698,8 +713,9 @@
   "category": "ristorante",
   "lat": 45.954529,
   "lon": 12.660314,
-  "address": "",
-  "osm": "poi-N13760486174"
+  "address": "Vicolo del Campanile 1/C",
+  "osm": "poi-N13760486174",
+  "phone": "0434 520628"
  },
  {
   "id": "poi-N759138343",
@@ -707,8 +723,9 @@
   "category": "ristorante",
   "lat": 45.955352,
   "lon": 12.660788,
-  "address": "",
-  "osm": "poi-N759138343"
+  "address": "Via della Motta 9",
+  "osm": "poi-N759138343",
+  "phone": "0434 28061"
  },
  {
   "id": "poi-N848216393",
@@ -743,8 +760,10 @@
   "category": "ristorante",
   "lat": 45.950019,
   "lon": 12.662102,
-  "address": "",
-  "osm": "poi-N848216409"
+  "address": "Viale delle Grazie 5/B",
+  "osm": "poi-N848216409",
+  "phone": "0434 521178",
+  "website": "http://www.alboccondivinopn.it/"
  },
  {
   "id": "poi-N2411891913",
@@ -752,8 +771,10 @@
   "category": "ristorante",
   "lat": 45.969576,
   "lon": 12.680422,
-  "address": "",
-  "osm": "poi-N2411891913"
+  "address": "Via Carnaro 2",
+  "osm": "poi-N2411891913",
+  "phone": "0434 541937",
+  "website": "https://bongustaio.it/"
  },
  {
   "id": "poi-N1249318694",
@@ -761,8 +782,9 @@
   "category": "ristorante",
   "lat": 45.96825,
   "lon": 12.628856,
-  "address": "",
-  "osm": "poi-N1249318694"
+  "address": "Via Chioggia 1",
+  "osm": "poi-N1249318694",
+  "phone": "0434 21474"
  },
  {
   "id": "poi-N573754155",
@@ -770,7 +792,7 @@
   "category": "ristorante",
   "lat": 45.966386,
   "lon": 12.638417,
-  "address": "",
+  "address": "Viale Michelangelo Grigoletti 98",
   "osm": "poi-N573754155"
  },
  {
@@ -779,8 +801,9 @@
   "category": "ristorante",
   "lat": 45.961961,
   "lon": 12.663989,
-  "address": "",
-  "osm": "poi-N14175497099"
+  "address": "Via Vallona 15",
+  "osm": "poi-N14175497099",
+  "phone": "+39 375 575 6917"
  },
  {
   "id": "poi-N1229985648",
@@ -788,7 +811,7 @@
   "category": "ristorante",
   "lat": 45.966064,
   "lon": 12.653377,
-  "address": "",
+  "address": "Via Montereale",
   "osm": "poi-N1229985648"
  },
  {
@@ -797,7 +820,7 @@
   "category": "ristorante",
   "lat": 45.957085,
   "lon": 12.664666,
-  "address": "",
+  "address": "Viale Dante Alighieri 52",
   "osm": "poi-N911763559"
  },
  {
@@ -806,8 +829,10 @@
   "category": "ristorante",
   "lat": 45.973689,
   "lon": 12.662751,
-  "address": "",
-  "osm": "poi-N9055765807"
+  "address": "Viale Venezia 119",
+  "osm": "poi-N9055765807",
+  "phone": "0434 935157",
+  "website": "https://allacatina.it/"
  },
  {
   "id": "poi-W36211705",
@@ -824,7 +849,7 @@
   "category": "ristorante",
   "lat": 45.95044,
   "lon": 12.661159,
-  "address": "",
+  "address": "Viale delle Grazie",
   "osm": "poi-N1510285865"
  },
  {
@@ -833,8 +858,10 @@
   "category": "ristorante",
   "lat": 45.948365,
   "lon": 12.677295,
-  "address": "",
-  "osm": "poi-N13335796992"
+  "address": "Via Udine 100/A",
+  "osm": "poi-N13335796992",
+  "phone": "0434 036434",
+  "website": "https://ilposocchino.com/"
  },
  {
   "id": "poi-N4324533172",
@@ -851,7 +878,7 @@
   "category": "ristorante",
   "lat": 45.961896,
   "lon": 12.676329,
-  "address": "",
+  "address": "Viale Aquileia 9",
   "osm": "poi-N848178826"
  },
  {
@@ -869,7 +896,7 @@
   "category": "ristorante",
   "lat": 45.973244,
   "lon": 12.663377,
-  "address": "",
+  "address": "Viale Venezia 119",
   "osm": "poi-W36553830"
  },
  {
@@ -887,8 +914,9 @@
   "category": "ristorante",
   "lat": 45.962117,
   "lon": 12.656847,
-  "address": "",
-  "osm": "poi-N7820590869"
+  "address": "Viale Guglielmo Marconi 14/A",
+  "osm": "poi-N7820590869",
+  "phone": "+39 388 852 0205"
  },
  {
   "id": "poi-N848178814",
@@ -896,7 +924,7 @@
   "category": "ristorante",
   "lat": 45.962309,
   "lon": 12.656287,
-  "address": "",
+  "address": "Viale Guglielmo Marconi",
   "osm": "poi-N848178814"
  },
  {
@@ -905,8 +933,9 @@
   "category": "ristorante",
   "lat": 45.95724,
   "lon": 12.659439,
-  "address": "",
-  "osm": "poi-N13784992177"
+  "address": "Via Cesare Battisti 2",
+  "osm": "poi-N13784992177",
+  "phone": "0434 20337"
  },
  {
   "id": "poi-W36427606",
@@ -932,7 +961,7 @@
   "category": "ristorante",
   "lat": 45.9539,
   "lon": 12.660564,
-  "address": "",
+  "address": "Piazza San Marco 13",
   "osm": "poi-N445010670"
  },
  {
@@ -941,7 +970,7 @@
   "category": "ristorante",
   "lat": 45.968674,
   "lon": 12.679588,
-  "address": "",
+  "address": "Via Generale Antonio Cantore 86",
   "osm": "poi-N2411891917"
  },
  {
@@ -950,7 +979,7 @@
   "category": "ristorante",
   "lat": 45.969121,
   "lon": 12.651507,
-  "address": "",
+  "address": "Via Montereale 41",
   "osm": "poi-N2412154747"
  },
  {
@@ -959,8 +988,9 @@
   "category": "ristorante",
   "lat": 45.966439,
   "lon": 12.653286,
-  "address": "",
-  "osm": "poi-N2412154753"
+  "address": "Via Montereale 22",
+  "osm": "poi-N2412154753",
+  "phone": "0434 362661"
  },
  {
   "id": "poi-N2411891899",
@@ -968,7 +998,7 @@
   "category": "ristorante",
   "lat": 45.968072,
   "lon": 12.681488,
-  "address": "",
+  "address": "Via Vittorio Veneto",
   "osm": "poi-N2411891899"
  },
  {
@@ -977,8 +1007,10 @@
   "category": "ristorante",
   "lat": 45.955536,
   "lon": 12.661491,
-  "address": "",
-  "osm": "poi-N445512753"
+  "address": "Via della Motta 20/A",
+  "osm": "poi-N445512753",
+  "phone": "0434 20520",
+  "website": "https://www.fratellimartin.it/"
  },
  {
   "id": "poi-N3765089991",
@@ -995,8 +1027,9 @@
   "category": "ristorante",
   "lat": 45.963336,
   "lon": 12.651483,
-  "address": "",
-  "osm": "poi-N410104304"
+  "address": "Viale Michelangelo Grigoletti 13",
+  "osm": "poi-N410104304",
+  "phone": "0434 362459"
  },
  {
   "id": "poi-W1220705050",
@@ -1013,7 +1046,7 @@
   "category": "ristorante",
   "lat": 45.95005,
   "lon": 12.693214,
-  "address": "",
+  "address": "Via Pravolton",
   "osm": "poi-N1876698307"
  },
  {
@@ -1031,8 +1064,9 @@
   "category": "ristorante",
   "lat": 45.958248,
   "lon": 12.66128,
-  "address": "",
-  "osm": "poi-N13789420140"
+  "address": "Viale Cossetti 3",
+  "osm": "poi-N13789420140",
+  "phone": "+39 327 539 6971"
  },
  {
   "id": "poi-N445015500",
@@ -1040,8 +1074,10 @@
   "category": "ristorante",
   "lat": 45.958689,
   "lon": 12.658637,
-  "address": "",
-  "osm": "poi-N445015500"
+  "address": "Piazza Cavour 6",
+  "osm": "poi-N445015500",
+  "phone": "0434 521840",
+  "website": "https://twisterpizza.it/"
  },
  {
   "id": "poi-N6944105497",

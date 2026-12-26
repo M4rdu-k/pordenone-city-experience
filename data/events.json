@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:14:27Z",
+ "updated": "2026-12-26T07:22:15Z",
  "items": [
   {
    "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -2225,6 +2225,60 @@
    "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
+   "id": "n2027-mostra-giornata-del-tricolore-2027-01-04",
+   "cat": {
+    "it": "Mostre",
+    "en": "Exhibitions",
+    "de": "Ausstellungen",
+    "sl": "Razstave"
+   },
+   "title": {
+    "it": "Mostra per la Giornata del Tricolore",
+    "en": "Exhibition for Tricolour Day",
+    "de": "Ausstellung zum Tag der Trikolore",
+    "sl": "Razstava ob dnevu trobojnice"
+   },
+   "who": {
+    "it": "Associazione Nazionale Bersaglieri di Pordenone",
+    "en": "Associazione Nazionale Bersaglieri di Pordenone",
+    "de": "Associazione Nazionale Bersaglieri di Pordenone",
+    "sl": "Associazione Nazionale Bersaglieri di Pordenone"
+   },
+   "what": {
+    "it": "Mostra in occasione della Giornata del Tricolore.",
+    "en": "Exhibition on the occasion of Tricolour Day.",
+    "de": "Ausstellung zum Tag der Trikolore.",
+    "sl": "Razstava ob dnevu trobojnice."
+   },
+   "where": {
+    "it": "Chiostro della Biblioteca civica, Piazza XX Settembre, Pordenone",
+    "en": "Chiostro della Biblioteca civica, Piazza XX Settembre, Pordenone",
+    "de": "Chiostro della Biblioteca civica, Piazza XX Settembre, Pordenone",
+    "sl": "Chiostro della Biblioteca civica, Piazza XX Settembre, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati dalla fonte: vedi la scheda ufficiale del Comune.",
+    "en": "Participation details not stated by the source: see the official municipal page.",
+    "de": "Teilnahmedetails von der Quelle nicht angegeben: siehe offizielle Seite der Gemeinde.",
+    "sl": "Podrobnosti o udeležbi v viru niso navedene: glej uradno stran občine."
+   },
+   "hours": {
+    "it": "09:00-19:00",
+    "en": "09:00-19:00",
+    "de": "09:00-19:00",
+    "sl": "09:00-19:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-04",
+   "end": "2027-01-10",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
    "id": "n26-big-manu-2027-01-05",
    "cat": {
     "it": "Musica",
@@ -2277,6 +2331,114 @@
    "start": "2027-01-05",
    "end": "2027-01-05",
    "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/christmas-festival-2026/big-manu-dj"
+  },
+  {
+   "id": "n2026-panevin-di-villanova-2027-01-05",
+   "cat": {
+    "it": "Tradizioni",
+    "en": "Traditions",
+    "de": "Traditionen",
+    "sl": "Tradicije"
+   },
+   "title": {
+    "it": "Panevin di Villanova",
+    "en": "Panevin di Villanova",
+    "de": "Panevin di Villanova",
+    "sl": "Panevin di Villanova"
+   },
+   "who": {
+    "it": "Villanova di Pordenone",
+    "en": "Villanova di Pordenone",
+    "de": "Villanova di Pordenone",
+    "sl": "Villanova di Pordenone"
+   },
+   "what": {
+    "it": "Falò dell'Epifania, tradizione friulana.",
+    "en": "Epiphany bonfire, a Friulian tradition.",
+    "de": "Dreikönigsfeuer, eine friaulische Tradition.",
+    "sl": "Praznični ogenj ob razglasitvi Gospodovega, furlanska tradicija."
+   },
+   "where": {
+    "it": "Centro sportivo A. Lupieri, Villanova, Pordenone",
+    "en": "Centro sportivo A. Lupieri, Villanova, Pordenone",
+    "de": "Centro sportivo A. Lupieri, Villanova, Pordenone",
+    "sl": "Centro sportivo A. Lupieri, Villanova, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati dalla fonte: vedi la scheda ufficiale del Comune.",
+    "en": "Participation details not stated by the source: see the official municipal page.",
+    "de": "Teilnahmedetails von der Quelle nicht angegeben: siehe offizielle Seite der Gemeinde.",
+    "sl": "Podrobnosti o udeležbi v viru niso navedene: glej uradno stran občine."
+   },
+   "hours": {
+    "it": "19:30",
+    "en": "19:30",
+    "de": "19:30",
+    "sl": "19:30"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
+  },
+  {
+   "id": "n2026-il-pan-e-vin-de-pordenon-2027-01-05",
+   "cat": {
+    "it": "Tradizioni",
+    "en": "Traditions",
+    "de": "Traditionen",
+    "sl": "Tradicije"
+   },
+   "title": {
+    "it": "Il Pan e Vin de Pordenon",
+    "en": "Il Pan e Vin de Pordenon",
+    "de": "Il Pan e Vin de Pordenon",
+    "sl": "Il Pan e Vin de Pordenon"
+   },
+   "who": {
+    "it": "Pordenone",
+    "en": "Pordenone",
+    "de": "Pordenone",
+    "sl": "Pordenone"
+   },
+   "what": {
+    "it": "Falò dell'Epifania, tradizione friulana.",
+    "en": "Epiphany bonfire, a Friulian tradition.",
+    "de": "Dreikönigsfeuer, eine friaulische Tradition.",
+    "sl": "Praznični ogenj ob razglasitvi Gospodovega, furlanska tradicija."
+   },
+   "where": {
+    "it": "Villaggio del Fanciullo, Viale de la Comina 25, Pordenone",
+    "en": "Villaggio del Fanciullo, Viale de la Comina 25, Pordenone",
+    "de": "Villaggio del Fanciullo, Viale de la Comina 25, Pordenone",
+    "sl": "Villaggio del Fanciullo, Viale de la Comina 25, Pordenone"
+   },
+   "how": {
+    "it": "Dettagli di partecipazione non indicati dalla fonte: vedi la scheda ufficiale del Comune.",
+    "en": "Participation details not stated by the source: see the official municipal page.",
+    "de": "Teilnahmedetails von der Quelle nicht angegeben: siehe offizielle Seite der Gemeinde.",
+    "sl": "Podrobnosti o udeležbi v viru niso navedene: glej uradno stran občine."
+   },
+   "hours": {
+    "it": "20:00",
+    "en": "20:00",
+    "de": "20:00",
+    "sl": "20:00"
+   },
+   "price": {
+    "it": "",
+    "en": "",
+    "de": "",
+    "sl": ""
+   },
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "sourceUrl": "https://natale.comune.pordenone.it/"
   },
   {
    "id": "n26-mainstream-2027-01-06",

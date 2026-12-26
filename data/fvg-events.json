@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:14:27Z",
+ "updated": "2026-12-26T07:22:15Z",
  "ev": [
   {
    "t": "Presepe vivente di Sutrio",
@@ -572,6 +572,16 @@
    ]
   },
   {
+   "t": "Sawa Sawa",
+   "d": "2027-01-13",
+   "p": "Artegna",
+   "u": "https://ertfvg.it/calendario/",
+   "s": "ert",
+   "c": [
+    "cultura"
+   ]
+  },
+  {
    "t": "Nemici come prima",
    "d": "2027-01-14",
    "p": "Fagagna",
@@ -675,6 +685,16 @@
    "t": "RiconoScienza",
    "d": "2027-01-16",
    "p": "Povoletto / Reana del Rojale",
+   "u": "https://ertfvg.it/calendario/",
+   "s": "ert",
+   "c": [
+    "cultura"
+   ]
+  },
+  {
+   "t": "RiconoScienza",
+   "d": "2027-01-16",
+   "p": "Povoletto",
    "u": "https://ertfvg.it/calendario/",
    "s": "ert",
    "c": [

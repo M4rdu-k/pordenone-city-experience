@@ -30,7 +30,7 @@ test("Telefriuli: canale, sito, diretta, contatti e social nelle 4 lingue", () =
     for (const s of ['id="telefriuli"', 'href="#telefriuli"', "<dd>11</dd>", "https://www.telefriuli.it/streaming/", "mailto:redazione@telefriuli.it", "tel:+3904341881790", "https://www.facebook.com/Telefriuli", "https://www.instagram.com/telefriuli", "https://www.youtube.com/@telefriuli11", "https://x.com/Telefriuli1", "https://t.me/telefriuli_it"])
       assert.ok(h.includes(s), l + " " + s);
   }
-  assert.ok(w.includes("televisioni locali Il13 e Telefriuli"), "llms.txt");
+  assert.ok(w.includes("Il13, Telefriuli, TV12 e Telequattro"), "llms.txt");
 });
 
 test("testate: solo le quattro richieste, link https", () => {
@@ -52,4 +52,11 @@ test("Worker: sorgente incorporato, rotta, menu n. 23, sitemap, gruppo menu, sch
   assert.ok(w.includes('"media-di-meo": "'));
   const names = new Set(w.match(/3qon-egcubcce-p\d+\.js/g));
   assert.equal(names.size, 1);
+});
+
+test("TV12, Telequattro, TrueStory nelle 4 lingue", () => {
+  for (const l of ["it", "en", "de", "sl"]) {
+    const h = main(l);
+    for (const s of ["https://tv12.medianordest.it/", "https://telequattro.medianordest.it/", "attivita-e-progetti/truestory", "<b>12</b>", "<b>10</b>"]) assert.ok(h.includes(s), l + " " + s);
+  }
 });

@@ -54,6 +54,15 @@ const __ML_TF = {
   de: { t: "Telefriuli ist ein privater Fernsehsender aus Friaul-Julisch Venetien, seit 1978 auf Sendung und mit einem Büro in Pordenone. Er zeigt die Nachrichten Telegiornale FVG, Meldungen auf Furlanisch, Sport und Hintergrundberichte aus der Region.", chd: "auf der Fernbedienung in Friaul-Julisch Venetien", sky: "Sky Q", site: "Website", live: "Livestream", liveT: "Telefriuli online ansehen", pn: "Büro Pordenone", hq: "Firmensitz", mail: "E-Mail", wa: "WhatsApp", soc: "Offizielle Profile von Telefriuli", src: "Telefriuli: Kontakt", yt: "Telefriuli: offizieller YouTube-Kanal", checked: "Daten am 23. Dezember 2026 gelesen: bitte vor Verwendung von Kanalnummer oder Kontakt prüfen." },
   sl: { t: "Telefriuli je zasebna televizija Furlanije - Julijske krajine, v etru od leta 1978, s pisarno v Pordenonu. Predvaja dnevnik Telegiornale FVG, novice v furlanščini, šport in poglobljene prispevke o območju.", chd: "na daljincu v Furlaniji - Julijski krajini", sky: "Sky Q", site: "Spletna stran", live: "V živo", liveT: "Glejte Telefriuli na spletu", pn: "Pisarna v Pordenonu", hq: "Sedež podjetja", mail: "E-pošta", wa: "WhatsApp", soc: "Uradni profili Telefriuli", src: "Telefriuli: stiki", yt: "Telefriuli: uradni kanal YouTube", checked: "Podatki prebrani 23. decembra 2026: pred uporabo številke kanala ali stika jih preverite." }
 };
+// TV12, Telequattro (siti ufficiali letti il 27 dicembre 2026) e TrueStory (pagina del Comune).
+const __ML_TS = "https://www.comune.pordenone.it/it/amministrazione/attivita-e-progetti/truestory";
+const __ML_TV2 = [["tv12", "TV12", 12, "https://tv12.medianordest.it/"], ["telequattro", "Telequattro", 10, "https://telequattro.medianordest.it/"]];
+const __ML_MORE = {
+  it: { h: "Altre TV in Friuli Venezia Giulia", d: ["Emittente del network Medianordest, sul digitale terrestre in Friuli Venezia Giulia.", "Televisione regionale con sede a Trieste, in onda dal 1977."], site: "Sito ufficiale", ts: "TrueStory, la web radio dei giovani di Pordenone.", tsGo: "TrueStory sul sito del Comune", ck: "Canali letti il 27 dicembre 2026 dai siti delle emittenti." },
+  en: { h: "More TV in Friuli Venezia Giulia", d: ["Channel of the Medianordest network, on digital terrestrial television in Friuli Venezia Giulia.", "Regional television based in Trieste, on air since 1977."], site: "Official website", ts: "TrueStory, the web radio run by young people in Pordenone.", tsGo: "TrueStory on the City Council website", ck: "Channel numbers read on 27 December 2026 from the broadcasters’ websites." },
+  de: { h: "Weitere Sender in Friaul-Julisch Venetien", d: ["Sender des Netzwerks Medianordest, über Digitalantenne in Friaul-Julisch Venetien.", "Regionalfernsehen mit Sitz in Triest, seit 1977 auf Sendung."], site: "Offizielle Website", ts: "TrueStory, das Webradio der Jugendlichen von Pordenone.", tsGo: "TrueStory auf der Website der Stadt", ck: "Kanalnummern am 27. Dezember 2026 von den Websites der Sender gelesen." },
+  sl: { h: "Druge televizije v Furlaniji - Julijski krajini", d: ["Postaja mreže Medianordest, na prizemni digitalni televiziji v Furlaniji - Julijski krajini.", "Deželna televizija s sedežem v Trstu, v eteru od leta 1977."], site: "Uradna spletna stran", ts: "TrueStory, spletni radio mladih iz Pordenona.", tsGo: "TrueStory na spletni strani občine", ck: "Številke kanalov prebrane 27. decembra 2026 s spletnih strani postaj." }
+};
 const __ML_STYLE = `
 .ml{background:#0f213d;color:#f4f1ea}.ml a{color:#e3b45f;text-decoration:underline;text-underline-offset:3px}.ml a:focus-visible,.ml button:focus-visible{outline:3px solid #e3b45f;outline-offset:3px}
 .ml h1,.ml h2,.ml h3{font-family:var(--font-display,Georgia,serif);font-weight:400;line-height:1.08;margin:0}.ml p{line-height:1.65;margin:0}
@@ -77,7 +86,7 @@ const __ML_STYLE = `
 @media(prefers-reduced-motion:reduce){.ml *{transition:none!important}}
 `;
 function __mlMain(lang) {
-  const T = __ML_TXT[lang] || __ML_TXT.en, F = __ML_TF[lang] || __ML_TF.en, x = __atlEsc;
+  const T = __ML_TXT[lang] || __ML_TXT.en, F = __ML_TF[lang] || __ML_TF.en, M = __ML_MORE[lang] || __ML_MORE.en, x = __atlEsc;
   const ext = (u, t) => `<a href="${x(u)}" target="_blank" rel="noopener noreferrer">${x(t)}<span class="sr-only"> (${x(T.ext)})</span></a>`;
   const tts = (id, what) => `<button type="button" class="ml-tts" data-tts="${id}" data-lang="${T.l}" data-l-start="${x(T.listen)}" data-l-stop="${x(T.stop)}" aria-pressed="false" aria-label="${x(T.listen + ": " + what)}"><span aria-hidden="true">▶ </span><span data-tts-label>${x(T.listen)}</span></button>`;
   const papers = __ML_PAPERS.map(([k, n, u], i) => `<li><article class="ml-card" aria-labelledby="ml-p${i}"><div class="ml-logo"><img src="/letterati/${k}.webp?v=${__LIT_VER}" alt="" width="480" height="240" loading="lazy" decoding="async"></div><div class="ml-body"><h3 id="ml-p${i}">${x(n)}</h3><p>${x(T.pd[i])}</p><p class="ml-go">${ext(u, T.go + ": " + n)}</p></div></article></li>`).join("");
@@ -85,7 +94,7 @@ function __mlMain(lang) {
   return `<main id="main" class="flex-1 ml"><style>${__ML_STYLE}</style>`
     + `<header class="ml-hero"><div class="ml-w"><div id="ml-intro"><h1>${x(T.title)}</h1><p>${x(T.lead)}</p></div>${tts("ml-intro", T.title)}<nav aria-label="${x(T.nav)}"><ul class="ml-nav"><li><a href="#testate">${x(T.pt)}</a></li><li><a href="/${lang}/radio">${x(T.rt)}</a></li><li><a href="#tv">${x(T.tt)}: ${x(T.tn)}</a></li><li><a href="#telefriuli">${x(T.tt)}: Telefriuli</a></li></ul></nav></div></header>`
     + `<section id="testate" class="ml-sec" aria-labelledby="testate-h"><div class="ml-w"><div id="testate-t"><h2 id="testate-h">${x(T.pt)}</h2><p class="ml-sub">${x(T.pl)}</p></div>${tts("testate-t", T.pt)}<ul class="ml-grid">${papers}</ul></div></section>`
-    + `<section id="radio" class="ml-sec" aria-labelledby="radio-h"><div class="ml-w"><h2 id="radio-h">${x(T.rt)}</h2><div class="ml-radio"><p>${x(T.rd)}</p><a href="/${lang}/radio">${x(T.rg)}</a></div></div></section>`
+    + `<section id="radio" class="ml-sec" aria-labelledby="radio-h"><div class="ml-w"><h2 id="radio-h">${x(T.rt)}</h2><div class="ml-radio"><p>${x(T.rd)}</p><a href="/${lang}/radio">${x(T.rg)}</a></div><div class="ml-radio" style="margin-top:1rem"><p>${x(M.ts)}</p>${ext(__ML_TS, M.tsGo)}</div></div></section>`
     + `<section id="tv" class="ml-sec ml-tv" aria-labelledby="tv-h"><div class="ml-w ml-tvgrid"><div><div class="ml-ch"><b aria-hidden="true">14</b><span>${x(T.ch)} 14 ${x(T.chd)}</span></div><figure class="ml-fig"><img src="/letterati/media-di-meo.webp?v=${__LIT_VER}" alt="${x(T.dm)}" width="399" height="399" loading="lazy" decoding="async"></figure></div>`
     + `<div><div id="tv-t"><h2 id="tv-h">${x(T.tt)}: ${x(T.tn)}</h2><p>${x(T.tl)}</p></div>${tts("tv-t", T.tt)}<dl><dt>${x(T.ch)}</dt><dd>14</dd><dt>${x(T.ed)}</dt><dd>${x(T.edd)}</dd><dt>${x(T.ad)}</dt><dd><address style="font-style:normal">${x(T.add)}</address></dd><dt>${x(T.tel)}</dt><dd><a href="tel:+390434185533">+39 0434 185 5533</a></dd></dl>`
     + `<p>${x(T.dm)}. <a href="/${lang}/discover#person-di-meo">${x(T.dml)}</a></p>${social}`
@@ -96,6 +105,9 @@ function __mlMain(lang) {
     + `<dt>${x(F.mail)}</dt><dd><a href="mailto:redazione@telefriuli.it">redazione@telefriuli.it</a></dd><dt>${x(F.wa)}</dt><dd>${ext("https://wa.me/393388655950", "+39 338 865 5950")}</dd></dl>`
     + `<h3 style="margin-top:1.5rem;font-size:1.4rem">${x(F.soc)}</h3><ul class="ml-soc">${__ML_TF.social.map(([n, u]) => `<li>${ext(u, n)}</li>`).join("")}</ul>`
     + `<h3 style="margin-top:1.75rem;font-size:1.2rem">${x(T.src)}</h3><ul class="ml-src"><li>${ext("https://www.telefriuli.it/contatti/", F.src)}</li><li>${ext("https://www.youtube.com/@telefriuli11", F.yt)}</li></ul><p class="ml-more">${x(F.checked)}</p></div></div></section>`
+    + `<section id="altre-tv" class="ml-sec" aria-labelledby="altre-tv-h"><div class="ml-w"><div id="altre-tv-t"><h2 id="altre-tv-h">${x(M.h)}</h2></div>${tts("altre-tv-t", M.h)}<ul class="ml-grid">`
+    + __ML_TV2.map(([k, n, c, u], i) => `<li><article class="ml-card" aria-labelledby="ml-${k}"><div class="ml-body"><h3 id="ml-${k}">${x(n)}</h3><p>${x(T.ch)} <b>${c}</b></p><p>${x(M.d[i])}</p><p class="ml-go">${ext(u, M.site + " " + n)}</p></div></article></li>`).join("")
+    + `</ul><p class="ml-more">${x(M.ck)}</p></div></section>`
     + `</main>`;
 }
 async function __mediaPage(request, ui) {

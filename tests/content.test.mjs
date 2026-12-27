@@ -468,7 +468,7 @@ test("Sezione ATVO: mappa della rete ingrandibile con credito", () => {
 });
 
 test("Scopri il Friuli Venezia Giulia: sottopagina in 4 lingue, rotte, sitemap, link da Scopri", () => {
-  for (const k of ["scopri-il-friuli-venezia-giulia", "discover-friuli-venezia-giulia", '"/it/scopri-il-friuli-venezia-giulia": ["it", "fvg"]', "__fvgPageHtml", "__FVGLINK_JS", "fvg-card", '"fvg-logo-regione": "', '"fvg-io-sono": "', "/letterati/fvg-logo-regione.webp", "www.regione.fvg.it", "www.turismofvg.it", "Massimiliano Fedriga", "una terra da scoprire", "ein Land zum Entdecken", "za odkrivanje", "a land to discover", "Palmanova", "Anzil", "Zilli"]) assert.ok(w.includes(k), k);
+  for (const k of ["scopri-il-friuli-venezia-giulia", "discover-friuli-venezia-giulia", '"/it/scopri-il-friuli-venezia-giulia": ["it", "fvg"]', "__fvgPageHtml", "__FVGLINK_JS", "fvg-card", '"fvg-logo-regione": "', "Aerial_image_of_Grado", "CC BY-SA 4.0", "/letterati/fvg-logo-regione.webp", "www.regione.fvg.it", "www.turismofvg.it", "Massimiliano Fedriga", "una terra da scoprire", "ein Land zum Entdecken", "za odkrivanje", "a land to discover", "Palmanova", "Anzil", "Zilli"]) assert.ok(w.includes(k), k);
   assert.ok(w.includes('rt[1] !== "fvg"'), "de/sl devono usare la propria lingua");
 });
 
@@ -754,4 +754,8 @@ test('Scheda Comune: link LinkedIn ufficiale della pagina aziendale', () => {
 
 test("giunta regionale: scheda occupazione con immagine e testo alternativo", () => {
   for (const k of ['"fvg-fedriga-occupazione": "', "/letterati/fvg-fedriga-occupazione.webp", "__FVG_OCC.alt[ix]", "<blockquote>${E(__FVG_OCC.quote[ix])}</blockquote>"]) assert.ok(w.includes(k), k);
+});
+
+test("Marchio Io sono FVG rimosso", () => {
+  assert.ok(!w.includes("fvg-io-sono"));
 });

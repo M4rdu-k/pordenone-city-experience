@@ -50,7 +50,8 @@
       if (!d) {
         d = document.createElement("div");
         d.id = "fvg-ev-link"; d.className = "container-page"; d.style.cssText = "padding-top:1rem;padding-bottom:1.5rem";
-        d.innerHTML = '<a href="' + E[2] + '" style="display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;padding:1rem 1.3rem;border:1px solid rgba(227,180,95,.6);background:#0f213d;text-decoration:none;color:#f4f1ea"><span style="display:inline-block;padding:.75rem 1.1rem;background:#e3b45f;color:#0f213d;font:600 .72rem/1 system-ui;letter-spacing:.14em;text-transform:uppercase">' + E[0] + ' &rarr;</span><span style="flex:1 1 16rem;line-height:1.5">' + E[1] + '</span></a>';
+        d.innerHTML = '<a href="' + E[2] + '" style="display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;padding:1rem 1.3rem;border:1px solid rgba(227,180,95,.6);background:#0f213d;text-decoration:none;color:#f4f1ea"><span style="display:inline-block;padding:.75rem 1.1rem;background:#e3b45f;color:#0f213d;font:600 .72rem/1 system-ui;letter-spacing:.14em;text-transform:uppercase">' + E[0] + ' &rarr;</span><span style="flex:1 1 16rem;line-height:1.5">' + E[1] + '</span></a>'
+          + '<p style="margin:.8rem 0 0;line-height:1.5">' + {it: "Informazioni e biglietti sugli eventi in regione", en: "Information and tickets for events in the region", de: "Infos und Tickets zu Veranstaltungen in der Region", sl: "Informacije in vstopnice za dogodke v deželi"}[lg] + ': <a href="https://www.mentelocale.it/pordenone/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">mentelocale Pordenone</a></p>';
       }
       if (anchor !== d && d.previousElementSibling !== anchor) anchor.insertAdjacentElement("afterend", d);
     }, 500);

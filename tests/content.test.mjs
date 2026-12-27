@@ -759,3 +759,10 @@ test("giunta regionale: scheda occupazione con immagine e testo alternativo", ()
 test("Marchio Io sono FVG rimosso", () => {
   assert.ok(!w.includes("fvg-io-sono"));
 });
+
+test("mentelocale: pagina Eventi e sezione eventi FVG", async () => {
+  const { readFileSync } = await import("node:fs");
+  const u = "https://www.mentelocale.it/pordenone/";
+  for (const f of ["../worker/worker.patched.mjs", "../tools/fvg-link-client.js", "../tools/fvg-page.js"])
+    assert.ok(readFileSync(new URL(f, import.meta.url), "utf8").includes(u), f);
+});

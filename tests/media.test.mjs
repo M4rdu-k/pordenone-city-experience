@@ -8,7 +8,7 @@ const src = read("../tools/media-page.js");
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const { main, TXT, PAPERS, SOCIAL } = new Function("__atlEsc", "__LIT_VER", src + "\nreturn { main: __mlMain, TXT: __ML_TXT, PAPERS: __ML_PAPERS, SOCIAL: __ML_SOCIAL };")(esc, "1");
 
-test("pagina: 4 lingue, un h1, tre sezioni, audio, link alle 4 testate, radio verso pagina esistente", () => {
+test("pagina: 4 lingue, un h1, tre sezioni, audio, link alle testate, radio verso pagina esistente", () => {
   for (const l of ["it", "en", "de", "sl"]) {
     const h = main(l);
     assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, l);
@@ -33,8 +33,8 @@ test("Telefriuli: canale, sito, diretta, contatti e social nelle 4 lingue", () =
   assert.ok(w.includes("Il13, Telefriuli, TV12 e Telequattro"), "llms.txt");
 });
 
-test("testate: solo le quattro richieste, link https", () => {
-  assert.deepEqual(PAPERS.map((p) => p[1]), ["PordenoneToday", "PordenoneOggi", "Il Gazzettino", "Messaggero Veneto"]);
+test("testate: solo le cinque richieste, link https", () => {
+  assert.deepEqual(PAPERS.map((p) => p[1]), ["PordenoneToday", "PordenoneOggi", "Il Gazzettino", "Messaggero Veneto", "Diario FVG"]);
   for (const p of PAPERS) assert.match(p[2], /^https:\/\//);
   for (const s of SOCIAL) assert.match(s[2], /^https:\/\//);
 });
@@ -60,3 +60,5 @@ test("TV12, Telequattro, TrueStory nelle 4 lingue", () => {
     for (const s of ["https://tv12.medianordest.it/", "https://telequattro.medianordest.it/", "attivita-e-progetti/truestory", "<b>12</b>", "<b>10</b>"]) assert.ok(h.includes(s), l + " " + s);
   }
 });
+
+test("logo Diario FVG servito dal Worker", () => assert.ok(w.includes('"news-diario-fvg": "UklGR')));

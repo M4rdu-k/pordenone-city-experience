@@ -6,7 +6,8 @@ const __ML_PAPERS = [
   ["news-pordenone-today", "PordenoneToday", "https://www.pordenonetoday.it/"],
   ["news-pordenone-oggi", "PordenoneOggi", "https://www.pordenoneoggi.it/"],
   ["news-il-gazzettino", "Il Gazzettino", "https://www.ilgazzettino.it/nordest/pordenone/"],
-  ["news-messaggero-veneto", "Messaggero Veneto", "https://www.messaggeroveneto.it/pordenone/"]
+  ["news-messaggero-veneto", "Messaggero Veneto", "https://www.messaggeroveneto.it/pordenone/"],
+  ["news-diario-fvg", "Diario FVG", "https://www.diariofvg.it/pordenone/"]
 ];
 // Profili ufficiali di Il13: [chiave, nome, url]. Si mostrano solo quelli con indirizzo verificato.
 const __ML_SOCIAL = [];
@@ -15,7 +16,7 @@ const __ML_SRC_TG = "http://www.udine20.it/il13tv-news-21-agosto-2018/";
 const __ML_TXT = {
   it: { l: "it-IT", title: "Media locali", desc: "Testate editoriali, radio e televisione che raccontano Pordenone: dove leggere, ascoltare e guardare le notizie del territorio.", lead: "Giornali, radio e televisione che raccontano Pordenone: dove leggere, ascoltare e guardare le notizie della città.", listen: "Ascolta", stop: "Ferma", nav: "Sezioni di questa pagina", ext: "si apre in una nuova scheda",
     pt: "Testate editoriali locali", pl: "Le testate con una sezione dedicata a Pordenone. L’elenco non è esaustivo.", go: "Sezione Pordenone",
-    pd: ["Notizie, cronaca ed eventi di Pordenone e dintorni, online.", "Giornale online con le notizie del Pordenonese.", "Quotidiano del Nord Est: la sezione dedicata a Pordenone.", "Quotidiano del Friuli, fondato a Udine nel 1946, con l’edizione di Pordenone."],
+    pd: ["Notizie, cronaca ed eventi di Pordenone e dintorni, online.", "Giornale online con le notizie del Pordenonese.", "Quotidiano del Nord Est: la sezione dedicata a Pordenone.", "Quotidiano del Friuli, fondato a Udine nel 1946, con l’edizione di Pordenone.", "Giornale online del Friuli Venezia Giulia: la sezione dedicata a Pordenone."],
     rt: "Radio locali", rd: "Le emittenti radio di Pordenone sono nella pagina Radio.", rg: "Vai alla pagina Radio",
     tt: "TV locale", tn: "Il13", tl: "Il13 è la televisione locale di Pordenone, in onda dal 2018 con telegiornale, interviste e approfondimenti su attualità, economia e territorio del Friuli Venezia Giulia.",
     ch: "Canale", chd: "sul telecomando in Friuli Venezia Giulia (non più il 13)", ed: "Editore", edd: "Il Tredici S.r.l.", ad: "Sede", add: "Via della Motta 13, 33170 Pordenone", tel: "Telefono",
@@ -23,7 +24,7 @@ const __ML_TXT = {
     checked: "Dati letti il 9 dicembre 2026: verificali prima di contare su un canale o un recapito." },
   en: { l: "en-GB", title: "Local media", desc: "Local newspapers, radio and television covering Pordenone: where to read, listen to and watch the news of the area.", lead: "Newspapers, radio and television that cover Pordenone: where to read, listen to and watch the city’s news.", listen: "Listen", stop: "Stop", nav: "Sections on this page", ext: "opens in a new tab",
     pt: "Local newspapers", pl: "Titles with a section dedicated to Pordenone. The list is not exhaustive.", go: "Pordenone section",
-    pd: ["News, crime reports and events from Pordenone and around, online.", "Online paper with news from the Pordenone area.", "North-East daily: its section dedicated to Pordenone.", "Daily of Friuli, founded in Udine in 1946, with a Pordenone edition."],
+    pd: ["News, crime reports and events from Pordenone and around, online.", "Online paper with news from the Pordenone area.", "North-East daily: its section dedicated to Pordenone.", "Daily of Friuli, founded in Udine in 1946, with a Pordenone edition.", "Online paper of Friuli Venezia Giulia: its section dedicated to Pordenone."],
     rt: "Local radio", rd: "Pordenone’s radio stations are on the Radio page.", rg: "Go to the Radio page",
     tt: "Local TV", tn: "Il13", tl: "Il13 is Pordenone’s local television channel, on air since 2018 with a news bulletin, interviews and in-depth reports on current affairs, the economy and the territory of Friuli Venezia Giulia.",
     ch: "Channel", chd: "on the remote in Friuli Venezia Giulia (no longer 13)", ed: "Publisher", edd: "Il Tredici S.r.l.", ad: "Office", add: "Via della Motta 13, 33170 Pordenone", tel: "Phone",
@@ -31,7 +32,7 @@ const __ML_TXT = {
     checked: "Data read on 9 December 2026: please check before relying on a channel number or a contact." },
   de: { l: "de-DE", title: "Lokale Medien", desc: "Lokalzeitungen, Radio und Fernsehen, die über Pordenone berichten: wo man die Nachrichten der Stadt lesen, hören und sehen kann.", lead: "Zeitungen, Radio und Fernsehen, die über Pordenone berichten: wo man die Nachrichten der Stadt lesen, hören und sehen kann.", listen: "Anhören", stop: "Stoppen", nav: "Abschnitte dieser Seite", ext: "öffnet in neuem Tab",
     pt: "Lokale Zeitungen", pl: "Titel mit einem eigenen Bereich für Pordenone. Die Liste ist nicht vollständig.", go: "Bereich Pordenone",
-    pd: ["Nachrichten, Lokales und Veranstaltungen aus Pordenone und Umgebung, online.", "Online-Zeitung mit Nachrichten aus dem Raum Pordenone.", "Tageszeitung des Nordostens: ihr Bereich für Pordenone.", "Tageszeitung Friauls, 1946 in Udine gegründet, mit Ausgabe Pordenone."],
+    pd: ["Nachrichten, Lokales und Veranstaltungen aus Pordenone und Umgebung, online.", "Online-Zeitung mit Nachrichten aus dem Raum Pordenone.", "Tageszeitung des Nordostens: ihr Bereich für Pordenone.", "Tageszeitung Friauls, 1946 in Udine gegründet, mit Ausgabe Pordenone.", "Online-Zeitung aus Friaul-Julisch Venetien: ihr Bereich für Pordenone."],
     rt: "Lokale Radiosender", rd: "Die Radiosender von Pordenone finden Sie auf der Seite Radio.", rg: "Zur Seite Radio",
     tt: "Lokales Fernsehen", tn: "Il13", tl: "Il13 ist der lokale Fernsehsender von Pordenone, seit 2018 auf Sendung mit Nachrichten, Interviews und Hintergrundberichten zu Zeitgeschehen, Wirtschaft und Region Friaul-Julisch Venetien.",
     ch: "Kanal", chd: "auf der Fernbedienung in Friaul-Julisch Venetien (nicht mehr die 13)", ed: "Herausgeber", edd: "Il Tredici S.r.l.", ad: "Sitz", add: "Via della Motta 13, 33170 Pordenone", tel: "Telefon",
@@ -39,7 +40,7 @@ const __ML_TXT = {
     checked: "Daten am 9. Dezember 2026 gelesen: bitte vor Verwendung von Kanalnummer oder Kontakt prüfen." },
   sl: { l: "sl-SI", title: "Lokalni mediji", desc: "Lokalni časopisi, radio in televizija, ki poročajo o Pordenonu: kje brati, poslušati in gledati novice s tega območja.", lead: "Časopisi, radio in televizija, ki poročajo o Pordenonu: kje brati, poslušati in gledati novice iz mesta.", listen: "Poslušaj", stop: "Ustavi", nav: "Razdelki na tej strani", ext: "odpre se v novem zavihku",
     pt: "Lokalni časopisi", pl: "Naslovi z razdelkom o Pordenonu. Seznam ni popoln.", go: "Razdelek Pordenone",
-    pd: ["Novice, črna kronika in dogodki iz Pordenona in okolice, na spletu.", "Spletni časopis z novicami iz pordenonskega območja.", "Dnevnik severovzhoda: razdelek o Pordenonu.", "Furlanski dnevnik, ustanovljen v Vidmu leta 1946, s pordenonsko izdajo."],
+    pd: ["Novice, črna kronika in dogodki iz Pordenona in okolice, na spletu.", "Spletni časopis z novicami iz pordenonskega območja.", "Dnevnik severovzhoda: razdelek o Pordenonu.", "Furlanski dnevnik, ustanovljen v Vidmu leta 1946, s pordenonsko izdajo.", "Spletni časopis Furlanije - Julijske krajine: razdelek o Pordenonu."],
     rt: "Lokalni radio", rd: "Radijske postaje Pordenona so na strani Radio.", rg: "Na stran Radio",
     tt: "Lokalna televizija", tn: "Il13", tl: "Il13 je lokalna televizija Pordenona, v eteru od leta 2018 z dnevnikom, intervjuji in poglobljenimi prispevki o aktualnem dogajanju, gospodarstvu in območju Furlanije - Julijske krajine.",
     ch: "Kanal", chd: "na daljincu v Furlaniji - Julijski krajini (ne več 13)", ed: "Izdajatelj", edd: "Il Tredici S.r.l.", ad: "Sedež", add: "Via della Motta 13, 33170 Pordenone", tel: "Telefon",

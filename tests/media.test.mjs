@@ -54,11 +54,14 @@ test("Worker: sorgente incorporato, rotta, menu n. 23, sitemap, gruppo menu, sch
   assert.equal(names.size, 1);
 });
 
-test("TV12, Telequattro, TrueStory nelle 4 lingue", () => {
+test("TV12 e Telequattro nelle 4 lingue, niente TrueStory", () => {
   for (const l of ["it", "en", "de", "sl"]) {
     const h = main(l);
-    for (const s of ["https://tv12.medianordest.it/", "https://telequattro.medianordest.it/", "attivita-e-progetti/truestory", "<b>12</b>", "<b>10</b>"]) assert.ok(h.includes(s), l + " " + s);
+    for (const s of ["https://tv12.medianordest.it/", "https://telequattro.medianordest.it/", "<b>12</b>", "<b>10</b>"]) assert.ok(h.includes(s), l + " " + s);
+    assert.doesNotMatch(h, /truestory/i, l);
   }
 });
 
 test("logo Diario FVG servito dal Worker", () => assert.ok(w.includes('"news-diario-fvg": "UklGR')));
+
+test("TrueStory rimossa da tutto il Worker", () => assert.doesNotMatch(w, /truestory/i));

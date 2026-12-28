@@ -25,7 +25,9 @@ async function run(j) {
       await pg.goto(`${BASE}/${j.lang}${j.path}`, { waitUntil: "load", timeout: 60000 });
       // mappe, radio e iframe tengono la rete occupata: la quiete si aspetta, ma non blocca il test
       await pg.waitForNetworkIdle({ idleTime: 500, concurrency: 2, timeout: 10000 }).catch(() => {});
-      await new Promise((r) => setTimeout(r, 1500));
+      // si misura solo dopo gli script post-idratazione (etichette delle lingue, comparse)
+      await pg.waitForFunction(() => !window.__pceReady || window.__pceReady(), { timeout: 20000 }).catch(() => {});
+      await new Promise((r) => setTimeout(r, 2500));
       // scorre la pagina per completare le animazioni di comparsa (evita falsi contrasti a opacita parziale)
       await pg.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); } scrollTo(0, 0); });
       await new Promise((r) => setTimeout(r, 1200));
@@ -46,6 +48,8 @@ async function run(j) {
       if (!fv) extra.push("focus-non-visibile");
       await pg.close();
       if (!v.length && !extra.length) break;
+      // pagina di errore del server (limite CPU gratuito a freddo): si riprova dopo una pausa
+      if (tent < 2) await new Promise((r) => setTimeout(r, 8000 * (tent + 1)));
     } catch (e) { v = []; extra = []; await pg.close().catch(() => {}); if (tent === 2) throw e; continue; }
   }
   const bad = v.length + extra.length;

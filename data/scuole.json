@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:21:48Z",
+ "updated": "2026-12-28T07:24:00Z",
  "items": [
   {
    "id": "cinemazero",
@@ -131,9 +131,9 @@
     "sl": "Glasba"
    },
    "catKey": "musica",
-   "name": "Accordo SoundCem - Scuola di Musica Città di Pordenone",
-   "municipality": "Pordenone",
-   "address": "Viale Grigoletti 72/e (sede legale)",
+   "name": "SiNota (già Accordo SoundCem)",
+   "municipality": "San Vito al Tagliamento",
+   "address": "Via Fabrici 31; altre sedi a Bannia di Fiume Veneto, Morsano al Tagliamento, Cordovado (sede legale: Viale Grigoletti 72/e, Pordenone)",
    "what": {
     "it": "Corsi individuali e collettivi di strumento, canto, DJ, sound design e propedeutica, con laboratori e masterclass; sedi anche in altri comuni.",
     "en": "Individual and group courses in instrument, singing, DJ, sound design and early music, with workshops and masterclasses; other venues in nearby towns.",
@@ -229,7 +229,7 @@
    "catKey": "musica",
    "name": "Associazione Musicale Vincenzo Ruffo (Scuola di Musica Ruffo)",
    "municipality": "Sacile",
-   "address": "Via Mercato 2/A (sede legale)",
+   "address": "Via dello Stadio 9, c/o Istituto Marchesini (sede legale: Via Mercato 2/A)",
    "what": {
     "it": "Corsi di strumento (anche moderno), canto moderno, teoria e armonia, propedeutica ed ensemble, dai 3 anni.",
     "en": "Instrument courses (also modern), modern singing, theory and harmony, introductory classes and ensembles, from age 3.",
@@ -492,8 +492,8 @@
    },
    "catKey": "arte",
    "name": "LuMPY-LAB",
-   "municipality": "Pordenone",
-   "address": null,
+   "municipality": "Polcenigo",
+   "address": "Vicolo Fossal 5/2",
    "what": {
     "it": "Laboratori artistici, soprattutto di ceramica creativa: corso base, laboratori tematici, tornio e scrittura gotica medievale; per adulti, ragazzi e famiglie.",
     "en": "Art workshops, mainly creative ceramics: basic course, themed workshops, wheel throwing and medieval gothic calligraphy; for adults, young people and families.",
@@ -502,8 +502,8 @@
    },
    "website": "https://www.lumpylab.com/laboratori",
    "phone": null,
-   "email": null,
-   "sourceUrl": "https://www.lumpylab.com/laboratori"
+   "email": "infolumpylab@gmail.com",
+   "sourceUrl": "https://www.lumpylab.com/contatti"
   },
   {
    "id": "cicp-casa-zanussi",
@@ -685,7 +685,7 @@
    "catKey": "club-del-libro",
    "name": "pnleggebooklovers (pordenonelegge)",
    "municipality": "Pordenone",
-   "address": "Palazzo Badini",
+   "address": "Palazzo Badini, Via Mazzini 2",
    "what": {
     "it": "Club del libro della Fondazione pordenonelegge: ultimo mercoledì del mese, un libro diverso a incontro, a volte con autori e librai; partecipazione a pagamento, posti limitati.",
     "en": "Book club of the pordenonelegge Foundation: last Wednesday of the month, a different book each meeting, sometimes with authors and booksellers; paid participation, limited places.",
@@ -695,7 +695,7 @@
    "website": "https://www.pordenonelegge.it/tuttolanno/agenzia-culturale/pnleggebooklovers",
    "phone": null,
    "email": null,
-   "sourceUrl": "https://www.pordenonelegge.it/notizie/pnleggebooklovers-2026"
+   "sourceUrl": "https://www.pordenonelegge.it/notizie/pnleggebooklovers-2027"
   },
   {
    "id": "leggere-in-circolo-spilimbergo",
@@ -1069,7 +1069,7 @@
    "catKey": "enoteca",
    "name": "Degusteria Ferronato 1929",
    "municipality": "Pordenone",
-   "address": "Corso Vittorio Emanuele II 55",
+   "address": "Corso Vittorio Emanuele II",
    "what": {
     "it": "Locale storico del Corso: negozio di liquori e sala degustazione con oltre mille etichette e vini al calice.",
     "en": "Historic venue on the Corso: spirits shop and tasting room with over a thousand labels and wines by the glass.",
@@ -1077,7 +1077,7 @@
     "sl": "Zgodovinski lokal na Corsu: trgovina z žganimi pijačami in degustacijska soba z več kot tisoč etiketami ter vini na kozarec."
    },
    "website": "http://www.ferronato1929.it",
-   "phone": null,
+   "phone": "0434 208927",
    "email": null,
    "sourceUrl": "https://www.pordenonewithlove.it/sites/default/files/CONCENTRO_Brochure%20Locali%20Storici_165x230mm_013_10082017_H1620_%28mail%29.pdf"
   },

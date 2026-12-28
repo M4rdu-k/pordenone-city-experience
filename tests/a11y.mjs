@@ -22,7 +22,9 @@ async function run(j) {
     // senza animazioni axe misura sempre i colori finali, non i testi a meta' dissolvenza
     await pg.emulateMediaFeatures([{ name: "prefers-reduced-motion", value: "reduce" }]);
     try {
-      await pg.goto(`${BASE}/${j.lang}${j.path}`, { waitUntil: "networkidle2", timeout: 60000 });
+      await pg.goto(`${BASE}/${j.lang}${j.path}`, { waitUntil: "load", timeout: 60000 });
+      // mappe, radio e iframe tengono la rete occupata: la quiete si aspetta, ma non blocca il test
+      await pg.waitForNetworkIdle({ idleTime: 500, concurrency: 2, timeout: 10000 }).catch(() => {});
       await new Promise((r) => setTimeout(r, 1500));
       // scorre la pagina per completare le animazioni di comparsa (evita falsi contrasti a opacita parziale)
       await pg.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); } scrollTo(0, 0); });

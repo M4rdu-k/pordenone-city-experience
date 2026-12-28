@@ -38,6 +38,7 @@
     ".pce-oggi li a:hover{border-color:#f6d27a}.pce-oggi small{font:400 .75rem/1.3 Inter,system-ui,sans-serif;color:#d9d3c5}" +
     ".pce-oggi a:focus-visible{outline:3px solid #f6d27a;outline-offset:2px}" +
     ".pce-oggi__all{display:inline-flex;align-items:center;min-height:44px;margin-top:.4rem;color:#f6d27a;font:600 .9rem/1.2 Inter,system-ui,sans-serif}" +
+    ".pce-oggi__now{min-height:18rem}.pce-oggi__next{min-height:19rem}@media(min-width:900px){.pce-oggi__now{min-height:11rem}.pce-oggi__next{min-height:11rem}}" +
     ".pce-oggi__msg{margin:0;font:400 .9rem/1.4 Inter,system-ui,sans-serif;color:#d9d3c5}" +
     ".pce-oggi__reg{grid-column:1/-1;min-height:var(--pce-reg-h,0);border-top:1px solid rgba(246,241,231,.25);padding-top:.8rem}";
   function safeUrl(u) { return typeof u === "string" && /^https:\/\//i.test(u) ? u : null; }
@@ -55,11 +56,11 @@
     wx.appendChild(el("span", "pce-oggi__c", L.load)); a.appendChild(wx);
     var src = el("a", "pce-oggi__src", L.src); src.href = "https://open-meteo.com/"; src.target = "_blank"; src.rel = "noopener noreferrer"; a.appendChild(src);
     var b = el("div"); var h3 = el("p", "oh3", L.now); b.appendChild(h3);
-    var ul = el("ul"); ul.setAttribute("aria-label", L.now); b.appendChild(ul);
-    var st2 = el("p", "pce-oggi__msg", L.load); b.insertBefore(st2, ul);
+    var ul = el("ul"); ul.setAttribute("aria-label", L.now); var bx = el("div", "pce-oggi__now"); bx.appendChild(ul); b.appendChild(bx);
+    var st2 = el("p", "pce-oggi__msg", L.load); bx.insertBefore(st2, ul);
     var all = el("a", "pce-oggi__all", L.all + " →"); all.href = "#today-title"; b.appendChild(all);
     var rg = el("div", "pce-oggi__reg"); var rh = el("p", "oh3", L.reg); rg.appendChild(rh);
-    var ul2 = el("ul"); ul2.setAttribute("aria-label", L.reg); var st3 = el("p", "pce-oggi__msg", L.load); rg.appendChild(st3); rg.appendChild(ul2);
+    var ul2 = el("ul"); ul2.setAttribute("aria-label", L.reg); var st3 = el("p", "pce-oggi__msg", L.load); var bx2 = el("div", "pce-oggi__next"); bx2.appendChild(st3); bx2.appendChild(ul2); rg.appendChild(bx2);
     var all2 = el("a", "pce-oggi__all", L.regAll + " →"); all2.href = L.regUrl; rg.appendChild(all2);
     inn.appendChild(a); inn.appendChild(b); inn.appendChild(rg);
     m.insertBefore(root, m.firstChild);
@@ -78,7 +79,7 @@
       var today = rome(), items = (d && d.items || []).filter(function (e) { return e && e.start && e.start <= today && (e.end || e.start) >= today; });
       items.sort(function (x, y) { var sx = (x.end || x.start) > x.start ? 1 : 0, sy = (y.end || y.start) > y.start ? 1 : 0; return sx - sy || (x.start < y.start ? -1 : x.start > y.start ? 1 : 0); });
       st2.remove();
-      if (!items.length) { b.insertBefore(el("p", "pce-oggi__msg", L.none), ul); return; }
+      if (!items.length) { bx.insertBefore(el("p", "pce-oggi__msg", L.none), ul); return; }
       items.slice(0, 4).forEach(function (e) {
         var ti = (e.title && (e.title[lang] || e.title.it)) || ""; if (!ti) return;
         var wh = (e.where && (e.where[lang] || e.where.it)) || "";
@@ -95,7 +96,7 @@
       ev.sort(function (x, y) { return x.d < y.d ? -1 : x.d > y.d ? 1 : 0; });
       var nt = ev.filter(function (e) { return e.d === today; }).length;
       st3.remove(); rh.textContent = nt >= 5 ? L.reg : L.regSoon;
-      if (!ev.length) { rg.insertBefore(el("p", "pce-oggi__msg", L.regNone), ul2); return; }
+      if (!ev.length) { bx2.insertBefore(el("p", "pce-oggi__msg", L.regNone), ul2); return; }
       ev.slice(0, 5).forEach(function (e) {
         var li = el("li"), u = safeUrl(e.u), n2;
         if (u) { n2 = el("a"); n2.href = u; n2.target = "_blank"; n2.rel = "noopener noreferrer"; } else n2 = el("span", "pce-oggi__ev");

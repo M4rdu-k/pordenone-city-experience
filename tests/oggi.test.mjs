@@ -31,3 +31,7 @@ test("riquadro Oggi: «Programmati oggi» in 4 lingue, mai «In corso adesso»",
   for (const t of ["Programmati oggi", "Scheduled today", "Heute im Programm", "Danes na sporedu"]) assert.ok(js.includes(t) && w.includes(t), t);
   for (const t of ["In corso adesso", "Happening now", "Jetzt aktuell", "Trenutno poteka"]) assert.ok(!js.includes(t) && !w.includes(t), t);
 });
+
+test("riquadro Oggi: spazio riservato alle due liste (niente scatto di layout)", () => {
+  for (const c of ["pce-oggi__now", "pce-oggi__next"]) assert.ok(js.includes(`.${c}{min-height:`) && w.includes(c), c);
+});

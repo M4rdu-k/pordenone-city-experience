@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:43:39Z",
+  "updated": "2026-12-29T05:47:58Z",
   "items": [
     {
       "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -1085,60 +1085,6 @@
       "start": "2026-12-28",
       "end": "2027-01-05",
       "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/natale-al-museo"
-    },
-    {
-      "id": "n2026-natale-con-le-renne-2026-12-28",
-      "cat": {
-        "it": "Famiglia",
-        "en": "Family",
-        "de": "Familie",
-        "sl": "Družina"
-      },
-      "title": {
-        "it": "Natale con le Renne",
-        "en": "Natale con le Renne",
-        "de": "Natale con le Renne",
-        "sl": "Natale con le Renne"
-      },
-      "who": {
-        "it": "Biblioteca civica",
-        "en": "Biblioteca civica",
-        "de": "Biblioteca civica",
-        "sl": "Biblioteca civica"
-      },
-      "what": {
-        "it": "Spettacolo per i più piccoli.",
-        "en": "Show for young children.",
-        "de": "Aufführung für kleine Kinder.",
-        "sl": "Predstava za najmlajše."
-      },
-      "where": {
-        "it": "Sala Teresina Degan, Biblioteca civica, Pordenone",
-        "en": "Sala Teresina Degan, Biblioteca civica, Pordenone",
-        "de": "Sala Teresina Degan, Biblioteca civica, Pordenone",
-        "sl": "Sala Teresina Degan, Biblioteca civica, Pordenone"
-      },
-      "how": {
-        "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
-        "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
-        "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
-        "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
-      },
-      "hours": {
-        "it": "17:00",
-        "en": "17:00",
-        "de": "17:00",
-        "sl": "17:00"
-      },
-      "price": {
-        "it": "",
-        "en": "",
-        "de": "",
-        "sl": ""
-      },
-      "start": "2026-12-28",
-      "end": "2026-12-28",
-      "sourceUrl": "https://natale.comune.pordenone.it/"
     },
     {
       "id": "n2026-note-in-vacanza-speciale-natale-2026-12-28",

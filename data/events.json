@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T05:48:06Z",
+  "updated": "2026-12-31T05:48:02Z",
   "items": [
     {
       "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -925,60 +925,6 @@
       "sourceUrl": "https://natale.comune.pordenone.it/"
     },
     {
-      "id": "n2026-winter-camp-palazzo-del-fumetto-2026-12-23",
-      "cat": {
-        "it": "Natale",
-        "en": "Christmas",
-        "de": "Weihnachten",
-        "sl": "Božič"
-      },
-      "title": {
-        "it": "Winter Camp al Palazzo del Fumetto",
-        "en": "Winter Camp at Palazzo del Fumetto",
-        "de": "Winter Camp im Palazzo del Fumetto",
-        "sl": "Zimski tabor v Palazzo del Fumetto"
-      },
-      "who": {
-        "it": "Palazzo del Fumetto",
-        "en": "Palazzo del Fumetto",
-        "de": "Palazzo del Fumetto",
-        "sl": "Palazzo del Fumetto"
-      },
-      "what": {
-        "it": "Centro invernale per bambini con arte, laboratori creativi e gioco.",
-        "en": "Winter camp for children with art, creative workshops and play.",
-        "de": "Winterbetreuung für Kinder mit Kunst, Kreativworkshops und Spiel.",
-        "sl": "Zimsko varstvo za otroke z umetnostjo, ustvarjalnicami in igro."
-      },
-      "where": {
-        "it": "Palazzo del Fumetto, Pordenone",
-        "en": "Palazzo del Fumetto, Pordenone",
-        "de": "Palazzo del Fumetto, Pordenone",
-        "sl": "Palazzo del Fumetto, Pordenone"
-      },
-      "how": {
-        "it": "Iscrizioni e costi non indicati. Confermato da: calendario Natale a Pordenone.",
-        "en": "Registration and fees not stated. Confirmed by: Natale a Pordenone calendar.",
-        "de": "Anmeldung und Kosten nicht angegeben. Bestätigt durch: Kalender Natale a Pordenone.",
-        "sl": "Prijava in cena nista navedeni. Potrjuje: koledar Natale a Pordenone."
-      },
-      "hours": {
-        "it": "23-30 dicembre, 9.00-13.00",
-        "en": "23-30 December, 9 am-1 pm",
-        "de": "23.-30. Dezember, 9-13 Uhr",
-        "sl": "23.-30. decembra, 9.00-13.00"
-      },
-      "price": {
-        "it": "",
-        "en": "",
-        "de": "",
-        "sl": ""
-      },
-      "start": "2026-12-23",
-      "end": "2026-12-30",
-      "sourceUrl": "https://natale.comune.pordenone.it/"
-    },
-    {
       "id": "n2026-avventure-natalizie-musei-2026-12-28",
       "cat": {
         "it": "Musei",
@@ -1033,60 +979,6 @@
       "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/natale-al-museo"
     },
     {
-      "id": "n2026-note-in-vacanza-speciale-natale-2026-12-28",
-      "cat": {
-        "it": "Famiglia",
-        "en": "Family",
-        "de": "Familie",
-        "sl": "Družina"
-      },
-      "title": {
-        "it": "Note in vacanza. Speciale Natale",
-        "en": "Note in vacanza. Speciale Natale",
-        "de": "Note in vacanza. Speciale Natale",
-        "sl": "Note in vacanza. Speciale Natale"
-      },
-      "who": {
-        "it": "CIAO MUSICA!",
-        "en": "CIAO MUSICA!",
-        "de": "CIAO MUSICA!",
-        "sl": "CIAO MUSICA!"
-      },
-      "what": {
-        "it": "Mattine creative per bambini dai 5 ai 10 anni.",
-        "en": "Creative mornings for children aged 5-10.",
-        "de": "Kreative Vormittage für Kinder von 5 bis 10 Jahren.",
-        "sl": "Ustvarjalni dopoldnevi za otroke od 5 do 10 let."
-      },
-      "where": {
-        "it": "Circolo Operaio Acli G. Lozer, Torre, Pordenone",
-        "en": "Circolo Operaio Acli G. Lozer, Torre, Pordenone",
-        "de": "Circolo Operaio Acli G. Lozer, Torre, Pordenone",
-        "sl": "Circolo Operaio Acli G. Lozer, Torre, Pordenone"
-      },
-      "how": {
-        "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
-        "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
-        "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
-        "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
-      },
-      "hours": {
-        "it": "08:30-12:30",
-        "en": "08:30-12:30",
-        "de": "08:30-12:30",
-        "sl": "08:30-12:30"
-      },
-      "price": {
-        "it": "",
-        "en": "",
-        "de": "",
-        "sl": ""
-      },
-      "start": "2026-12-28",
-      "end": "2026-12-30",
-      "sourceUrl": "https://natale.comune.pordenone.it/"
-    },
-    {
       "id": "n2026-un-natale-di-favole-2026-12-28",
       "cat": {
         "it": "Teatro",
@@ -1139,114 +1031,6 @@
       "start": "2026-12-28",
       "end": "2027-01-04",
       "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/un-natale-di-favole-dal-tuo-cuore-alla-scena-e-ritorno-1"
-    },
-    {
-      "id": "n2026-piru-e-il-cavaliere-di-mezzotacco-2026-12-30",
-      "cat": {
-        "it": "Famiglia",
-        "en": "Family",
-        "de": "Familie",
-        "sl": "Družina"
-      },
-      "title": {
-        "it": "Pirù e il cavaliere di Mezzotacco",
-        "en": "Pirù e il cavaliere di Mezzotacco",
-        "de": "Pirù e il cavaliere di Mezzotacco",
-        "sl": "Pirù e il cavaliere di Mezzotacco"
-      },
-      "who": {
-        "it": "Biblioteca civica",
-        "en": "Biblioteca civica",
-        "de": "Biblioteca civica",
-        "sl": "Biblioteca civica"
-      },
-      "what": {
-        "it": "Spettacolo di burattini.",
-        "en": "Puppet show.",
-        "de": "Puppentheater.",
-        "sl": "Lutkovna predstava."
-      },
-      "where": {
-        "it": "Sala Teresina Degan, Biblioteca civica, Pordenone",
-        "en": "Sala Teresina Degan, Biblioteca civica, Pordenone",
-        "de": "Sala Teresina Degan, Biblioteca civica, Pordenone",
-        "sl": "Sala Teresina Degan, Biblioteca civica, Pordenone"
-      },
-      "how": {
-        "it": "Dettagli di partecipazione non indicati. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
-        "en": "Participation details not stated. Confirmed by: the official Christmas calendar of the Municipality",
-        "de": "Teilnahmedetails nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
-        "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
-      },
-      "hours": {
-        "it": "17:00",
-        "en": "17:00",
-        "de": "17:00",
-        "sl": "17:00"
-      },
-      "price": {
-        "it": "",
-        "en": "",
-        "de": "",
-        "sl": ""
-      },
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "sourceUrl": "https://natale.comune.pordenone.it/"
-    },
-    {
-      "id": "n2026-racconti-per-le-feste-con-i-nostri-anziani-2026-12-30",
-      "cat": {
-        "it": "Feste e tradizioni",
-        "en": "Festivals & traditions",
-        "de": "Feste & Traditionen",
-        "sl": "Prazniki in tradicija"
-      },
-      "title": {
-        "it": "Racconti per le feste con i nostri anziani",
-        "en": "Racconti per le feste con i nostri anziani",
-        "de": "Racconti per le feste con i nostri anziani",
-        "sl": "Racconti per le feste con i nostri anziani"
-      },
-      "who": {
-        "it": "Fabio Scaramucci",
-        "en": "Fabio Scaramucci",
-        "de": "Fabio Scaramucci",
-        "sl": "Fabio Scaramucci"
-      },
-      "what": {
-        "it": "Racconti natalizi con Fabio Scaramucci per gli ospiti della casa.",
-        "en": "Festive storytelling with Fabio Scaramucci for the residents.",
-        "de": "Festtagsgeschichten mit Fabio Scaramucci für die Bewohner.",
-        "sl": "Praznične zgodbe s Fabiem Scaramuccijem za oskrbovance."
-      },
-      "where": {
-        "it": "Casa Serena, via Revedole 88, Pordenone",
-        "en": "Casa Serena, via Revedole 88, Pordenone",
-        "de": "Casa Serena, via Revedole 88, Pordenone",
-        "sl": "Casa Serena, via Revedole 88, Pordenone"
-      },
-      "how": {
-        "it": "Confermato dal calendario ufficiale del Comune: Natale a Pordenone (natale.comune.pordenone.it)",
-        "en": "Confirmed by the Comune's official calendar: Natale a Pordenone (natale.comune.pordenone.it)",
-        "de": "Bestätigt im offiziellen Kalender der Stadt: Natale a Pordenone (natale.comune.pordenone.it)",
-        "sl": "Potrjeno v uradnem koledarju občine: Natale a Pordenone (natale.comune.pordenone.it)"
-      },
-      "hours": {
-        "it": "16:00",
-        "en": "16:00",
-        "de": "16:00",
-        "sl": "16:00"
-      },
-      "price": {
-        "it": "Prezzo non indicato dalla fonte",
-        "en": "Price not stated by the source",
-        "de": "Preis in der Quelle nicht angegeben",
-        "sl": "Cena v viru ni navedena"
-      },
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/racconti-per-le-feste-con-i-nostri-anziani"
     },
     {
       "id": "n26-capodanno-con-i-planet-funk-e-i-dj-di-radio-deejay-2026-12-31",

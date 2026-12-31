@@ -4,120 +4,761 @@
   "validTo": "2027-01-31",
   "act": "Delibera della Giunta regionale n. 1938 del 23 dicembre 2026",
   "rates": [
-   {"zone": "0", "petrol": 0.39, "diesel": 0.30, "ex": "Trieste, Gorizia, Grado, Tarvisio"},
-   {"zone": "1", "petrol": 0.29, "diesel": 0.20, "ex": "Maniago, Gemona, Tolmezzo, Cervignano"},
-   {"zone": "2", "petrol": 0.22, "diesel": 0.16, "ex": "Pordenone, Udine, Codroipo, Aquileia"}
+   {
+    "zone": "0",
+    "petrol": 0.39,
+    "diesel": 0.3,
+    "ex": "Trieste, Gorizia, Grado, Tarvisio"
+   },
+   {
+    "zone": "1",
+    "petrol": 0.29,
+    "diesel": 0.2,
+    "ex": "Maniago, Gemona, Tolmezzo, Cervignano"
+   },
+   {
+    "zone": "2",
+    "petrol": 0.22,
+    "diesel": 0.16,
+    "ex": "Pordenone, Udine, Codroipo, Aquileia"
+   }
   ],
   "hybrid": 0.05,
   "links": [
-   {"n": "QRfvg Carburanti", "u": "https://qrcarburanti.regione.fvg.it/"},
-   {"n": "Guida Insiel all'attivazione (PDF)", "u": "https://qrcarburanti.regione.fvg.it/content/guides/Guida_attivazione_tessera_digitale.pdf"},
-   {"n": "Modulo con delega (PDF)", "u": "https://qrcarburanti.regione.fvg.it/content/doc/Modulo%20attivazione%20ID%20digitale_con%20delega.pdf"},
-   {"n": "Regione FVG: FAQ carburanti", "u": "https://www.regione.fvg.it/rafvg/cms/RAFVG/ambiente-territorio/energia/carburanti/FOGLIA1/faq/faq.html"},
-   {"n": "Regione FVG: prezzi e guida al consumatore", "u": "https://www.regione.fvg.it/rafvg/cms/RAFVG/ambiente-territorio/energia/carburanti/FOGLIA1/"},
-   {"n": "Regione FVG: zona del tuo Comune", "u": "https://carburanti.regione.fvg.it/riduzioni.asp?txArea=1"}
+   {
+    "n": "QRfvg Carburanti",
+    "u": "https://qrcarburanti.regione.fvg.it/"
+   },
+   {
+    "n": "Guida Insiel all'attivazione (PDF)",
+    "u": "https://qrcarburanti.regione.fvg.it/content/guides/Guida_attivazione_tessera_digitale.pdf"
+   },
+   {
+    "n": "Modulo con delega (PDF)",
+    "u": "https://qrcarburanti.regione.fvg.it/content/doc/Modulo%20attivazione%20ID%20digitale_con%20delega.pdf"
+   },
+   {
+    "n": "Regione FVG: FAQ carburanti",
+    "u": "https://www.regione.fvg.it/rafvg/cms/RAFVG/ambiente-territorio/energia/carburanti/FOGLIA1/faq/faq.html"
+   },
+   {
+    "n": "Regione FVG: prezzi e guida al consumatore",
+    "u": "https://www.regione.fvg.it/rafvg/cms/RAFVG/ambiente-territorio/energia/carburanti/FOGLIA1/"
+   },
+   {
+    "n": "Regione FVG: zona del tuo Comune",
+    "u": "https://carburanti.regione.fvg.it/riduzioni.asp?txArea=1"
+   }
   ]
  },
  "items": [
-  {"id": "sicurezza-abitazioni", "group": "sicurezza", "by": "comune", "opens": "2026-11-26", "closes": "2027-01-29",
-   "name": {"it": "Sicurezza in casa: abitazioni private", "en": "Home security: private homes", "de": "Sicherheit zu Hause: Privatwohnungen", "sl": "Varnost doma: zasebna stanovanja"},
-   "what": {"it": "Contributo del 60% su una spesa da 1.000 a 3.000 euro, quindi da 600 a 1.800 euro, per allarmi, telecamere, videocitofoni, porte blindate, vetri antisfondamento, grate e serrature antieffrazione. Per case a Pordenone o Cordenons di chi risiede in regione da almeno 5 anni. Domanda all'URP, per raccomandata o PEC.", "en": "A 60% grant on spending of €1,000 to €3,000 (so €600 to €1,800) for alarms, cameras, video entryphones, security doors, shatterproof glass, grilles and anti-burglary locks. For homes in Pordenone or Cordenons whose applicants have lived in the region for at least 5 years. Apply at the URP desk, by registered post or by certified email (PEC).", "de": "Zuschuss von 60 % auf Ausgaben von 1.000 bis 3.000 Euro (also 600 bis 1.800 Euro) für Alarmanlagen, Kameras, Videosprechanlagen, Sicherheitstüren, einbruchhemmendes Glas, Gitter und Schlösser. Für Wohnungen in Pordenone oder Cordenons; Antragsteller müssen seit mindestens 5 Jahren in der Region wohnen. Antrag beim URP, per Einschreiben oder PEC.", "sl": "Prispevek v višini 60 % za stroške od 1.000 do 3.000 evrov (torej od 600 do 1.800 evrov) za alarme, kamere, videodomofone, protivlomna vrata, stekla, rešetke in ključavnice. Za stanovanja v Pordenonu ali Cordenonsu; prosilec mora v deželi prebivati vsaj 5 let. Vloga pri uradu URP, s priporočeno pošto ali po PEC."},
-   "office": "Polizia Locale Pordenone-Cordenons, segreteria contabile", "phone": "0434 392892", "email": "poliziamunicipale@comune.pordenone.it", "pec": "comune.pordenone@certgov.fvg.it",
-   "url": "https://www.comune.pordenone.it/it/amministrazione/bandi-di-gara-e-avvisi-pubblici/altri-bandi-e-avvisi-pubblici/contributi-sicurezza-2026"},
-  {"id": "sicurezza-condomini", "group": "sicurezza", "by": "comune", "opens": "2026-11-26", "closes": "2027-01-29",
-   "name": {"it": "Sicurezza nei condomini: parti comuni", "en": "Security in apartment blocks: shared areas", "de": "Sicherheit in Wohnanlagen: Gemeinschaftsflächen", "sl": "Varnost v večstanovanjskih stavbah: skupni deli"},
-   "what": {"it": "Stesse regole e stessi importi del bando per le abitazioni, ma per gli impianti sulle parti comuni. La domanda la presenta l'amministratore, il legale rappresentante o un condomino delegato.", "en": "Same rules and amounts as the call for homes, but for systems in shared areas. The building manager, legal representative or an authorised owner applies.", "de": "Gleiche Regeln und Beträge wie bei Wohnungen, aber für Anlagen in Gemeinschaftsflächen. Den Antrag stellt der Verwalter, der gesetzliche Vertreter oder ein bevollmächtigter Eigentümer.", "sl": "Enaka pravila in zneski kot za stanovanja, vendar za naprave v skupnih delih. Vlogo odda upravnik, zakoniti zastopnik ali pooblaščeni lastnik."},
-   "office": "Polizia Locale Pordenone-Cordenons, segreteria contabile", "phone": "0434 392893", "email": "poliziamunicipale@comune.pordenone.it", "pec": "comune.pordenone@certgov.fvg.it",
-   "url": "https://www.comune.pordenone.it/it/novita/bando-per-sistemi-di-sicurezza-in-case-private-e-condomini"},
-  {"id": "casa-lavori-programmati", "group": "casa", "by": "regione", "status": "soon",
-   "name": {"it": "Efficientamento della casa: lavori avviati nel 2026", "en": "Home energy upgrades: works begun in 2026", "de": "Energetische Sanierung: 2026 begonnene Arbeiten", "sl": "Energetska prenova doma: dela, začeta leta 2026"},
-   "what": {"it": "Bando approvato con DGR 1821/2026, apertura attesa nel 2027. Contributo del 50%, fino a 12.000 euro per tipologia di intervento. Serve che al 10 dicembre 2026 ci fosse già un finanziamento, oppure un contratto con almeno un bonifico.", "en": "Call approved by resolution DGR 1821/2026 and expected to open in 2027. A 50% grant, up to €12,000 per type of work. By 10 December 2026 you must already have had a loan, or a contract with at least one bank transfer.", "de": "Mit Beschluss DGR 1821/2026 genehmigt, Öffnung 2027 erwartet. Zuschuss von 50 %, bis 12.000 Euro je Maßnahmenart. Am 10. Dezember 2026 musste bereits eine Finanzierung oder ein Vertrag mit mindestens einer Überweisung vorliegen.", "sl": "Razpis je odobren s sklepom DGR 1821/2026, odprtje se pričakuje leta 2027. Prispevek 50 %, do 12.000 evrov na vrsto posega. Do 10. decembra 2026 je moralo že obstajati financiranje ali pogodba z vsaj enim bančnim nakazilom."},
-   "office": "Sportello Energia FVG (APE FVG)", "phone": "+39 353 410 4289", "email": "sportelloenergia@ape.fvg.it",
-   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA38/"},
-  {"id": "condomini-efficienza", "group": "casa", "by": "regione", "opens": "2026-10-19", "status": "open",
-   "name": {"it": "Efficientamento energetico dei condomini", "en": "Energy upgrades for apartment blocks", "de": "Energetische Sanierung von Wohnanlagen", "sl": "Energetska prenova večstanovanjskih stavb"},
-   "what": {"it": "Dal 30 al 40% della spesa, fino a 300.000 euro, per edifici con più di otto unità. Domanda a sportello su Istanze online: la dotazione iniziale è di 500.000 euro, conviene verificare i fondi residui.", "en": "30 to 40% of costs, up to €300,000, for buildings with more than eight units. First come, first served through Istanze online: the initial budget is €500,000, so check what is left.", "de": "30 bis 40 % der Kosten, bis 300.000 Euro, für Gebäude mit mehr als acht Einheiten. Vergabe nach Eingang über Istanze online: Das Anfangsbudget beträgt 500.000 Euro, Restmittel bitte prüfen.", "sl": "Od 30 do 40 % stroškov, do 300.000 evrov, za stavbe z več kot osmimi enotami. Po vrstnem redu vlog prek Istanze online: začetna sredstva znašajo 500.000 evrov, zato preverite, koliko jih je ostalo."},
-   "office": "Sportello Energia FVG (APE FVG)", "phone": "+39 353 410 4289", "email": "sportelloenergia@ape.fvg.it",
-   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA36/"},
-  {"id": "condomini-fotovoltaico", "group": "casa", "by": "regione", "status": "open",
-   "name": {"it": "Fotovoltaico e batterie per condomini", "en": "Solar panels and batteries for apartment blocks", "de": "Photovoltaik und Speicher für Wohnanlagen", "sl": "Fotovoltaika in baterije za večstanovanjske stavbe"},
-   "what": {"it": "Fino al 40% per impianti sulle parti comuni (L.R. 1/2023), con domande previste fino al 2028. La presenta l'amministratore o un condomino delegato, solo a lavori finiti e pagati.", "en": "Up to 40% for systems in shared areas (regional law 1/2023), with applications expected to run until 2028. The building manager or an authorised owner applies, only once works are finished and paid.", "de": "Bis zu 40 % für Anlagen auf Gemeinschaftsflächen (Regionalgesetz 1/2023), Anträge voraussichtlich bis 2028. Antrag durch Verwalter oder bevollmächtigten Eigentümer, erst nach Abschluss und Bezahlung der Arbeiten.", "sl": "Do 40 % za naprave v skupnih delih (deželni zakon 1/2023), vloge predvidoma do leta 2028. Vlogo odda upravnik ali pooblaščeni lastnik, šele ko so dela končana in plačana."},
-   "office": "Sportello Energia FVG (APE FVG)", "phone": "+39 353 410 4289", "email": "sportelloenergia@ape.fvg.it",
-   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA24/"},
-  {"id": "casa-lavori-eseguiti", "group": "casa", "by": "regione", "closes": "2026-12-29",
-   "name": {"it": "Efficientamento della casa: lavori già eseguiti", "en": "Home energy upgrades: completed works", "de": "Energetische Sanierung: abgeschlossene Arbeiten", "sl": "Energetska prenova doma: končana dela"},
-   "what": {"it": "Bando per persone fisiche con lavori conclusi, chiuso il 29 dicembre 2026 alle 16. Per chi non ha finito in tempo è previsto il nuovo bando 2027.", "en": "Call for individuals with completed works, closed on 29 December 2026 at 4 pm. A new 2027 call is planned for those who could not finish in time.", "de": "Für Privatpersonen mit abgeschlossenen Arbeiten, geschlossen am 29. Dezember 2026 um 16 Uhr. Für nicht rechtzeitig Fertige ist die neue Ausschreibung 2027 vorgesehen.", "sl": "Razpis za posameznike s končanimi deli, zaprt 29. decembra 2026 ob 16. uri. Za tiste, ki del niso končali pravočasno, je predviden nov razpis 2027."},
-   "office": "Sportello Energia FVG (APE FVG)", "phone": "+39 353 410 4289", "email": "sportelloenergia@ape.fvg.it",
-   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA31/"},
-  {"id": "casa-fotovoltaico", "group": "casa", "by": "regione", "closes": "2026-09-15",
-   "name": {"it": "Fotovoltaico per le famiglie", "en": "Solar panels for households", "de": "Photovoltaik für Haushalte", "sl": "Fotovoltaika za gospodinjstva"},
-   "what": {"it": "Contributo del 40% (L.R. 1/2023) chiuso il 15 settembre 2026. Le domande già presentate restano valide.", "en": "The 40% grant (regional law 1/2023) closed on 15 September 2026. Applications already submitted remain valid.", "de": "Der Zuschuss von 40 % (Regionalgesetz 1/2023) wurde am 15. September 2026 geschlossen. Bereits gestellte Anträge bleiben gültig.", "sl": "Prispevek 40 % (deželni zakon 1/2023) je bil zaprt 15. septembra 2026. Že oddane vloge ostanejo veljavne."},
+  {
+   "id": "sportello-sociale",
+   "group": "famiglie",
+   "by": "comune",
+   "status": "open",
+   "name": {
+    "it": "Sportello Sociale: da qui si comincia",
+    "en": "Social help desk: start here",
+    "de": "Sozialschalter: der erste Schritt",
+    "sl": "Socialno okence: prvi korak"
+   },
+   "what": {
+    "it": "Per chi non riesce a pagare affitto, bollette o spesa. Riceve su appuntamento e indirizza ai contributi comunali, regionali e statali. I servizi sociali rispondono anche allo 0434 392711.",
+    "en": "For anyone struggling to pay rent, bills or food. By appointment, it directs you to city, regional and national support. Social services also answer on 0434 392711.",
+    "de": "Für alle, die Miete, Rechnungen oder Lebensmittel nicht bezahlen können. Nach Termin, mit Hinweisen auf kommunale, regionale und staatliche Hilfen. Die Sozialdienste sind auch unter 0434 392711 erreichbar.",
+    "sl": "Za vse, ki ne zmorejo plačati najemnine, računov ali hrane. Po naročilu vas usmerijo k občinski, deželni in državni pomoči. Socialne službe so dosegljive tudi na 0434 392711."
+   },
+   "office": "Comune di Pordenone, Sportello Sociale (Palazzo Crimini, piazzetta Calderari 2)",
+   "phone": "0434 392681",
+   "email": "sportellosociale@comune.pordenone.it",
+   "pec": "comune.pordenone@certgov.fvg.it",
+   "url": "https://www.comune.pordenone.it/it/amministrazione/aree-amministrative/settore-3-comunita/servizi-sociali-del-comune-di-pordenone"
+  },
+  {
+   "id": "bonus-sociale",
+   "group": "famiglie",
+   "by": "stato",
+   "status": "open",
+   "name": {
+    "it": "Bonus sociale bollette: luce, gas, acqua, rifiuti",
+    "en": "Social bonus on bills: power, gas, water, waste",
+    "de": "Sozialbonus für Rechnungen: Strom, Gas, Wasser, Müll",
+    "sl": "Socialni bonus za račune: elektrika, plin, voda, odpadki"
+   },
+   "what": {
+    "it": "Per ISEE fino a 9.796 euro, o fino a 20.000 con almeno quattro figli a carico. Sconto di circa il 30% sulla luce, 15% sul gas e 25% sui rifiuti, più 50 litri d'acqua al giorno a persona. Non si fa domanda: basta presentare ogni anno la DSU per l'ISEE, all'INPS o in un CAF. Arriva anche per il teleriscaldamento.",
+    "en": "For an ISEE (household means test) up to €9,796, or €20,000 with at least four dependent children. About 30% off electricity, 15% off gas and 25% off waste charges, plus 50 litres of water a day per person. No application: just file the DSU form for your ISEE every year, with INPS or a CAF office. District heating is being added too.",
+    "de": "Für einen ISEE (Einkommensnachweis) bis 9.796 Euro, oder bis 20.000 bei mindestens vier Kindern. Rund 30 % Nachlass auf Strom, 15 % auf Gas, 25 % auf Müllgebühren und 50 Liter Wasser pro Person und Tag. Kein Antrag nötig: Es genügt, jedes Jahr die DSU für den ISEE beim INPS oder einem CAF einzureichen. Auch Fernwärme kommt hinzu.",
+    "sl": "Za ISEE (kazalnik premoženjskega stanja) do 9.796 evrov ali do 20.000 z vsaj štirimi otroki. Približno 30 % popusta pri elektriki, 15 % pri plinu, 25 % pri odpadkih ter 50 litrov vode na osebo na dan. Vloga ni potrebna: vsako leto oddajte DSU za ISEE pri INPS ali CAF. Dodaja se tudi daljinsko ogrevanje."
+   },
+   "office": "ARERA, Sportello per il consumatore",
+   "phone": "800 166 654",
+   "email": "info@arera.it",
+   "url": "https://www.arera.it/consumatori/bonus-sociale/bonus-sociale-per-disagio-economico/come-si-ottengono-i-bonus"
+  },
+  {
+   "id": "bonus-luce-straordinario",
+   "group": "famiglie",
+   "by": "stato",
+   "status": "open",
+   "name": {
+    "it": "Sconto luce per ISEE fino a 25.000 euro",
+    "en": "Electricity discount for ISEE up to €25,000",
+    "de": "Stromrabatt für ISEE bis 25.000 Euro",
+    "sl": "Popust pri elektriki za ISEE do 25.000 evrov"
+   },
+   "what": {
+    "it": "Per chi supera la soglia del bonus sociale ma resta sotto 25.000 euro di ISEE: sconto una tantum fino a 60 euro (D.L. 21/2026), con limiti di consumo. È automatico, ma solo se il fornitore ha aderito: chiedilo al tuo.",
+    "en": "For households above the social bonus threshold but under an ISEE of €25,000: a one-off discount up to €60 (decree-law 21/2026), with consumption limits. It is automatic, but only if your supplier has joined: ask them.",
+    "de": "Für Haushalte über der Schwelle des Sozialbonus, aber unter 25.000 Euro ISEE: einmaliger Rabatt bis 60 Euro (Gesetzesdekret 21/2026), mit Verbrauchsgrenzen. Automatisch, aber nur wenn Ihr Anbieter teilnimmt: Bitte nachfragen.",
+    "sl": "Za gospodinjstva nad pragom socialnega bonusa, a pod ISEE 25.000 evrov: enkratni popust do 60 evrov (uredba 21/2026) z omejitvami porabe. Samodejno, vendar le, če dobavitelj sodeluje: vprašajte svojega."
+   },
+   "office": "ARERA, Sportello per il consumatore",
+   "phone": "800 166 654",
+   "email": "info@arera.it",
+   "url": "https://www.arera.it/consumatori/bonus-sociale"
+  },
+  {
+   "id": "bonus-salute",
+   "group": "famiglie",
+   "by": "stato",
+   "status": "open",
+   "name": {
+    "it": "Bonus luce per gravi condizioni di salute",
+    "en": "Electricity bonus for serious health conditions",
+    "de": "Strombonus bei schweren Erkrankungen",
+    "sl": "Bonus za elektriko pri hudih zdravstvenih stanjih"
+   },
+   "what": {
+    "it": "Riduce la bolletta elettrica delle famiglie in cui una persona vive in condizioni di disagio fisico. Per requisiti e documenti chiama il numero verde ARERA.",
+    "en": "Cuts the electricity bill of households where someone lives with a serious physical condition. Call the ARERA freephone for requirements and documents.",
+    "de": "Senkt die Stromrechnung von Haushalten, in denen eine Person mit schwerer körperlicher Beeinträchtigung lebt. Voraussetzungen und Unterlagen über die kostenlose ARERA-Nummer.",
+    "sl": "Zniža račun za elektriko gospodinjstvom, v katerih živi oseba s hudo telesno stisko. Za pogoje in dokumente pokličite brezplačno številko ARERA."
+   },
+   "office": "ARERA, Sportello per il consumatore",
+   "phone": "800 166 654",
+   "email": "info@arera.it",
+   "url": "https://www.arera.it/consumatori/bonus-sociale/bonus-per-gravi-condizioni-di-salute"
+  },
+  {
+   "id": "assegno-inclusione",
+   "group": "famiglie",
+   "by": "stato",
+   "status": "open",
+   "name": {
+    "it": "Assegno di inclusione",
+    "en": "Inclusion allowance (Assegno di inclusione)",
+    "de": "Eingliederungsgeld (Assegno di inclusione)",
+    "sl": "Dodatek za vključenost (Assegno di inclusione)"
+   },
+   "what": {
+    "it": "Sostegno mensile al reddito per nuclei con ISEE fino a 10.140 euro che rispettano anche i requisiti di reddito, patrimonio e composizione familiare. La domanda si presenta all'INPS. Nel 2027 possono cambiare i dettagli: controlla la scheda INPS.",
+    "en": "Monthly income support for households with an ISEE up to €10,140 that also meet income, assets and family requirements. Apply to INPS. Details may change in 2027: check the INPS page.",
+    "de": "Monatliche Einkommenshilfe für Haushalte mit ISEE bis 10.140 Euro, die auch die Vorgaben zu Einkommen, Vermögen und Familie erfüllen. Antrag beim INPS. 2027 sind Änderungen möglich: Bitte die INPS-Seite prüfen.",
+    "sl": "Mesečna dohodkovna pomoč za gospodinjstva z ISEE do 10.140 evrov, ki izpolnjujejo tudi pogoje glede dohodka, premoženja in sestave družine. Vloga pri INPS. Leta 2027 so možne spremembe: preverite stran INPS."
+   },
+   "office": "INPS",
+   "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-di-inclusione-adi.html"
+  },
+  {
+   "id": "carta-dedicata",
+   "group": "famiglie",
+   "by": "stato",
+   "status": "info",
+   "name": {
+    "it": "Carta Dedicata a te",
+    "en": "Carta Dedicata a te (food card)",
+    "de": "Carta Dedicata a te (Lebensmittelkarte)",
+    "sl": "Carta Dedicata a te (kartica za hrano)"
+   },
+   "what": {
+    "it": "Carta per la spesa alimentare destinata a nuclei con ISEE fino a 15.000 euro. Non si fa domanda: l'elenco vale per il biennio 2026-2027 ed è pubblicato dal Comune. La quota 2027, 500 euro, è attesa da aprile.",
+    "en": "A card for food shopping for households with an ISEE up to €15,000. No application: the list covers 2026-2027 and is published by the city. The 2027 share, €500, is expected from April.",
+    "de": "Karte für Lebensmitteleinkäufe für Haushalte mit ISEE bis 15.000 Euro. Kein Antrag: Die Liste gilt für 2026-2027 und wird von der Gemeinde veröffentlicht. Der Anteil 2027 von 500 Euro wird ab April erwartet.",
+    "sl": "Kartica za nakup hrane za gospodinjstva z ISEE do 15.000 evrov. Vloga ni potrebna: seznam velja za obdobje 2026–2027 in ga objavi občina. Delež za 2027, 500 evrov, se pričakuje od aprila."
+   },
+   "office": "Comune di Pordenone, Sportello Sociale (Palazzo Crimini, piazzetta Calderari 2)",
+   "phone": "0434 392681",
+   "email": "sportellosociale@comune.pordenone.it",
+   "pec": "comune.pordenone@certgov.fvg.it",
+   "url": "https://www.comune.pordenone.it/it/novita/elenco-beneficiari-della-carta-dedicata-a-te-contributo-una-tantum-2026"
+  },
+  {
+   "id": "carta-famiglia",
+   "group": "famiglie",
+   "by": "regione",
+   "status": "open",
+   "name": {
+    "it": "Carta famiglia FVG",
+    "en": "FVG family card",
+    "de": "Familienkarte FVG",
+    "sl": "Družinska kartica FVG"
+   },
+   "what": {
+    "it": "Per chi ha almeno un figlio a carico, risiede in regione da 12 mesi e ha un ISEE fino a 35.000 euro. Dà sconti nei negozi convenzionati e serve per chiedere la Dote famiglia. Domanda online tutto l'anno con SPID o CIE, la rilascia il Comune.",
+    "en": "For those with at least one dependent child, 12 months' residence in the region and an ISEE up to €35,000. It gives discounts in participating shops and is needed to apply for the Dote famiglia grant. Apply online all year with SPID or CIE; the city issues it.",
+    "de": "Für Personen mit mindestens einem Kind, 12 Monaten Wohnsitz in der Region und ISEE bis 35.000 Euro. Bringt Rabatte in Partnergeschäften und ist Voraussetzung für die Dote famiglia. Online-Antrag ganzjährig mit SPID oder CIE, Ausstellung durch die Gemeinde.",
+    "sl": "Za osebe z vsaj enim vzdrževanim otrokom, 12 meseci prebivanja v deželi in ISEE do 35.000 evrov. Omogoča popuste v sodelujočih trgovinah in je pogoj za Dote famiglia. Spletna vloga vse leto s SPID ali CIE, izda jo občina."
+   },
+   "office": "Regione FVG, SI.CON.TE",
+   "phone": "040 3775252",
+   "email": "siconte.info@regione.fvg.it",
+   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/politiche-famiglia/FOGLIA52/"
+  },
+  {
+   "id": "dote-famiglia",
+   "group": "famiglie",
+   "by": "regione",
+   "opens": "2026-04-01",
+   "closes": "2026-12-31",
+   "name": {
+    "it": "Dote famiglia",
+    "en": "Dote famiglia (child activities grant)",
+    "de": "Dote famiglia (Zuschuss für Kinderaktivitäten)",
+    "sl": "Dote famiglia (prispevek za dejavnosti otrok)"
+   },
+   "what": {
+    "it": "Nel 2026 valeva 500 euro per ogni figlio minore, su spese documentate, per chi ha la Carta famiglia e un ISEE fino a 35.000 euro. Le domande 2026 chiudono il 31 dicembre. La Regione non ha ancora pubblicato le regole 2027.",
+    "en": "In 2026 it was worth €500 per child under 18, against documented expenses, for holders of the family card with an ISEE up to €35,000. The 2026 window closes on 31 December. The Region has not published the 2027 rules yet.",
+    "de": "2026 gab es 500 Euro je minderjährigem Kind gegen Nachweis der Ausgaben, für Inhaber der Familienkarte mit ISEE bis 35.000 Euro. Das Fenster 2026 schließt am 31. Dezember. Die Regeln für 2027 stehen noch aus.",
+    "sl": "Leta 2026 je znašala 500 evrov na mladoletnega otroka ob dokazilih o stroških, za imetnike družinske kartice z ISEE do 35.000 evrov. Rok 2026 se izteče 31. decembra. Pravil za 2027 dežela še ni objavila."
+   },
+   "office": "Regione FVG, SI.CON.TE",
+   "phone": "040 3775252",
+   "email": "siconte.info@regione.fvg.it",
+   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/politiche-famiglia/FOGLIA49/"
+  },
+  {
+   "id": "gestanti-neomamme",
+   "group": "famiglie",
+   "by": "comune",
+   "closes": "2026-12-31",
+   "name": {
+    "it": "Sostegno a gestanti e neomamme",
+    "en": "Support for pregnant women and new mothers",
+    "de": "Hilfe für Schwangere und junge Mütter",
+    "sl": "Pomoč nosečnicam in mladim mamam"
+   },
+   "what": {
+    "it": "Fino a 4.500 euro, secondo i fondi disponibili, per gestanti e madri di bambini sotto i 6 mesi seguite dai servizi sociali, con ISEE fino a 10.140 euro. Il bando 2026 chiude il 31 dicembre: per il 2027 chiedi allo Sportello Sociale.",
+    "en": "Up to €4,500, depending on funds, for pregnant women and mothers of babies under 6 months followed by social services, with an ISEE up to €10,140. The 2026 call closes on 31 December: ask the social help desk about 2027.",
+    "de": "Bis 4.500 Euro je nach verfügbaren Mitteln für Schwangere und Mütter von Babys unter 6 Monaten, die von den Sozialdiensten begleitet werden, mit ISEE bis 10.140 Euro. Die Ausschreibung 2026 schließt am 31. Dezember: Für 2027 bitte den Sozialschalter fragen.",
+    "sl": "Do 4.500 evrov glede na razpoložljiva sredstva za nosečnice in matere otrok do 6 mesecev, ki jih spremljajo socialne službe, z ISEE do 10.140 evrov. Razpis 2026 se zapre 31. decembra: za 2027 vprašajte na socialnem okencu."
+   },
+   "office": "Comune di Pordenone, Sportello Sociale (Palazzo Crimini, piazzetta Calderari 2)",
+   "phone": "0434 392681",
+   "email": "sportellosociale@comune.pordenone.it",
+   "pec": "comune.pordenone@certgov.fvg.it",
+   "url": "https://www.comune.pordenone.it/it/amministrazione/aree-amministrative/settore-3-comunita/servizi-sociali-del-comune-di-pordenone"
+  },
+  {
+   "id": "affitti",
+   "group": "famiglie",
+   "by": "comune",
+   "opens": "2026-03-19",
+   "closes": "2026-05-05",
+   "name": {
+    "it": "Contributi per l'affitto",
+    "en": "Rent support",
+    "de": "Mietzuschuss",
+    "sl": "Prispevek za najemnino"
+   },
+   "what": {
+    "it": "Fondi regionali gestiti dal Comune per chi è in difficoltà economica, sui canoni pagati l'anno prima. Nel 2026 le domande si presentavano dal 19 marzo al 5 maggio, online con SPID o CIE. Date 2027 non ancora pubblicate.",
+    "en": "Regional funds run by the city for people in financial difficulty, on rent paid the year before. In 2026 applications ran from 19 March to 5 May, online with SPID or CIE. No 2027 dates yet.",
+    "de": "Regionale Mittel, von der Gemeinde verwaltet, für Menschen in finanziellen Schwierigkeiten, bezogen auf die Miete des Vorjahres. 2026 liefen die Anträge vom 19. März bis 5. Mai online mit SPID oder CIE. Noch keine Termine für 2027.",
+    "sl": "Deželna sredstva, ki jih upravlja občina, za ljudi v finančni stiski, za najemnine iz preteklega leta. Leta 2026 so vloge zbirali od 19. marca do 5. maja na spletu s SPID ali CIE. Datumov za 2027 še ni."
+   },
+   "office": "Comune di Pordenone, Sportello Sociale (Palazzo Crimini, piazzetta Calderari 2)",
+   "phone": "0434 392681",
+   "email": "sportellosociale@comune.pordenone.it",
+   "pec": "comune.pordenone@certgov.fvg.it",
+   "url": "https://www.comune.pordenone.it/it/novita/contributi-per-affitti-2026"
+  },
+  {
+   "id": "morosi-incolpevoli",
+   "group": "famiglie",
+   "by": "comune",
+   "closes": "2025-12-31",
+   "name": {
+    "it": "Sfratto per morosità incolpevole",
+    "en": "Eviction through no fault of your own",
+    "de": "Räumung wegen unverschuldeter Mietrückstände",
+    "sl": "Izselitev zaradi nezakrivljenih dolgov"
+   },
+   "what": {
+    "it": "Per chi rischia lo sfratto dopo aver perso lavoro o reddito, con ISEE fino a 26.000 euro. L'ultimo bando trovato, del 2025, copriva fino a 8.000 euro di arretrati ed è chiuso. Se hai ricevuto un'intimazione di sfratto contatta subito lo Sportello Sociale.",
+    "en": "For people facing eviction after losing work or income, with an ISEE up to €26,000. The latest call we found, from 2025, covered up to €8,000 of arrears and is closed. If you have received an eviction notice, contact the social help desk right away.",
+    "de": "Für Menschen, denen nach Verlust von Arbeit oder Einkommen die Räumung droht, mit ISEE bis 26.000 Euro. Die letzte gefundene Ausschreibung von 2025 deckte bis 8.000 Euro Rückstände und ist geschlossen. Bei einer Räumungsaufforderung sofort den Sozialschalter kontaktieren.",
+    "sl": "Za ljudi, ki jim po izgubi dela ali dohodka grozi izselitev, z ISEE do 26.000 evrov. Zadnji najdeni razpis iz leta 2025 je kril do 8.000 evrov zaostankov in je zaprt. Če ste prejeli poziv k izselitvi, takoj pokličite socialno okence."
+   },
+   "office": "Comune di Pordenone, Sportello Sociale (Palazzo Crimini, piazzetta Calderari 2)",
+   "phone": "0434 392681",
+   "email": "sportellosociale@comune.pordenone.it",
+   "pec": "comune.pordenone@certgov.fvg.it",
+   "url": "https://www.comune.pordenone.it/it/novita/contributi-a-favore-di-inquilini-morosi-incolpevoli"
+  },
+  {
+   "id": "caritas",
+   "group": "famiglie",
+   "by": "altri",
+   "status": "open",
+   "name": {
+    "it": "Centro di Ascolto della Caritas",
+    "en": "Caritas listening centre",
+    "de": "Caritas-Beratungsstelle",
+    "sl": "Svetovalno središče Karitas"
+   },
+   "what": {
+    "it": "Ascolto e aiuto per persone e famiglie in difficoltà, in via Madonna Pellegrina 11. Orario indicato: lunedì, mercoledì e venerdì 9-11.30. Telefona prima di andare.",
+    "en": "Advice and help for people and families in difficulty, at via Madonna Pellegrina 11. Listed hours: Monday, Wednesday and Friday 9 to 11.30 am. Call before you go.",
+    "de": "Beratung und Hilfe für Menschen und Familien in Not, Via Madonna Pellegrina 11. Angegebene Zeiten: Montag, Mittwoch und Freitag 9 bis 11.30 Uhr. Bitte vorher anrufen.",
+    "sl": "Svetovanje in pomoč ljudem in družinam v stiski, via Madonna Pellegrina 11. Navedeni urnik: ponedeljek, sreda in petek 9–11.30. Pred obiskom pokličite."
+   },
+   "office": "Caritas diocesana di Concordia-Pordenone",
+   "phone": "0434 546811",
+   "email": "centrodiascolto@diocesiconcordiapordenone.it",
+   "url": "https://diocesi.concordia-pordenone.it/caritas/chi-siamo/"
+  },
+  {
+   "id": "sicurezza-abitazioni",
+   "group": "sicurezza",
+   "by": "comune",
+   "opens": "2026-11-26",
+   "closes": "2027-01-29",
+   "name": {
+    "it": "Sicurezza in casa: abitazioni private",
+    "en": "Home security: private homes",
+    "de": "Sicherheit zu Hause: Privatwohnungen",
+    "sl": "Varnost doma: zasebna stanovanja"
+   },
+   "what": {
+    "it": "Contributo del 60% su una spesa da 1.000 a 3.000 euro, quindi da 600 a 1.800 euro, per allarmi, telecamere, videocitofoni, porte blindate, vetri antisfondamento, grate e serrature antieffrazione. Per case a Pordenone o Cordenons di chi risiede in regione da almeno 5 anni. Domanda all'URP, per raccomandata o PEC.",
+    "en": "A 60% grant on spending of €1,000 to €3,000 (so €600 to €1,800) for alarms, cameras, video entryphones, security doors, shatterproof glass, grilles and anti-burglary locks. For homes in Pordenone or Cordenons whose applicants have lived in the region for at least 5 years. Apply at the URP desk, by registered post or by certified email (PEC).",
+    "de": "Zuschuss von 60 % auf Ausgaben von 1.000 bis 3.000 Euro (also 600 bis 1.800 Euro) für Alarmanlagen, Kameras, Videosprechanlagen, Sicherheitstüren, einbruchhemmendes Glas, Gitter und Schlösser. Für Wohnungen in Pordenone oder Cordenons; Antragsteller müssen seit mindestens 5 Jahren in der Region wohnen. Antrag beim URP, per Einschreiben oder PEC.",
+    "sl": "Prispevek v višini 60 % za stroške od 1.000 do 3.000 evrov (torej od 600 do 1.800 evrov) za alarme, kamere, videodomofone, protivlomna vrata, stekla, rešetke in ključavnice. Za stanovanja v Pordenonu ali Cordenonsu; prosilec mora v deželi prebivati vsaj 5 let. Vloga pri uradu URP, s priporočeno pošto ali po PEC."
+   },
+   "office": "Polizia Locale Pordenone-Cordenons, segreteria contabile",
+   "phone": "0434 392892",
+   "email": "poliziamunicipale@comune.pordenone.it",
+   "pec": "comune.pordenone@certgov.fvg.it",
+   "url": "https://www.comune.pordenone.it/it/amministrazione/bandi-di-gara-e-avvisi-pubblici/altri-bandi-e-avvisi-pubblici/contributi-sicurezza-2026"
+  },
+  {
+   "id": "sicurezza-condomini",
+   "group": "sicurezza",
+   "by": "comune",
+   "opens": "2026-11-26",
+   "closes": "2027-01-29",
+   "name": {
+    "it": "Sicurezza nei condomini: parti comuni",
+    "en": "Security in apartment blocks: shared areas",
+    "de": "Sicherheit in Wohnanlagen: Gemeinschaftsflächen",
+    "sl": "Varnost v večstanovanjskih stavbah: skupni deli"
+   },
+   "what": {
+    "it": "Stesse regole e stessi importi del bando per le abitazioni, ma per gli impianti sulle parti comuni. La domanda la presenta l'amministratore, il legale rappresentante o un condomino delegato.",
+    "en": "Same rules and amounts as the call for homes, but for systems in shared areas. The building manager, legal representative or an authorised owner applies.",
+    "de": "Gleiche Regeln und Beträge wie bei Wohnungen, aber für Anlagen in Gemeinschaftsflächen. Den Antrag stellt der Verwalter, der gesetzliche Vertreter oder ein bevollmächtigter Eigentümer.",
+    "sl": "Enaka pravila in zneski kot za stanovanja, vendar za naprave v skupnih delih. Vlogo odda upravnik, zakoniti zastopnik ali pooblaščeni lastnik."
+   },
+   "office": "Polizia Locale Pordenone-Cordenons, segreteria contabile",
+   "phone": "0434 392893",
+   "email": "poliziamunicipale@comune.pordenone.it",
+   "pec": "comune.pordenone@certgov.fvg.it",
+   "url": "https://www.comune.pordenone.it/it/novita/bando-per-sistemi-di-sicurezza-in-case-private-e-condomini"
+  },
+  {
+   "id": "casa-lavori-programmati",
+   "group": "casa",
+   "by": "regione",
+   "status": "soon",
+   "name": {
+    "it": "Efficientamento della casa: lavori avviati nel 2026",
+    "en": "Home energy upgrades: works begun in 2026",
+    "de": "Energetische Sanierung: 2026 begonnene Arbeiten",
+    "sl": "Energetska prenova doma: dela, začeta leta 2026"
+   },
+   "what": {
+    "it": "Bando approvato con DGR 1821/2026, apertura attesa nel 2027. Contributo del 50%, fino a 12.000 euro per tipologia di intervento. Serve che al 10 dicembre 2026 ci fosse già un finanziamento, oppure un contratto con almeno un bonifico.",
+    "en": "Call approved by resolution DGR 1821/2026 and expected to open in 2027. A 50% grant, up to €12,000 per type of work. By 10 December 2026 you must already have had a loan, or a contract with at least one bank transfer.",
+    "de": "Mit Beschluss DGR 1821/2026 genehmigt, Öffnung 2027 erwartet. Zuschuss von 50 %, bis 12.000 Euro je Maßnahmenart. Am 10. Dezember 2026 musste bereits eine Finanzierung oder ein Vertrag mit mindestens einer Überweisung vorliegen.",
+    "sl": "Razpis je odobren s sklepom DGR 1821/2026, odprtje se pričakuje leta 2027. Prispevek 50 %, do 12.000 evrov na vrsto posega. Do 10. decembra 2026 je moralo že obstajati financiranje ali pogodba z vsaj enim bančnim nakazilom."
+   },
+   "office": "Sportello Energia FVG (APE FVG)",
+   "phone": "+39 353 410 4289",
+   "email": "sportelloenergia@ape.fvg.it",
+   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA38/"
+  },
+  {
+   "id": "condomini-efficienza",
+   "group": "casa",
+   "by": "regione",
+   "opens": "2026-10-19",
+   "status": "open",
+   "name": {
+    "it": "Efficientamento energetico dei condomini",
+    "en": "Energy upgrades for apartment blocks",
+    "de": "Energetische Sanierung von Wohnanlagen",
+    "sl": "Energetska prenova večstanovanjskih stavb"
+   },
+   "what": {
+    "it": "Dal 30 al 40% della spesa, fino a 300.000 euro, per edifici con più di otto unità. Domanda a sportello su Istanze online: la dotazione iniziale è di 500.000 euro, conviene verificare i fondi residui.",
+    "en": "30 to 40% of costs, up to €300,000, for buildings with more than eight units. First come, first served through Istanze online: the initial budget is €500,000, so check what is left.",
+    "de": "30 bis 40 % der Kosten, bis 300.000 Euro, für Gebäude mit mehr als acht Einheiten. Vergabe nach Eingang über Istanze online: Das Anfangsbudget beträgt 500.000 Euro, Restmittel bitte prüfen.",
+    "sl": "Od 30 do 40 % stroškov, do 300.000 evrov, za stavbe z več kot osmimi enotami. Po vrstnem redu vlog prek Istanze online: začetna sredstva znašajo 500.000 evrov, zato preverite, koliko jih je ostalo."
+   },
+   "office": "Sportello Energia FVG (APE FVG)",
+   "phone": "+39 353 410 4289",
+   "email": "sportelloenergia@ape.fvg.it",
+   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA36/"
+  },
+  {
+   "id": "condomini-fotovoltaico",
+   "group": "casa",
+   "by": "regione",
+   "status": "open",
+   "name": {
+    "it": "Fotovoltaico e batterie per condomini",
+    "en": "Solar panels and batteries for apartment blocks",
+    "de": "Photovoltaik und Speicher für Wohnanlagen",
+    "sl": "Fotovoltaika in baterije za večstanovanjske stavbe"
+   },
+   "what": {
+    "it": "Fino al 40% per impianti sulle parti comuni (L.R. 1/2023), con domande previste fino al 2028. La presenta l'amministratore o un condomino delegato, solo a lavori finiti e pagati.",
+    "en": "Up to 40% for systems in shared areas (regional law 1/2023), with applications expected to run until 2028. The building manager or an authorised owner applies, only once works are finished and paid.",
+    "de": "Bis zu 40 % für Anlagen auf Gemeinschaftsflächen (Regionalgesetz 1/2023), Anträge voraussichtlich bis 2028. Antrag durch Verwalter oder bevollmächtigten Eigentümer, erst nach Abschluss und Bezahlung der Arbeiten.",
+    "sl": "Do 40 % za naprave v skupnih delih (deželni zakon 1/2023), vloge predvidoma do leta 2028. Vlogo odda upravnik ali pooblaščeni lastnik, šele ko so dela končana in plačana."
+   },
+   "office": "Sportello Energia FVG (APE FVG)",
+   "phone": "+39 353 410 4289",
+   "email": "sportelloenergia@ape.fvg.it",
+   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA24/"
+  },
+  {
+   "id": "casa-lavori-eseguiti",
+   "group": "casa",
+   "by": "regione",
+   "closes": "2026-12-29",
+   "name": {
+    "it": "Efficientamento della casa: lavori già eseguiti",
+    "en": "Home energy upgrades: completed works",
+    "de": "Energetische Sanierung: abgeschlossene Arbeiten",
+    "sl": "Energetska prenova doma: končana dela"
+   },
+   "what": {
+    "it": "Bando per persone fisiche con lavori conclusi, chiuso il 29 dicembre 2026 alle 16. Per chi non ha finito in tempo è previsto il nuovo bando 2027.",
+    "en": "Call for individuals with completed works, closed on 29 December 2026 at 4 pm. A new 2027 call is planned for those who could not finish in time.",
+    "de": "Für Privatpersonen mit abgeschlossenen Arbeiten, geschlossen am 29. Dezember 2026 um 16 Uhr. Für nicht rechtzeitig Fertige ist die neue Ausschreibung 2027 vorgesehen.",
+    "sl": "Razpis za posameznike s končanimi deli, zaprt 29. decembra 2026 ob 16. uri. Za tiste, ki del niso končali pravočasno, je predviden nov razpis 2027."
+   },
+   "office": "Sportello Energia FVG (APE FVG)",
+   "phone": "+39 353 410 4289",
+   "email": "sportelloenergia@ape.fvg.it",
+   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA31/"
+  },
+  {
+   "id": "casa-fotovoltaico",
+   "group": "casa",
+   "by": "regione",
+   "closes": "2026-09-15",
+   "name": {
+    "it": "Fotovoltaico per le famiglie",
+    "en": "Solar panels for households",
+    "de": "Photovoltaik für Haushalte",
+    "sl": "Fotovoltaika za gospodinjstva"
+   },
+   "what": {
+    "it": "Contributo del 40% (L.R. 1/2023) chiuso il 15 settembre 2026. Le domande già presentate restano valide.",
+    "en": "The 40% grant (regional law 1/2023) closed on 15 September 2026. Applications already submitted remain valid.",
+    "de": "Der Zuschuss von 40 % (Regionalgesetz 1/2023) wurde am 15. September 2026 geschlossen. Bereits gestellte Anträge bleiben gültig.",
+    "sl": "Prispevek 40 % (deželni zakon 1/2023) je bil zaprt 15. septembra 2026. Že oddane vloge ostanejo veljavne."
+   },
    "office": "Regione Autonoma Friuli Venezia Giulia",
-   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA23/"},
-  {"id": "cer-comune", "group": "casa", "by": "comune", "status": "info",
-   "name": {"it": "Comunità energetica del Comune di Pordenone", "en": "Pordenone municipal energy community", "de": "Energiegemeinschaft der Gemeinde Pordenone", "sl": "Energetska skupnost občine Pordenone"},
-   "what": {"it": "Il Comune ha avviato l'adesione alla cooperativa Part-Energy con la delibera di Giunta 353 del 10 novembre 2025. Per sapere se e come possono aderire cittadini e imprese, chiedi all'URP.", "en": "The city began joining the Part-Energy cooperative with council resolution 353 of 10 November 2025. Ask the URP desk whether and how residents and businesses can join.", "de": "Die Gemeinde hat mit Beschluss 353 vom 10. November 2025 den Beitritt zur Genossenschaft Part-Energy eingeleitet. Ob und wie Bürger und Betriebe beitreten können, erfahren Sie beim URP.", "sl": "Občina je s sklepom št. 353 z dne 10. novembra 2025 začela postopek pristopa k zadrugi Part-Energy. Ali in kako se lahko pridružijo občani in podjetja, vprašajte na uradu URP."},
-   "office": "Comune di Pordenone, URP", "phone": "0434 392111", "pec": "comune.pordenone@certgov.fvg.it",
-   "url": "https://www.comune.pordenone.it/it/novita/costituzione-della-comunita-energetica-rinnovabile-del-comune-di-pordenone"},
-  {"id": "imprese-immobili", "group": "imprese", "by": "regione", "opens": "2026-12-10", "closes": "2027-03-15",
-   "name": {"it": "Recupero ed efficienza degli immobili da destinare ad abitazione", "en": "Renovation and energy upgrades of buildings for housing", "de": "Sanierung und Energieeffizienz von Gebäuden für Wohnzwecke", "sl": "Prenova in energetska učinkovitost stavb za stanovanja"},
-   "what": {"it": "Per società, cooperative e consorzi nati prima del 1° gennaio 2026 che investono almeno 100.000 euro. Fino al 50% della spesa, fino al 70% per alcuni interventi di efficientamento, massimo 1,5 milioni per domanda. Gli alloggi vanno affittati a canone concordato o venduti a prezzo calmierato. Domande fino alle 16.", "en": "For companies, cooperatives and consortia set up before 1 January 2026 investing at least €100,000. Up to 50% of costs, up to 70% for some energy works, with a €1.5 million cap per application. The homes must be let at agreed rents or sold at controlled prices. Applications until 4 pm.", "de": "Für vor dem 1. Januar 2026 gegründete Gesellschaften, Genossenschaften und Konsortien mit Investitionen ab 100.000 Euro. Bis 50 % der Kosten, bis 70 % für bestimmte Energiemaßnahmen, höchstens 1,5 Millionen je Antrag. Die Wohnungen sind zu vereinbarter Miete oder gebundenem Preis anzubieten. Anträge bis 16 Uhr.", "sl": "Za družbe, zadruge in konzorcije, ustanovljene pred 1. januarjem 2026, z naložbo vsaj 100.000 evrov. Do 50 % stroškov, do 70 % za nekatere energetske posege, največ 1,5 milijona na vlogo. Stanovanja je treba oddati po dogovorjeni najemnini ali prodati po regulirani ceni. Vloge do 16. ure."},
-   "office": "Sportello Energia FVG (APE FVG)", "phone": "+39 353 410 4289", "email": "sportelloenergia@ape.fvg.it",
-   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA37/"},
-  {"id": "cer-regione", "group": "imprese", "by": "regione", "opens": "2027-02-01", "closes": "2027-04-15",
-   "name": {"it": "Comunità energetiche rinnovabili", "en": "Renewable energy communities", "de": "Erneuerbare-Energie-Gemeinschaften", "sl": "Skupnosti za obnovljive vire energije"},
-   "what": {"it": "Per comunità energetiche e loro membri come PMI, enti e associazioni, non per le persone fisiche: 40% sugli impianti, 30% sulle batterie e fino a 50.000 euro per costituire la comunità (DPReg 158/2024).", "en": "For energy communities and members such as SMEs, public bodies and associations, not for individuals: 40% on systems, 30% on batteries and up to €50,000 to set up the community (DPReg 158/2024).", "de": "Für Energiegemeinschaften und Mitglieder wie KMU, Körperschaften und Vereine, nicht für Privatpersonen: 40 % für Anlagen, 30 % für Speicher und bis 50.000 Euro für die Gründung (DPReg 158/2024).", "sl": "Za energetske skupnosti in člane, kot so MSP, ustanove in društva, ne za fizične osebe: 40 % za naprave, 30 % za baterije in do 50.000 evrov za ustanovitev skupnosti (DPReg 158/2024)."},
+   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA23/"
+  },
+  {
+   "id": "cer-comune",
+   "group": "casa",
+   "by": "comune",
+   "status": "info",
+   "name": {
+    "it": "Comunità energetica del Comune di Pordenone",
+    "en": "Pordenone municipal energy community",
+    "de": "Energiegemeinschaft der Gemeinde Pordenone",
+    "sl": "Energetska skupnost občine Pordenone"
+   },
+   "what": {
+    "it": "Il Comune ha avviato l'adesione alla cooperativa Part-Energy con la delibera di Giunta 353 del 10 novembre 2025. Per sapere se e come possono aderire cittadini e imprese, chiedi all'URP.",
+    "en": "The city began joining the Part-Energy cooperative with council resolution 353 of 10 November 2025. Ask the URP desk whether and how residents and businesses can join.",
+    "de": "Die Gemeinde hat mit Beschluss 353 vom 10. November 2025 den Beitritt zur Genossenschaft Part-Energy eingeleitet. Ob und wie Bürger und Betriebe beitreten können, erfahren Sie beim URP.",
+    "sl": "Občina je s sklepom št. 353 z dne 10. novembra 2025 začela postopek pristopa k zadrugi Part-Energy. Ali in kako se lahko pridružijo občani in podjetja, vprašajte na uradu URP."
+   },
+   "office": "Comune di Pordenone, URP",
+   "phone": "0434 392111",
+   "pec": "comune.pordenone@certgov.fvg.it",
+   "url": "https://www.comune.pordenone.it/it/novita/costituzione-della-comunita-energetica-rinnovabile-del-comune-di-pordenone"
+  },
+  {
+   "id": "imprese-immobili",
+   "group": "imprese",
+   "by": "regione",
+   "opens": "2026-12-10",
+   "closes": "2027-03-15",
+   "name": {
+    "it": "Recupero ed efficienza degli immobili da destinare ad abitazione",
+    "en": "Renovation and energy upgrades of buildings for housing",
+    "de": "Sanierung und Energieeffizienz von Gebäuden für Wohnzwecke",
+    "sl": "Prenova in energetska učinkovitost stavb za stanovanja"
+   },
+   "what": {
+    "it": "Per società, cooperative e consorzi nati prima del 1° gennaio 2026 che investono almeno 100.000 euro. Fino al 50% della spesa, fino al 70% per alcuni interventi di efficientamento, massimo 1,5 milioni per domanda. Gli alloggi vanno affittati a canone concordato o venduti a prezzo calmierato. Domande fino alle 16.",
+    "en": "For companies, cooperatives and consortia set up before 1 January 2026 investing at least €100,000. Up to 50% of costs, up to 70% for some energy works, with a €1.5 million cap per application. The homes must be let at agreed rents or sold at controlled prices. Applications until 4 pm.",
+    "de": "Für vor dem 1. Januar 2026 gegründete Gesellschaften, Genossenschaften und Konsortien mit Investitionen ab 100.000 Euro. Bis 50 % der Kosten, bis 70 % für bestimmte Energiemaßnahmen, höchstens 1,5 Millionen je Antrag. Die Wohnungen sind zu vereinbarter Miete oder gebundenem Preis anzubieten. Anträge bis 16 Uhr.",
+    "sl": "Za družbe, zadruge in konzorcije, ustanovljene pred 1. januarjem 2026, z naložbo vsaj 100.000 evrov. Do 50 % stroškov, do 70 % za nekatere energetske posege, največ 1,5 milijona na vlogo. Stanovanja je treba oddati po dogovorjeni najemnini ali prodati po regulirani ceni. Vloge do 16. ure."
+   },
+   "office": "Sportello Energia FVG (APE FVG)",
+   "phone": "+39 353 410 4289",
+   "email": "sportelloenergia@ape.fvg.it",
+   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA37/"
+  },
+  {
+   "id": "cer-regione",
+   "group": "imprese",
+   "by": "regione",
+   "opens": "2027-02-01",
+   "closes": "2027-04-15",
+   "name": {
+    "it": "Comunità energetiche rinnovabili",
+    "en": "Renewable energy communities",
+    "de": "Erneuerbare-Energie-Gemeinschaften",
+    "sl": "Skupnosti za obnovljive vire energije"
+   },
+   "what": {
+    "it": "Per comunità energetiche e loro membri come PMI, enti e associazioni, non per le persone fisiche: 40% sugli impianti, 30% sulle batterie e fino a 50.000 euro per costituire la comunità (DPReg 158/2024).",
+    "en": "For energy communities and members such as SMEs, public bodies and associations, not for individuals: 40% on systems, 30% on batteries and up to €50,000 to set up the community (DPReg 158/2024).",
+    "de": "Für Energiegemeinschaften und Mitglieder wie KMU, Körperschaften und Vereine, nicht für Privatpersonen: 40 % für Anlagen, 30 % für Speicher und bis 50.000 Euro für die Gründung (DPReg 158/2024).",
+    "sl": "Za energetske skupnosti in člane, kot so MSP, ustanove in društva, ne za fizične osebe: 40 % za naprave, 30 % za baterije in do 50.000 evrov za ustanovitev skupnosti (DPReg 158/2024)."
+   },
    "office": "Regione Autonoma Friuli Venezia Giulia",
-   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/ambiente-territorio/energia/FOGLIA130/"},
-  {"id": "imprese-commercio", "group": "imprese", "by": "regione", "opens": "2026-06-29", "closes": "2026-11-30",
-   "name": {"it": "Imprese commerciali: lavori, energia, sicurezza e attrezzature", "en": "Retail businesses: works, energy, security and equipment", "de": "Handelsbetriebe: Arbeiten, Energie, Sicherheit und Ausstattung", "sl": "Trgovska podjetja: dela, energija, varnost in oprema"},
-   "what": {"it": "Art. 129 L.R. 17/2025, sportello 2026 chiuso il 30 novembre. Prevedeva il 45% per l'efficienza energetica e il 35% per i beni strumentali. Le date 2027 non sono ancora fissate.", "en": "Art. 129 of regional law 17/2025; the 2026 window closed on 30 November. It offered 45% for energy efficiency and 35% for equipment. The 2027 dates are not set yet.", "de": "Art. 129 Regionalgesetz 17/2025; das Fenster 2026 schloss am 30. November. Vorgesehen waren 45 % für Energieeffizienz und 35 % für Betriebsmittel. Die Termine 2027 stehen noch nicht fest.", "sl": "Člen 129 deželnega zakona 17/2025; rok 2026 se je iztekel 30. novembra. Predvideval je 45 % za energetsko učinkovitost in 35 % za opremo. Datumi za 2027 še niso določeni."},
-   "office": "CATT FVG", "pec": "art129bando2026@legalmail.it",
-   "url": "https://cattfvg.it/art-129-l-r-17-2025-ex-art-100-bando-2026/"},
-  {"id": "imprese-fotovoltaico", "group": "imprese", "by": "regione", "closes": "2026-09-30",
-   "name": {"it": "Fotovoltaico per le imprese", "en": "Solar panels for businesses", "de": "Photovoltaik für Unternehmen", "sl": "Fotovoltaika za podjetja"},
-   "what": {"it": "Finestra 2026 chiusa il 30 settembre: copriva dal 30 al 50% della spesa secondo la dimensione d'impresa, fino a 500.000 euro. Date 2027 non ancora fissate.", "en": "The 2026 window closed on 30 September: it covered 30 to 50% of costs depending on company size, up to €500,000. No 2027 dates yet.", "de": "Das Fenster 2026 schloss am 30. September: 30 bis 50 % der Kosten je nach Unternehmensgröße, bis 500.000 Euro. Noch keine Termine für 2027.", "sl": "Rok 2026 se je iztekel 30. septembra: kril je od 30 do 50 % stroškov glede na velikost podjetja, do 500.000 evrov. Datumov za 2027 še ni."},
+   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/ambiente-territorio/energia/FOGLIA130/"
+  },
+  {
+   "id": "imprese-commercio",
+   "group": "imprese",
+   "by": "regione",
+   "opens": "2026-06-29",
+   "closes": "2026-11-30",
+   "name": {
+    "it": "Imprese commerciali: lavori, energia, sicurezza e attrezzature",
+    "en": "Retail businesses: works, energy, security and equipment",
+    "de": "Handelsbetriebe: Arbeiten, Energie, Sicherheit und Ausstattung",
+    "sl": "Trgovska podjetja: dela, energija, varnost in oprema"
+   },
+   "what": {
+    "it": "Art. 129 L.R. 17/2025, sportello 2026 chiuso il 30 novembre. Prevedeva il 45% per l'efficienza energetica e il 35% per i beni strumentali. Le date 2027 non sono ancora fissate.",
+    "en": "Art. 129 of regional law 17/2025; the 2026 window closed on 30 November. It offered 45% for energy efficiency and 35% for equipment. The 2027 dates are not set yet.",
+    "de": "Art. 129 Regionalgesetz 17/2025; das Fenster 2026 schloss am 30. November. Vorgesehen waren 45 % für Energieeffizienz und 35 % für Betriebsmittel. Die Termine 2027 stehen noch nicht fest.",
+    "sl": "Člen 129 deželnega zakona 17/2025; rok 2026 se je iztekel 30. novembra. Predvideval je 45 % za energetsko učinkovitost in 35 % za opremo. Datumi za 2027 še niso določeni."
+   },
+   "office": "CATT FVG",
+   "pec": "art129bando2026@legalmail.it",
+   "url": "https://cattfvg.it/art-129-l-r-17-2025-ex-art-100-bando-2026/"
+  },
+  {
+   "id": "imprese-fotovoltaico",
+   "group": "imprese",
+   "by": "regione",
+   "closes": "2026-09-30",
+   "name": {
+    "it": "Fotovoltaico per le imprese",
+    "en": "Solar panels for businesses",
+    "de": "Photovoltaik für Unternehmen",
+    "sl": "Fotovoltaika za podjetja"
+   },
+   "what": {
+    "it": "Finestra 2026 chiusa il 30 settembre: copriva dal 30 al 50% della spesa secondo la dimensione d'impresa, fino a 500.000 euro. Date 2027 non ancora fissate.",
+    "en": "The 2026 window closed on 30 September: it covered 30 to 50% of costs depending on company size, up to €500,000. No 2027 dates yet.",
+    "de": "Das Fenster 2026 schloss am 30. September: 30 bis 50 % der Kosten je nach Unternehmensgröße, bis 500.000 Euro. Noch keine Termine für 2027.",
+    "sl": "Rok 2026 se je iztekel 30. septembra: kril je od 30 do 50 % stroškov glede na velikost podjetja, do 500.000 evrov. Datumov za 2027 še ni."
+   },
    "office": "Regione Autonoma Friuli Venezia Giulia",
-   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/economia-imprese/industria/FOGLIA181/"},
-  {"id": "imprese-manifattura", "group": "imprese", "by": "regione", "closes": "2026-06-15",
-   "name": {"it": "Efficienza energetica nel manifatturiero", "en": "Energy efficiency in manufacturing", "de": "Energieeffizienz im verarbeitenden Gewerbe", "sl": "Energetska učinkovitost v predelovalnih dejavnostih"},
-   "what": {"it": "Bando PR FESR per le PMI manifatturiere, fino a 300.000 euro a fondo perduto, chiuso il 15 giugno 2026.", "en": "ERDF-funded call for manufacturing SMEs, with grants up to €300,000, closed on 15 June 2026.", "de": "EFRE-Ausschreibung für produzierende KMU, Zuschüsse bis 300.000 Euro, geschlossen am 15. Juni 2026.", "sl": "Razpis ESRR za proizvodna MSP, nepovratna sredstva do 300.000 evrov, zaprt 15. junija 2026."},
+   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/economia-imprese/industria/FOGLIA181/"
+  },
+  {
+   "id": "imprese-manifattura",
+   "group": "imprese",
+   "by": "regione",
+   "closes": "2026-06-15",
+   "name": {
+    "it": "Efficienza energetica nel manifatturiero",
+    "en": "Energy efficiency in manufacturing",
+    "de": "Energieeffizienz im verarbeitenden Gewerbe",
+    "sl": "Energetska učinkovitost v predelovalnih dejavnostih"
+   },
+   "what": {
+    "it": "Bando PR FESR per le PMI manifatturiere, fino a 300.000 euro a fondo perduto, chiuso il 15 giugno 2026.",
+    "en": "ERDF-funded call for manufacturing SMEs, with grants up to €300,000, closed on 15 June 2026.",
+    "de": "EFRE-Ausschreibung für produzierende KMU, Zuschüsse bis 300.000 Euro, geschlossen am 15. Juni 2026.",
+    "sl": "Razpis ESRR za proizvodna MSP, nepovratna sredstva do 300.000 evrov, zaprt 15. junija 2026."
+   },
    "office": "Regione Autonoma Friuli Venezia Giulia",
-   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/economia-imprese/industria/FOGLIA21/"},
-  {"id": "nuovaimpresa", "group": "nuove", "by": "regione", "opens": "2026-05-16", "closes": "2028-03-30",
-   "name": {"it": "NuovaImpresa FVG", "en": "NuovaImpresa FVG", "de": "NuovaImpresa FVG", "sl": "NuovaImpresa FVG"},
-   "what": {"it": "Orientamento, business plan, formazione e consulenza gratuiti per chi vuole aprire un'impresa o ne ha una giovane, con attenzione a imprenditoria femminile e mestieri artigiani. Si parte dal questionario online. È accompagnamento, non un contributo in denaro automatico.", "en": "Free guidance, business planning, training and advice for people starting a business or running a young one, with a focus on women entrepreneurs and craft trades. Start with the online questionnaire. This is support, not an automatic cash grant.", "de": "Kostenlose Orientierung, Businessplan, Schulung und Beratung für Gründer und junge Unternehmen, mit Schwerpunkt auf Unternehmerinnen und Handwerk. Einstieg über den Online-Fragebogen. Es handelt sich um Begleitung, nicht um einen automatischen Geldzuschuss.", "sl": "Brezplačno usmerjanje, poslovni načrt, usposabljanje in svetovanje za ustanovitelje in mlada podjetja, s poudarkom na podjetnicah in obrti. Začne se s spletnim vprašalnikom. Gre za podporo, ne za samodejno denarno pomoč."},
-   "office": "Formindustria FVG", "phone": "+39 040 366434", "email": "nuovaimpresa@formindustria.org",
-   "url": "https://www.nuovaimpresafvg.it/"},
-  {"id": "locali-sfitti", "group": "nuove", "by": "comune", "status": "soon",
-   "name": {"it": "Nuove attività nei locali sfitti di Pordenone", "en": "New businesses in Pordenone's empty premises", "de": "Neue Betriebe in leer stehenden Lokalen Pordenones", "sl": "Nove dejavnosti v praznih lokalih Pordenona"},
-   "what": {"it": "Il Comune ha mappato i negozi sfitti e a dicembre 2026 stava preparando un bando per chi li riapre. Importi e scadenze non sono ancora pubblicati. Assessore di riferimento: Emilio Badanai Scalzotto.", "en": "The city has mapped its empty shops and in December 2026 was preparing a call for people who reopen them. Amounts and deadlines are not published yet. Councillor in charge: Emilio Badanai Scalzotto.", "de": "Die Gemeinde hat leer stehende Geschäfte erfasst und bereitete im Dezember 2026 eine Ausschreibung für deren Wiedereröffnung vor. Beträge und Fristen sind noch nicht veröffentlicht. Zuständiger Stadtrat: Emilio Badanai Scalzotto.", "sl": "Občina je popisala prazne trgovine in decembra 2026 pripravljala razpis za njihovo ponovno odprtje. Zneski in roki še niso objavljeni. Pristojni odbornik: Emilio Badanai Scalzotto."},
-   "office": "Comune di Pordenone, SUAP Attività economiche", "phone": "0434 392453", "email": "attivitaeconomiche@comune.pordenone.it", "pec": "comune.pordenone@certgov.fvg.it",
-   "url": "https://www.comune.pordenone.it/it/amministrazione/aree-amministrative/settore-1-democrazia/commercio-suap-partecipate/suap-attivita-economiche"},
-  {"id": "suap", "group": "nuove", "by": "comune", "status": "info",
-   "name": {"it": "SUAP: lo sportello per aprire un'attività", "en": "SUAP: the desk for opening a business", "de": "SUAP: Anlaufstelle für Betriebsgründungen", "sl": "SUAP: urad za odprtje dejavnosti"},
-   "what": {"it": "Ufficio comunale per le pratiche di apertura, in Municipio con ingresso da piazzetta Calderari 1. Aperto lunedì e martedì 10-12.45, giovedì 10-12.45 e 15.30-17.30. Referenti indicati dal Comune: Taira Bottacin, Giulia Pelosi, Nicoleta Serbanoiu e Marina Angelin. Dal 1° agosto 2026 le pratiche passano dal portale SUAP regionale.", "en": "The city office for business start-up paperwork, in the Town Hall, entrance at piazzetta Calderari 1. Open Monday and Tuesday 10 am to 12.45 pm, Thursday 10 am to 12.45 pm and 3.30 to 5.30 pm. Staff listed by the city: Taira Bottacin, Giulia Pelosi, Nicoleta Serbanoiu and Marina Angelin. Since 1 August 2026 applications go through the regional SUAP portal.", "de": "Gemeindeamt für Betriebseröffnungen im Rathaus, Eingang Piazzetta Calderari 1. Geöffnet Montag und Dienstag 10 bis 12.45 Uhr, Donnerstag 10 bis 12.45 und 15.30 bis 17.30 Uhr. Von der Gemeinde genannte Ansprechpartnerinnen: Taira Bottacin, Giulia Pelosi, Nicoleta Serbanoiu und Marina Angelin. Seit 1. August 2026 laufen Anträge über das regionale SUAP-Portal.", "sl": "Občinski urad za odprtje dejavnosti v mestni hiši, vhod s Piazzette Calderari 1. Odprto v ponedeljek in torek 10–12.45, v četrtek 10–12.45 in 15.30–17.30. Osebe, ki jih navaja občina: Taira Bottacin, Giulia Pelosi, Nicoleta Serbanoiu in Marina Angelin. Od 1. avgusta 2026 se vloge oddajajo prek deželnega portala SUAP."},
-   "office": "Comune di Pordenone, SUAP Attività economiche", "phone": "0434 392453", "email": "attivitaeconomiche@comune.pordenone.it", "pec": "comune.pordenone@certgov.fvg.it",
-   "url": "https://www.comune.pordenone.it/it/amministrazione/aree-amministrative/settore-1-democrazia/commercio-suap-partecipate/suap-attivita-economiche"},
-  {"id": "imprenditoria-femminile", "group": "nuove", "by": "regione", "status": "info",
-   "name": {"it": "Imprenditoria femminile", "en": "Women entrepreneurs", "de": "Unternehmerinnen", "sl": "Žensko podjetništvo"},
-   "what": {"it": "Contributi regionali gestiti dalla Camera di Commercio Pordenone-Udine. Non abbiamo trovato una data di apertura per il 2027: controlla la pagina della Camera di Commercio.", "en": "Regional grants run by the Pordenone-Udine Chamber of Commerce. We found no opening date for 2027: check the Chamber's page.", "de": "Regionale Zuschüsse, verwaltet von der Handelskammer Pordenone-Udine. Für 2027 haben wir keinen Öffnungstermin gefunden: Bitte die Seite der Handelskammer prüfen.", "sl": "Deželni prispevki, ki jih upravlja Trgovinska zbornica Pordenone-Udine. Datuma odprtja za 2027 nismo našli: preverite stran zbornice."},
+   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/economia-imprese/industria/FOGLIA21/"
+  },
+  {
+   "id": "nuovaimpresa",
+   "group": "nuove",
+   "by": "regione",
+   "opens": "2026-05-16",
+   "closes": "2028-03-30",
+   "name": {
+    "it": "NuovaImpresa FVG",
+    "en": "NuovaImpresa FVG",
+    "de": "NuovaImpresa FVG",
+    "sl": "NuovaImpresa FVG"
+   },
+   "what": {
+    "it": "Orientamento, business plan, formazione e consulenza gratuiti per chi vuole aprire un'impresa o ne ha una giovane, con attenzione a imprenditoria femminile e mestieri artigiani. Si parte dal questionario online. È accompagnamento, non un contributo in denaro automatico.",
+    "en": "Free guidance, business planning, training and advice for people starting a business or running a young one, with a focus on women entrepreneurs and craft trades. Start with the online questionnaire. This is support, not an automatic cash grant.",
+    "de": "Kostenlose Orientierung, Businessplan, Schulung und Beratung für Gründer und junge Unternehmen, mit Schwerpunkt auf Unternehmerinnen und Handwerk. Einstieg über den Online-Fragebogen. Es handelt sich um Begleitung, nicht um einen automatischen Geldzuschuss.",
+    "sl": "Brezplačno usmerjanje, poslovni načrt, usposabljanje in svetovanje za ustanovitelje in mlada podjetja, s poudarkom na podjetnicah in obrti. Začne se s spletnim vprašalnikom. Gre za podporo, ne za samodejno denarno pomoč."
+   },
+   "office": "Formindustria FVG",
+   "phone": "+39 040 366434",
+   "email": "nuovaimpresa@formindustria.org",
+   "url": "https://www.nuovaimpresafvg.it/"
+  },
+  {
+   "id": "locali-sfitti",
+   "group": "nuove",
+   "by": "comune",
+   "status": "soon",
+   "name": {
+    "it": "Nuove attività nei locali sfitti di Pordenone",
+    "en": "New businesses in Pordenone's empty premises",
+    "de": "Neue Betriebe in leer stehenden Lokalen Pordenones",
+    "sl": "Nove dejavnosti v praznih lokalih Pordenona"
+   },
+   "what": {
+    "it": "Il Comune ha mappato i negozi sfitti e a dicembre 2026 stava preparando un bando per chi li riapre. Importi e scadenze non sono ancora pubblicati. Assessore di riferimento: Emilio Badanai Scalzotto.",
+    "en": "The city has mapped its empty shops and in December 2026 was preparing a call for people who reopen them. Amounts and deadlines are not published yet. Councillor in charge: Emilio Badanai Scalzotto.",
+    "de": "Die Gemeinde hat leer stehende Geschäfte erfasst und bereitete im Dezember 2026 eine Ausschreibung für deren Wiedereröffnung vor. Beträge und Fristen sind noch nicht veröffentlicht. Zuständiger Stadtrat: Emilio Badanai Scalzotto.",
+    "sl": "Občina je popisala prazne trgovine in decembra 2026 pripravljala razpis za njihovo ponovno odprtje. Zneski in roki še niso objavljeni. Pristojni odbornik: Emilio Badanai Scalzotto."
+   },
+   "office": "Comune di Pordenone, SUAP Attività economiche",
+   "phone": "0434 392453",
+   "email": "attivitaeconomiche@comune.pordenone.it",
+   "pec": "comune.pordenone@certgov.fvg.it",
+   "url": "https://www.comune.pordenone.it/it/amministrazione/aree-amministrative/settore-1-democrazia/commercio-suap-partecipate/suap-attivita-economiche"
+  },
+  {
+   "id": "suap",
+   "group": "nuove",
+   "by": "comune",
+   "status": "info",
+   "name": {
+    "it": "SUAP: lo sportello per aprire un'attività",
+    "en": "SUAP: the desk for opening a business",
+    "de": "SUAP: Anlaufstelle für Betriebsgründungen",
+    "sl": "SUAP: urad za odprtje dejavnosti"
+   },
+   "what": {
+    "it": "Ufficio comunale per le pratiche di apertura, in Municipio con ingresso da piazzetta Calderari 1. Aperto lunedì e martedì 10-12.45, giovedì 10-12.45 e 15.30-17.30. Referenti indicati dal Comune: Taira Bottacin, Giulia Pelosi, Nicoleta Serbanoiu e Marina Angelin. Dal 1° agosto 2026 le pratiche passano dal portale SUAP regionale.",
+    "en": "The city office for business start-up paperwork, in the Town Hall, entrance at piazzetta Calderari 1. Open Monday and Tuesday 10 am to 12.45 pm, Thursday 10 am to 12.45 pm and 3.30 to 5.30 pm. Staff listed by the city: Taira Bottacin, Giulia Pelosi, Nicoleta Serbanoiu and Marina Angelin. Since 1 August 2026 applications go through the regional SUAP portal.",
+    "de": "Gemeindeamt für Betriebseröffnungen im Rathaus, Eingang Piazzetta Calderari 1. Geöffnet Montag und Dienstag 10 bis 12.45 Uhr, Donnerstag 10 bis 12.45 und 15.30 bis 17.30 Uhr. Von der Gemeinde genannte Ansprechpartnerinnen: Taira Bottacin, Giulia Pelosi, Nicoleta Serbanoiu und Marina Angelin. Seit 1. August 2026 laufen Anträge über das regionale SUAP-Portal.",
+    "sl": "Občinski urad za odprtje dejavnosti v mestni hiši, vhod s Piazzette Calderari 1. Odprto v ponedeljek in torek 10–12.45, v četrtek 10–12.45 in 15.30–17.30. Osebe, ki jih navaja občina: Taira Bottacin, Giulia Pelosi, Nicoleta Serbanoiu in Marina Angelin. Od 1. avgusta 2026 se vloge oddajajo prek deželnega portala SUAP."
+   },
+   "office": "Comune di Pordenone, SUAP Attività economiche",
+   "phone": "0434 392453",
+   "email": "attivitaeconomiche@comune.pordenone.it",
+   "pec": "comune.pordenone@certgov.fvg.it",
+   "url": "https://www.comune.pordenone.it/it/amministrazione/aree-amministrative/settore-1-democrazia/commercio-suap-partecipate/suap-attivita-economiche"
+  },
+  {
+   "id": "imprenditoria-femminile",
+   "group": "nuove",
+   "by": "regione",
+   "status": "info",
+   "name": {
+    "it": "Imprenditoria femminile",
+    "en": "Women entrepreneurs",
+    "de": "Unternehmerinnen",
+    "sl": "Žensko podjetništvo"
+   },
+   "what": {
+    "it": "Contributi regionali gestiti dalla Camera di Commercio Pordenone-Udine. Non abbiamo trovato una data di apertura per il 2027: controlla la pagina della Camera di Commercio.",
+    "en": "Regional grants run by the Pordenone-Udine Chamber of Commerce. We found no opening date for 2027: check the Chamber's page.",
+    "de": "Regionale Zuschüsse, verwaltet von der Handelskammer Pordenone-Udine. Für 2027 haben wir keinen Öffnungstermin gefunden: Bitte die Seite der Handelskammer prüfen.",
+    "sl": "Deželni prispevki, ki jih upravlja Trgovinska zbornica Pordenone-Udine. Datuma odprtja za 2027 nismo našli: preverite stran zbornice."
+   },
    "office": "Camera di Commercio Pordenone-Udine",
-   "url": "https://www.pnud.camcom.it/contributi-e-accesso-al-credito/contributi-regionali/imprenditoria-femminile"},
-  {"id": "artigiane-nuove", "group": "nuove", "by": "regione", "opens": "2026-03-31", "closes": "2026-12-31",
-   "name": {"it": "Nuove imprese artigiane", "en": "New craft businesses", "de": "Neue Handwerksbetriebe", "sl": "Nova obrtna podjetja"},
-   "what": {"it": "Per chi si iscrive per la prima volta all'Albo artigiani: 40% della spesa, 50% per imprese giovanili o femminili, su spese da 5.000 a 75.000 euro. Lo sportello 2026 chiude il 31 dicembre alle 16.", "en": "For first-time members of the craft business register: 40% of costs, 50% for youth- or women-led businesses, on spending of €5,000 to €75,000. The 2026 window closes on 31 December at 4 pm.", "de": "Für Ersteintragungen in das Handwerksregister: 40 % der Kosten, 50 % für junge oder von Frauen geführte Betriebe, bei Ausgaben von 5.000 bis 75.000 Euro. Das Fenster 2026 schließt am 31. Dezember um 16 Uhr.", "sl": "Za prvi vpis v register obrtnikov: 40 % stroškov, 50 % za mladinska ali ženska podjetja, za stroške od 5.000 do 75.000 evrov. Rok 2026 se izteče 31. decembra ob 16. uri."},
+   "url": "https://www.pnud.camcom.it/contributi-e-accesso-al-credito/contributi-regionali/imprenditoria-femminile"
+  },
+  {
+   "id": "artigiane-nuove",
+   "group": "nuove",
+   "by": "regione",
+   "opens": "2026-03-31",
+   "closes": "2026-12-31",
+   "name": {
+    "it": "Nuove imprese artigiane",
+    "en": "New craft businesses",
+    "de": "Neue Handwerksbetriebe",
+    "sl": "Nova obrtna podjetja"
+   },
+   "what": {
+    "it": "Per chi si iscrive per la prima volta all'Albo artigiani: 40% della spesa, 50% per imprese giovanili o femminili, su spese da 5.000 a 75.000 euro. Lo sportello 2026 chiude il 31 dicembre alle 16.",
+    "en": "For first-time members of the craft business register: 40% of costs, 50% for youth- or women-led businesses, on spending of €5,000 to €75,000. The 2026 window closes on 31 December at 4 pm.",
+    "de": "Für Ersteintragungen in das Handwerksregister: 40 % der Kosten, 50 % für junge oder von Frauen geführte Betriebe, bei Ausgaben von 5.000 bis 75.000 Euro. Das Fenster 2026 schließt am 31. Dezember um 16 Uhr.",
+    "sl": "Za prvi vpis v register obrtnikov: 40 % stroškov, 50 % za mladinska ali ženska podjetja, za stroške od 5.000 do 75.000 evrov. Rok 2026 se izteče 31. decembra ob 16. uri."
+   },
    "office": "CATA Artigianato FVG",
-   "url": "https://www.cata.fvg.it/it/contributi/imprese-di-nuova-costituzione"},
-  {"id": "giovani-under-40", "group": "nuove", "by": "regione", "opens": "2026-02-25", "closes": "2026-03-25",
-   "name": {"it": "Imprese e start-up under 40", "en": "Businesses and start-ups under 40", "de": "Unternehmen und Start-ups unter 40", "sl": "Podjetja in start-upi do 40 let"},
-   "what": {"it": "50% a fondo perduto fino a 40.000 euro, con un investimento minimo di 10.000. L'edizione 2026 è chiusa dal 25 marzo. Data 2027 non ancora trovata.", "en": "A 50% grant up to €40,000, with a minimum investment of €10,000. The 2026 edition closed on 25 March. We found no 2027 date yet.", "de": "50 % Zuschuss bis 40.000 Euro bei mindestens 10.000 Euro Investition. Die Ausgabe 2026 ist seit 25. März geschlossen. Für 2027 noch kein Termin gefunden.", "sl": "50 % nepovratnih sredstev do 40.000 evrov ob naložbi vsaj 10.000 evrov. Razpis 2026 je zaprt od 25. marca. Datuma za 2027 še nismo našli."},
+   "url": "https://www.cata.fvg.it/it/contributi/imprese-di-nuova-costituzione"
+  },
+  {
+   "id": "giovani-under-40",
+   "group": "nuove",
+   "by": "regione",
+   "opens": "2026-02-25",
+   "closes": "2026-03-25",
+   "name": {
+    "it": "Imprese e start-up under 40",
+    "en": "Businesses and start-ups under 40",
+    "de": "Unternehmen und Start-ups unter 40",
+    "sl": "Podjetja in start-upi do 40 let"
+   },
+   "what": {
+    "it": "50% a fondo perduto fino a 40.000 euro, con un investimento minimo di 10.000. L'edizione 2026 è chiusa dal 25 marzo. Data 2027 non ancora trovata.",
+    "en": "A 50% grant up to €40,000, with a minimum investment of €10,000. The 2026 edition closed on 25 March. We found no 2027 date yet.",
+    "de": "50 % Zuschuss bis 40.000 Euro bei mindestens 10.000 Euro Investition. Die Ausgabe 2026 ist seit 25. März geschlossen. Für 2027 noch kein Termin gefunden.",
+    "sl": "50 % nepovratnih sredstev do 40.000 evrov ob naložbi vsaj 10.000 evrov. Razpis 2026 je zaprt od 25. marca. Datuma za 2027 še nismo našli."
+   },
    "office": "Camera di Commercio Pordenone-Udine",
-   "url": "https://www.pnud.camcom.it/contributi-e-rendicontazione/contributi-regionali/imprese-e-start-giovanili"},
-  {"id": "bando-200", "group": "nuove", "by": "comune", "opens": "2025-03-10", "closes": "2025-06-09",
-   "name": {"it": "Bando 200", "en": "Bando 200", "de": "Bando 200", "sl": "Bando 200"},
-   "what": {"it": "Bando comunale da 200.000 euro per aprire in locali sfitti o rilevare un'attività. L'edizione 2025 è chiusa: utile come riferimento in attesa del nuovo bando.", "en": "A €200,000 city call for opening in empty premises or taking over a business. The 2025 edition is closed: a useful reference while the new call is prepared.", "de": "Städtische Ausschreibung über 200.000 Euro für Eröffnungen in leeren Lokalen oder Betriebsübernahmen. Die Ausgabe 2025 ist geschlossen und dient als Anhaltspunkt bis zur neuen Ausschreibung.", "sl": "Občinski razpis v višini 200.000 evrov za odprtje v praznih lokalih ali prevzem dejavnosti. Razpis 2025 je zaprt: koristen kot zgled do novega razpisa."},
-   "office": "Comune di Pordenone", "phone": "0434 392111", "email": "bando200@comune.pordenone.it",
-   "url": "https://www.comune.pordenone.it/it/argomenti/commercio-attivita-produttive/bando-200"}
+   "url": "https://www.pnud.camcom.it/contributi-e-rendicontazione/contributi-regionali/imprese-e-start-giovanili"
+  },
+  {
+   "id": "bando-200",
+   "group": "nuove",
+   "by": "comune",
+   "opens": "2025-03-10",
+   "closes": "2025-06-09",
+   "name": {
+    "it": "Bando 200",
+    "en": "Bando 200",
+    "de": "Bando 200",
+    "sl": "Bando 200"
+   },
+   "what": {
+    "it": "Bando comunale da 200.000 euro per aprire in locali sfitti o rilevare un'attività. L'edizione 2025 è chiusa: utile come riferimento in attesa del nuovo bando.",
+    "en": "A €200,000 city call for opening in empty premises or taking over a business. The 2025 edition is closed: a useful reference while the new call is prepared.",
+    "de": "Städtische Ausschreibung über 200.000 Euro für Eröffnungen in leeren Lokalen oder Betriebsübernahmen. Die Ausgabe 2025 ist geschlossen und dient als Anhaltspunkt bis zur neuen Ausschreibung.",
+    "sl": "Občinski razpis v višini 200.000 evrov za odprtje v praznih lokalih ali prevzem dejavnosti. Razpis 2025 je zaprt: koristen kot zgled do novega razpisa."
+   },
+   "office": "Comune di Pordenone",
+   "phone": "0434 392111",
+   "email": "bando200@comune.pordenone.it",
+   "url": "https://www.comune.pordenone.it/it/argomenti/commercio-attivita-produttive/bando-200"
+  }
  ]
 }

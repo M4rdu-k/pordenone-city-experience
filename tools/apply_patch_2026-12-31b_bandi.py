@@ -35,7 +35,7 @@ else:
     rep('"scuole-circoli", "sport-asd", "media-locali", "radio"]', '"scuole-circoli", "sport-asd", "%s", "media-locali", "radio"]' % SLUG, "footer")
     rep('"scuole-circoli", "sport-asd", "",', '"scuole-circoli", "sport-asd", "%s", "",' % SLUG, "sitemap")
     rep("\\n- [Download](https://pordenonecityexperience.com/it/download)",
-        "\\n- [Carburanti, energia e bandi](https://pordenonecityexperience.com/it/%s): tessera carburanti FVG digitale con QR code, contributi comunali e regionali per energia, sicurezza della casa, aziende e nuove attività a Pordenone\\n- [Download](https://pordenonecityexperience.com/it/download)" % SLUG, "llms")
+        "\\n- [Carburanti, energia e bandi](https://pordenonecityexperience.com/it/%s): tessera carburanti FVG digitale con QR code, bonus bollette e aiuti alle famiglie, contributi comunali e regionali per energia, sicurezza della casa, aziende e nuove attività a Pordenone\\n- [Download](https://pordenonecityexperience.com/it/download)" % SLUG, "llms")
     rep("var __worker_inner = {", block + "var __worker_inner = {", "block")
     rep("    { const __sp = /^\\/(it|en|de|sl)\\/sport-asd",
         '    { const __bn = /^\\/(it|en|de|sl)\\/carburanti-energia-bandi\\/?$/.exec(new URL(request.url).pathname); if (__bn && (request.method === "GET" || request.method === "HEAD")) { const __pr = await __bndPage(request, __bn[1]); if (__pr) return __pr; } }\n'

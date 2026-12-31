@@ -13,7 +13,7 @@ test("dati: id univoci, 4 lingue, link https, date valide, contatti ben formati"
   for (const l of db.fuel.links) assert.match(l.u, /^https:\/\/[a-z]+\.regione\.fvg\.it\//, l.n);
   for (const e of db.items) {
     assert.match(e.url, /^https:\/\//, e.id);
-    assert.ok(["casa", "sicurezza", "imprese", "nuove"].includes(e.group) && ["comune", "regione"].includes(e.by), e.id);
+    assert.ok(["famiglie", "casa", "sicurezza", "imprese", "nuove"].includes(e.group) && ["comune", "regione", "stato", "altri"].includes(e.by), e.id);
     assert.ok(e.closes || ["open", "soon", "info"].includes(e.status), e.id + ": serve una scadenza o uno stato");
     for (const k of ["opens", "closes"]) if (e[k]) { assert.match(e[k], ISO, e.id); assert.ok(!isNaN(Date.parse(e[k])), e.id); }
     if (e.opens && e.closes) assert.ok(e.opens <= e.closes, e.id);

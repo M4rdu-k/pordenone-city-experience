@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:48:02Z",
+  "updated": "2026-12-31T09:41:54Z",
   "items": [
     {
       "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -468,16 +468,16 @@
         "sl": "Piazza XX Settembre, Pordenone"
       },
       "how": {
-        "it": "Info e prenotazioni: 327 2159160. Fonte: Pordenone Oggi",
-        "en": "Info and bookings: +39 327 2159160. Source: Pordenone Oggi",
-        "de": "Info und Reservierung: +39 327 2159160. Quelle: Pordenone Oggi",
-        "sl": "Informacije in rezervacije: +39 327 2159160. Vir: Pordenone Oggi"
+        "it": "Info e prenotazioni: 327 2159160. Fonte: Diario di Pordenone",
+        "en": "Info and bookings: +39 327 2159160. Source: Diario di Pordenone",
+        "de": "Info und Reservierung: +39 327 2159160. Quelle: Diario di Pordenone",
+        "sl": "Informacije in rezervacije: +39 327 2159160. Vir: Diario di Pordenone"
       },
       "hours": {
-        "it": "Fino al 23/12: feriali 15-21, sabato e festivi 10-12 e 15-23. Dal 24/12: 10-12 e 15-23",
-        "en": "Until 23 Dec: weekdays 15-21, Sat and holidays 10-12 and 15-23. From 24 Dec: 10-12 and 15-23",
-        "de": "Bis 23.12.: werktags 15-21, Sa und feiertags 10-12 und 15-23. Ab 24.12.: 10-12 und 15-23",
-        "sl": "Do 23. 12.: delavniki 15-21, sobote in prazniki 10-12 in 15-23. Od 24. 12.: 10-12 in 15-23"
+        "it": "31/12: 10-12 e 15-01. 1/1: 15-23. Dal 2 al 6/1: 10-12 e 15-23",
+        "en": "31 Dec: 10-12 and 15-01. 1 Jan: 15-23. 2-6 Jan: 10-12 and 15-23",
+        "de": "31.12.: 10-12 und 15-01. 1.1.: 15-23. 2.-6.1.: 10-12 und 15-23",
+        "sl": "31. 12.: 10-12 in 15-01. 1. 1.: 15-23. 2.-6. 1.: 10-12 in 15-23"
       },
       "price": {
         "it": "",
@@ -487,7 +487,7 @@
       },
       "start": "2026-11-27",
       "end": "2027-01-06",
-      "sourceUrl": "https://pordenoneoggi.it/pordenone/pordenone-accende-il-natale-oltre-300-eventi-verso-la-capitale-della-cultura-2027/"
+      "sourceUrl": "https://diariodipordenone.it/pordenone-pista-ghiaccio-orari-capodanno-2027"
     },
     {
       "id": "n26-balconi-de-nadal-2026-11-29",
@@ -760,6 +760,115 @@
       "end": "2027-01-06",
       "sourceUrl": "https://natale.comune.pordenone.it/",
       "free": true
+    },
+    {
+      "id": "mostra-celso-costantini-alberto-magri-2026-12-05",
+      "cat": {
+        "it": "Mostre",
+        "en": "Exhibitions",
+        "de": "Ausstellungen",
+        "sl": "Razstave"
+      },
+      "title": {
+        "it": "Celso Costantini. Attraverso lo sguardo di Alberto Magri",
+        "en": "Celso Costantini. Attraverso lo sguardo di Alberto Magri",
+        "de": "Celso Costantini. Attraverso lo sguardo di Alberto Magri",
+        "sl": "Celso Costantini. Attraverso lo sguardo di Alberto Magri"
+      },
+      "who": {
+        "it": "Associazione Amici del Cardinale Celso Costantini",
+        "en": "Associazione Amici del Cardinale Celso Costantini",
+        "de": "Associazione Amici del Cardinale Celso Costantini",
+        "sl": "Associazione Amici del Cardinale Celso Costantini"
+      },
+      "what": {
+        "it": "Tavole dell'artista Alberto Magri dedicate al cardinale Celso Costantini, nato a Castions di Zoppola.",
+        "en": "Plates by artist Alberto Magri on Cardinal Celso Costantini, born in Castions di Zoppola.",
+        "de": "Tafeln des Künstlers Alberto Magri über Kardinal Celso Costantini, geboren in Castions di Zoppola.",
+        "sl": "Risbe umetnika Alberta Magrija o kardinalu Celsu Costantiniju, rojenem v kraju Castions di Zoppola."
+      },
+      "where": {
+        "it": "Museo Diocesano di Arte Sacra, Pordenone (nel 2027 anche in altre sedi, non ancora indicate)",
+        "en": "Museo Diocesano di Arte Sacra, Pordenone (other venues in 2027, not yet stated)",
+        "de": "Museo Diocesano di Arte Sacra, Pordenone (2027 auch an weiteren, noch nicht genannten Orten)",
+        "sl": "Museo Diocesano di Arte Sacra, Pordenone (leta 2027 tudi na drugih, še nenavedenih lokacijah)"
+      },
+      "how": {
+        "it": "Confermato da: Pordenone Musei",
+        "en": "Confirmed by: Pordenone Musei",
+        "de": "Bestätigt durch: Pordenone Musei",
+        "sl": "Potrjuje: Pordenone Musei"
+      },
+      "hours": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "sl": ""
+      },
+      "price": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "sl": ""
+      },
+      "start": "2026-12-05",
+      "end": "2027-04-03",
+      "sourceUrl": "https://pordenonemusei.it/notizie-ed-eventi/mostre-eventi/celso-costantini-attraverso-lo-sguardo-di-alberto-magri"
+    },
+    {
+      "id": "mostra-tessere-di-un-racconto-2026-12-11",
+      "cat": {
+        "it": "Mostre",
+        "en": "Exhibitions",
+        "de": "Ausstellungen",
+        "sl": "Razstave"
+      },
+      "title": {
+        "it": "Tessere di un racconto",
+        "en": "Tessere di un racconto",
+        "de": "Tessere di un racconto",
+        "sl": "Tessere di un racconto"
+      },
+      "who": {
+        "it": "Luigi De Bellis; Istituzioni culturali diocesane MAB",
+        "en": "Luigi De Bellis; Istituzioni culturali diocesane MAB",
+        "de": "Luigi De Bellis; Istituzioni culturali diocesane MAB",
+        "sl": "Luigi De Bellis; Istituzioni culturali diocesane MAB"
+      },
+      "what": {
+        "it": "Nove opere originali di Luigi De Bellis sulla storia, le figure e l'architettura della diocesi; a cura di Paola Voncini.",
+        "en": "Nine original works by Luigi De Bellis on the history, figures and architecture of the diocese; curated by Paola Voncini.",
+        "de": "Neun Originalwerke von Luigi De Bellis zu Geschichte, Persönlichkeiten und Architektur der Diözese; kuratiert von Paola Voncini.",
+        "sl": "Devet izvirnih del Luigija De Bellisa o zgodovini, osebnostih in arhitekturi škofije; kustosinja Paola Voncini."
+      },
+      "where": {
+        "it": "Seminario Diocesano, Via del Seminario 1, Pordenone",
+        "en": "Seminario Diocesano, Via del Seminario 1, Pordenone",
+        "de": "Seminario Diocesano, Via del Seminario 1, Pordenone",
+        "sl": "Seminario Diocesano, Via del Seminario 1, Pordenone"
+      },
+      "how": {
+        "it": "Confermato da: Comune di Pordenone",
+        "en": "Confirmed by: Comune di Pordenone",
+        "de": "Bestätigt durch: Comune di Pordenone",
+        "sl": "Potrjuje: Comune di Pordenone"
+      },
+      "hours": {
+        "it": "Mar-ven 9:00-18:00",
+        "en": "Tue-Fri 9:00-18:00",
+        "de": "Di-Fr 9:00-18:00",
+        "sl": "Tor-pet 9.00-18.00"
+      },
+      "price": {
+        "it": "Ingresso libero",
+        "en": "Free admission",
+        "de": "Freier Eintritt",
+        "sl": "Prost vstop"
+      },
+      "start": "2026-12-11",
+      "end": "2027-03-31",
+      "free": true,
+      "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/tessere-di-un-racconto"
     },
     {
       "id": "n26-baby-care-laboratori-creativi-storie-magiche-0-10-2026-12-12",
@@ -1047,10 +1156,10 @@
         "sl": "Capodanno con i Planet Funk e i DJ di Radio Deejay"
       },
       "who": {
-        "it": "Planet Funk; DJ Nikki e DJ Aladin",
-        "en": "Planet Funk; DJ Nikki e DJ Aladin",
-        "de": "Planet Funk; DJ Nikki e DJ Aladin",
-        "sl": "Planet Funk; DJ Nikki e DJ Aladin"
+        "it": "Planet Funk; Nikki e DJ Aladyn (Radio Deejay); apre Steve Giant, conduce Gilberto Zorat",
+        "en": "Planet Funk; Nikki and DJ Aladyn (Radio Deejay); opening by Steve Giant, hosted by Gilberto Zorat",
+        "de": "Planet Funk; Nikki und DJ Aladyn (Radio Deejay); Eröffnung Steve Giant, Moderation Gilberto Zorat",
+        "sl": "Planet Funk; Nikki in DJ Aladyn (Radio Deejay); uvod Steve Giant, vodi Gilberto Zorat"
       },
       "what": {
         "it": "Concerto dei Planet Funk con i DJ Nikki e Aladin; a mezzanotte saluti istituzionali e proiezioni per il passaggio di testimone a Pordenone Capitale italiana della Cultura 2027.",
@@ -1065,10 +1174,10 @@
         "sl": "Piazza XX Settembre, Pordenone (Casette di Natale)"
       },
       "how": {
-        "it": "Dettagli di partecipazione non indicati dalla fonte: vedi il programma ufficiale.",
-        "en": "Participation details not stated by the source: see the official programme.",
-        "de": "Teilnahmedetails von der Quelle nicht angegeben: siehe offizielles Programm.",
-        "sl": "Podrobnosti o udeležbi v viru niso navedene: glej uradni program."
+        "it": "Vietati botti, vetro e lattine. Divieto di sosta in zona dalle 14:30, di transito dalle 20:00. Si tiene anche con la pioggia, salvo maltempo grave. Confermato da: Comune di Pordenone",
+        "en": "No fireworks, glass or cans. No parking in the area from 14:30, no traffic from 20:00. Goes ahead in rain, except in severe weather. Confirmed by: Comune di Pordenone",
+        "de": "Keine Böller, Gläser oder Dosen. Halteverbot im Bereich ab 14:30, Fahrverbot ab 20:00. Findet auch bei Regen statt, außer bei Unwetter. Bestätigt durch: Comune di Pordenone",
+        "sl": "Prepovedane petarde, steklo in pločevinke. Prepoved parkiranja na območju od 14.30, prometa od 20.00. Poteka tudi ob dežju, razen ob hudem vremenu. Potrjuje: Comune di Pordenone"
       },
       "hours": {
         "it": "20:30",
@@ -1077,14 +1186,15 @@
         "sl": "20:30"
       },
       "price": {
-        "it": "",
-        "en": "",
-        "de": "",
-        "sl": ""
+        "it": "Ingresso libero",
+        "en": "Free admission",
+        "de": "Freier Eintritt",
+        "sl": "Prost vstop"
       },
       "start": "2026-12-31",
       "end": "2026-12-31",
-      "sourceUrl": "https://natale.comune.pordenone.it/"
+      "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/christmas-festival-2026/capodanno-2027-planet-funk-radio-deejay",
+      "free": true
     },
     {
       "id": "n2026-concerto-di-fine-anno-teatro-verdi-2026-12-31",
@@ -1469,6 +1579,61 @@
       "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/christmas-festival-2026/dinald-dj-1"
     },
     {
+      "id": "n2027-le-dive-e-i-mascalzoni-dello-swing-2027-01-03",
+      "cat": {
+        "it": "Musica",
+        "en": "Music",
+        "de": "Musik",
+        "sl": "Glasba"
+      },
+      "title": {
+        "it": "Le dive e i mascalzoni dello swing",
+        "en": "Le dive e i mascalzoni dello swing",
+        "de": "Le dive e i mascalzoni dello swing",
+        "sl": "Le dive e i mascalzoni dello swing"
+      },
+      "who": {
+        "it": "L'Arte della musica",
+        "en": "L'Arte della musica",
+        "de": "L'Arte della musica",
+        "sl": "L'Arte della musica"
+      },
+      "what": {
+        "it": "Concerto swing della rassegna Quartieri in Musica, con il repertorio del Trio Lescano, di Rabagliati e del Quartetto Cetra.",
+        "en": "Swing concert in the Quartieri in Musica series, with songs from Trio Lescano, Rabagliati and Quartetto Cetra.",
+        "de": "Swingkonzert der Reihe Quartieri in Musica mit Repertoire von Trio Lescano, Rabagliati und Quartetto Cetra.",
+        "sl": "Swing koncert iz niza Quartieri in Musica z repertoarjem Tria Lescano, Rabagliatija in Quartetta Cetra."
+      },
+      "where": {
+        "it": "Sala Parrocchiale Sacro Cuore, Piazzale Sacro Cuore 5, Pordenone",
+        "en": "Sala Parrocchiale Sacro Cuore, Piazzale Sacro Cuore 5, Pordenone",
+        "de": "Sala Parrocchiale Sacro Cuore, Piazzale Sacro Cuore 5, Pordenone",
+        "sl": "Sala Parrocchiale Sacro Cuore, Piazzale Sacro Cuore 5, Pordenone"
+      },
+      "how": {
+        "it": "Confermato da: Comune di Pordenone",
+        "en": "Confirmed by: Comune di Pordenone",
+        "de": "Bestätigt durch: Comune di Pordenone",
+        "sl": "Potrjuje: Comune di Pordenone"
+      },
+      "hours": {
+        "it": "17:00-18:30",
+        "en": "17:00-18:30",
+        "de": "17:00-18:30",
+        "sl": "17:00-18:30"
+      },
+      "price": {
+        "it": "Ingresso libero",
+        "en": "Free admission",
+        "de": "Freier Eintritt",
+        "sl": "Prost vstop"
+      },
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "free": true,
+      "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/quartieri/le-dive-e-i-mascalzoni-dello-swing"
+    },
+    {
       "id": "n2026-musica-e-colore-del-sacro-2027-01-04",
       "cat": {
         "it": "Musica",
@@ -1739,6 +1904,60 @@
       "sourceUrl": "https://natale.comune.pordenone.it/"
     },
     {
+      "id": "n2027-panevin-de-valenonsel-2027-01-05",
+      "cat": {
+        "it": "Tradizioni",
+        "en": "Traditions",
+        "de": "Traditionen",
+        "sl": "Tradicije"
+      },
+      "title": {
+        "it": "Panevin de Valenonsel",
+        "en": "Panevin de Valenonsel",
+        "de": "Panevin de Valenonsel",
+        "sl": "Panevin de Valenonsel"
+      },
+      "who": {
+        "it": "GS Vallenoncello (contatto); Unbrassed Band",
+        "en": "GS Vallenoncello (contact); Unbrassed Band",
+        "de": "GS Vallenoncello (Kontakt); Unbrassed Band",
+        "sl": "GS Vallenoncello (stik); Unbrassed Band"
+      },
+      "what": {
+        "it": "Falò dell'Epifania con cena, chioschi e musica dal vivo.",
+        "en": "Epiphany bonfire with dinner, food stands and live music.",
+        "de": "Dreikönigsfeuer mit Abendessen, Ständen und Livemusik.",
+        "sl": "Trikraljevski kres z večerjo, stojnicami in glasbo v živo."
+      },
+      "where": {
+        "it": "Centro civico Polisportivo Vallenoncello, Via Vallenoncello 68, Pordenone",
+        "en": "Centro civico Polisportivo Vallenoncello, Via Vallenoncello 68, Pordenone",
+        "de": "Centro civico Polisportivo Vallenoncello, Via Vallenoncello 68, Pordenone",
+        "sl": "Centro civico Polisportivo Vallenoncello, Via Vallenoncello 68, Pordenone"
+      },
+      "how": {
+        "it": "Cena su prenotazione (contatti sulla pagina del Comune). Confermato da: Comune di Pordenone",
+        "en": "Dinner by reservation (contacts on the municipal page). Confirmed by: Comune di Pordenone",
+        "de": "Abendessen nur mit Reservierung (Kontakt auf der Seite der Gemeinde). Bestätigt durch: Comune di Pordenone",
+        "sl": "Večerja po rezervaciji (stiki na strani občine). Potrjuje: Comune di Pordenone"
+      },
+      "hours": {
+        "it": "19:00 cena, 20:00 musica, 20:30 accensione",
+        "en": "19:00 dinner, 20:00 music, 20:30 lighting",
+        "de": "19:00 Abendessen, 20:00 Musik, 20:30 Anzünden",
+        "sl": "19.00 večerja, 20.00 glasba, 20.30 prižig"
+      },
+      "price": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "sl": ""
+      },
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/panevin-de-valenonsel27"
+    },
+    {
       "id": "n26-mainstream-2027-01-06",
       "cat": {
         "it": "Musica",
@@ -1777,10 +1996,10 @@
         "sl": "Podrobnosti o udeležbi v viru niso navedene: glej uradno stran občine."
       },
       "hours": {
-        "it": "18:00",
-        "en": "18:00",
-        "de": "18:00",
-        "sl": "18:00"
+        "it": "19:00",
+        "en": "19:00",
+        "de": "19:00",
+        "sl": "19:00"
       },
       "price": {
         "it": "",
@@ -1861,10 +2080,10 @@
         "sl": "La Befana vien giù dal campanile"
       },
       "who": {
-        "it": "Comune di Pordenone",
-        "en": "Comune di Pordenone",
-        "de": "Comune di Pordenone",
-        "sl": "Comune di Pordenone"
+        "it": "Comando provinciale dei Vigili del Fuoco di Pordenone",
+        "en": "Comando provinciale dei Vigili del Fuoco di Pordenone",
+        "de": "Comando provinciale dei Vigili del Fuoco di Pordenone",
+        "sl": "Comando provinciale dei Vigili del Fuoco di Pordenone"
       },
       "what": {
         "it": "La Befana scende dal campanile di San Marco per l'Epifania.",
@@ -1873,22 +2092,22 @@
         "sl": "Befana se za razglednico spusti z zvonika San Marco."
       },
       "where": {
-        "it": "Campanile di San Marco, Pordenone",
-        "en": "Campanile di San Marco, Pordenone",
-        "de": "Campanile di San Marco, Pordenone",
-        "sl": "Campanile di San Marco, Pordenone"
+        "it": "Piazza San Marco, Pordenone",
+        "en": "Piazza San Marco, Pordenone",
+        "de": "Piazza San Marco, Pordenone",
+        "sl": "Piazza San Marco, Pordenone"
       },
       "how": {
-        "it": "Dettagli di partecipazione non indicati dalla fonte. Confermato da: calendario ufficiale Natale a Pordenone del Comune",
-        "en": "Participation details not stated by the source. Confirmed by: the official Christmas calendar of the Municipality",
-        "de": "Teilnahmedetails von der Quelle nicht angegeben. Bestätigt durch: den offiziellen Weihnachtskalender der Gemeinde",
-        "sl": "Podrobnosti o udeležbi niso navedene. Potrjuje: uradni božični koledar občine"
+        "it": "Confermato da: Comune di Pordenone",
+        "en": "Confirmed by: Comune di Pordenone",
+        "de": "Bestätigt durch: Comune di Pordenone",
+        "sl": "Potrjuje: Comune di Pordenone"
       },
       "hours": {
-        "it": "15:30-16:30",
-        "en": "15:30-16:30",
-        "de": "15:30-16:30",
-        "sl": "15:30-16:30"
+        "it": "15:45",
+        "en": "15:45",
+        "de": "15:45",
+        "sl": "15:45"
       },
       "price": {
         "it": "",
@@ -1898,7 +2117,7 @@
       },
       "start": "2027-01-06",
       "end": "2027-01-06",
-      "sourceUrl": "https://natale.comune.pordenone.it/"
+      "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/befana-vien-giu-dal-campanile-2027"
     },
     {
       "id": "n2027-giornata-del-tricolore-2027-01-06",
@@ -1915,10 +2134,10 @@
         "sl": "Dan trobojnice"
       },
       "who": {
-        "it": "Comune di Pordenone, Bersaglieri",
-        "en": "Comune di Pordenone, Bersaglieri",
-        "de": "Comune di Pordenone, Bersaglieri",
-        "sl": "Comune di Pordenone, Bersaglieri"
+        "it": "Associazione Nazionale Bersaglieri, sezione di Pordenone",
+        "en": "Associazione Nazionale Bersaglieri, sezione di Pordenone",
+        "de": "Associazione Nazionale Bersaglieri, sezione di Pordenone",
+        "sl": "Associazione Nazionale Bersaglieri, sezione di Pordenone"
       },
       "what": {
         "it": "Percorso per le vie del centro con i Bersaglieri.",
@@ -1927,32 +2146,88 @@
         "sl": "Sprevod po ulicah mestnega središča z bersaglierji."
       },
       "where": {
-        "it": "Centro di Pordenone (punto di partenza non indicato)",
-        "en": "Pordenone city centre (starting point not stated)",
-        "de": "Zentrum von Pordenone (Startpunkt nicht angegeben)",
-        "sl": "Središče Pordenona (izhodišče ni navedeno)"
+        "it": "Ritrovo: Municipio, Corso Vittorio Emanuele II 64; arrivo in Piazza XX Settembre, Pordenone",
+        "en": "Meeting point: Town Hall, Corso Vittorio Emanuele II 64; ends in Piazza XX Settembre, Pordenone",
+        "de": "Treffpunkt: Rathaus, Corso Vittorio Emanuele II 64; Ende auf der Piazza XX Settembre, Pordenone",
+        "sl": "Zbirališče: mestna hiša, Corso Vittorio Emanuele II 64; konec na Piazza XX Settembre, Pordenone"
       },
       "how": {
-        "it": "Dettagli di partecipazione non indicati dalla fonte: vedi la scheda ufficiale del Comune.",
-        "en": "Participation details not stated by the source: see the official municipal page.",
-        "de": "Teilnahmedetails von der Quelle nicht angegeben: siehe offizielle Seite der Gemeinde.",
-        "sl": "Podrobnosti o udeležbi v viru niso navedene: glej uradno stran občine."
+        "it": "Confermato da: Comune di Pordenone",
+        "en": "Confirmed by: Comune di Pordenone",
+        "de": "Bestätigt durch: Comune di Pordenone",
+        "sl": "Potrjuje: Comune di Pordenone"
       },
       "hours": {
-        "it": "09:30",
-        "en": "09:30",
-        "de": "09:30",
-        "sl": "09:30"
+        "it": "14:30 ritrovo, 14:45 corteo, 15:45 saluti e premiazioni",
+        "en": "14:30 meeting, 14:45 parade, 15:45 greetings and awards",
+        "de": "14:30 Treffen, 14:45 Umzug, 15:45 Grußworte und Preisverleihung",
+        "sl": "14.30 zbor, 14.45 sprevod, 15.45 pozdravi in podelitev nagrad"
       },
       "price": {
-        "it": "",
-        "en": "",
-        "de": "",
-        "sl": ""
+        "it": "Ingresso libero",
+        "en": "Free admission",
+        "de": "Freier Eintritt",
+        "sl": "Prost vstop"
       },
       "start": "2027-01-06",
       "end": "2027-01-06",
-      "sourceUrl": "https://natale.comune.pordenone.it/"
+      "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/giornata-del-tricolore-2027",
+      "free": true
+    },
+    {
+      "id": "n2027-la-befana-e-i-falo-2027-01-06",
+      "cat": {
+        "it": "Famiglia",
+        "en": "Family",
+        "de": "Familie",
+        "sl": "Družina"
+      },
+      "title": {
+        "it": "La Befana e i falò",
+        "en": "La Befana e i falò",
+        "de": "La Befana e i falò",
+        "sl": "La Befana e i falò"
+      },
+      "who": {
+        "it": "Immaginario Scientifico",
+        "en": "Immaginario Scientifico",
+        "de": "Immaginario Scientifico",
+        "sl": "Immaginario Scientifico"
+      },
+      "what": {
+        "it": "Attività scientifiche per l'Epifania al museo della scienza.",
+        "en": "Science activities for Epiphany at the science museum.",
+        "de": "Wissenschaftliche Aktivitäten zu Dreikönig im Wissenschaftsmuseum.",
+        "sl": "Znanstvene dejavnosti ob svetih treh kraljih v muzeju znanosti."
+      },
+      "where": {
+        "it": "Immaginario Scientifico, Via Vittorio Veneto 31, Pordenone",
+        "en": "Immaginario Scientifico, Via Vittorio Veneto 31, Pordenone",
+        "de": "Immaginario Scientifico, Via Vittorio Veneto 31, Pordenone",
+        "sl": "Immaginario Scientifico, Via Vittorio Veneto 31, Pordenone"
+      },
+      "how": {
+        "it": "Incluso nel biglietto d'ingresso al museo, senza prenotazione. Info: 0434 542455. Confermato da: Comune di Pordenone",
+        "en": "Included in the museum ticket, no booking needed. Info: +39 0434 542455. Confirmed by: Comune di Pordenone",
+        "de": "Im Museumseintritt enthalten, ohne Anmeldung. Info: +39 0434 542455. Bestätigt durch: Comune di Pordenone",
+        "sl": "Vključeno v vstopnico muzeja, brez prijave. Informacije: +39 0434 542455. Potrjuje: Comune di Pordenone"
+      },
+      "hours": {
+        "it": "11:00 e 16:00",
+        "en": "11:00 and 16:00",
+        "de": "11:00 und 16:00",
+        "sl": "11.00 in 16.00"
+      },
+      "price": {
+        "it": "Accesso a pagamento",
+        "en": "Paid admission",
+        "de": "Eintritt kostenpflichtig",
+        "sl": "Vstop proti plačilu"
+      },
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "free": false,
+      "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/immaginario-scientifico/la-befana-e-i-falo"
     },
     {
       "id": "prima-del-temporale-2027-01-12",
@@ -2287,6 +2562,60 @@
       "ticketUrl": "https://www.happyticket.com/it/pordenone/acquista-biglietti/1-320627-tam-teatro-e-musica-frigorifero-lirico",
       "sourceUrl": "https://www.mentelocale.it/pordenone/142806-tam-teatro-musica-frigorifero-lirico.htm",
       "free": false
+    },
+    {
+      "id": "mostra-luigi-zuccheri-2027-01-17",
+      "cat": {
+        "it": "Mostre",
+        "en": "Exhibitions",
+        "de": "Ausstellungen",
+        "sl": "Razstave"
+      },
+      "title": {
+        "it": "Luigi Zuccheri",
+        "en": "Luigi Zuccheri",
+        "de": "Luigi Zuccheri",
+        "sl": "Luigi Zuccheri"
+      },
+      "who": {
+        "it": "Museo Civico d'Arte",
+        "en": "Museo Civico d'Arte",
+        "de": "Museo Civico d'Arte",
+        "sl": "Museo Civico d'Arte"
+      },
+      "what": {
+        "it": "Circa 70 opere inedite di Luigi Zuccheri, sul rapporto con la natura.",
+        "en": "About 70 previously unseen works by Luigi Zuccheri on the relationship with nature.",
+        "de": "Rund 70 bisher unveröffentlichte Werke von Luigi Zuccheri über die Beziehung zur Natur.",
+        "sl": "Približno 70 še nerazstavljenih del Luigija Zuccherija o odnosu do narave."
+      },
+      "where": {
+        "it": "Museo Civico d'Arte, Palazzo Ricchieri, Corso Vittorio Emanuele II 51, Pordenone",
+        "en": "Museo Civico d'Arte, Palazzo Ricchieri, Corso Vittorio Emanuele II 51, Pordenone",
+        "de": "Museo Civico d'Arte, Palazzo Ricchieri, Corso Vittorio Emanuele II 51, Pordenone",
+        "sl": "Museo Civico d'Arte, Palazzo Ricchieri, Corso Vittorio Emanuele II 51, Pordenone"
+      },
+      "how": {
+        "it": "Confermato da: Pordenone Oggi",
+        "en": "Confirmed by: Pordenone Oggi",
+        "de": "Bestätigt durch: Pordenone Oggi",
+        "sl": "Potrjuje: Pordenone Oggi"
+      },
+      "hours": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "sl": ""
+      },
+      "price": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "sl": ""
+      },
+      "start": "2027-01-17",
+      "end": "2027-03-28",
+      "sourceUrl": "https://pordenoneoggi.it/nordest/pordenone-capitale-italiana-della-cultura-2027-eventi-e-prospettive-per-la-citta/"
     },
     {
       "id": "turismo-e-comunicazione-2027-01-20",

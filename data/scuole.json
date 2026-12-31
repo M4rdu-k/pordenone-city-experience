@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:09:54Z",
+ "updated": "2026-12-31T09:42:23Z",
  "items": [
   {
    "id": "cinemazero",
@@ -131,14 +131,14 @@
     "sl": "Glasba"
    },
    "catKey": "musica",
-   "name": "Accordo SoundCem (SiNota) - Scuola di Musica Città di Pordenone",
-   "municipality": "Pordenone",
-   "address": "Viale Grigoletti 72/e (sede legale)",
+   "name": "SiNota (già Accordo SoundCem)",
+   "municipality": "San Vito al Tagliamento",
+   "address": "Via Fabrici 31; altre sedi a Bannia di Fiume Veneto, Morsano al Tagliamento, Cordovado (sede legale: Viale Grigoletti 72/e, Pordenone)",
    "what": {
-    "it": "Corsi di strumento, canto moderno e lirico, DJ e sound design; il sito si presenta ora come SiNota e indica sedi dei corsi fuori Pordenone città.",
-    "en": "Courses in instrument, modern and operatic singing, DJ and sound design; the website now presents itself as SiNota and lists course venues outside Pordenone city.",
-    "de": "Kurse in Instrument, modernem und klassischem Gesang, DJ und Sounddesign; die Website tritt nun als SiNota auf und nennt Kursorte außerhalb der Stadt Pordenone.",
-    "sl": "Tečaji inštrumenta, sodobnega in opernega petja, DJ-ja in zvočnega oblikovanja; spletno mesto se zdaj predstavlja kot SiNota in navaja lokacije tečajev zunaj mesta Pordenone."
+    "it": "Corsi individuali e collettivi di strumento, canto, DJ, sound design e propedeutica, con laboratori e masterclass; sedi anche in altri comuni.",
+    "en": "Individual and group courses in instrument, singing, DJ, sound design and introductory music, with workshops and masterclasses; other venues in nearby towns.",
+    "de": "Einzel- und Gruppenkurse in Instrument, Gesang, DJ, Sounddesign und Früherziehung, mit Workshops und Meisterkursen; weitere Standorte in der Umgebung.",
+    "sl": "Individualni in skupinski tečaji inštrumenta, petja, DJ-ja, zvočnega oblikovanja ter delavnice; lokacije tudi v drugih občinah."
    },
    "website": "https://www.soundcem.it/",
    "phone": "0434 966812",
@@ -492,8 +492,8 @@
    },
    "catKey": "arte",
    "name": "LuMPY-LAB",
-   "municipality": "Pordenone",
-   "address": null,
+   "municipality": "Polcenigo",
+   "address": "Vicolo Fossal 5/2",
    "what": {
     "it": "Laboratori artistici, soprattutto di ceramica creativa: corso base, laboratori tematici, tornio e scrittura gotica medievale; per adulti, ragazzi e famiglie.",
     "en": "Art workshops, mainly creative ceramics: basic course, themed workshops, wheel throwing and medieval gothic calligraphy; for adults, young people and families.",
@@ -503,7 +503,7 @@
    "website": "https://www.lumpylab.com/laboratori",
    "phone": null,
    "email": "infolumpylab@gmail.com",
-   "sourceUrl": "https://www.lumpylab.com/laboratori"
+   "sourceUrl": "https://www.lumpylab.com/contatti"
   },
   {
    "id": "cicp-casa-zanussi",

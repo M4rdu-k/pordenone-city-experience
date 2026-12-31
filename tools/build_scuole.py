@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera data/scuole.json (schede verificate su pagine lette il 2026-12-21).
+"""Genera data/scuole.json (schede verificate su pagine lette il 2026-12-28).
 Ogni voce: id, group, cat, name, municipality, address, what{it,en,de,sl}, website, phone, email, sourceUrl.
 Solo dati scritti nelle fonti; recapiti = quelli pubblici dell'ente. Rilanciare dopo ogni controllo settimanale."""
 import json, pathlib, sys
@@ -46,11 +46,11 @@ R = [
    "Sozialgenossenschaft mit Musikschule: Instrument und Gesang, Ensemblemusik, Workshops, Meisterkurse und Sommercamps, klassisch und modern.",
    "Socialna zadruga z glasbeno šolo: inštrument in petje, igranje v skupini, delavnice, mojstrski tečaji in poletni tabori."),
   "https://polinote.it/", "0434 520754", "info@polinote.it", "https://polinote.it/iscrizioni/"),
- ("soundcem", "musica", "Accordo SoundCem (SiNota) - Scuola di Musica Città di Pordenone", "Pordenone", "Viale Grigoletti 72/e (sede legale)",
-  ("Corsi di strumento, canto moderno e lirico, DJ e sound design; il sito si presenta ora come SiNota e indica sedi dei corsi fuori Pordenone città.",
-   "Courses in instrument, modern and operatic singing, DJ and sound design; the website now presents itself as SiNota and lists course venues outside Pordenone city.",
-   "Kurse in Instrument, modernem und klassischem Gesang, DJ und Sounddesign; die Website tritt nun als SiNota auf und nennt Kursorte außerhalb der Stadt Pordenone.",
-   "Tečaji inštrumenta, sodobnega in opernega petja, DJ-ja in zvočnega oblikovanja; spletno mesto se zdaj predstavlja kot SiNota in navaja lokacije tečajev zunaj mesta Pordenone."),
+ ("soundcem", "musica", "SiNota (già Accordo SoundCem)", "San Vito al Tagliamento", "Via Fabrici 31; altre sedi a Bannia di Fiume Veneto, Morsano al Tagliamento, Cordovado (sede legale: Viale Grigoletti 72/e, Pordenone)",
+  ("Corsi individuali e collettivi di strumento, canto, DJ, sound design e propedeutica, con laboratori e masterclass; sedi anche in altri comuni.",
+   "Individual and group courses in instrument, singing, DJ, sound design and introductory music, with workshops and masterclasses; other venues in nearby towns.",
+   "Einzel- und Gruppenkurse in Instrument, Gesang, DJ, Sounddesign und Früherziehung, mit Workshops und Meisterkursen; weitere Standorte in der Umgebung.",
+   "Individualni in skupinski tečaji inštrumenta, petja, DJ-ja, zvočnega oblikovanja ter delavnice; lokacije tudi v drugih občinah."),
   "https://www.soundcem.it/", "0434 966812", "accordonlus@gmail.com", "https://www.soundcem.it/"),
  ("vocem", "musica", "VoCem Evolution", "Pordenone", "Viale Cossetti 20A (sede legale)",
   ("Accademia di canto moderno con corsi di pianoforte, chitarra e coro, laboratori, masterclass e concerti.",
@@ -136,12 +136,12 @@ R = [
    "Schule für Mosaik und Terrazzo mit dreijähriger Berufsausbildung und Seminaren mit Experten, Designern und Künstlern; 18-40 Jahre, höchstens 40 Plätze pro Jahr.",
    "Šola mozaika in terraca s triletnim poklicnim tečajem ter seminarji; starost 18-40 let, največ 40 mest na leto."),
   "https://scuolamosaicistifriuli.it/", "+39 0427 2077", None, "https://scuolamosaicistifriuli.it/?p=712"),
- ("lumpy-lab", "arte", "LuMPY-LAB", "Pordenone", None,
+ ("lumpy-lab", "arte", "LuMPY-LAB", "Polcenigo", "Vicolo Fossal 5/2",
   ("Laboratori artistici, soprattutto di ceramica creativa: corso base, laboratori tematici, tornio e scrittura gotica medievale; per adulti, ragazzi e famiglie.",
    "Art workshops, mainly creative ceramics: basic course, themed workshops, wheel throwing and medieval gothic calligraphy; for adults, young people and families.",
    "Kunstworkshops, vor allem kreative Keramik: Grundkurs, Themenworkshops, Töpferscheibe und gotische Schrift; für Erwachsene, Jugendliche und Familien.",
    "Umetniške delavnice, predvsem ustvarjalna keramika: osnovni tečaj, tematske delavnice, lončarsko kolo in gotska pisava; za odrasle, mlade in družine."),
-  "https://www.lumpylab.com/laboratori", None, "infolumpylab@gmail.com", "https://www.lumpylab.com/laboratori"),
+  "https://www.lumpylab.com/laboratori", None, "infolumpylab@gmail.com", "https://www.lumpylab.com/contatti"),
  ("cicp-casa-zanussi", "circolo-culturale", "Centro Iniziative Culturali Pordenone (Casa Zanussi)", "Pordenone", "Via Concordia 7",
   ("Iniziative di arti visive, musica, cinema e storia locale; propone anche laboratori di disegno e pittura e conversazioni di storia dell'arte.",
    "Visual arts, music, cinema and local history initiatives; also offers drawing and painting workshops and art-history talks.",

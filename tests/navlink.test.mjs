@@ -57,3 +57,7 @@ test("meteo: la scheda Mangiare e dormire parla di locali, non di pasticcerie, i
   for (const x of ["Ristoranti, locali e alloggi in città.", "Restaurants, bars and places to stay in the city.", "Restaurants, Lokale und Unterkünfte in der Stadt.", "Restavracije, lokali in nastanitve v mestu."]) assert.ok(t.includes(x), x);
   assert.ok(!/pasticcer|pastry|Konditorei|slaščičarn/i.test(t));
 });
+test("Musei e mostre: sito ufficiale e Instagram di Pordenone Musei", () => {
+  assert.equal(w.split('<a class="mm-btn" href="https://www.instagram.com/pordenonemusei/" target="_blank" rel="noopener noreferrer">').length, 2);
+  assert.ok(w.includes('<a class="mm-btn p" href="${__MM_BASE}'));
+});

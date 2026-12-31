@@ -10,7 +10,7 @@
     ["Media locali", ["media-locali", "radio"]],
     ["Itinerari e mappa", ["itineraries", "map", "gallery"]],
     ["Sport e ASD", ["sport-asd"]],
-    ["Guida pratica", ["guide", "transport", "meteo-informazioni", "giunta", "download"]]
+    ["Guida pratica", ["guide", "carburanti-energia-bandi", "transport", "meteo-informazioni", "giunta", "download"]]
   ];
   function el(tag, attrs, text) { var e = D.createElement(tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (text) e.textContent = text; return e; }
   // Le voci vengono lette dal menu esistente: nessun elenco duplicato da mantenere.

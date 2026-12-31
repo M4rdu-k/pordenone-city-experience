@@ -56,3 +56,9 @@ che il repository conserva.
 - Dopo una modifica: `python3 tools/apply_patch_2026-12-09a_gap.py && npm test`.
 - Se cambiano eventi compilati, punti mappa o itinerari: `python3 tools/snapshot_pages.py` (serve Playwright), poi come sopra.
 - Le risposte FAQ sono scritte a mano in `__GP_Q`: vanno aggiornate quando cambiano date o orari.
+
+## Carburanti, energia e bandi (dicembre 2026)
+
+- Pagina `/xx/carburanti-energia-bandi`: dati in `data/bandi.json`, codice in `tools/bandi-page.js`.
+- Aggiornamento settimanale: modificare `data/bandi.json` (anche `updated`), poi `python3 tools/apply_patch_2026-12-31b_bandi.py && npm test` e push su `main`.
+- Lo stato aperto/chiuso segue `opens` e `closes`; senza date vale `status` (`open`, `soon`, `info`).

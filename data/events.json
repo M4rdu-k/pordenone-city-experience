@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:41:54Z",
+  "updated": "2027-01-01T03:47:47Z",
   "items": [
     {
       "id": "mostra-silvia-zenari-la-memoria-degli-erbari-2026-09-05",
@@ -1140,117 +1140,6 @@
       "start": "2026-12-28",
       "end": "2027-01-04",
       "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/un-natale-di-favole-dal-tuo-cuore-alla-scena-e-ritorno-1"
-    },
-    {
-      "id": "n26-capodanno-con-i-planet-funk-e-i-dj-di-radio-deejay-2026-12-31",
-      "cat": {
-        "it": "Musica",
-        "en": "Music",
-        "de": "Musik",
-        "sl": "Glasba"
-      },
-      "title": {
-        "it": "Capodanno con i Planet Funk e i DJ di Radio Deejay",
-        "en": "Capodanno con i Planet Funk e i DJ di Radio Deejay",
-        "de": "Capodanno con i Planet Funk e i DJ di Radio Deejay",
-        "sl": "Capodanno con i Planet Funk e i DJ di Radio Deejay"
-      },
-      "who": {
-        "it": "Planet Funk; Nikki e DJ Aladyn (Radio Deejay); apre Steve Giant, conduce Gilberto Zorat",
-        "en": "Planet Funk; Nikki and DJ Aladyn (Radio Deejay); opening by Steve Giant, hosted by Gilberto Zorat",
-        "de": "Planet Funk; Nikki und DJ Aladyn (Radio Deejay); Eröffnung Steve Giant, Moderation Gilberto Zorat",
-        "sl": "Planet Funk; Nikki in DJ Aladyn (Radio Deejay); uvod Steve Giant, vodi Gilberto Zorat"
-      },
-      "what": {
-        "it": "Concerto dei Planet Funk con i DJ Nikki e Aladin; a mezzanotte saluti istituzionali e proiezioni per il passaggio di testimone a Pordenone Capitale italiana della Cultura 2027.",
-        "en": "Planet Funk concert with DJs Nikki and Aladin; at midnight, official greetings and projections marking the handover to Pordenone Italian Capital of Culture 2027.",
-        "de": "Konzert der Planet Funk mit DJ Nikki und Aladin; um Mitternacht offizielle Grußworte und Projektionen zur Staffelübergabe an Pordenone, Italienische Kulturhauptstadt 2027.",
-        "sl": "Koncert Planet Funk z DJ-jema Nikkijem in Aladinom; opolnoči uradni pozdravi in projekcije ob predaji štafete Pordenonu, italijanski prestolnici kulture 2027."
-      },
-      "where": {
-        "it": "Piazza XX Settembre, Pordenone (Casette di Natale)",
-        "en": "Piazza XX Settembre, Pordenone (Casette di Natale)",
-        "de": "Piazza XX Settembre, Pordenone (Casette di Natale)",
-        "sl": "Piazza XX Settembre, Pordenone (Casette di Natale)"
-      },
-      "how": {
-        "it": "Vietati botti, vetro e lattine. Divieto di sosta in zona dalle 14:30, di transito dalle 20:00. Si tiene anche con la pioggia, salvo maltempo grave. Confermato da: Comune di Pordenone",
-        "en": "No fireworks, glass or cans. No parking in the area from 14:30, no traffic from 20:00. Goes ahead in rain, except in severe weather. Confirmed by: Comune di Pordenone",
-        "de": "Keine Böller, Gläser oder Dosen. Halteverbot im Bereich ab 14:30, Fahrverbot ab 20:00. Findet auch bei Regen statt, außer bei Unwetter. Bestätigt durch: Comune di Pordenone",
-        "sl": "Prepovedane petarde, steklo in pločevinke. Prepoved parkiranja na območju od 14.30, prometa od 20.00. Poteka tudi ob dežju, razen ob hudem vremenu. Potrjuje: Comune di Pordenone"
-      },
-      "hours": {
-        "it": "20:30",
-        "en": "20:30",
-        "de": "20:30",
-        "sl": "20:30"
-      },
-      "price": {
-        "it": "Ingresso libero",
-        "en": "Free admission",
-        "de": "Freier Eintritt",
-        "sl": "Prost vstop"
-      },
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "sourceUrl": "https://www.comune.pordenone.it/it/vivere-pordenone/eventi/christmas-festival-2026/capodanno-2027-planet-funk-radio-deejay",
-      "free": true
-    },
-    {
-      "id": "n2026-concerto-di-fine-anno-teatro-verdi-2026-12-31",
-      "cat": {
-        "it": "Natale",
-        "en": "Christmas",
-        "de": "Weihnachten",
-        "sl": "Božič"
-      },
-      "title": {
-        "it": "Concerto di fine anno al Teatro Verdi",
-        "en": "New Year's Eve concert at Teatro Verdi",
-        "de": "Silvesterkonzert im Teatro Verdi",
-        "sl": "Silvestrski koncert v Teatro Verdi"
-      },
-      "who": {
-        "it": "I Virtuosi Italiani, Alberto Martini; Chiara Salerno (soprano), Francesco Congiu (tenore)",
-        "en": "I Virtuosi Italiani, Alberto Martini; Chiara Salerno (soprano), Francesco Congiu (tenor)",
-        "de": "I Virtuosi Italiani, Alberto Martini; Chiara Salerno (Sopran), Francesco Congiu (Tenor)",
-        "sl": "I Virtuosi Italiani, Alberto Martini; Chiara Salerno (sopran), Francesco Congiu (tenor)"
-      },
-      "what": {
-        "it": "46ª edizione del concerto di fine anno, con valzer e danze dal Gattopardo e brindisi della Traviata.",
-        "en": "46th year-end concert, with waltzes and dances from The Leopard and the toast from La Traviata.",
-        "de": "46. Jahresabschlusskonzert mit Walzern und Tänzen aus Der Leopard und dem Trinklied aus La Traviata.",
-        "sl": "46. silvestrski koncert z valčki in plesi iz filma Gepard ter napitnico iz Traviate."
-      },
-      "where": {
-        "it": "Teatro Verdi, Pordenone",
-        "en": "Teatro Verdi, Pordenone",
-        "de": "Teatro Verdi, Pordenone",
-        "sl": "Teatro Verdi, Pordenone"
-      },
-      "how": {
-        "it": "Biglietti online su musicapordenone.ticka.it o in prevendita in viale Martelli 2 (21-23 dicembre, 16-19); tel. 0434 247624. Confermato da: Diario di Pordenone.",
-        "en": "Tickets online at musicapordenone.ticka.it or at viale Martelli 2 (21-23 December, 4-7 pm); tel. +39 0434 247624. Confirmed by: Diario di Pordenone.",
-        "de": "Karten online auf musicapordenone.ticka.it oder im Vorverkauf, viale Martelli 2 (21.-23. Dezember, 16-19 Uhr); Tel. +39 0434 247624. Bestätigt durch: Diario di Pordenone.",
-        "sl": "Vstopnice na musicapordenone.ticka.it ali v predprodaji, viale Martelli 2 (21.-23. decembra, 16.-19.); tel. +39 0434 247624. Potrjuje: Diario di Pordenone."
-      },
-      "hours": {
-        "it": "Ore 16.00",
-        "en": "4 pm",
-        "de": "16 Uhr",
-        "sl": "16.00"
-      },
-      "price": {
-        "it": "Listino: platea 23 € (ridotto 20 €), seconda galleria 18 € (15 €), terza galleria 13 € (10 €); online i prezzi sono più alti (platea 25,30 €, ridotto 22 €).",
-        "en": "List prices: stalls €23 (reduced €20), second gallery €18 (€15), third gallery €13 (€10); online prices are higher (stalls €25.30, reduced €22).",
-        "de": "Listenpreise: Parkett 23 € (ermäßigt 20 €), zweiter Rang 18 € (15 €), dritter Rang 13 € (10 €); online teurer (Parkett 25,30 €, ermäßigt 22 €).",
-        "sl": "Cenik: parter 23 € (znižana 20 €), druga galerija 18 € (15 €), tretja galerija 13 € (10 €); na spletu dražje (parter 25,30 €, znižana 22 €)."
-      },
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "sourceUrl": "https://diariodipordenone.it/pordenone-concerto-fine-anno-verdi-biglietti-2026",
-      "free": false,
-      "ticketUrl": "https://musicapordenone.ticka.it/dettaglio-spettacolo.php?negozio_spettacolo_id=1581"
     },
     {
       "id": "n26-benvenuto-2027-2027-01-01",

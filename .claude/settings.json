@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:pordenonetoday.it)",
+      "WebFetch(domain:pordenoneoggi.it)",
+      "WebFetch(domain:mentelocale.it)",
+      "WebFetch(domain:natale.comune.pordenone.it)",
+      "WebFetch(domain:comune.pordenone.it)",
+      "WebFetch(domain:pordenonemusei.it)",
+      "WebFetch(domain:cinemazero.it)",
+      "WebFetch(domain:turismofvg.it)",
+      "WebFetch(domain:ertfvg.it)",
+      "WebFetch(domain:prolocopordenone.it)",
+      "WebFetch(domain:pordenonecapitale2027.it)",
+      "WebFetch(domain:pordenonelegge.it)",
+      "WebFetch(domain:teatroverdipordenone.ticka.it)",
+      "WebFetch(domain:assonews.com)",
+      "WebFetch(domain:telefriuli.it)",
+      "WebFetch(domain:nordest24.it)",
+      "WebFetch(domain:girofvg.com)",
+      "WebFetch(domain:siviaggia.it)",
+      "WebFetch(domain:italia.it)"
+    ]
+  }
+}
